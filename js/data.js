@@ -319,7 +319,12 @@ const SIT_ARCHIVE_DATA = {
                                         "Mid-Sem (Unit Tests)": {
                                             name: "Mid-Sem (Unit Tests)",
                                             icon: "quiz",
-                                            subjects: []
+subjects: [
+                                                { name: "Operating Systems", code: "0707210405", file: "https://drive.google.com/file/d/1SIOuXY-YNCeOG27vusIZrb96v11TkvEI/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Discrete Mathematics", code: "0707210301", file: "https://drive.google.com/file/d/14Av4keO1UolDyjDzByK9N4c3c2csUxxb/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Data Structures", code: "0707210304", file: "https://drive.google.com/file/d/1TwRmYCQvib5fKDOWr-zXu32owDg2fonU/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Data Base Management Systems", code: "0707210303", file: "https://drive.google.com/file/d/1SxxQSB9X9qaC0TTOJuQuVmSbGEwBU3yl/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" }
+                                            ]
                                         },
                                         "Backlog": {
                                             name: "Backlog",
@@ -516,7 +521,13 @@ const SIT_ARCHIVE_DATA = {
                                         "Mid-Sem (Unit Tests)": {
                                             name: "Mid-Sem (Unit Tests)",
                                             icon: "quiz",
-                                            subjects: []
+subjects: [
+                                                { name: "Probability and Random Processes", code: "0707250301", file: "https://drive.google.com/file/d/1fhWm1VHxLFuN1zIXMj1Mcs4pT0F-nDi8/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Design Thinking", code: "0707250308", file: "https://drive.google.com/file/d/1jf1fg830PS9M4VzdEGbO1jymm3vznffD/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Data Structures and Algorithms", code: "0707250302", file: "https://drive.google.com/file/d/19uzBHhcS3PSIlO6gU1qoyiCVAUBuXv18/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Data Base Management Systems", code: "0707250304", file: "https://drive.google.com/file/d/1dUAI5I2rcmxwEhd2lCDmIyvWiJXITKZQ/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Cyber Security", code: "0707250307", file: "https://drive.google.com/file/d/1gbP6JYeSdzH0gGWw0_D0DISLzAZDGG5_/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" }
+                                            ]
                                         },
                                         "Backlog": {
                                             name: "Backlog",
@@ -659,9 +670,14 @@ const SIT_ARCHIVE_DATA = {
                                         "Mid-Sem (Unit Tests)": {
                                             name: "Mid-Sem (Unit Tests)",
                                             icon: "quiz",
-                                            subjects: [
-                                                { name: "Critical Thinking", code: "T6732", file: "https://drive.google.com/file/d/1Th09FNg5qMEkviCztZffgRMvY1qfRQXv/view?usp=share_link", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-09-01" },
-                                                { name: "Basic Electrical and Electronics Engineering", code: "T7540", file: "https://drive.google.com/file/d/1BmVPpkm_jejYDJuSb1FFs9q95-JDI58K/view?usp=share_link", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-09-01" }
+subjects: [
+                                                { name: "Programming and Problem Solving", code: "TE7286", file: "https://drive.google.com/file/d/1rSMOaHLst_iwMqKPTxUPvUrO-itybljP/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Linear Algebra", code: "TE7697", file: "https://drive.google.com/file/d/1R82veUC-bfjJskmApj9KUMeFmgajgnlo/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Introduction to AI and Python Programming", code: "TEE7093", file: "https://drive.google.com/file/d/1BVy-LoXZjKcSqBfHV5v971QYBxyaOqOL/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Entrepreneurship Venture", code: "T2646", file: "https://drive.google.com/file/d/1vTQnLB2jFpEtzeZxpdMTGMlHlnuYifTd/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Critical Thinking", code: "T6732", file: "https://drive.google.com/file/d/1K_6vdWYyCfac7d4DFIR1tnF9mCdEDRaT/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Chemistry", code: "TE7545", file: "https://drive.google.com/file/d/1oxV-HsmsB1FrSKxrseB5n01qgEIqO2W2/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Basic Electrical and Electronics Engineering", code: "T7540", file: "https://drive.google.com/file/d/1BXniy_xmR3U2QriNQhWbFpRvHS78MfA2/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" }
                                             ]
                                         },
                                         "Backlog": {
@@ -699,7 +715,14 @@ const SIT_ARCHIVE_DATA = {
                                         "Mid-Sem (Unit Tests)": {
                                             name: "Mid-Sem (Unit Tests)",
                                             icon: "quiz",
-                                            subjects: []
+subjects: [
+                                                { name: "Statistics for Data Science", code: "0707220209", file: "https://drive.google.com/file/d/1YYpWGwnjfP4iMjmhAV8QRIiuPFmlR_p5/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Programming in C", code: "TE7288", file: "https://drive.google.com/file/d/16EySRMoqnXPPrOD9RI8jBT7RfoV-wv1n/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Physics", code: "TE7540", file: "https://drive.google.com/file/d/1eKwnbmYLKM96vVatI7DWxR_GmW2iGEw_/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Creative Thinking", code: "T6873", file: "https://drive.google.com/file/d/1EJ1CGbkqjH7XrLWM0WI7xJQbURGyIHBi/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Communication Skills", code: "T7383", file: "https://drive.google.com/file/d/1-mK0zn08XGtzFvRcPhrQzy6_Z3WetX79/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Calculus", code: "0707220201", file: "https://drive.google.com/file/d/1esquQ_r9RGATbffOsaufR56vOONL7QWY/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" }
+                                            ]
                                         },
                                         "Backlog": {
                                             name: "Backlog",
@@ -785,7 +808,15 @@ const SIT_ARCHIVE_DATA = {
                                         "Mid-Sem (Unit Tests)": {
                                             name: "Mid-Sem (Unit Tests)",
                                             icon: "quiz",
-                                            subjects: []
+subjects: [
+                                                { name: "Web Application Development", code: "0707220516", file: "https://drive.google.com/file/d/1Z7ihYy2qI8ysmvrbwxVwf9M61BVLnL1g/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Natural Language Processing", code: "0707220505", file: "https://drive.google.com/file/d/1F8CN5QrW5DFqaMRm0aELaJag5qVd9zGw/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Introduction to Image Processing", code: "0707220518", file: "https://drive.google.com/file/d/1MPX1dfB8VO8LeBXXEza_UayO_2DLp1tl/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Digital Electronics and Logic Design", code: "0707220502", file: "https://drive.google.com/file/d/1r9bIX5WwtxrerNweMsrhovkEW5zTH78J/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Deep Learning", code: "0707220503", file: "https://drive.google.com/file/d/1_1VJeK8PI4aDuDZuSEEOb-oo1bMJDZ0R/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Computer Networks", code: "0707220510", file: "https://drive.google.com/file/d/1VmS6-yFJEvGDrxvW0tMXQKwSSH1xRmXj/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "AI Ethics", code: "0707220509", file: "https://drive.google.com/file/d/1xOxkoQlmJgF9FyAiL6sVmHfSFRX6jpjp/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" }
+                                            ]
                                         },
                                         "Backlog": {
                                             name: "Backlog",
@@ -886,10 +917,12 @@ const SIT_ARCHIVE_DATA = {
                                         "Mid-Sem (Unit Tests)": {
                                             name: "Mid-Sem (Unit Tests)",
                                             icon: "quiz",
-                                            subjects: [
-                                                { name: "Critical Thinking", code: "T6732", file: "https://drive.google.com/file/d/1VL6_fFt6mR-yPTU0mmtGsEpQwObgO5Du/view?usp=share_link", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-09-01" },
-                                                { name: "Programming and Problem Solving", code: "TE7286", file: "https://drive.google.com/file/d/1OWdBUHqmQZ21hHRdQnHve6vTzrYQqK7F/view?usp=share_link", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-09-01" },
-                                                { name: "Mathematics I", code: "ET7680", file: "https://drive.google.com/file/d/1n_YcGbSWFEvy_6ocP6lHFX36u4DVdbaT/view?usp=share_link", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-09-01" }
+subjects: [
+                                                { name: "Programming and Problem Solving", code: "TE7286", file: "https://drive.google.com/file/d/1B0KF7a5BceXXflCFUq_6DmbeHShsqSm-/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Physics for Computer Engineers", code: "TE7684", file: "https://drive.google.com/file/d/1h1quVx_p4pnLV1Xl6WfnRedymM3ahR9a/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Mathematics-I", code: "TE7680", file: "https://drive.google.com/file/d/1E463YxnKlldWmOOBt2PYH0ZSDNXFHMRK/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Critical Thinking", code: "T6732", file: "https://drive.google.com/file/d/1TWt_3c0-1Vj_EH73EaPi9Ub-bdzbVUDD/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Communication Skills", code: "T7383", file: "https://drive.google.com/file/d/1K1mR_4rIzCTliRozQUFUNEx_q9rkfZEs/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" }
                                             ]
                                         },
                                         "Backlog": {
@@ -928,8 +961,13 @@ const SIT_ARCHIVE_DATA = {
                                         "Mid-Sem (Unit Tests)": {
                                             name: "Mid-Sem (Unit Tests)",
                                             icon: "quiz",
-                                            subjects: [
-                                                { name: "Basic Electrical and Electronics Engineering", code: "0707240204", file: "https://drive.google.com/file/d/1BNgN2E9bQw8T4ySeGHXEh64ewhLHDU5M/view?usp=share_link", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-09-01" }
+subjects: [
+                                                { name: "Statistics and Probability", code: "0707240209", file: "https://drive.google.com/file/d/1J5HQVsVX-ldOHyhwKExf9_MeO8oP4w4K/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Programming in C", code: "0707240206", file: "https://drive.google.com/file/d/1EHcZ6f6te_j_OBbzUruE34sPkhAFM_kp/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Mathematics-II", code: "0707240201", file: "https://drive.google.com/file/d/14ZXjKXoY6ZApiZFk1o8quzJmyI2o_eeH/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Creative Thinking", code: "0707240208", file: "https://drive.google.com/file/d/1llpB5Ugiq2otfqNelhzYDQLh_4Y7aFg9/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Chemistry", code: "TE7694", file: "https://drive.google.com/file/d/1KtMpGgpXOpayuM_a6z_z9QJRggrOfoFn/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Basic Electrical and Electronics Engineering", code: "0707240204", file: "https://drive.google.com/file/d/1sCpcoKlSdiZ9-XIMekI8oV18pTCINRoM/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" }
                                             ]
                                         },
                                         "Backlog": {
@@ -1028,7 +1066,12 @@ const SIT_ARCHIVE_DATA = {
                                         "Mid-Sem (Unit Tests)": {
                                             name: "Mid-Sem (Unit Tests)",
                                             icon: "quiz",
-                                            subjects: []
+subjects: [
+                                                { name: "Theory of Computation", code: "0707240507", file: "https://drive.google.com/file/d/1uXP3TkSC-C2skWUbfhUS-KmyoXmfHJN1/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Supervised Machine Learning and Advances", code: "0707240501", file: "https://drive.google.com/file/d/1X6o2oP10O4FJaNdBUT3tZ1dAnJ6NZdla/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Introduction to Image Processing", code: "0707240516", file: "https://drive.google.com/file/d/1YWJsad2TBT530J6wnCh8uYINYWpanLVe/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" },
+                                                { name: "Design and Analysis of Algorithms", code: "0707210505", file: "https://drive.google.com/file/d/1UPm1oQlWa-6uIySnp6wXu-aNyikiRvUw/view?usp=drivesdk", type: "Mid-Sem (Unit Tests)", dateAdded: "2026-11-23" }
+                                            ]
                                         },
                                         "Backlog": {
                                             name: "Backlog",

@@ -1,7 +1,21 @@
 const CHANGELOG_DATA = [
     {
-        "month": "October 2026",
+        "month": "November 2026",
         "subtitle": "Latest updates",
+        "entries": [
+            {
+                "date": "Nov 23, 2026",
+                "color": "blue",
+                "icon": "upload_file",
+                "badgeText": "Papers Added",
+                "title": "44 Mid-Sem Papers Added Across CST, CSE, AIML & CSE-AIML",
+                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted mb-3\">Added and updated 44 Mid-Sem (Unit Test) question papers across multiple branches and batches with direct Google Drive view/download links.</p><div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4 stagger-children\"><div><h4 class=\"text-xs font-bold text-primary mb-2\">CST (2024-28 Batch)</h4><ul class=\"text-xs text-text-light-muted dark:text-text-dark-muted space-y-1\"><li>• Sem 1: Programming and Problem Solving, Physics for Computer Engineers, Mathematics-I, Critical Thinking, Communication Skills</li><li>• Sem 2: Statistics and Probability, Programming in C, Mathematics-II, Creative Thinking, Chemistry, Basic Electrical and Electronics Engineering</li><li>• Sem 5: Theory of Computation, Supervised Machine Learning and Advances, Introduction to Image Processing, Design and Analysis of Algorithms</li></ul></div><div><h4 class=\"text-xs font-bold text-primary mb-2\">CSE & CSE-AIML (2025-29 Batch)</h4><ul class=\"text-xs text-text-light-muted dark:text-text-dark-muted space-y-1\"><li>• CSE Sem 3: Operating Systems, Discrete Mathematics, Data Structures, Data Base Management Systems</li><li>• CSE-AIML Sem 3: Probability and Random Processes, Design Thinking, Data Structures and Algorithms, Data Base Management Systems, Cyber Security</li></ul></div><div class=\"sm:col-span-2\"><h4 class=\"text-xs font-bold text-primary mb-2\">AIML (2024-28 Batch)</h4><ul class=\"text-xs text-text-light-muted dark:text-text-dark-muted space-y-1\"><li>• Sem 1: Programming and Problem Solving, Linear Algebra, Introduction to AI and Python Programming, Entrepreneurship Venture, Critical Thinking, Chemistry, Basic Electrical and Electronics Engineering</li><li>• Sem 2: Statistics for Data Science, Programming in C, Physics, Creative Thinking, Communication Skills, Calculus</li><li>• Sem 5: Web Application Development, Natural Language Processing, Introduction to Image Processing, Digital Electronics and Logic Design, Deep Learning, Computer Networks, AI Ethics</li></ul></div></div>"
+            }
+        ]
+    },
+    {
+        "month": "October 2026",
+        "subtitle": "Recent updates",
         "entries": [
             {
                 "date": "Oct 9, 2026",
