@@ -5,6 +5,14 @@ const CHANGELOG_DATA = [
         "entries": [
             {
                 "date": "Nov 23, 2026",
+                "color": "green",
+                "icon": "upload_file",
+                "badgeText": "Papers Added",
+                "title": "16 Mid-Sem Papers Added for CSE (2024-28 Batch)",
+                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted mb-3\">Added and updated 16 Mid-Sem (Unit Test) question papers for CSE 2024-28 batch across Semesters 1, 2, and 5 with direct Google Drive links.</p><div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4 stagger-children\"><div><h4 class=\"text-xs font-bold text-primary mb-2\">Semester 1 & 2</h4><ul class=\"text-xs text-text-light-muted dark:text-text-dark-muted space-y-1\"><li>• Sem 1: Programming & Problem Solving, Mathematics-I, Critical Thinking, Chemistry, Basic Electrical & Electronics Engineering</li><li>• Sem 2: Statistics & Probability, Programming in C, Physics for Computer Engineers, Mathematics-II, Critical Thinking, Communication Skills</li></ul></div><div><h4 class=\"text-xs font-bold text-primary mb-2\">Semester 5</h4><ul class=\"text-xs text-text-light-muted dark:text-text-dark-muted space-y-1\"><li>• Sem 5: Theory of Computation, Supervised Machine Learning & Advances, Intro to Image Processing, Design & Analysis of Algorithms, Computer Networks</li></ul></div></div>"
+            },
+            {
+                "date": "Nov 23, 2026",
                 "color": "blue",
                 "icon": "upload_file",
                 "badgeText": "Papers Added",
