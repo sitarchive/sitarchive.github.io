@@ -61,7 +61,8 @@ const VISITOR_COOLDOWN_MS = 24 * 60 * 60 * 1000;
  * Returns a canonical lowercase filename key for the current page (e.g. 'index.html', 'browse.html').
  */
 function getCurrentPageKey() {
-    let page = (window.location.pathname || '/').split('/').pop() || 'index.html';
+    const cleanPath = (window.location.pathname || '/').replace(/\/+$/, '');
+    let page = cleanPath.split('/').pop() || 'index.html';
     if (!page.includes('.')) {
         page = page + '.html';
     }
