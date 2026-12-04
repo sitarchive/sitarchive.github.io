@@ -77,7 +77,7 @@
     </script>
 
     <!-- Theme Script -->
-    <script src="js/theme.js"></script>
+    <script src="js/theme.js?v=2"></script>
 
     <style>
         body {
@@ -135,30 +135,19 @@
     </script>
 
     <!-- Visitor Counter Bar -->
-    <div id="visitor-bar" class="w-full bg-bg-light-secondary dark:bg-bg-dark-secondary border-b border-border-light dark:border-border-dark py-1.5">
-        <div class="flex items-center justify-center gap-2 text-xs text-text-light-muted dark:text-text-dark-muted">
-            <span class="material-symbols-outlined text-primary" style="font-size:14px;">people</span>
-            <span>Total Visitors: <span id="visitor-count" class="font-semibold text-primary">—</span></span>
+    <div id="visitor-bar" class="w-full bg-bg-light-secondary dark:bg-bg-dark-secondary border-b border-border-light dark:border-border-dark py-1.5 px-3">
+        <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs text-text-light-muted dark:text-text-dark-muted">
+            <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-primary" style="font-size:14px;">people</span>
+                <span>Total Visitors: <span id="visitor-count" class="font-semibold text-primary">—</span></span>
+            </span>
+            <span class="hidden sm:inline text-border-light dark:text-border-dark">&bull;</span>
+            <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-primary" style="font-size:14px;">visibility</span>
+                <span>Page Visitors: <span id="page-visitor-count" class="font-semibold text-primary">—</span></span>
+            </span>
         </div>
     </div>
-    <script>
-    (function() {
-        var el = document.getElementById('visitor-count');
-        var api = 'https://api.counterapi.dev/v1/sitarchive/visits';
-        if (!localStorage.getItem('vc_visited')) {
-            localStorage.setItem('vc_visited', '1');
-            fetch(api + '/up')
-                .then(function(r) { return r.json(); })
-                .then(function(d) { if (el && d.count != null) el.textContent = Number(d.count).toLocaleString(); })
-                .catch(function() {});
-        } else {
-            fetch(api + '/')
-                .then(function(r) { return r.json(); })
-                .then(function(d) { if (el && d.count != null) el.textContent = Number(d.count).toLocaleString(); })
-                .catch(function() {});
-        }
-    })();
-    </script>
 
     <!-- Navigation -->
     <nav class="sticky top-0 z-50 w-full border-b border-border-light dark:border-border-dark bg-bg-light/95 dark:bg-bg-dark/95 backdrop-blur-md">

@@ -26,7 +26,7 @@ Live site: https://sitarchive.github.io
 - **Frictionless Sharing:** Direct integration with WhatsApp and Telegram allows for one-tap sharing of specific paper links to study groups.
 - **Batch Downloads:** Download individual papers or fetch entire semesters simultaneously via integrated Google Drive folder links.
 - **Community Contributions:** A streamlined submission pipeline allows students to submit missing papers, with a dedicated dashboard recognizing top contributors.
-- **Real-Time Analytics:** Tracks paper downloads, helpfulness votes, and site visitor metrics using a lightweight Supabase backend.
+- **Real-Time Analytics:** Tracks paper downloads, helpfulness votes, and both site-wide and per-page visitor metrics using Supabase tables and RPCs.
 
 ## Architecture & Technical Implementation
 
@@ -57,10 +57,12 @@ sitarchive.github.io/
 │   ├── nav-auth.js           Navbar auth state UI
 │   ├── paper-stats.js        Supabase integration for downloads & votes
 │   ├── changelog-data.js     Structured release notes data
-│   ├── theme.js              Light/Dark mode handling
+│   ├── theme.js              Light/Dark mode & site/page visitor analytics
 │   └── animations.js         UI transitions & newsletter handlers
 ├── css/
 │   └── animations.css        UI transition definitions
+├── sql/
+│   └── setup_page_visitors.sql  Supabase schema & RPCs for per-page visitor tracking
 └── scripts/
     ├── check-duplicates.js   Node script to ensure data integrity
     └── check-links.js        Node script to validate HTTP status of Drive links

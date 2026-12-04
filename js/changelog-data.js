@@ -5,6 +5,14 @@ const CHANGELOG_DATA = [
         "entries": [
             {
                 "date": "Dec 4, 2026",
+                "color": "teal",
+                "icon": "visibility",
+                "badgeText": "New Feature",
+                "title": "Per-Page Visitor Counter Added",
+                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted\">Added per-page visitor tracking alongside the site-wide Total Visitors bar across every page. Powered by Supabase (<code>page_stats</code> table and <code>increment_page_visitors</code> / <code>get_page_visitors</code> RPCs) with the same 24-hour unique visit logic used for site totals, and unified legacy inline counter scripts under <code>js/theme.js</code>.</p>"
+            },
+            {
+                "date": "Dec 4, 2026",
                 "color": "blue",
                 "icon": "edit_note",
                 "badgeText": "Improvement",
