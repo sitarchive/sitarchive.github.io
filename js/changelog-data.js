@@ -1,7 +1,21 @@
 const CHANGELOG_DATA = [
     {
-        "month": "November 2026",
+        "month": "December 2026",
         "subtitle": "Latest updates",
+        "entries": [
+            {
+                "date": "Dec 4, 2026",
+                "color": "pink",
+                "icon": "favorite",
+                "badgeText": "New Page",
+                "title": "Added Donate Page",
+                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted\">Added a new <a class=\"text-primary hover:underline font-medium\" href=\"donate.html\">Donate page</a> placed right before More in the navigation bar across all pages. Explains why voluntary community support exists for this open-source project while keeping every resource 100% free and optional, with direct links for both <a class=\"text-primary hover:underline font-medium\" href=\"https://buymeatea.online/sonstellar969\" target=\"_blank\" rel=\"noopener noreferrer\">Buy Me a Tea</a> (UPI / Indian payments) and <a class=\"text-primary hover:underline font-medium\" href=\"https://github.com/sponsors/sonstellar969\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Sponsors</a> (international payments).</p>"
+            }
+        ]
+    },
+    {
+        "month": "November 2026",
+        "subtitle": "Recent updates",
         "entries": [
             {
                 "date": "Nov 23, 2026",
