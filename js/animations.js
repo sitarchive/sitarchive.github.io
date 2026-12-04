@@ -51,22 +51,38 @@ function initScrollAnimations() {
 
     if (animatedElements.length === 0) return;
 
+    const revealElement = (el) => {
+        if (el.classList.contains('animated')) return;
+        const delay = Number(el.dataset.delay) || 0;
+        if (delay > 0) {
+            setTimeout(() => {
+                el.classList.add('animated');
+            }, delay);
+        } else {
+            el.classList.add('animated');
+        }
+    };
+
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                // Add small delay for staggered effect
-                const delay = entry.target.dataset.delay || 0;
-                setTimeout(() => {
-                    entry.target.classList.add('animated');
-                }, delay);
+                revealElement(entry.target);
+                observer.unobserve(entry.target);
             }
         });
     }, {
         threshold: 0,
-        rootMargin: '0px 0px -80px 0px'
+        rootMargin: '0px 0px 40px 0px'
     });
 
-    animatedElements.forEach(el => observer.observe(el));
+    animatedElements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= window.innerHeight + 40) {
+            revealElement(el);
+        } else {
+            observer.observe(el);
+        }
+    });
 }
 
 // ===== STAGGERED ANIMATIONS FOR GRIDS =====

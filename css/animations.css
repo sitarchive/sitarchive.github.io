@@ -2515,8 +2515,16 @@ body.page-loaded {
         to   { opacity: 1; transform: translateY(0); }
     }
 
-    /* Lighter scroll-reveal distance */
-    .animate-on-scroll { transform: translateY(18px); }
+    /* Never leave scroll-reveal elements hidden or translated offscreen on mobile viewports */
+    .animate-on-scroll,
+    .animate-on-scroll-left,
+    .animate-on-scroll-right,
+    .animate-on-scroll-scale,
+    .animate-on-scroll-blur {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+    }
 
     /* Kill the progress bar animated gradient on mobile */
     .scroll-progress {

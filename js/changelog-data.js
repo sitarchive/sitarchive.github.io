@@ -5,11 +5,19 @@ const CHANGELOG_DATA = [
         "entries": [
             {
                 "date": "Dec 4, 2026",
+                "color": "indigo",
+                "icon": "smartphone",
+                "badgeText": "UI & Mobile Fixes",
+                "title": "Mobile Layout, Scroll-Reveal & Donate Page Polish",
+                "bodyHtml": "<ul class=\"list-disc list-inside text-sm text-text-light-muted dark:text-text-dark-muted space-y-1\"><li><strong>Zero Horizontal Overflow Down to 320px:</strong> Tightened mobile navbar logo, padding, and button gaps across all pages and added safe overflow guards on PR code blocks.</li><li><strong>Fixed Hidden Mobile Cards:</strong> Disabled initial scroll-reveal hiding on mobile viewports (<code>max-width: 767px</code>) and updated <code>js/animations.js</code> so highlight cards and sections on <a class=\"text-primary hover:underline font-medium\" href=\"donate.html\">Donate</a> and across the site never remain blank before scrolling.</li><li><strong>Donate Page &amp; Theme Toggle Sync:</strong> Adjusted mobile card spacing and metric badges on Donate, and updated <code>js/theme.js</code> so both desktop and mobile theme icons stay in sync.</li></ul>"
+            },
+            {
+                "date": "Dec 4, 2026",
                 "color": "teal",
                 "icon": "visibility",
                 "badgeText": "New Feature",
                 "title": "Per-Page Visitor Counter Added",
-                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted\">Added per-page visitor tracking alongside the site-wide Total Visitors bar across every page. Powered by Supabase (<code>page_stats</code> table and <code>increment_page_visitors</code> / <code>get_page_visitors</code> RPCs) with the same 24-hour unique visit logic used for site totals, and unified legacy inline counter scripts under <code>js/theme.js</code>.</p>"
+                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted\">Added per-page visitor tracking alongside the site-wide Total Visitors bar across every page. Powered by Supabase (<code>page_stats</code> table with strict page-path allowlist and non-negative <code>CHECK</code> constraints, plus <code>increment_page_visitors</code> / <code>get_page_visitors</code> RPCs) matching the existing 24-hour unique visit logic used for site totals, with trailing-slash URL normalization and unified legacy scripts under <code>js/theme.js</code>.</p>"
             },
             {
                 "date": "Dec 4, 2026",

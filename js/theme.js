@@ -25,12 +25,13 @@ function toggleTheme() {
     updateToggleIcon(isDark);
 }
 
-// Update the theme toggle button icon
+// Update the theme toggle button icon (desktop & mobile)
 function updateToggleIcon(isDark) {
+    const iconName = isDark ? 'light_mode' : 'dark_mode';
     const icon = document.getElementById('theme-icon');
-    if (icon) {
-        icon.textContent = isDark ? 'light_mode' : 'dark_mode';
-    }
+    const iconMobile = document.getElementById('theme-icon-mobile');
+    if (icon) icon.textContent = iconName;
+    if (iconMobile) iconMobile.textContent = iconName;
 }
 
 // Listen for system theme changes
