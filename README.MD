@@ -22,19 +22,29 @@ The platform is designed for high availability, zero hosting costs, and minimal 
 sitarchive.github.io/
 ├── index.html            Homepage & Search Entrypoint
 ├── browse.html           Hierarchical Paper Navigation
-├── missing.html          Dynamic list of required resources
 ├── submit.html           Resource submission interface
-├── changelog.html        Platform release notes
 ├── contributors.html     Community recognition dashboard
+├── changelog.html        Platform release notes
+├── donate.html           Origin story & optional support page
+├── collaborate.html      Open-source contribution guide
+├── about.html            Project mission & disclaimer
+├── faq.html              Frequently asked questions
+├── docs.html             Platform documentation
+├── feedback.html         User feedback & issue reporting
+├── profile.html          Campus sign-in, bookmarks & history
+├── privacy.html          Privacy policy
+├── terms.html            Terms of service
 ├── manifest.json         PWA Configuration
 ├── sw.js                 Service Worker for caching & offline support
 ├── js/
 │   ├── data.js               Primary dataset (JSON-like structure of all papers)
-│   ├── paper-stats.js        Supabase integration for tracking downloads & votes
-│   ├── theme.js              Light/Dark mode & visitor analytics
-│   └── global-search.js      Fuzzy search implementation
+│   ├── auth.js               Supabase OAuth & bookmarks/history sync
+│   ├── nav-auth.js           Navbar auth state UI
+│   ├── paper-stats.js        Supabase integration for downloads & votes
+│   ├── changelog-data.js     Structured release notes data
+│   ├── theme.js              Light/Dark mode handling
+│   └── animations.js         UI transitions & newsletter handlers
 ├── css/
-│   ├── tailwind.css          Utility-first styling
 │   └── animations.css        UI transition definitions
 └── scripts/
     ├── check-duplicates.js   Node script to ensure data integrity
@@ -69,9 +79,16 @@ Students and developers are encouraged to contribute to the repository. The proj
 
 - **Frontend:** HTML5, CSS3 (Tailwind CSS patterns), Vanilla JavaScript (ES6+)
 - **Storage:** Google Drive API
-- **Analytics:** Supabase (PostgreSQL / Edge API)
+- **Database & Auth:** Supabase (PostgreSQL, Edge Functions & Google OAuth for SIT Hyderabad, Pune, and Nagpur)
 - **Deployment & Hosting:** GitHub Pages
 - **Automation:** GitHub Actions, Node.js Scripts
+
+## Supporting the Project
+
+Every resource on SIT Archive will always remain 100% free with zero paywalls or ads. Optional donations can be made via:
+
+- **Buy Me a Tea (India / UPI):** https://buymeatea.online/sonstellar969
+- **GitHub Sponsors (International):** https://github.com/sponsors/sonstellar969
 
 ## License
 
