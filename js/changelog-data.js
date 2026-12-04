@@ -5,6 +5,14 @@ const CHANGELOG_DATA = [
         "entries": [
             {
                 "date": "Dec 4, 2026",
+                "color": "blue",
+                "icon": "edit_note",
+                "badgeText": "Improvement",
+                "title": "Submit Form Opened to All Institutes & Streams",
+                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted\">Converted Institute, Branch, Batch, and Semester on <a class=\"text-primary hover:underline font-medium\" href=\"submit.html\">Submit Papers</a> from fixed SIT-only dropdowns into free-text fields so students from Law, Business, and all Symbiosis institutes can submit papers directly.</p>"
+            },
+            {
+                "date": "Dec 4, 2026",
                 "color": "pink",
                 "icon": "favorite",
                 "badgeText": "New Page",
