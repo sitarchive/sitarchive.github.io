@@ -8,8 +8,8 @@ const CHANGELOG_DATA = [
                 "color": "pink",
                 "icon": "favorite",
                 "badgeText": "New Page",
-                "title": "Added Donate Page",
-                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted\">Added a new <a class=\"text-primary hover:underline font-medium\" href=\"donate.html\">Donate page</a> placed right before More in the navigation bar across all pages. Explains why voluntary community support exists for this open-source project while keeping every resource 100% free and optional, with direct links for both <a class=\"text-primary hover:underline font-medium\" href=\"https://buymeatea.online/sonstellar969\" target=\"_blank\" rel=\"noopener noreferrer\">Buy Me a Tea</a> (UPI / Indian payments) and <a class=\"text-primary hover:underline font-medium\" href=\"https://github.com/sponsors/sonstellar969\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Sponsors</a> (international payments).</p>"
+                "title": "Added Donate Page & Project Story",
+                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted\">Added a new <a class=\"text-primary hover:underline font-medium\" href=\"donate.html\">Donate page</a> placed right before More in the navigation bar across all pages. Documents the full story behind SIT Archive — built through resilience after faculty rejection, support from the Examination Department, 20–30+ days of manually scanning and uniquely renaming 206+ papers, engineering the database for likes, visitors, bookmarks, sharing, and multi-campus sign-in (HYD/Pune/Nagpur), and expanding to other Symbiosis institutes — alongside optional support via <a class=\"text-primary hover:underline font-medium\" href=\"https://buymeatea.online/sonstellar969\" target=\"_blank\" rel=\"noopener noreferrer\">Buy Me a Tea</a> (UPI / Indian payments) and <a class=\"text-primary hover:underline font-medium\" href=\"https://github.com/sponsors/sonstellar969\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Sponsors</a> (international payments).</p>"
             }
         ]
     },
