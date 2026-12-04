@@ -4,6 +4,20 @@ SIT Archive is a centralized, student-maintained repository of examination resou
 
 Live site: https://sitarchive.github.io
 
+## Screenshots
+
+| Homepage | Paper Explorer (Light Mode) |
+| :---: | :---: |
+| ![Homepage](screenshots/home.png) | ![Browse Papers](screenshots/browse.png) |
+
+| Dark Mode Explorer | Documentation |
+| :---: | :---: |
+| ![Dark Mode](screenshots/browse-dark.png) | ![Documentation](screenshots/docs.png) |
+
+| Changelog Timeline | Support & Origin Story (`donate.html`) |
+| :---: | :---: |
+| ![Changelog](screenshots/changelog.png) | ![Donate Page](screenshots/donate.png) |
+
 ## Core Capabilities
 
 - **Hierarchical Browsing:** Navigate seamlessly through a structured hierarchy of Institute > Branch > Academic Year > Semester > Exam Type.
@@ -36,6 +50,7 @@ sitarchive.github.io/
 ├── terms.html            Terms of service
 ├── manifest.json         PWA Configuration
 ├── sw.js                 Service Worker for caching & offline support
+├── screenshots/          Site UI/UX screenshots for documentation
 ├── js/
 │   ├── data.js               Primary dataset (JSON-like structure of all papers)
 │   ├── auth.js               Supabase OAuth & bookmarks/history sync
