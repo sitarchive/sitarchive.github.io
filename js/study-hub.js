@@ -54,7 +54,16 @@
                 const style = document.createElement('style');
                 style.id = 'study-hub-mobile-css';
                 style.textContent = `
-                    .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+                    :not(.katex-display) > .katex { max-width: 100%; white-space: normal; }
+                    :not(.katex-display) > .katex .katex-html { max-width: 100%; white-space: normal; }
+                    :not(.katex-display) > .katex .base { display: inline; width: auto; white-space: normal; }
+                    :not(.katex-display) > .katex .mord.text { white-space: normal; }
+                    .katex-display { display: block; overflow-x: auto; overflow-y: hidden; max-width: 100%; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+                    .katex-display > .katex { display: inline-block; white-space: nowrap; max-width: none; }
+                    @media (max-width: 640px) {
+                        .katex { font-size: 1em !important; }
+                        .katex-display { text-align: left !important; }
+                    }
                     #sol-modal-body pre, #sol-modal-body table { max-width: 100%; }
                 `;
                 document.head.appendChild(style);
@@ -156,7 +165,7 @@
         });
 
         preprocessed = preprocessed.replace(/\$\$([\s\S]+?)\$\$/g, (_, tex) =>
-            stashBlock(`<div class="my-2.5 overflow-x-auto py-1 text-center">${renderMathHtml(tex, true)}</div>`)
+            stashBlock(`<div class="my-2.5 overflow-x-auto py-1 text-left sm:text-center">${renderMathHtml(tex, true)}</div>`)
         );
 
         const lines = preprocessed.split('\n');
@@ -207,7 +216,7 @@
                     items.push(lines[i].replace(/^\s*[-*•]\s+/, ''));
                     i++;
                 }
-                out.push(`<ul class="list-disc pl-5 my-2 space-y-1.5 text-sm leading-relaxed">${items.map((it) => `<li>${formatInlineText(it)}</li>`).join('')}</ul>`);
+                out.push(`<ul class="list-disc pl-4 sm:pl-5 my-2 space-y-1.5 text-sm leading-relaxed break-words">${items.map((it) => `<li class="min-w-0 break-words">${formatInlineText(it)}</li>`).join('')}</ul>`);
                 continue;
             }
 
@@ -218,7 +227,7 @@
                     items.push(lines[i].replace(/^\s*\d+[.)]\s+/, ''));
                     i++;
                 }
-                out.push(`<ol class="list-decimal pl-5 my-2 space-y-1.5 text-sm leading-relaxed">${items.map((it) => `<li>${formatInlineText(it)}</li>`).join('')}</ol>`);
+                out.push(`<ol class="list-decimal pl-4 sm:pl-5 my-2 space-y-1.5 text-sm leading-relaxed break-words">${items.map((it) => `<li class="min-w-0 break-words">${formatInlineText(it)}</li>`).join('')}</ol>`);
                 continue;
             }
 
@@ -422,37 +431,18 @@
     async function recordSolutionView(solutionKey) {
         const now = Date.now();
         if (!shouldCountSolutionView(solutionKey, now)) {
-            const existing = await fetchSolutionStats(solutionKey);
-            if (!existing || Number(existing.views_count || 0) > 0) {
-                return existing;
-            }
+            return fetchSolutionStats(solutionKey);
         }
 
         try {
-            const edge = await callTrackInteraction(solutionKey, 'sol_view');
-            if (edge.ok && edge.data?.stats) {
+            const rows = await rpc('record_solution_view', { p_key: solutionKey });
+            const row = Array.isArray(rows) ? rows[0] : rows;
+            if (row) {
                 localStorage.setItem(`sol_viewed_${solutionKey}`, JSON.stringify({ timestamp: now }));
-                return edge.data.stats;
-            }
-            if (edge.status === 429) {
-                return fetchSolutionStats(solutionKey);
-            }
-            // Fall back to direct RPC if older track-interaction deployment returns 400 Invalid parameters
-            if (edge.status === 400) {
-                const rows = await rpc('record_solution_view', { p_key: solutionKey });
-                const row = Array.isArray(rows) ? rows[0] : rows;
-                if (row) localStorage.setItem(`sol_viewed_${solutionKey}`, JSON.stringify({ timestamp: now }));
                 return row;
             }
         } catch {
-            try {
-                const rows = await rpc('record_solution_view', { p_key: solutionKey });
-                const row = Array.isArray(rows) ? rows[0] : rows;
-                if (row) localStorage.setItem(`sol_viewed_${solutionKey}`, JSON.stringify({ timestamp: now }));
-                return row;
-            } catch {
-                // ignore when offline
-            }
+            // graceful offline fallback below
         }
         return fetchSolutionStats(solutionKey);
     }
@@ -469,46 +459,20 @@
         }
 
         const isUndo = prev === targetVote;
-        const edgeAction = isUndo ? `undo_sol_${targetVote}` : `sol_${targetVote}`;
         const rpcAction = isUndo ? `undo_${targetVote}` : targetVote;
-
-        const rollbackLocal = () => {
-            if (prev) localStorage.setItem(lsKey, prev);
-            else localStorage.removeItem(lsKey);
-        };
-
-        if (isUndo) {
-            localStorage.removeItem(lsKey);
-        } else {
-            localStorage.setItem(lsKey, targetVote);
-        }
-
         const nextActiveVote = isUndo ? null : targetVote;
 
         try {
-            const edge = await callTrackInteraction(solutionKey, edgeAction);
-            if (edge.ok) {
-                return { row: edge.data?.stats || null, activeVote: nextActiveVote };
+            const rows = await rpc('vote_solution', { p_key: solutionKey, p_vote: rpcAction });
+            const row = Array.isArray(rows) ? rows[0] : rows;
+            if (isUndo) {
+                localStorage.removeItem(lsKey);
+            } else {
+                localStorage.setItem(lsKey, targetVote);
             }
-            if (edge.status === 429) {
-                if (!isUndo) rollbackLocal();
-                alert(edge.data?.error || 'Please undo your previous vote first by clicking it again.');
-                return { blocked: true, row: await fetchSolutionStats(solutionKey), activeVote: localStorage.getItem(lsKey) };
-            }
-            if (edge.status === 400) {
-                const rows = await rpc('vote_solution', { p_key: solutionKey, p_vote: rpcAction });
-                return { row: Array.isArray(rows) ? rows[0] : rows, activeVote: nextActiveVote };
-            }
-            rollbackLocal();
-            return { error: edge.data?.error || `HTTP ${edge.status}`, row: await fetchSolutionStats(solutionKey), activeVote: localStorage.getItem(lsKey) };
-        } catch {
-            try {
-                const rows = await rpc('vote_solution', { p_key: solutionKey, p_vote: rpcAction });
-                return { row: Array.isArray(rows) ? rows[0] : rows, activeVote: nextActiveVote };
-            } catch (e) {
-                rollbackLocal();
-                return { error: e.message, row: await fetchSolutionStats(solutionKey), activeVote: localStorage.getItem(lsKey) };
-            }
+            return { row: row || await fetchSolutionStats(solutionKey), activeVote: nextActiveVote };
+        } catch (e) {
+            return { error: e.message, row: await fetchSolutionStats(solutionKey), activeVote: prev || null };
         }
     }
 
@@ -874,7 +838,7 @@
     }
 
     // ── Shared Solution Drawer Modal (works on browse.html & index.html) ────
-    let _modalState = { solutionKey: null, meta: null, stats: null, activeVote: null };
+    let _modalState = { solutionKey: null, meta: null, stats: null, activeVote: null, voteInFlight: false, openSeq: 0 };
 
     function buildSolutionEmailUrl() {
         const m = _modalState.meta || {};
@@ -1046,6 +1010,13 @@ Thank you!`
         const practiceBtn = document.getElementById('sol-practice-link');
         const mobileMockLink = document.getElementById('sol-mobile-mock-link');
 
+        const openId = ++_modalState.openSeq;
+        _modalState.solutionKey = null;
+        _modalState.stats = null;
+        _modalState.activeVote = null;
+        _modalState.voteInFlight = false;
+        updateModalStatsUi();
+
         document.getElementById('sol-report-form').classList.add('hidden');
         document.getElementById('sol-report-msg').classList.add('hidden');
         titleEl.textContent = meta.name || 'Loading Solutions...';
@@ -1056,6 +1027,7 @@ Thank you!`
         try {
             await ensureKatex();
             const [catalog, sol] = await Promise.all([loadCatalog(), loadPaperSolution(driveId)]);
+            if (_modalState.openSeq !== openId) return;
             const catalogInfo = catalog.fileToPaper?.[driveId] || {};
             const slug = sol.subjectSlug || catalogInfo.subjectSlug;
             const sKey = `paper:${sol.driveId || driveId}`;
@@ -1139,7 +1111,10 @@ Thank you!`
             if (savedVote === 'true') savedVote = 'helpful';
             _modalState.activeVote = savedVote;
             updateSolutionEmailLink();
-            _modalState.stats = await recordSolutionView(sKey);
+            updateModalStatsUi();
+            const latestStats = await recordSolutionView(sKey);
+            if (_modalState.openSeq !== openId) return;
+            _modalState.stats = latestStats;
             updateModalStatsUi();
         } catch (err) {
             _modalState.meta = {
@@ -1158,32 +1133,33 @@ Thank you!`
     }
 
     async function handleModalVote(type) {
-        if (!_modalState.solutionKey) return;
-        const prevVote = _modalState.activeVote;
+        const sKey = _modalState.solutionKey;
+        if (!sKey || _modalState.voteInFlight) return;
+
+        let prevVote = localStorage.getItem(`sol_vote_${sKey}`);
+        if (prevVote === 'true') prevVote = type;
         if (prevVote && prevVote !== type) {
             alert('Please undo your previous vote first by clicking it again.');
             return;
         }
 
-        // Optimistic immediate UI update matching PaperStats behavior
-        const s = { ...(_modalState.stats || { views_count: 0, helpful_count: 0, issue_votes: 0 }) };
-        const isUndo = prevVote === type;
-        if (isUndo) {
-            if (type === 'helpful') s.helpful_count = Math.max(0, Number(s.helpful_count || 0) - 1);
-            else s.issue_votes = Math.max(0, Number(s.issue_votes || 0) - 1);
-            _modalState.activeVote = null;
-        } else {
-            if (type === 'helpful') s.helpful_count = Number(s.helpful_count || 0) + 1;
-            else s.issue_votes = Number(s.issue_votes || 0) + 1;
-            _modalState.activeVote = type;
-        }
-        _modalState.stats = s;
-        updateModalStatsUi();
+        const upBtn = document.getElementById('sol-vote-up');
+        const dnBtn = document.getElementById('sol-vote-down');
+        _modalState.voteInFlight = true;
+        if (upBtn) upBtn.disabled = true;
+        if (dnBtn) dnBtn.disabled = true;
 
-        const res = await toggleSolutionVote(_modalState.solutionKey, type);
-        if (res.row) _modalState.stats = res.row;
-        _modalState.activeVote = res.activeVote;
-        updateModalStatsUi();
+        try {
+            const res = await toggleSolutionVote(sKey, type);
+            if (_modalState.solutionKey !== sKey) return;
+            if (res.row) _modalState.stats = res.row;
+            _modalState.activeVote = res.activeVote;
+            updateModalStatsUi();
+        } finally {
+            _modalState.voteInFlight = false;
+            if (upBtn) upBtn.disabled = false;
+            if (dnBtn) dnBtn.disabled = false;
+        }
     }
 
     function toggleReportBox() {

@@ -68,12 +68,42 @@
         ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
         .dark ::-webkit-scrollbar-thumb { background: #2A2A2A; }
 
+        :not(.katex-display) > .katex {
+            max-width: 100%;
+            white-space: normal;
+        }
+        :not(.katex-display) > .katex .katex-html {
+            max-width: 100%;
+            white-space: normal;
+        }
+        :not(.katex-display) > .katex .base {
+            display: inline;
+            width: auto;
+            white-space: normal;
+        }
+        :not(.katex-display) > .katex .mord.text {
+            white-space: normal;
+        }
         .katex-display {
+            display: block;
             overflow-x: auto;
             overflow-y: hidden;
             max-width: 100%;
             padding-bottom: 4px;
             -webkit-overflow-scrolling: touch;
+        }
+        .katex-display > .katex {
+            display: inline-block;
+            white-space: nowrap;
+            max-width: none;
+        }
+        @media (max-width: 640px) {
+            .katex {
+                font-size: 1em !important;
+            }
+            .katex-display {
+                text-align: left !important;
+            }
         }
         #mock-sheet-wrap, .mock-q-card {
             min-width: 0;
@@ -408,7 +438,7 @@
                 </div>
 
                 <!-- Clean Question Paper Sheet -->
-                <div id="mock-sheet-wrap" class="p-4 sm:p-8 rounded-2xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary overflow-hidden"></div>
+                <div id="mock-sheet-wrap" class="p-3.5 sm:p-8 rounded-2xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary overflow-x-hidden"></div>
             </div>
 
             <!-- ── TAB 2: PAST PAPERS & TOPIC WEIGHTAGE ── -->
@@ -492,7 +522,7 @@
         </div>
     </footer>
 
-    <script src="js/study-hub.js?v=4"></script>
+    <script src="js/study-hub.js?v=5"></script>
     <script>
         let catalog = null;
         let mockStatsMap = {};
@@ -919,15 +949,15 @@
                         </label>` : ''}
                     </div>
 
-                    <details class="mock-sol-block group rounded-xl border border-border-light dark:border-border-dark bg-bg-light-secondary/60 dark:bg-bg-dark ${hideAnswers ? 'hidden' : ''}" ${isExam && examFinished ? 'open' : ''}>
-                        <summary class="cursor-pointer select-none px-3.5 py-2 text-xs font-semibold text-primary flex items-center justify-between">
+                    <details class="mock-sol-block group rounded-xl border border-border-light dark:border-border-dark bg-bg-light-secondary/60 dark:bg-bg-dark overflow-x-hidden ${hideAnswers ? 'hidden' : ''}" ${isExam && examFinished ? 'open' : ''}>
+                        <summary class="cursor-pointer select-none px-3 sm:px-3.5 py-2 text-xs font-semibold text-primary flex items-center justify-between">
                             <span class="inline-flex items-center gap-1.5">
                                 <span class="material-symbols-outlined text-[15px]">lightbulb</span>
                                 View Solution
                             </span>
                             <span class="material-symbols-outlined text-[16px] group-open:rotate-180 transition-transform">expand_more</span>
                         </summary>
-                        <div class="px-3.5 sm:px-4 pb-4 pt-2 border-t border-border-light dark:border-border-dark space-y-2 min-w-0 break-words">
+                        <div class="px-3 sm:px-4 pb-4 pt-2 border-t border-border-light dark:border-border-dark space-y-2 min-w-0 break-words">
                             ${StudyHub.renderStudyMarkdown(q.solutionMarkdown)}
                             ${q.commonMistakes ? `<div class="p-2.5 rounded-lg bg-amber-50 dark:bg-amber-900/20 text-xs text-amber-900 dark:text-amber-200"><strong>Exam Tip:</strong> ${StudyHub.formatInlineText(q.commonMistakes)}</div>` : ''}
                         </div>

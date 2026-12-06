@@ -253,9 +253,9 @@
 
     <main class="flex-grow">
         <!-- Hero Section -->
-        <section class="relative w-full">
+        <section class="relative w-full overflow-x-clip">
             <div
-                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-primary/10 blur-[100px] rounded-full pointer-events-none">
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(600px,100%)] h-[400px] bg-primary/10 blur-[100px] rounded-full pointer-events-none">
             </div>
 
             <div class="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
@@ -386,7 +386,7 @@
     </script>
 
     <!-- Changelog Data -->
-    <script src="js/changelog-data.js?v=12"></script>
+    <script src="js/changelog-data.js?v=13"></script>
 
     <!-- Changelog Renderer -->
     <script>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sit-archive-v9';
+const CACHE_NAME = 'sit-archive-v10';
 const URLS_TO_CACHE = [
   '/',
   '/index.html',
@@ -7,7 +7,7 @@ const URLS_TO_CACHE = [
   '/css/animations.css',
   '/js/data.js?v=12',
   '/js/paper-stats.js?v=3',
-  '/js/study-hub.js?v=4',
+  '/js/study-hub.js?v=5',
   '/js/theme.js?v=2',
   '/js/animations.js?v=2'
 ];
