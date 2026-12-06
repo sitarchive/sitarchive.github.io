@@ -1,0 +1,112 @@
+{
+  "driveId": "18m-cpavrGUIlyRBW1AutXq7_bUjAEz26",
+  "clusterId": "deld_c2",
+  "subjectSlug": "deld",
+  "subjectTitle": "Digital Electronics & Logic Design",
+  "courseTitle": "Digital Electronics and Logic Design",
+  "courseCode": "0707210103",
+  "examType": "Backlog",
+  "examDate": "2026-06-09",
+  "batch": "2025-29",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE",
+    "CSE-AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All Questions are compulsory.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Number Systems & Binary Codes",
+      "topic": "Decimal to Binary Octal Hex",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Convert the decimal number $43$ to binary, octal and hexadecimal number system.",
+      "solutionMarkdown": "### 1. Decimal to Binary (Repeated Division by 2)\n- $43 \\div 2 = 21$, rem $1$ (LSB)\n- $21 \\div 2 = 10$, rem $1$\n- $10 \\div 2 = 5$, rem $0$\n- $5 \\div 2 = 2$, rem $1$\n- $2 \\div 2 = 1$, rem $0$\n- $1 \\div 2 = 0$, rem $1$ (MSB)\n\n$$(43)_{10} = (101011)_2$$\n\n### 2. Decimal to Octal (Repeated Division by 8)\n- $43 \\div 8 = 5$, rem $3$\n- $5 \\div 8 = 0$, rem $5$\n$$(43)_{10} = (53)_8$$\n*(Check: $101\\,011_2 = 53_8$.)*\n\n### 3. Decimal to Hexadecimal (Repeated Division by 16)\n- $43 \\div 16 = 2$, rem $11$ ($\\text{B}_{16}$)\n- $2 \\div 16 = 0$, rem $2$\n$$(43)_{10} = (2\\text{B})_{16}$$\n*(Check: $0010\\,1011_2 = 2\\text{B}_{16}$.)*\n\n**Final Answer:** $(43)_{10} = (101011)_2 = (53)_8 = (2\\text{B})_{16}$.",
+      "commonMistakes": "Do not write remainder 11 as '11' in hexadecimal; convert 11 to hex digit B (giving 2B)."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Number Systems & Binary Codes",
+      "topic": "BCD and Gray Code",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Represent $53$ in BCD code and Gray code.",
+      "solutionMarkdown": "### 1. 8421 BCD Representation of $53$\nConvert each decimal digit separately into 4 bits ($5 \\to 0101$, $3 \\to 0011$):\n$$(53)_{10} = (0101\\,0011)_{\\text{BCD}}$$\n\n### 2. Gray Code Representation of $53$\nFirst convert $(53)_{10}$ into binary ($53 = 32 + 16 + 4 + 1$):\n$$(53)_{10} = (110101)_2$$\n\nApply Binary-to-Gray conversion ($G_{n-1} = B_{n-1}$, $G_i = B_{i+1} \\oplus B_i$):\n- $G_5 = B_5 = 1$\n- $G_4 = 1 \\oplus 1 = 0$\n- $G_3 = 1 \\oplus 0 = 1$\n- $G_2 = 0 \\oplus 1 = 1$\n- $G_1 = 1 \\oplus 0 = 1$\n- $G_0 = 0 \\oplus 1 = 1$\n\n$$(53)_{10} = (101111)_{\\text{Gray}}$$\n\n**Final Answer:** $\\text{BCD} = (0101\\,0011)_{\\text{BCD}}$ and $\\text{Gray} = (101111)_{\\text{Gray}}$.",
+      "commonMistakes": "Convert 53 to pure binary (110101) before computing Gray code rather than XORing the 8-bit BCD pattern."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+      "topic": "4-Variable K-Map Minimization",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Minimize the following boolean function using K-Map: $F(A, B, C, D) = \\Sigma m(0, 1, 3, 5, 7, 8, 9, 11, 13, 15)$.",
+      "solutionMarkdown": "### 1. 4-Variable K-Map Representation\n| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $1$ ($m_0$) | $1$ ($m_1$) | $1$ ($m_3$) | $0$ ($m_2$) |\n| **$\\bar{A}B$ (01)** | $0$ ($m_4$) | $1$ ($m_5$) | $1$ ($m_7$) | $0$ ($m_6$) |\n| **$AB$ (11)** | $0$ ($m_{12}$) | $1$ ($m_{13}$) | $1$ ($m_{15}$) | $0$ ($m_{14}$) |\n| **$A\\bar{B}$ (10)** | $1$ ($m_8$) | $1$ ($m_9$) | $1$ ($m_{11}$) | $0$ ($m_{10}$) |\n\n### 2. Identifying Essential Prime Implicants\n1. **Octet $\\{1, 3, 5, 7, 9, 11, 13, 15\\}$ (Essential):** Covers the middle two columns completely; only $D=1$ stays constant $\\implies D$.\n2. **Quad $\\{0, 1, 8, 9\\}$ (Essential):** Top and bottom rows wrap around in columns $\\bar{C}\\bar{D}$ and $\\bar{C}D$, covering $m_0$ and $m_8$ uniquely. Constants $B=0, C=0 \\implies \\bar{B}\\bar{C}$.\n\nAll 10 minterms are covered with minimum literals:\n$$F(A,B,C,D) = D + \\bar{B}\\bar{C}$$\n\n**Final Answer:** $F(A, B, C, D) = D + \\bar{B}\\bar{C}$.",
+      "commonMistakes": "Recognize the 8-cell octet across columns 01 and 11 (giving single literal D) instead of breaking it into two separate quads."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Combinational Logic Circuits",
+      "topic": "4:1 Multiplexer Design",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Design a $4:1$ MUX. Make the necessary Truth Table and also draw the circuit.",
+      "solutionMarkdown": "### 1. Principle & Truth Table\nA **$4:1$ Multiplexer (MUX)** selects one of $4$ data inputs ($I_0, I_1, I_2, I_3$) and routes it to the single output $Y$ based on $2$ select lines ($S_1, S_0$).\n\n| Select $S_1$ | Select $S_0$ | Output $Y$ |\n| :---: | :---: | :---: |\n| 0 | 0 | $I_0$ |\n| 0 | 1 | $I_1$ |\n| 1 | 0 | $I_2$ |\n| 1 | 1 | $I_3$ |\n\n### 2. Boolean Output Expression\n$$Y = \\bar{S}_1\\bar{S}_0 I_0 + \\bar{S}_1 S_0 I_1 + S_1\\bar{S}_0 I_2 + S_1 S_0 I_3$$\n\n### 3. Gate-Level Logic Circuit Diagram\n```text\nS1 ---+---|>o---+---------------------------+\n      |         |                           |\nS0 ---|---+---|>o---+                       |\n      |   |     |   |                       |\nI0 ---|---|-----|---|---[AND]---+           |\n      |   |     |   |           |           |\nI1 ---|---|-----o---|---[AND]---+---[OR]---> Y\n      |   |         |           |\nI2 ---o---|---------o---[AND]---+\n      |   |                     |\nI3 ---o---o-------------[AND]---+\n```\n*(Explicitly: AND1 receives $\\bar{S}_1, \\bar{S}_0, I_0$; AND2 receives $\\bar{S}_1, S_0, I_1$; AND3 receives $S_1, \\bar{S}_0, I_2$; AND4 receives $S_1, S_0, I_3$; all 4 AND outputs feed a 4-input OR gate.)*\n\n**Final Answer:** A $4:1$ MUX implements $Y = \\bar{S}_1\\bar{S}_0 I_0 + \\bar{S}_1 S_0 I_1 + S_1\\bar{S}_0 I_2 + S_1 S_0 I_3$ using 2 NOT gates, 4 three-input AND gates, and 1 four-input OR gate.",
+      "commonMistakes": "Include the data inputs I0–I3 inside each 3-input AND gate rather than drawing only a 2-to-4 decoder."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Sequential Logic & Counters",
+      "topic": "MOD-6 Counter Using T-FF",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Design a MOD 6 counter with the help of T flip flop.",
+      "solutionMarkdown": "### 1. Flip-Flop Count & T Flip-Flop Excitation Table\nA MOD-6 counter cycles through 6 states ($000$ to $101$, i.e., $0$ to $5$). Since $2^2 < 6 \\le 2^3$, **$3$ T flip-flops** ($Q_2$ MSB, $Q_1, Q_0$ LSB) are required, and unused states $110, 111$ are don't-cares (`X`).\n\n| $Q_n$ | $Q_{n+1}$ | $T = Q_n \\oplus Q_{n+1}$ |\n| :---: | :---: | :---: |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |\n\n### 2. State Transition & Excitation Table\n| Present State ($Q_2 Q_1 Q_0$) | Next State ($Q_2^+ Q_1^+ Q_0^+$) | $T_2$ | $T_1$ | $T_0$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 0 0 0 (0) | 0 0 1 (1) | 0 | 0 | 1 |\n| 0 0 1 (1) | 0 1 0 (2) | 0 | 1 | 1 |\n| 0 1 0 (2) | 0 1 1 (3) | 0 | 0 | 1 |\n| 0 1 1 (3) | 1 0 0 (4) | 1 | 1 | 1 |\n| 1 0 0 (4) | 1 0 1 (5) | 0 | 0 | 1 |\n| 1 0 1 (5) | 0 0 0 (0) | 1 | 0 | 1 |\n| 1 1 0, 1 1 1 | X X X | X | X | X |\n\n### 3. 3-Variable K-Map Derivations\n- **$T_0$:** Equals $1$ for all states $0\\text{--}5$ and $X$ for $6, 7$:\n  $$T_0 = 1$$\n- **$T_1 = \\Sigma m(1, 3) + \\Sigma d(6, 7)$:** Pair $\\{1, 3\\}$ gives:\n  $$T_1 = \\bar{Q}_2 Q_0$$\n- **$T_2 = \\Sigma m(3, 5) + \\Sigma d(6, 7)$:** Pair $\\{3, 7\\}$ ($Q_1 Q_0$) + Pair $\\{5, 7\\}$ ($Q_2 Q_0$) gives:\n  $$T_2 = Q_1 Q_0 + Q_2 Q_0 = Q_0(Q_2 + Q_1)$$\n\n### 4. Synchronous Logic Diagram\n```text\nLogic '1' -----------------> T0 (FF0) ---> Q0\n                                    |\nQ2' & Q0 ----------[AND]---> T1 (FF1) ---> Q1\n                                    |\n(Q2 + Q1) ---[OR]--[AND]---> T2 (FF2) ---> Q2 (MSB)\n                     ^\n                     +------ Q0\n(Common CLK applied to all 3 T flip-flops.)\n```\n*(Alternatively, in a ripple MOD-6 counter, all $T=1$, clocked sequentially, with an active-low NAND gate $\\overline{Q_2 Q_1}$ connected to asynchronous CLEAR so state $110_2$ immediately resets to $000_2$.)*\n\n**Final Answer:** A synchronous MOD-6 counter uses $3$ T flip-flops with inputs $T_0 = 1$, $T_1 = \\bar{Q}_2 Q_0$, and $T_2 = Q_0(Q_2 + Q_1)$.",
+      "commonMistakes": "Ensure state 5 (101) transitions back to 000 rather than 110 by including the Q2' factor in T1 and the Q2Q0 term in T2."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Semiconductor Memories",
+      "topic": "SRAM vs DRAM Comparison",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between SRAM and DRAM.",
+      "solutionMarkdown": "| Parameter | SRAM (Static RAM) | DRAM (Dynamic RAM) |\n| :--- | :--- | :--- |\n| **Storage Element** | Cross-coupled inverter latch (**6 transistors** per cell) | **1 transistor + 1 capacitor** (1T1C) storing charge |\n| **Data Refresh** | **Not required** (retains bits as long as power is on) | **Periodic refresh required** every few milliseconds to replenish capacitor leakage |\n| **Access Speed** | **Faster** ($\\sim 1\\text{--}10\\text{ ns}$) | **Slower** ($\\sim 30\\text{--}60\\text{ ns}$) |\n| **Storage Density** | Low density (larger silicon area per bit) | High density (compact 1T1C cell) |\n| **Cost & Power** | Higher cost per bit; higher static power | Lower cost per bit; lower static standby power |\n| **Typical Application** | CPU Cache memory (L1, L2, L3), high-speed registers | Main system RAM (DDR4/DDR5 modules) |\n\n**Final Answer:** SRAM stores bits in 6T flip-flops (faster, no refresh, low density, used in CPU cache), whereas DRAM stores bits as charge on a 1T1C capacitor (high density, cheaper, requires periodic refresh, used for main memory).",
+      "commonMistakes": "Explicitly state the cell hardware difference (6-transistor latch vs. 1-transistor-1-capacitor) and refresh requirement rather than only stating speed differences."
+    }
+  ]
+}

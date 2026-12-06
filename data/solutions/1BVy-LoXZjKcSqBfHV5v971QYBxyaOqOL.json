@@ -1,0 +1,69 @@
+{
+  "driveId": "1BVy-LoXZjKcSqBfHV5v971QYBxyaOqOL",
+  "clusterId": "intro-to-ai-and-python_c3",
+  "subjectSlug": "intro-to-ai-and-python",
+  "subjectTitle": "Introduction to AI & Python Programming",
+  "courseTitle": "Introduction to AI and Python Programming",
+  "courseCode": "TEE7093",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2024-10-17",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": null,
+      "unit": "Unit 1: Artificial Intelligence, Knowledge Representation & Machine Learning",
+      "topic": "Knowledge Representation Methods",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is knowledge representation, and what are the different types of Knowledge representation methods? Please discuss this in detail.",
+      "solutionMarkdown": "### Definition of Knowledge Representation (KR) (1 Mark)\n**Knowledge Representation (KR)** is the AI discipline of encoding facts, concepts, relationships, and domain rules about the world in a structured symbolic or computational form so an intelligent agent can **store**, **reason**, and **infer new conclusions**.\n\n### Four Major Knowledge Representation Methods (3 Marks)\n1. **Logical Representation (Propositional & First-Order Predicate Logic):**\n   - Encodes facts with formal syntax, quantifiers ($\\forall, \\exists$), and logical connectives ($\\land, \\lor, \\neg, \\implies$).\n   - *Example:* $\\forall x\\, (\\text{Human}(x) \\implies \\text{Mortal}(x))$.\n   - *Strength:* Sound, unambiguous formal deduction; *Weakness:* Computationally expensive on large uncertain domains.\n2. **Semantic Networks:**\n   - Represents knowledge as a directed graph where **nodes** represent objects/concepts and **labeled edges** represent relations (`is-a`, `has-a`).\n   - *Example:* `Dog --[is-a]--> Mammal --[has-a]--> Fur`.\n   - *Strength:* Intuitive inheritance hierarchy; *Weakness:* Difficult to encode negation or universal quantification cleanly.\n3. **Frames:**\n   - Object-like structured records containing **slots** (attributes) and **fillers** (values or procedural attachments/defaults).\n   - *Example:* A `Book` frame with slots `{Title: ..., Author: ..., Pages: 350}`.\n   - *Strength:* Supports default values and OOP-style inheritance.\n4. **Production Rules (Rule-Based KR):**\n   - Represents procedural knowledge as `IF <antecedent condition> THEN <consequent action>` pairs.\n   - *Example:* `IF Fever > 101 AND Cough THEN Suggest_Flu_Test`.\n   - *Strength:* Modular and human-interpretable (core of Expert Systems); *Weakness:* Conflict resolution needed as rule sets grow.\n\n**Final Answer:** Knowledge Representation encodes real-world information for AI reasoning; the four main methods are Logic (Propositional/FOL), Semantic Networks, Frames, and Production Rules.",
+      "commonMistakes": "Give concrete examples (like a predicate formula, an `is-a` edge, frame slots, and an `IF-THEN` rule) alongside each method's pros/cons for full 4-mark depth."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": null,
+      "unit": "Unit 1: Artificial Intelligence, Knowledge Representation & Machine Learning",
+      "topic": "Machine Learning Algorithms & Types",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the different types of machine learning? Please provide a detailed discussion on supervised machine learning, including its Applications, advantages, and disadvantages.",
+      "solutionMarkdown": "### Types of Machine Learning (1 Mark)\n1. **Supervised Learning:** Learns from labeled input-output pairs $(x, y)$.\n2. **Unsupervised Learning:** Finds clusters/structure in unlabeled data $(x)$.\n3. **Reinforcement Learning:** Learns optimal action policies via environment rewards.\n\n### Detailed Discussion: Supervised Machine Learning (2 Marks)\nIn Supervised Learning, a model learns $f: X \\to Y$ using labeled examples across two tasks:\n- **Classification** (discrete labels: Logistic Regression, Decision Tree, SVM)\n- **Regression** (continuous values: Linear Regression, Random Forest Regressor)\n\n**Applications:** Email spam filtering, medical image diagnosis, credit-risk scoring, house price prediction.\n**Advantages:** High predictive accuracy with quality labeled data; clear evaluation metrics (accuracy, F1, RMSE).\n**Disadvantages:** Obtaining human-labeled datasets is costly and time-consuming; prone to overfitting if training data is small or biased.\n\n**Final Answer:** ML consists of Supervised, Unsupervised, and Reinforcement Learning; Supervised Learning trains on labeled $(x, y)$ data for classification/regression (high accuracy, clear evaluation) but requires expensive labeled data and risks overfitting.",
+      "commonMistakes": "Do not omit the applications, advantages, and disadvantages sub-parts—questions in Unit Tests distribute marks across each asked bullet."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": null,
+      "unit": "Unit 2: Python Fundamentals, Control Flow & Exception Handling",
+      "topic": "Control Flow Structures",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the different flow control structures in Python? Please provide Examples for each type?",
+      "solutionMarkdown": "Python organizes execution flow into three core control structures:\n\n### 1. Conditional / Selection Statements (`if`, `if-else`, `if-elif-else`)\nExecutes blocks selectively based on boolean conditions:\n```python\nscore = 75\nif score >= 80:\n    print(\"Distinction\")\nelif score >= 50:\n    print(\"Pass\")\nelse:\n    print(\"Fail\")\n```\n\n### 2. Iterative / Looping Statements (`for`, `while`)\nRepeats a block over a sequence or while a condition holds:\n```python\nfor i in range(1, 4):\n    print(i)           # 1, 2, 3\n\nn = 3\nwhile n > 0:\n    n -= 1\n```\n\n### 3. Transfer / Loop-Control Statements (`break`, `continue`, `pass`)\n- `break` exits the loop immediately; `continue` skips to the next iteration; `pass` is a null placeholder.\n```python\nfor x in [1, 2, 3, 4]:\n    if x == 2: continue   # skips 2\n    if x == 4: break      # stops at 4\n    print(x)              # prints 1, 3\n```\n\n**Final Answer:** Python's flow control structures are Selection (`if`/`elif`/`else`), Iteration (`for`/`while`), and Jump/Transfer statements (`break`, `continue`, `pass`).",
+      "commonMistakes": "Cover all three groups (Selection, Iteration, and Jump statements) with short working snippets rather than listing `if` statements alone."
+    }
+  ]
+}

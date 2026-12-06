@@ -1,0 +1,153 @@
+{
+  "driveId": "1TciQOsNcyZrZKjhrMCIC72CFiSfr0L-j",
+  "clusterId": "statistics-for-data-science_c4",
+  "subjectSlug": "statistics-for-data-science",
+  "subjectTitle": "Statistics for Data Science",
+  "courseTitle": "Statistics for Data Science (Nov 2025)",
+  "courseCode": "0707220209",
+  "examType": "Backlog",
+  "examDate": "2025-11-27",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 60,
+  "durationMinutes": 150,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary. Use of calculator is allowed without sharing.",
+      "totalMarks": 60
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+      "topic": "Missing Frequencies & Mean",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The mean of the following frequency distribution is 1.46. Calculate the missing frequencies.\n\n| No. of accidents | 0 | 1 | 2 | 3 | 4 | 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| No. of days | 46 | ? | ? | 25 | 10 | 5 |",
+      "solutionMarkdown": "Let the missing frequencies for $x = 1$ and $x = 2$ be $f_1$ and $f_2$, and total days be $N = 86 + f_1 + f_2$.\n\n**Step 1: Set up the mean equation ($\\bar{x} = 1.46$)**\n$$\\sum f_i x_i = 0(46) + 1(f_1) + 2(f_2) + 3(25) + 4(10) + 5(5) = 140 + f_1 + 2f_2$$\n$$1.46 = \\frac{140 + f_1 + 2f_2}{86 + f_1 + f_2} \\implies 125.56 + 1.46f_1 + 1.46f_2 = 140 + f_1 + 2f_2$$\n$$0.46f_1 - 0.54f_2 = 14.44$$\n\n**Step 2: Apply the standard total $N = 200$ days**\n*(Note: This printed paper omitted \"for 200 days\" from the standard problem statement; with two unknowns $f_1, f_2$, knowing $N$ is required for a unique solution. In the standard problem and parallel Nov 2025 paper, $N = 200$.)*\n$$86 + f_1 + f_2 = 200 \\implies f_1 + f_2 = 114 \\quad \\text{--- (1)}$$\n$$140 + f_1 + 2f_2 = 200(1.46) = 292 \\implies f_1 + 2f_2 = 152 \\quad \\text{--- (2)}$$\nSubtracting (1) from (2): $f_2 = 152 - 114 = 38$, and $f_1 = 114 - 38 = 76$.\n\n**Final Answer:** Taking the standard total $N = 200$ days, the missing frequencies are **$f_1 = 76$** and **$f_2 = 38$** (in general, $0.46f_1 - 0.54f_2 = 14.44$).",
+      "commonMistakes": "Notice that solving for two missing frequencies requires two equations (the mean equation and total N); explicitly state N = 200 if omitted on the paper."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+      "topic": "Moments, Skewness & Kurtosis",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "For a distribution, first four moments about zero are $1$, $7$, $38$ and $155$ respectively. Discuss the skewness and kurtosis of the distribution.",
+      "solutionMarkdown": "**Given:** Raw moments about the origin ($0$) are $\\mu_1' = 1,\\; \\mu_2' = 7,\\; \\mu_3' = 38,\\; \\mu_4' = 155$.\n\n**Step 1: Compute the central moments**\n- $\\mu_1 = 0$\n- $\\mu_2 = \\mu_2' - (\\mu_1')^2 = 7 - 1^2 = 6$\n- $\\mu_3 = \\mu_3' - 3\\mu_2'\\mu_1' + 2(\\mu_1')^3 = 38 - 3(7)(1) + 2(1)^3 = 38 - 21 + 2 = 19$\n- $\\mu_4 = \\mu_4' - 4\\mu_3'\\mu_1' + 6\\mu_2'(\\mu_1')^2 - 3(\\mu_1')^4 = 155 - 4(38)(1) + 6(7)(1)^2 - 3(1)^4 = 155 - 152 + 42 - 3 = 42$\n\n**Step 2: Skewness ($\\beta_1, \\gamma_1$)**\n$$\\beta_1 = \\frac{\\mu_3^2}{\\mu_2^3} = \\frac{19^2}{6^3} = \\frac{361}{216} \\approx 1.6713$$\n$$\\gamma_1 = \\frac{\\mu_3}{\\mu_2^{3/2}} = \\frac{19}{6\\sqrt{6}} \\approx +1.2928$$\nSince $\\mu_3 > 0$, the distribution is **positively skewed**.\n\n**Step 3: Kurtosis ($\\beta_2, \\gamma_2$)**\n$$\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{42}{6^2} = \\frac{42}{36} = \\frac{7}{6} \\approx 1.1667$$\n$$\\gamma_2 = \\beta_2 - 3 = 1.1667 - 3 = -1.8333$$\nSince $\\beta_2 < 3$, the distribution is **platykurtic**.\n*(Note: Mathematically, any valid distribution satisfies $\\beta_2 \\ge \\beta_1 + 1$; here the printed value $\\mu_4' = 155$ violates this slightly, though the exam computation follows directly from the given moments.)*\n\n**Final Answer:** Central moments are $\\mu_2 = 6,\\; \\mu_3 = 19,\\; \\mu_4 = 42$. The distribution is **positively skewed** ($\\beta_1 \\approx 1.671, \\gamma_1 \\approx +1.293$) and **platykurtic** ($\\beta_2 \\approx 1.167 < 3$).",
+      "commonMistakes": "Always convert raw moments about zero into central moments before computing beta_1 and beta_2."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Correlation & Regression Analysis",
+      "topic": "Spearman Rank Correlation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Determine the Spearman's rank correlation coefficient for the following data.\n\n| Student | A | B | C | D | E | F | G | H |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Marks in Urdu | 45 | 46 | 55 | 62 | 43 | 45 | 62 | 60 |\n| Marks in Hindi | 57 | 62 | 55 | 46 | 45 | 60 | 43 | 63 |",
+      "solutionMarkdown": "Rank marks in descending order ($1 =$ highest, $n = 8$):\n- **Urdu ties:** $62$ occurs twice at positions 1, 2 $\\implies$ rank $1.5$ ($m_1 = 2$); $45$ occurs twice at positions 6, 7 $\\implies$ rank $6.5$ ($m_2 = 2$).\n- **Hindi:** All 8 scores are distinct (no ties).\n\n| Student | Urdu ($X$) | Hindi ($Y$) | $R_X$ | $R_Y$ | $d = R_X - R_Y$ | $d^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| A | 45 | 57 | 6.5 | 4 | 2.5 | 6.25 |\n| B | 46 | 62 | 5 | 2 | 3.0 | 9.00 |\n| C | 55 | 55 | 4 | 5 | -1.0 | 1.00 |\n| D | 62 | 46 | 1.5 | 6 | -4.5 | 20.25 |\n| E | 43 | 45 | 8 | 7 | 1.0 | 1.00 |\n| F | 45 | 60 | 6.5 | 3 | 3.5 | 12.25 |\n| G | 62 | 43 | 1.5 | 8 | -6.5 | 42.25 |\n| H | 60 | 63 | 3 | 1 | 2.0 | 4.00 |\n| **Total** | | | | | **$\\sum d = 0$** | **$\\sum d^2 = 96$** |\n\n**Tie Correction Factor:**\n$$CF = \\frac{2^3 - 2}{12} + \\frac{2^3 - 2}{12} = 0.5 + 0.5 = 1$$\n\n**Spearman's Formula ($n = 8$):**\n$$\\rho = 1 - \\frac{6(\\sum d^2 + CF)}{n(n^2 - 1)} = 1 - \\frac{6(96 + 1)}{8(63)} = 1 - \\frac{582}{504} = -\\frac{78}{504} = -\\frac{13}{84} \\approx -0.1548$$\n*(Note: Exact Pearson correlation on midranks gives $-0.1566$; textbook tie-correction formula gives $-0.1548$.)*\n\n**Final Answer:** Spearman's rank correlation coefficient is **$\\rho = -\\frac{13}{84} \\approx -0.1548$**.",
+      "commonMistakes": "Watch out for BOTH ties in Urdu (62 twice and 45 twice) and use average ranks 1.5 and 6.5."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Correlation & Regression Analysis",
+      "topic": "Regression Lines & Correlation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The equations of two lines of regression obtained in a correlation analysis are the following: $4X = 8 - 3Y$ and $4Y = 5 - X$. Obtain the value of the regression coefficients and correlation coefficient.",
+      "solutionMarkdown": "**Step 1: Identify regression lines**\nTake $4X = 8 - 3Y$ as $X$ on $Y$ and $4Y = 5 - X$ as $Y$ on $X$:\n- $X = 2 - \\frac{3}{4}Y \\implies b_{XY} = -\\frac{3}{4} = -0.75$\n- $Y = \\frac{5}{4} - \\frac{1}{4}X \\implies b_{YX} = -\\frac{1}{4} = -0.25$\n\n**Step 2: Check validity**\n$$b_{XY} \\cdot b_{YX} = (-0.75)(-0.25) = \\frac{3}{16} = 0.1875 \\le 1 \\quad (\\text{Valid!})$$\n*(Reversing gives $(-4/3)(-4) = 16/3 > 1$, invalid.)*\n\n**Step 3: Correlation coefficient $r$**\nSince both $b_{XY}$ and $b_{YX}$ are negative:\n$$r = -\\sqrt{\\frac{3}{16}} = -\\frac{\\sqrt{3}}{4} \\approx -0.4330$$\n\n**Final Answer:** **$b_{XY} = -0.75$**, **$b_{YX} = -0.25$**, and **$r = -\\frac{\\sqrt{3}}{4} \\approx -0.4330$**.",
+      "commonMistakes": "Since both regression coefficients are negative, r must be negative (-0.4330)."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Correlation & Regression Analysis",
+      "topic": "Linear Regression & Prediction",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "The following data gives the age and height of 10 persons.\n\n| Age ($X$) | 42 | 36 | 55 | 58 | 35 | 65 | 60 | 50 | 48 | 51 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Height ($Y$) | 98 | 93 | 110 | 85 | 105 | 108 | 82 | 102 | 118 | 99 |\n\na. Find regression equation of $Y$ on $X$ and $X$ on $Y$. (5 Marks)\nb. Find the correlation coefficient. (2 Marks)\nc. Estimate the height of a person whose age is 45. (1 Mark)",
+      "solutionMarkdown": "Means: $\\bar{X} = \\frac{500}{10} = 50$ and $\\bar{Y} = \\frac{1000}{10} = 100$. Take deviations $u = X - 50$, $v = Y - 100$:\n\n| $X$ | $Y$ | $u = X-50$ | $v = Y-100$ | $u^2$ | $v^2$ | $uv$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 42 | 98 | -8 | -2 | 64 | 4 | 16 |\n| 36 | 93 | -14 | -7 | 196 | 49 | 98 |\n| 55 | 110 | 5 | 10 | 25 | 100 | 50 |\n| 58 | 85 | 8 | -15 | 64 | 225 | -120 |\n| 35 | 105 | -15 | 5 | 225 | 25 | -75 |\n| 65 | 108 | 15 | 8 | 225 | 64 | 120 |\n| 60 | 82 | 10 | -18 | 100 | 324 | -180 |\n| 50 | 102 | 0 | 2 | 0 | 4 | 0 |\n| 48 | 118 | -2 | 18 | 4 | 324 | -36 |\n| 51 | 99 | 1 | -1 | 1 | 1 | -1 |\n| **500** | **1000** | **0** | **0** | **904** | **1120** | **-128** |\n\n**a. Regression Equations**\n- $b_{YX} = \\frac{-128}{904} = -\\frac{16}{113} \\approx -0.1416 \\implies Y - 100 = -0.1416(X - 50) \\implies \\mathbf{Y = -0.1416X + 107.0796}$\n- $b_{XY} = \\frac{-128}{1120} = -\\frac{4}{35} \\approx -0.1143 \\implies X - 50 = -0.1143(Y - 100) \\implies \\mathbf{X = -0.1143Y + 61.4286}$\n\n**b. Correlation Coefficient**\n$$r = \\frac{-128}{\\sqrt{904 \\times 1120}} = \\frac{-128}{1006.2207} \\approx -0.1272$$\n\n**c. Estimated Height when Age $X = 45$**\n$$\\hat{Y} = 100 - \\frac{16}{113}(45 - 50) = 100 + \\frac{80}{113} \\approx 100.71$$\n\n**Final Answer:** a) **$Y = -0.1416X + 107.08$** and **$X = -0.1143Y + 61.43$**, b) **$r \\approx -0.1272$**, c) **$100.71$**.",
+      "commonMistakes": "Use the Y-on-X regression line (not X-on-Y) to predict height Y at age X = 45."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+      "topic": "Sampling Distribution of Mean",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "A population has a normal distribution with an unknown mean and standard deviation 5. Find the probability that the sample mean will be within $\\pm 1$ unit of the population mean when sample size is 100. (The area left to the values $z = 2$ is $0.9772$).",
+      "solutionMarkdown": "**Step 1: Compute Standard Error ($\\sigma = 5, n = 100$)**\n$$SE = \\frac{\\sigma}{\\sqrt{n}} = \\frac{5}{\\sqrt{100}} = 0.5$$\n\n**Step 2: Standardize $\\pm 1$ unit around $\\mu$**\n$$P(|\\bar{X} - \\mu| \\le 1) = P\\left(\\left|\\frac{\\bar{X} - \\mu}{0.5}\\right| \\le \\frac{1}{0.5}\\right) = P(-2 \\le Z \\le 2)$$\n\n**Step 3: Compute Probability using $\\Phi(2) = 0.9772$**\nBy symmetry, $\\Phi(-2) = 1 - \\Phi(2) = 1 - 0.9772 = 0.0228$.\n$$P(-2 \\le Z \\le 2) = 0.9772 - 0.0228 = 0.9544$$\n\n**Final Answer:** The probability that the sample mean lies within $\\pm 1$ unit of the population mean is **$0.9544$** ($95.44\\%$).",
+      "commonMistakes": "Even when the population mean mu is unknown, (X_bar - mu) cancels mu directly in P(|X_bar - mu| <= 1)."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+      "topic": "Sampling Distribution of Mean",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "A random sample of 25 observations is selected from a population with mean 15 and standard deviation 11. Determine the probability that the sample mean will be:\na. Less than 14. (3 Marks)\nb. More than 14. (2 Marks)\nc. $\\pm 1$ of the population mean 15. (3 Marks)\n(The area left to the value $z = -0.5$ is $0.3084$).",
+      "solutionMarkdown": "**Note on Printed Data vs. Given Table Value:**\nWith $n = 25$, $\\mu = 15$, and printed $\\sigma = 11$, the exact standard error is $SE = \\frac{11}{\\sqrt{25}} = 2.2$, giving $z = \\frac{14 - 15}{2.2} = -0.4545$. The paper provides $\\Phi(-0.5) = 0.3084$ (which corresponds to $\\sigma = 10$, giving $SE = 2$ and $z = \\pm 0.5$ for $\\bar{X} = 15 \\pm 1$). Both calculations are shown below:\n\n**Using the Paper's Given Table Value ($z = \\pm 0.5$, corresponding to $SE = 2$):**\n- **a. $P(\\bar{X} < 14)$:** $z = -0.5 \\implies P(Z < -0.5) = \\mathbf{0.3084}$\n- **b. $P(\\bar{X} > 14)$:** $1 - P(\\bar{X} < 14) = 1 - 0.3084 = \\mathbf{0.6916}$\n- **c. $P(14 < \\bar{X} < 16)$ (within $\\pm 1$ of 15):** $P(-0.5 < Z < 0.5) = \\Phi(0.5) - \\Phi(-0.5) = 0.6916 - 0.3084 = \\mathbf{0.3832}$\n\n**Exact Values Using Printed $\\sigma = 11$ ($SE = 2.2$, $z = \\pm 0.4545$):**\n- **a.** $P(Z < -0.4545) \\approx \\mathbf{0.3247}$\n- **b.** $P(Z > -0.4545) \\approx \\mathbf{0.6753}$\n- **c.** $P(-0.4545 < Z < 0.4545) \\approx \\mathbf{0.3506}$\n\n**Final Answer:** Using the paper's provided table value ($z = -0.5$): a) **$0.3084$**, b) **$0.6916$**, c) **$0.3832$** (exact with $\\sigma = 11$: a) $0.3247$, b) $0.6753$, c) $0.3506$).",
+      "commonMistakes": "In an exam without full Z-tables, compute SE = 11/5 = 2.2 and also show the calculation using the given z = -0.5 value so the grader sees you caught the printing mismatch."
+    },
+    {
+      "qNo": "8",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Estimation & Hypothesis Testing",
+      "topic": "F-Test for Variance Ratio",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "A company manufacturing light bulbs is using two different processes, A and B. The data about the two processes is as follows:\n\n| Metric | Sample A | Sample B |\n| :--- | :---: | :---: |\n| Sample size | 16 | 21 |\n| Mean | 1200 Hr | 1300 Hr |\n| Standard deviation | 60 Hr | 50 Hr |\n\nAt $\\alpha = 0.05$, test the hypothesis that the variability of the two processes is the same. (at $\\alpha = 0.05$, for a two-tailed test, the critical value of $F(15, 20)$ is $2.20$).",
+      "solutionMarkdown": "**Step 1: State Hypotheses**\n- $H_0: \\sigma_A^2 = \\sigma_B^2$ (the two processes have equal variability)\n- $H_1: \\sigma_A^2 \\ne \\sigma_B^2$ (two-tailed F-test)\n\n**Step 2: Compute the F-statistic (larger variance in numerator)**\nGiven $n_A = 16,\\; s_A = 60$ ($\\nu_1 = 15$) and $n_B = 21,\\; s_B = 50$ ($\\nu_2 = 20$):\n$$F = \\frac{s_A^2}{s_B^2} = \\frac{60^2}{50^2} = \\frac{3600}{2500} = 1.44$$\n*(Note: If Bessel's correction $\\hat{s}^2 = \\frac{n}{n-1}s^2$ is applied, $\\hat{s}_A^2 = 3840$ and $\\hat{s}_B^2 = 2625$, giving $F = 1.4629$; the decision is unchanged.)*\n\n**Step 3: Compare with Critical Value**\nGiven $F_{\\text{crit}}(15, 20) = 2.20$. Since $F_{\\text{calc}} = 1.44 < 2.20$, we **fail to reject $H_0$**.\n\n**Final Answer:** **$F = 1.44 < 2.20$** (or $1.463 < 2.20$); **fail to reject $H_0$**. There is no significant difference in the variability of the two processes at $\\alpha = 0.05$.",
+      "commonMistakes": "Put the larger variance (60^2) in the numerator so F >= 1 and match the numerator/denominator degrees of freedom (15, 20) accordingly."
+    },
+    {
+      "qNo": "9",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Estimation & Hypothesis Testing",
+      "topic": "Chi-Square Test of Independence",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "From the data given in the following table, at 5% level of significance, find out whether there is any relationship between gender and the preference of the color.\n\n| Color | Male | Female |\n| :--- | :---: | :---: |\n| Red | 30 | 40 |\n| Blue | 50 | 20 |\n| Green | 40 | 20 |\n\n(at $\\alpha = 0.05$, $2$ degree of freedom, the critical value of $\\chi^2$ is $5.991$).",
+      "solutionMarkdown": "**Step 1: Hypotheses**\n- $H_0$: Color preference is independent of gender.\n- $H_1$: There is a relationship between gender and color preference.\n\n**Step 2: Marginal Totals and Expected Frequencies ($E_{ij} = \\frac{R_i \\times C_j}{200}$)**\nRow totals: Red $= 70$, Blue $= 70$, Green $= 60$. Column totals: Male $= 120$, Female $= 80$. Grand total $N = 200$.\n\n| Cell | $O$ | $E$ | $(O - E)^2 / E$ |\n| :--- | :---: | :---: | :---: |\n| Red, Male | 30 | $70\\times 120/200 = 42$ | $(-12)^2 / 42 = 3.4286$ |\n| Red, Female | 40 | $70\\times 80/200 = 28$ | $(12)^2 / 28 = 5.1429$ |\n| Blue, Male | 50 | $70\\times 120/200 = 42$ | $(8)^2 / 42 = 1.5238$ |\n| Blue, Female | 20 | $70\\times 80/200 = 28$ | $(-8)^2 / 28 = 2.2857$ |\n| Green, Male | 40 | $60\\times 120/200 = 36$ | $(4)^2 / 36 = 0.4444$ |\n| Green, Female | 20 | $60\\times 80/200 = 24$ | $(-4)^2 / 24 = 0.6667$ |\n\n**Step 3: Chi-Square Statistic and Decision ($\\text{df} = (3-1)(2-1) = 2$)**\n$$\\chi^2_{\\text{calc}} = 3.4286 + 5.1429 + 1.5238 + 2.2857 + 0.4444 + 0.6667 = 13.4921$$\nSince $\\chi^2_{\\text{calc}} = 13.4921 > \\chi^2_{0.05, 2} = 5.991$, we **reject $H_0$**.\n\n**Final Answer:** **$\\chi^2 = 13.492 > 5.991$**; **reject $H_0$**. There is a statistically significant relationship between gender and color preference at the 5% level.",
+      "commonMistakes": "Compute expected frequencies for all 6 cells using marginal totals (Male 120, Female 80), not assuming 50-50 gender split."
+    }
+  ]
+}

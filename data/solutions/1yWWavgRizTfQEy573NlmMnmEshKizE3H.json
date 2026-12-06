@@ -1,0 +1,84 @@
+{
+  "driveId": "1yWWavgRizTfQEy573NlmMnmEshKizE3H",
+  "clusterId": "design-and-analysis-of-algorithms_c1",
+  "subjectSlug": "design-and-analysis-of-algorithms",
+  "subjectTitle": "Design and Analysis of Algorithms",
+  "courseTitle": "Design and Analysis of Algorithms",
+  "courseCode": "0707210505",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-23",
+  "batch": "2024-28",
+  "semester": "Sem 5",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 15,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 15
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1 a)",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+      "topic": "Frequency Table Analysis",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write an algorithm for the addition of two matrices and compute its time complexity using the frequency table method.",
+      "solutionMarkdown": "### 1. Algorithm for Addition of Two $m \\times n$ Matrices\n```text\nAlgorithm MatrixAdd(A, B, C, m, n)\n{\n    for i := 1 to m do\n    {\n        for j := 1 to n do\n        {\n            C[i, j] := A[i, j] + B[i, j];\n        }\n    }\n}\n```\n*(For square $n \\times n$ matrices, set $m = n$.)*\n\n### 2. Frequency Table (Step Count Analysis)\n\n| Statement | Cost / Step | Frequency | Total Steps |\n| :--- | :---: | :---: | :---: |\n| `Algorithm MatrixAdd(A, B, C, m, n)` | $0$ | — | $0$ |\n| `{` | $0$ | — | $0$ |\n| `for i := 1 to m do` | $1$ | $m + 1$ | $m + 1$ |\n| `for j := 1 to n do` | $1$ | $m(n + 1)$ | $mn + m$ |\n| `C[i, j] := A[i, j] + B[i, j];` | $1$ | $mn$ | $mn$ |\n| `}` | $0$ | — | $0$ |\n\n### 3. Time Complexity Calculation\nSumming the total steps:\n$$T(m, n) = (m + 1) + (mn + m) + mn = 2mn + 2m + 1$$\n- For general $m \\times n$ matrices: $T(m, n) = \\Theta(mn)$.\n- For square $n \\times n$ matrices ($m = n$): $T(n) = 2n^2 + 2n + 1 = \\Theta(n^2)$.\n\n**Final Answer:** The frequency count is $2mn + 2m + 1$, giving time complexity $\\Theta(mn)$ (or $\\Theta(n^2)$ for square matrices).",
+      "commonMistakes": "Include the extra loop-termination comparison (+1) for both the outer loop (`m+1`) and every execution of the inner loop (`m(n+1)`)."
+    },
+    {
+      "qNo": "Q.1 b)",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+      "topic": "Recurrence Substitution Method",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Solve the following recurrence relation using the substitution method:\n$$T(2^k) = \\begin{cases} T(2^{k-1}) + 1 & , k > 0 \\\\ 0 & , k = 0 \\end{cases}$$",
+      "solutionMarkdown": "### 1. Backward Substitution in Terms of $k$\nGiven:\n$$T(2^k) = T(2^{k-1}) + 1 \\quad (k > 0), \\qquad T(2^0) = T(1) = 0$$\n\nSubstitute $k \\to k-1$ repeatedly:\n- Step 1: $T(2^k) = T(2^{k-1}) + 1$\n- Step 2: $T(2^k) = \\bigl[T(2^{k-2}) + 1\\bigr] + 1 = T(2^{k-2}) + 2$\n- Step 3: $T(2^k) = \\bigl[T(2^{k-3}) + 1\\bigr] + 2 = T(2^{k-3}) + 3$\n\nAfter $i$ substitutions:\n$$T(2^k) = T(2^{k-i}) + i$$\n\n### 2. Apply Base Case ($k - i = 0 \\implies i = k$)\n$$T(2^k) = T(2^0) + k = 0 + k = k$$\n\n### 3. Express in Terms of Input Size $n = 2^k$\nSince $n = 2^k \\implies k = \\log_2 n$:\n$$T(n) = \\log_2 n = \\Theta(\\log n)$$\n\n*(Verification by induction: For $k=0$, $T(2^0) = 0$ holds. Assuming $T(2^{k-1}) = k-1$, we get $T(2^k) = (k-1) + 1 = k$.)*\n\n**Final Answer:** $T(2^k) = k$, which in terms of $n = 2^k$ is $T(n) = \\log_2 n = \\Theta(\\log n)$.",
+      "commonMistakes": "Be careful not to write `T(n) = n`—here the argument is `2^k` and the base case `k = 0` yields `T(1) = 0`, so the number of steps `k` equals `log_2(n)`."
+    },
+    {
+      "qNo": "Q.2 a)",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Heaps & Sorting",
+      "topic": "Max Heap and Heap Sort",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Given the elements $A = \\{100, 119, 118, 171, 112, 151, 132\\}$, construct a Max Heap and sort the elements in ascending order using the Heap Sort algorithm.",
+      "solutionMarkdown": "### 1. Phase 1: Construct a Max Heap ($n = 7$)\nInitial array (0-indexed): $A = [100, 119, 118, 171, 112, 151, 132]$.\nStart bottom-up `Max-Heapify` from the last internal node $i = \\lfloor 7/2 \\rfloor - 1 = 2$ down to $0$:\n- **$i = 2$ (value $118$, children $151, 132$):** Largest child is $151$; swap $118 \\leftrightarrow 151 \\implies [100, 119, 151, 171, 112, 118, 132]$.\n- **$i = 1$ (value $119$, children $171, 112$):** Largest child is $171$; swap $119 \\leftrightarrow 171 \\implies [100, 171, 151, 119, 112, 118, 132]$.\n- **$i = 0$ (value $100$, children $171, 151$):** Largest child is $171$; swap $100 \\leftrightarrow 171 \\implies [171, 100, 151, 119, 112, 118, 132]$.\n  Now heapify index $1$ ($100$, children $119, 112$): swap $100 \\leftrightarrow 119 \\implies [171, 119, 151, 100, 112, 118, 132]$.\n\n*(Note: Top-down sequential insertion produces the exact same Max Heap.)*\n```text\n          171\n        /     \\\n      119     151\n     /  \\    /   \\\n   100  112 118  132\n```\n**Max Heap:** $[171, 119, 151, 100, 112, 118, 132]$.\n\n### 2. Phase 2: Heap Sort (Repeated Extract-Max & Heapify)\n\n| Pass | Swap Root with End | Remaining Array Before Heapify | Heap After `Max-Heapify(0)` | Sorted Suffix |\n| :---: | :---: | :--- | :--- | :--- |\n| 1 | $171 \\leftrightarrow 132$ | $[132, 119, 151, 100, 112, 118]$ | $[151, 119, 132, 100, 112, 118]$ | $[171]$ |\n| 2 | $151 \\leftrightarrow 118$ | $[118, 119, 132, 100, 112]$ | $[132, 119, 118, 100, 112]$ | $[151, 171]$ |\n| 3 | $132 \\leftrightarrow 112$ | $[112, 119, 118, 100]$ | $[119, 112, 118, 100]$ | $[132, 151, 171]$ |\n| 4 | $119 \\leftrightarrow 100$ | $[100, 112, 118]$ | $[118, 112, 100]$ | $[119, 132, 151, 171]$ |\n| 5 | $118 \\leftrightarrow 100$ | $[100, 112]$ | $[112, 100]$ | $[118, 119, 132, 151, 171]$ |\n| 6 | $112 \\leftrightarrow 100$ | $[100]$ | $[100]$ | $[112, 118, 119, 132, 151, 171]$ |\n\n**Final Answer:** Max Heap is $[171, 119, 151, 100, 112, 118, 132]$, and the ascending sorted array is $\\{100, 112, 118, 119, 132, 151, 171\\}$.",
+      "commonMistakes": "Do not build a Min Heap when asked for ascending sort with Max Heap—Max Heap places the largest element at the root so swapping it to the back yields ascending order in place."
+    },
+    {
+      "qNo": "Q.3 a)",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Dynamic Programming",
+      "topic": "0/1 Knapsack Dynamic Programming",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve the following 0/1 Knapsack problem using Dynamic Programming. A knapsack has a capacity of $5\\text{ kg}$, and the items are (Weight, Profit): $(2,3)$, $(3,4)$, $(4,5)$, and $(5,6)$. Determine the selected items and maximum profit.",
+      "solutionMarkdown": "### 1. Problem Setup & DP Recurrence\nCapacity $W = 5\\text{ kg}$, $n = 4$ items:\n- Item 1: $(w_1, p_1) = (2, 3)$\n- Item 2: $(w_2, p_2) = (3, 4)$\n- Item 3: $(w_3, p_3) = (4, 5)$\n- Item 4: $(w_4, p_4) = (5, 6)$\n\nRecurrence relation for $V[i, w]$:\n$$V[i, w] = \\begin{cases} 0 & \\text{if } i = 0 \\text{ or } w = 0 \\\\ V[i-1, w] & \\text{if } w_i > w \\\\ \\max\\bigl(V[i-1, w],\\; p_i + V[i-1, w - w_i]\\bigr) & \\text{if } w_i \\le w \\end{cases}$$\n\n### 2. Dynamic Programming Table\n\n| Item $i$ $(w_i, p_i)$ \\ $w$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| $i=0$ (Empty) | $0$ | $0$ | $0$ | $0$ | $0$ | $0$ |\n| $i=1:\\ (2, 3)$ | $0$ | $0$ | $3$ | $3$ | $3$ | $3$ |\n| $i=2:\\ (3, 4)$ | $0$ | $0$ | $3$ | $4$ | $4$ | $7$ |\n| $i=3:\\ (4, 5)$ | $0$ | $0$ | $3$ | $4$ | $5$ | $7$ |\n| $i=4:\\ (5, 6)$ | $0$ | $0$ | $3$ | $4$ | $5$ | **$7$** |\n\nKey transitions for $w = 5$:\n- $V[2, 5] = \\max(V[1, 5], 4 + V[1, 2]) = \\max(3, 4 + 3) = 7$\n- $V[3, 5] = \\max(V[2, 5], 5 + V[2, 1]) = \\max(7, 5 + 0) = 7$\n- $V[4, 5] = \\max(V[3, 5], 6 + V[3, 0]) = \\max(7, 6 + 0) = 7$\n\n### 3. Backtracking Selected Items\nStart at $V[4, 5] = 7$:\n- $V[4, 5] = V[3, 5] = 7 \\implies$ Item 4 is **not selected**.\n- $V[3, 5] = V[2, 5] = 7 \\implies$ Item 3 is **not selected**.\n- $V[2, 5] = 7 \\ne V[1, 5] = 3 \\implies$ **Item 2 $(w_2=3, p_2=4)$ IS selected**; remaining capacity $= 5 - 3 = 2$.\n- $V[1, 2] = 3 \\ne V[0, 2] = 0 \\implies$ **Item 1 $(w_1=2, p_1=3)$ IS selected**; remaining capacity $= 2 - 2 = 0$.\n\nTotal weight $= 2 + 3 = 5\\text{ kg}$, Total profit $= 3 + 4 = 7$.\n\n**Final Answer:** Selected items are Item 1 $(2, 3)$ and Item 2 $(3, 4)$ ($x = (1, 1, 0, 0)$), giving a maximum profit of $7$.",
+      "commonMistakes": "Backtrack carefully from `V[n, W]` up to row 0: only include item `i` when `V[i, w] != V[i-1, w]` (if equal, skip item `i` to avoid selecting items 3 or 4 by mistake)."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "driveId": "1U5FMc3rvHpwG3REc_a1VIkb3evuRclBl",
+  "clusterId": "communication-skills_c2",
+  "subjectSlug": "communication-skills",
+  "subjectTitle": "Communication Skills",
+  "courseTitle": "Communication Skills",
+  "courseCode": "T7383",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-20",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML",
+    "CSE"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Johari Window Model",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain JoHari Window Model with example",
+      "solutionMarkdown": "### Definition\nThe **Johari Window**, created in 1955 by psychologists **Joseph Luft** and **Harrington Ingham** (combining *Jo* + *Hari*), is a 2×2 interpersonal awareness model that helps individuals improve self-awareness, trust, and team communication through **feedback** and **self-disclosure**.\n\n### The Four Quadrants (2×2 Matrix)\n| | **Known to Self** | **Unknown to Self** |\n| :--- | :--- | :--- |\n| **Known to Others** | **1. Open Area (Arena)**<br>*Public knowledge shared by both self and peers* | **2. Blind Area (Blind Spot)**<br>*Behaviors/habits others notice that you do not realize* |\n| **Unknown to Others** | **3. Hidden Area (Facade)**<br>*Private thoughts, fears, or skills kept to yourself* | **4. Unknown Area**<br>*Latent talents, unconscious fears, or untapped potential* |\n\n### How the Arena Expands\n- **Asking for Feedback** shrinks the **Blind Spot** (others share constructive observations).\n- **Self-Disclosure** shrinks the **Hidden Area** (you openly share ideas, constraints, or questions).\n- **Shared Exploration** uncovers the **Unknown Area**.\n\n### Concrete Example (Engineering Project Team)\nSuppose **Riya** joins a 4-member hackathon team:\n- **Open (Arena):** Everyone knows she is fluent in Python and punctual.\n- **Blind:** Teammates notice Riya speaks too fast during demos and interrupts when stressed—until a teammate gives gentle **feedback**, allowing her to fix it.\n- **Hidden:** Riya hides that she is anxious about public speaking; once she **discloses** this, the team pairs her with a co-presenter.\n- **Unknown:** During crisis debugging at 2 AM, Riya discovers an unexpected talent for UI design that neither she nor her team knew existed.\n\n**Final Answer:** The Johari Window maps interpersonal awareness across Open (Arena), Blind, Hidden (Facade), and Unknown quadrants, expanding the Open area via constructive feedback and self-disclosure.",
+      "commonMistakes": "Always draw or tabulate the 2x2 grid correctly (Self vs. Others on the two axes) and explain how feedback shrinks the Blind quadrant while self-disclosure shrinks the Hidden quadrant."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Barriers to Communication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the Barriers of Communication",
+      "solutionMarkdown": "### Definition\n**Barriers to communication** are any physical, linguistic, psychological, organizational, or cultural obstacles that distort, block, or delay a message between sender and receiver.\n\n### Major Categories of Communication Barriers\n1. **Physical / Environmental Barriers:** External disturbances such as background noise, poor lighting, faulty microphones, unstable internet, or physical distance.\n   - *Example:* Packet drops during a Zoom interview cutting off key technical answers.\n2. **Semantic / Linguistic Barriers:** Differences in language proficiency, technical jargon, ambiguous phrasing, faulty translations, or unshared abbreviations.\n   - *Example:* Using domain acronyms like *\"K8s RBAC\"* when briefing non-technical finance stakeholders.\n3. **Psychological / Emotional Barriers:** Prejudice, ego, anxiety, anger, premature evaluation, or cognitive overload that filter how messages are encoded or heard.\n   - *Example:* A stressed developer dismissing valid QA bug feedback as personal criticism.\n4. **Organizational Barriers:** Rigid hierarchical chains, excessive bureaucracy, unclear reporting lines, or lack of upward feedback channels.\n   - *Example:* Frontline engineers hesitating to report a design flaw across four management layers.\n5. **Cultural Barriers:** Differences in customs, tone, gestures, directness, or attitudes toward authority across regions.\n   - *Example:* Interpreting silence or averted eye contact in one culture as disrespect when it signals deference in another.\n\n### Brief Remedies\nUse simple jargon-free language, actively listen without premature judgment, pick noise-free channels, and confirm understanding through feedback.\n\n**Final Answer:** Communication barriers fall into five main types—Physical, Semantic/Linguistic, Psychological, Organizational, and Cultural—and are overcome through clarity, active listening, and feedback.",
+      "commonMistakes": "Organize barriers into distinct categories with concrete examples and a brief mitigation tip instead of writing an uncategorized bullet list."
+    }
+  ]
+}

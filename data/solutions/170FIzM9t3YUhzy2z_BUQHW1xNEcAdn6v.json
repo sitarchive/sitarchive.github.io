@@ -1,0 +1,69 @@
+{
+  "driveId": "170FIzM9t3YUhzy2z_BUQHW1xNEcAdn6v",
+  "clusterId": "physics-for-computer-engineers_c2",
+  "subjectSlug": "physics-for-computer-engineers",
+  "subjectTitle": "Physics for Computer Engineers",
+  "courseTitle": "Physics for Computer Engineers",
+  "courseCode": "TE7684",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-18",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Non-programmable calculators are allowed.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Quantum Mechanics",
+      "topic": "Time-Dependent Schrödinger Equation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the characteristics of a wave function? Derive the Schrodinger's time dependent equation for a particle of mass $m$ moving in a potential of $V(x, t)$.",
+      "solutionMarkdown": "### Part 1: Characteristics of a Wave Function\nFor a wave function $\\psi(x,t)$ to represent a physical quantum state (where $|\\psi|^2$ is probability density), it must be:\n1. **Single-valued** at every $(x, t)$.\n2. **Finite** everywhere in space and time.\n3. **Continuous** everywhere, with continuous first spatial derivative $\\frac{\\partial\\psi}{\\partial x}$ wherever the potential $V$ is finite.\n4. **Normalizable (square-integrable):** $\\int_{-\\infty}^{\\infty} |\\psi(x,t)|^2\\,dx = 1$, which implies $\\psi \\to 0$ as $|x| \\to \\infty$ for bound particles.\n\n### Part 2: Derivation of Time-Dependent Schrödinger Equation in Potential $V(x, t)$\nStart from the de Broglie–Planck plane-wave relation for a particle with energy $E$ and momentum $p$:\n$$\\psi(x, t) = A \\exp\\left[\\frac{i}{\\hbar}(px - Et)\\right], \\qquad \\hbar = \\frac{h}{2\\pi}.$$\n\n1. **Energy Operator:** Differentiating with respect to time $t$:\n   $$\\frac{\\partial \\psi}{\\partial t} = -\\frac{iE}{\\hbar}\\psi \\implies E\\psi = i\\hbar \\frac{\\partial \\psi}{\\partial t}.$$\n\n2. **Momentum-Squared Operator:** Differentiating twice with respect to $x$:\n   $$\\frac{\\partial \\psi}{\\partial x} = \\frac{ip}{\\hbar}\\psi \\implies \\frac{\\partial^2 \\psi}{\\partial x^2} = -\\frac{p^2}{\\hbar^2}\\psi \\implies p^2\\psi = -\\hbar^2 \\frac{\\partial^2 \\psi}{\\partial x^2}.$$\n\n3. **Total Energy in Potential $V(x, t)$:**\n   The total classical energy of a particle of mass $m$ in a potential $V(x, t)$ is the sum of kinetic and potential energies:\n   $$E = \\frac{p^2}{2m} + V(x, t).$$\n   Applying both sides to the wave function $\\psi(x, t)$:\n   $$E\\psi(x,t) = \\frac{p^2}{2m}\\psi(x,t) + V(x,t)\\psi(x,t).$$\n\n4. **Operator Substitution:**\n   Replacing $E\\psi \\to i\\hbar \\frac{\\partial\\psi}{\\partial t}$ and $p^2\\psi \\to -\\hbar^2\\frac{\\partial^2\\psi}{\\partial x^2}$ (noting that by linearity this wave equation holds for arbitrary superpositions in potential $V(x,t)$):\n   $$i\\hbar \\frac{\\partial \\psi(x, t)}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\partial^2 \\psi(x, t)}{\\partial x^2} + V(x, t)\\psi(x, t).$$\n\n**Final Answer:** A valid wave function is single-valued, finite, continuous (with continuous $\\partial\\psi/\\partial x$ for finite $V$), and normalizable; the 1D time-dependent Schrödinger equation in potential $V(x,t)$ is $i\\hbar \\frac{\\partial \\psi}{\\partial t} = -\\frac{\\hbar^2}{2m}\\frac{\\partial^2 \\psi}{\\partial x^2} + V(x,t)\\psi$.",
+      "commonMistakes": "Do not drop the potential energy term $V(x,t)\\psi(x,t)$ or leave out the imaginary unit $i$ on the left-hand side."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Quantum Mechanics",
+      "topic": "Uncertainty Principle & Hydrogen Atom",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "State and explain Heisenberg's uncertainty principle and hence derive an expression for the ground state energy of Hydrogen atom.",
+      "solutionMarkdown": "### 1. Statement & Explanation of Heisenberg's Uncertainty Principle\nHeisenberg's uncertainty principle states that it is fundamentally impossible to measure both the position ($x$) and the conjugate momentum ($p_x$) of a particle simultaneously with arbitrary precision:\n$$\\Delta x \\cdot \\Delta p_x \\ge \\frac{\\hbar}{2} = \\frac{h}{4\\pi},$$\nwhere $\\Delta x$ and $\\Delta p_x$ are the standard deviations (uncertainties) in position and momentum. It is an intrinsic consequence of wave–particle duality (a spatially localized wave packet necessarily contains a broad spectrum of wavelengths/momenta), not a limitation of measuring instruments.\n\n### 2. Ground-State Energy of the Hydrogen Atom\nConsider an electron of mass $m$ and charge $-e$ bound to a proton ($+e$) within a spherical region of radius $r$.\n- Using the order-of-magnitude uncertainty estimate $\\Delta x \\approx r$ and $\\Delta p \\approx p \\approx \\frac{\\hbar}{r}$ (from $\\Delta r \\cdot \\Delta p \\sim \\hbar$):\n  $$p \\approx \\frac{\\hbar}{r}.$$\n- The total energy $E(r)$ is the sum of kinetic energy and Coulomb electrostatic potential energy:\n  $$E(r) = \\frac{p^2}{2m} - \\frac{e^2}{4\\pi\\varepsilon_0 r} = \\frac{\\hbar^2}{2mr^2} - \\frac{e^2}{4\\pi\\varepsilon_0 r}.$$\n\n### 3. Energy Minimization\nIn the ground state, the electron settles at the radius $r = r_0$ that minimizes $E(r)$ (balancing quantum kinetic confinement pressure against Coulomb attraction):\n$$\\frac{dE}{dr} = -\\frac{\\hbar^2}{mr^3} + \\frac{e^2}{4\\pi\\varepsilon_0 r^2} = 0$$\n$$\\implies \\frac{\\hbar^2}{mr_0} = \\frac{e^2}{4\\pi\\varepsilon_0} \\implies r_0 = \\frac{4\\pi\\varepsilon_0 \\hbar^2}{m e^2} = a_0 \\approx 0.529\\text{ \\AA} \\text{ (Bohr radius)}.$$\n\nSubstituting $r = r_0$ back into $E(r)$:\n$$E_{\\min} = \\frac{\\hbar^2}{2m}\\left(\\frac{me^2}{4\\pi\\varepsilon_0\\hbar^2}\\right)^2 - \\frac{e^2}{4\\pi\\varepsilon_0}\\left(\\frac{me^2}{4\\pi\\varepsilon_0\\hbar^2}\\right)$$\n$$E_{\\min} = \\frac{me^4}{2(4\\pi\\varepsilon_0)^2\\hbar^2} - \\frac{me^4}{(4\\pi\\varepsilon_0)^2\\hbar^2} = -\\frac{me^4}{2(4\\pi\\varepsilon_0)^2\\hbar^2} = -\\frac{me^4}{8\\varepsilon_0^2 h^2} \\approx -13.6\\text{ eV}.$$\n\n*(Note: Using $\\Delta r\\,\\Delta p \\sim \\hbar$ reproduces the exact Bohr radius and ground-state energy $-13.6\\text{ eV}$; using $\\hbar/2$ yields the identical physical scaling up to a constant factor.)*\n\n**Final Answer:** $\\Delta x \\cdot \\Delta p_x \\ge \\frac{\\hbar}{2}$; minimizing $E(r) = \\frac{\\hbar^2}{2mr^2} - \\frac{e^2}{4\\pi\\varepsilon_0 r}$ yields the Bohr radius $r_0 = \\frac{4\\pi\\varepsilon_0\\hbar^2}{me^2}$ and Hydrogen ground-state energy $E_1 = -\\frac{me^4}{8\\varepsilon_0^2 h^2} \\approx -13.6\\text{ eV}$.",
+      "commonMistakes": "Watch the sign of Coulomb potential energy ($-\\frac{e^2}{4\\pi\\varepsilon_0 r}$): kinetic energy is positive ($+\\frac{\\hbar^2}{2mr^2}$) and potential energy is negative, giving a net negative bound-state energy."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Band Theory & Electron Physics",
+      "topic": "Fermi Surface & Fermi Level",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the shape of a Fermi surface in reciprocal surface? Establish with mathematical derivation. Further show that the probability of finding electrons at the fermi level is 50%.",
+      "solutionMarkdown": "### 1. Shape of the Fermi Surface in Reciprocal ($k$-) Space\nIn the free-electron model, the energy of an electron in 3D is related to its wave vector $\\mathbf{k} = (k_x, k_y, k_z)$ by:\n$$E(\\mathbf{k}) = \\frac{p^2}{2m} = \\frac{\\hbar^2 k^2}{2m} = \\frac{\\hbar^2}{2m}\\left(k_x^2 + k_y^2 + k_z^2\\right).$$\n\nThe **Fermi surface** is the constant-energy surface in reciprocal ($k$-) space separating occupied electron states from unoccupied states at $T = 0\\text{ K}$, defined by $E(\\mathbf{k}) = E_F$:\n$$\\frac{\\hbar^2}{2m}\\left(k_x^2 + k_y^2 + k_z^2\\right) = E_F$$\n$$k_x^2 + k_y^2 + k_z^2 = \\frac{2m E_F}{\\hbar^2} = k_F^2,$$\nwhere $k_F = \\frac{\\sqrt{2mE_F}}{\\hbar}$ is the **Fermi wave vector (Fermi radius)**.\n\nSince $k_x^2 + k_y^2 + k_z^2 = k_F^2$ is the Cartesian equation of a sphere centered at the origin in reciprocal space, **the Fermi surface of a 3D free electron gas is a sphere** of radius $k_F$. *(In real periodic crystals, interactions with Bragg planes distort this sphere near Brillouin zone boundaries.)*\n\n### 2. Probability of Finding Electrons at the Fermi Level ($E = E_F$)\nAccording to the **Fermi–Dirac distribution**, the probability $f(E)$ that a state of energy $E$ is occupied at temperature $T > 0\\text{ K}$ is:\n$$f(E) = \\frac{1}{\\exp\\left(\\dfrac{E - E_F}{k_B T}\\right) + 1}.$$\n\nEvaluating at the Fermi level $E = E_F$ (for any $T > 0\\text{ K}$):\n$$f(E_F) = \\frac{1}{\\exp\\left(\\dfrac{E_F - E_F}{k_B T}\\right) + 1} = \\frac{1}{e^0 + 1} = \\frac{1}{1 + 1} = \\frac{1}{2} = 0.5 = 50\\%.$$\n\n**Final Answer:** For free electrons in 3D, $k_x^2 + k_y^2 + k_z^2 = \\frac{2mE_F}{\\hbar^2} = k_F^2$, so the Fermi surface in reciprocal space is a **sphere** of radius $k_F$; at $E = E_F$ ($T > 0\\text{ K}$), $f(E_F) = \\frac{1}{e^0 + 1} = 50\\%$.",
+      "commonMistakes": "Note that 'reciprocal surface' in the prompt refers to **reciprocal space ($k$-space)**; always write out $k_x^2 + k_y^2 + k_z^2 = k_F^2$ to mathematically establish the spherical shape."
+    }
+  ]
+}

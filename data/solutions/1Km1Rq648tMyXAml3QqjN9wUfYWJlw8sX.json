@@ -1,0 +1,125 @@
+{
+  "driveId": "1Km1Rq648tMyXAml3QqjN9wUfYWJlw8sX",
+  "clusterId": "statistics-and-probability_c4",
+  "subjectSlug": "statistics-and-probability",
+  "subjectTitle": "Statistics and Probability",
+  "courseTitle": "Statistics and Probability (Nov 2025)",
+  "courseCode": "0707240209",
+  "examType": "Backlog",
+  "examDate": "2025-11-27",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Use of calculator is allowed without sharing.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Measures of Central Tendency",
+      "topic": "Missing Frequencies & Mean",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The mean of the following frequency distribution was found to be 1.46 accidents for 200 days.\n\n| Number of accidents ($x$) | 0 | 1 | 2 | 3 | 4 | 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Number of days ($f$) | 46 | ? | ? | 25 | 10 | 5 |\n\nCalculate the missing frequencies.",
+      "solutionMarkdown": "Let the missing frequencies for $x = 1$ and $x = 2$ be $f_1$ and $f_2$ respectively.\n\n**Step 1: Total frequency equation ($N = 200$)**\n$$46 + f_1 + f_2 + 25 + 10 + 5 = 200 \\implies f_1 + f_2 = 114 \\quad \\text{--- (1)}$$\n\n**Step 2: Mean equation ($\\bar{x} = 1.46$)**\n$$\\sum f_i x_i = 0(46) + 1(f_1) + 2(f_2) + 3(25) + 4(10) + 5(5) = 140 + f_1 + 2f_2$$\n$$\\bar{x} = \\frac{\\sum f_i x_i}{N} \\implies 1.46 = \\frac{140 + f_1 + 2f_2}{200}$$\n$$140 + f_1 + 2f_2 = 292 \\implies f_1 + 2f_2 = 152 \\quad \\text{--- (2)}$$\n\n**Step 3: Solve equations (1) and (2)**\nSubtracting (1) from (2): $f_2 = 152 - 114 = 38$.\nSubstituting into (1): $f_1 = 114 - 38 = 76$.\n\n**Final Answer:** The missing frequencies are **$f_1 = 76$** (for 1 accident) and **$f_2 = 38$** (for 2 accidents).",
+      "commonMistakes": "Remember to include 0 * 46 = 0 carefully and check that total frequency 46 + 76 + 38 + 25 + 10 + 5 = 200."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+      "topic": "Corrected Mean & Standard Deviation",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "The mean and standard deviation scores for a group of 200 candidates were 40 and 15, respectively. Later, it was discovered that scores 43 and 35 were misreported as 34 and 53, respectively. Find the corrected mean and standard deviation corresponding to the corrected figures.",
+      "solutionMarkdown": "**Given:** $N = 200,\\; \\bar{x}_{\\text{old}} = 40,\\; \\sigma_{\\text{old}} = 15$. Correct scores $(43, 35)$ were misreported as $(34, 53)$.\n\n**Step 1: Compute incorrect $\\sum x$ and $\\sum x^2$**\n$$\\sum x_{\\text{old}} = 200 \\times 40 = 8000$$\n$$\\sum x^2_{\\text{old}} = N(\\sigma^2_{\\text{old}} + \\bar{x}^2_{\\text{old}}) = 200(15^2 + 40^2) = 200(225 + 1600) = 365000$$\n\n**Step 2: Replace wrong values $(34, 53)$ with correct values $(43, 35)$**\n$$\\sum x_{\\text{correct}} = 8000 - (34 + 53) + (43 + 35) = 8000 - 87 + 78 = 7991$$\n$$\\sum x^2_{\\text{correct}} = 365000 - (34^2 + 53^2) + (43^2 + 35^2) = 365000 - (1156 + 2809) + (1849 + 1225)$$\n$$\\sum x^2_{\\text{correct}} = 365000 - 3965 + 3074 = 364109$$\n\n**Step 3: Compute corrected mean and standard deviation**\n$$\\bar{x}_{\\text{correct}} = \\frac{7991}{200} = 39.955$$\n$$\\sigma^2_{\\text{correct}} = \\frac{364109}{200} - (39.955)^2 = 1820.545 - 1596.402025 = 224.142975$$\n$$\\sigma_{\\text{correct}} = \\sqrt{224.142975} \\approx 14.9714$$\n\n**Final Answer:** Corrected mean $= \\mathbf{39.955}$ and corrected standard deviation $= \\mathbf{14.9714}$.",
+      "commonMistakes": "Pay close attention to which pair was misreported vs true: '43 and 35 were misreported as 34 and 53' means 34, 53 are subtracted and 43, 35 are added."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Measures of Central Tendency",
+      "topic": "Mode of Grouped Data",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The regional transport authority is concerned about the speed of motor bikes. College students are driving on a section of the road. Following are the speeds (in Km/h) of 45 drivers.\n\n| Speed | 15–24 | 25–34 | 35–44 | 45–54 | 55–64 | 65–74 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Frequency | 3 | 4 | 8 | 14 | 14 | 2 |\n\nDetermine the mode of the given data.",
+      "solutionMarkdown": "**Step 1: Convert inclusive classes to continuous boundaries** (subtract $0.5$ from lower limits, add $0.5$ to upper limits; width $h = 10$):\n\n| Continuous Speed | Mid-point ($x_i$) | Frequency ($f_i$) | $cf$ |\n| :---: | :---: | :---: | :---: |\n| 14.5–24.5 | 19.5 | 3 | 3 |\n| 24.5–34.5 | 29.5 | 4 | 7 |\n| 34.5–44.5 | 39.5 | 8 | 15 |\n| 44.5–54.5 | 49.5 | 14 | 29 |\n| 54.5–64.5 | 59.5 | 14 | 43 |\n| 64.5–74.5 | 69.5 | 2 | 45 |\n\n**Step 2: Observe bimodal tie and apply both modal formulas**\nThe highest frequency $14$ occurs in **two adjacent classes**: $44.5\\text{–}54.5$ and $54.5\\text{–}64.5$.\n\n**Method 1 (Standard grouped mode formula on either modal class):**\n- Using $44.5\\text{–}54.5$ ($L = 44.5,\\; f_1 = 14,\\; f_0 = 8,\\; f_2 = 14$):\n  $$\\text{Mode} = 44.5 + \\frac{14 - 8}{2(14) - 8 - 14} \\times 10 = 44.5 + \\frac{6}{6} \\times 10 = 54.5\\text{ Km/h}$$\n- Using $54.5\\text{–}64.5$ ($L = 54.5,\\; f_1 = 14,\\; f_0 = 14,\\; f_2 = 2$):\n  $$\\text{Mode} = 54.5 + \\frac{14 - 14}{2(14) - 14 - 2} \\times 10 = 54.5 + 0 = 54.5\\text{ Km/h}$$\nBoth yield the exact boundary **$54.5\\text{ Km/h}$**.\n\n**Method 2 (Empirical formula for ill-defined/bimodal mode):**\n- $\\bar{x} = \\frac{3(19.5)+4(29.5)+8(39.5)+14(49.5)+14(59.5)+2(69.5)}{45} = \\frac{2157.5}{45} \\approx 47.9444$\n- $\\text{Median} = 44.5 + \\frac{22.5 - 15}{14} \\times 10 = 44.5 + 5.3571 \\approx 49.8571$\n- $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean} = 3(49.8571) - 2(47.9444) \\approx 53.68\\text{ Km/h}$\n\n**Final Answer:** The mode is **$54.5\\text{ Km/h}$** by the grouped modal class formula (or **$53.68\\text{ Km/h}$** via the empirical relation $3\\,\\text{Median} - 2\\,\\text{Mean}$ due to the bimodal tie).",
+      "commonMistakes": "Always convert inclusive classes (15–24, 25–34, ...) to continuous limits (14.5–24.5, ...) first, and check for bimodal ties."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Corrected Correlation Coefficient",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "A person while calculating correlation coefficient between two variables $x$ and $y$ obtained the results as: $n = 30$, $\\sum x = 120$, $\\sum x^2 = 600$, $\\sum y = 90$, $\\sum y^2 = 250$, and $\\sum xy = 356$. Data was observed in the form $(x, y)$. Later it was discovered that two pairs of observations $(8, 10)$ and $(12, 7)$ were wrongly entered instead of $(8, 12)$ and $(10, 8)$ respectively. Determine the correct correlation coefficient.",
+      "solutionMarkdown": "**Step 1: Correct each summation**\nWrong pairs: $(8, 10)$ and $(12, 7)$; Correct pairs: $(8, 12)$ and $(10, 8)$.\n\n- $\\sum x_{\\text{corr}} = 120 - (8 + 12) + (8 + 10) = 120 - 20 + 18 = 118$\n- $\\sum x^2_{\\text{corr}} = 600 - (8^2 + 12^2) + (8^2 + 10^2) = 600 - 208 + 164 = 556$\n- $\\sum y_{\\text{corr}} = 90 - (10 + 7) + (12 + 8) = 90 - 17 + 20 = 93$\n- $\\sum y^2_{\\text{corr}} = 250 - (10^2 + 7^2) + (12^2 + 8^2) = 250 - 149 + 208 = 309$\n- $\\sum xy_{\\text{corr}} = 356 - (8\\cdot 10 + 12\\cdot 7) + (8\\cdot 12 + 10\\cdot 8) = 356 - (80 + 84) + (96 + 80) = 356 - 164 + 176 = 368$\n\n**Step 2: Compute corrected centered sums ($n = 30$)**\n- $n\\sum x^2 - (\\sum x)^2 = 30(556) - 118^2 = 16680 - 13924 = 2756$\n- $n\\sum y^2 - (\\sum y)^2 = 30(309) - 93^2 = 9270 - 8649 = 621$\n- $n\\sum xy - (\\sum x)(\\sum y) = 30(368) - (118)(93) = 11040 - 10974 = 66$\n\n**Step 3: Compute corrected correlation coefficient**\n$$r = \\frac{66}{\\sqrt{2756 \\times 621}} = \\frac{66}{\\sqrt{1711476}} = \\frac{66}{1308.2339} \\approx 0.05045$$\n\n**Final Answer:** The correct correlation coefficient is **$r \\approx 0.0504$**.",
+      "commonMistakes": "Update ALL five summations (sum x, sum x^2, sum y, sum y^2, sum xy) before substituting into Karl Pearson's formula."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Regression Lines & Correlation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the means of $X$ and $Y$ variables and the coefficient of correlation between them from the following two regression equations: $2Y - X - 50 = 0$, and $3Y - 2X - 10 = 0$.",
+      "solutionMarkdown": "**Step 1: Find means $\\bar{X}$ and $\\bar{Y}$ (intersection of the two regression lines)**\nFrom $2Y - X - 50 = 0 \\implies X = 2Y - 50$. Substitute into $3Y - 2X - 10 = 0$:\n$$3Y - 2(2Y - 50) - 10 = 0 \\implies -Y + 90 = 0 \\implies \\bar{Y} = 90$$\n$$\\bar{X} = 2(90) - 50 = 130$$\n\n**Step 2: Identify regression lines and find $r$**\nAssume $2Y - X - 50 = 0$ is $Y$ on $X$ and $3Y - 2X - 10 = 0$ is $X$ on $Y$:\n- $Y = \\frac{1}{2}X + 25 \\implies b_{YX} = \\frac{1}{2} = 0.5$\n- $X = \\frac{3}{2}Y - 5 \\implies b_{XY} = \\frac{3}{2} = 1.5$\n- Product check: $b_{YX} \\cdot b_{XY} = \\frac{1}{2} \\times \\frac{3}{2} = \\frac{3}{4} = 0.75 \\le 1$ (**Valid!**)\n*(Reversing gives $\\frac{2}{3} \\times 2 = \\frac{4}{3} > 1$, invalid.)*\n\nSince both slopes are positive, $r > 0$:\n$$r = +\\sqrt{0.75} = \\frac{\\sqrt{3}}{2} \\approx 0.8660$$\n\n**Final Answer:** **$\\bar{X} = 130,\\; \\bar{Y} = 90$**, and **$r = \\frac{\\sqrt{3}}{2} \\approx 0.8660$**.",
+      "commonMistakes": "Check b_YX * b_XY <= 1 rather than assuming the first equation is always Y on X."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Probability Distributions",
+      "topic": "Poisson Distribution",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "If the random variables $X$ and $Y$ are following the Poisson distribution with the mean $2$, and $3$ respectively. Then determine:\na) $P(X + Y = 0)$ (1 Mark)\nb) $P(X + Y \\le 2)$ (2 Marks)\nc) $P(X + Y = 1)$ (2 Marks)",
+      "solutionMarkdown": "Assuming $X \\sim \\text{Poisson}(\\lambda_1 = 2)$ and $Y \\sim \\text{Poisson}(\\lambda_2 = 3)$ are **independent**, by the reproductive property of the Poisson distribution, $Z = X + Y \\sim \\text{Poisson}(\\lambda = 2 + 3 = 5)$, with PMF:\n$$P(Z = k) = \\frac{e^{-5} 5^k}{k!}, \\quad e^{-5} \\approx 0.006738$$\n\n**a) $P(X + Y = 0)$**\n$$P(Z = 0) = \\frac{e^{-5} \\cdot 5^0}{0!} = e^{-5} \\approx 0.00674$$\n\n**c) $P(X + Y = 1)$** *(needed for part (b) as well)*\n$$P(Z = 1) = \\frac{e^{-5} \\cdot 5^1}{1!} = 5e^{-5} \\approx 0.03369$$\n\n**b) $P(X + Y \\le 2)$**\n$$P(Z = 2) = \\frac{e^{-5} \\cdot 5^2}{2!} = 12.5 e^{-5} \\approx 0.08422$$\n$$P(Z \\le 2) = P(Z = 0) + P(Z = 1) + P(Z = 2) = (1 + 5 + 12.5)e^{-5} = 18.5 e^{-5} \\approx 0.12465$$\n\n**Final Answer:** a) **$e^{-5} \\approx 0.00674$**, b) **$18.5 e^{-5} \\approx 0.1247$**, c) **$5 e^{-5} \\approx 0.03369$**.",
+      "commonMistakes": "You do not need a convolution sum over all (x, y) pairs; use the additive property X + Y ~ Poisson(lambda1 + lambda2) = Poisson(5)."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Probability Distributions",
+      "topic": "Exponential Distribution",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "The interval $X$ (in seconds) between cars passing a point on a road follows an exponential distribution with parameter $\\lambda = 2$.\ni) Show that the mean of the distribution is $0.5$. (3 Marks)\nii) Find the cumulative distribution function. (3 Marks)\niii) Calculate the probability that the interval until the next car passes is longer than $3$ seconds. (2 Marks)",
+      "solutionMarkdown": "The PDF of $X \\sim \\text{Exp}(\\lambda = 2)$ is $f(x) = 2e^{-2x}$ for $x \\ge 0$ (and $0$ for $x < 0$).\n\n**i) Show that the mean is $0.5$**\nUsing integration by parts ($u = x$, $dv = 2e^{-2x}dx \\implies v = -e^{-2x}$):\n$$E[X] = \\int_0^{\\infty} x \\cdot 2e^{-2x}\\,dx = \\left[-x e^{-2x}\\right]_0^{\\infty} + \\int_0^{\\infty} e^{-2x}\\,dx = 0 + \\left[-\\frac{1}{2}e^{-2x}\\right]_0^{\\infty} = \\frac{1}{2} = 0.5$$\n\n**ii) Cumulative Distribution Function (CDF)**\nFor $x < 0$, $F(x) = 0$. For $x \\ge 0$:\n$$F(x) = P(X \\le x) = \\int_0^x 2e^{-2t}\\,dt = \\left[-e^{-2t}\\right]_0^x = 1 - e^{-2x}$$\n$$F(x) = \\begin{cases} 0, & x < 0 \\\\ 1 - e^{-2x}, & x \\ge 0 \\end{cases}$$\n\n**iii) Probability that interval is longer than 3 seconds**\n$$P(X > 3) = 1 - F(3) = e^{-2(3)} = e^{-6} \\approx 0.002479$$\n\n**Final Answer:** i) $E[X] = 1/2 = \\mathbf{0.5}$ s, ii) **$F(x) = 1 - e^{-2x}$** for $x \\ge 0$ ($0$ for $x < 0$), iii) **$e^{-6} \\approx 0.00248$**.",
+      "commonMistakes": "When showing E[X] = 0.5 for 3 marks, derive it explicitly via integration by parts rather than merely quoting the formula 1/lambda."
+    }
+  ]
+}

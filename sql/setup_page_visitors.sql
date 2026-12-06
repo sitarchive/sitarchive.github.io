@@ -8,7 +8,7 @@ CREATE TABLE IF NOT EXISTS public.page_stats (
     visitor_count BIGINT NOT NULL DEFAULT 0 CHECK (visitor_count >= 0),
     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
     CONSTRAINT page_stats_valid_page_path CHECK (page_path IN (
-        'index.html', 'browse.html', 'submit.html', 'contributors.html',
+        'index.html', 'browse.html', 'mocks.html', 'submit.html', 'contributors.html',
         'changelog.html', 'donate.html', 'collaborate.html', 'about.html',
         'faq.html', 'docs.html', 'feedback.html', 'profile.html',
         'privacy.html', 'terms.html', 'unsubscribe.html'
@@ -36,6 +36,7 @@ INSERT INTO public.page_stats (page_path, visitor_count)
 VALUES
     ('index.html', 0),
     ('browse.html', 0),
+    ('mocks.html', 0),
     ('submit.html', 0),
     ('contributors.html', 0),
     ('changelog.html', 0),
@@ -62,7 +63,7 @@ DECLARE
     v_count BIGINT;
 BEGIN
     IF v_page IS NULL OR v_page NOT IN (
-        'index.html', 'browse.html', 'submit.html', 'contributors.html',
+        'index.html', 'browse.html', 'mocks.html', 'submit.html', 'contributors.html',
         'changelog.html', 'donate.html', 'collaborate.html', 'about.html',
         'faq.html', 'docs.html', 'feedback.html', 'profile.html',
         'privacy.html', 'terms.html', 'unsubscribe.html'

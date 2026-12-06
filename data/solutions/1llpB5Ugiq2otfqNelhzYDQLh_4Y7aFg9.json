@@ -1,0 +1,83 @@
+{
+  "driveId": "1llpB5Ugiq2otfqNelhzYDQLh_4Y7aFg9",
+  "clusterId": "creative-thinking_c3",
+  "subjectSlug": "creative-thinking",
+  "subjectTitle": "Creative Thinking",
+  "courseTitle": "Creative Thinking",
+  "courseCode": "0707240208",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-21",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1a",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+      "topic": "Creativity Applied in Engineering",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "How is creativity applied in engineering? Provide two examples.",
+      "solutionMarkdown": "### Application of Creativity in Engineering\nIn engineering, creativity translates scientific principles into novel, practical, cost-effective solutions under strict constraints (budget, safety, materials, sustainability). Rather than following fixed formulas, engineers reframe problems, combine ideas from unrelated fields, and prototype unconventional mechanisms.\n\n### Two Real-World Engineering Examples\n1. **Shinkansen Bullet Train Nose (Biomimicry in Aerospace/Rail):** Engineer Eiji Nakatsu modeled the train's front nose after a **kingfisher's beak**, eliminating sonic tunnel booms while reducing aerodynamic drag and electricity use by $15\\%$.\n2. **Foldable / Reusable SpaceX Rocket Boosters:** Instead of discarding expensive launch stages into the ocean, engineers creatively combined supersonic retro-propulsion, grid fins, and autonomous guidance to land boosters upright for reuse.\n\n**Final Answer:** Engineering applies creativity to overcome physical and cost constraints through cross-disciplinary synthesis, exemplified by the kingfisher-inspired Shinkansen nose and reusable self-landing rocket boosters.",
+      "commonMistakes": "Give concrete engineering systems (with the constraint solved) rather than vague art/painting examples."
+    },
+    {
+      "qNo": "1b",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+      "topic": "Story Skill in Conceptual Age",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Why is \"story\" considered an essential skill in the Conceptual Age?",
+      "solutionMarkdown": "### Importance of 'Story' in the Conceptual Age (Daniel Pink)\nIn the Information Age, raw facts and data were scarce and valuable. In the **Conceptual Age**, data and facts are abundant and instantly searchable, so competitive advantage shifts to **contextualizing information into emotionally resonant narratives**.\n\n1. **Meaning & Recall:** Humans remember stories far better than raw spreadsheets; story gives facts emotional context and memorability.\n2. **User-Centered Innovation:** Engineers and designers use user-journey storytelling to understand *why* a customer needs a product before writing specifications.\n3. **Persuasion & Collaboration:** Pitching technical ideas to investors, teammates, or clients requires crafting a clear problem-solution arc rather than listing isolated specifications.\n\n**Final Answer:** Story is essential in the Conceptual Age because abundant facts alone no longer persuade or differentiate—narrative transforms raw data into emotional meaning, user empathy, and compelling communication.",
+      "commonMistakes": "Tie 'Story' directly to Daniel Pink's transition from the Information Age (raw facts) to the Conceptual Age (context and emotion)."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+      "topic": "Creativity in Engineering Problem-Solving",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the role of creativity in engineering and problem-solving, with examples from real-life engineering challenges.",
+      "solutionMarkdown": "### Role of Creativity in Engineering Problem-Solving\n1. **Reframing Root Problems:** Creativity prevents engineers from solving the wrong symptom by questioning assumptions and redefining constraints.\n2. **Bridging Constraints (Cost, Scale, Sustainability):** When off-the-shelf components fail, divergent thinking generates alternative materials, architectures, or workflows.\n3. **Cross-Domain Transfer:** Borrowing mechanisms from nature, medicine, or everyday mechanics leads to breakthrough innovations.\n\n### Real-Life Engineering Challenge Examples\n- **Challenge 1 — Zero-Electricity Rural Vaccine Cooling:** *Problem:* Rural clinics lack reliable grid power for cold chains. *Creative Solution:* **Phase-change solar direct-drive refrigerators** store cold energy in ice banks rather than fragile chemical batteries.\n- **Challenge 2 — High-Rise Wind Resonance (Taipei 101):** *Problem:* Typhoon winds sway tall skyscrapers dangerously. *Creative Solution:* Engineers suspended a **660-tonne tuned mass damper sphere** inside the upper atrium—doubling as a functional stabilizer and a public architectural landmark.\n- **Challenge 3 — Fastening Without Glue (Velcro):** *Problem:* Needed a quick, reusable fastener. *Creative Solution:* George de Mestral mimicked **burdock burrs** sticking to dog fur using microscopic hooks and loops.\n\n**Final Answer:** Creativity drives engineering problem-solving by reframing constraints and transferring cross-domain ideas into breakthroughs like battery-free ice-bank vaccine coolers, Taipei 101's tuned mass damper, and Velcro.",
+      "commonMistakes": "Ensure every example clearly states *the engineering challenge/constraint* alongside *the creative solution*."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+      "topic": "Six Essential Conceptual Age Aptitudes",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the six essential aptitudes—design, story, symphony, empathy, play, and meaning—and their role in fostering creativity and innovation.",
+      "solutionMarkdown": "Proposed by **Daniel Pink** in *A Whole New Mind*, the **six essential high-concept/high-touch aptitudes** complement analytical logic to drive modern creativity and innovation:\n\n| Aptitude | Definition | Role in Fostering Creativity & Innovation |\n| :--- | :--- | :--- |\n| **1. Design** | Moving beyond basic utility to create aesthetically pleasing, intuitive, and emotionally engaging products. | Differentiates commodities by blending usability with delight (e.g., ergonomic interfaces). |\n| **2. Story** | Packaging facts into coherent, persuasive narratives with emotional resonance. | Aligns teams around a shared vision and makes complex technical innovations understandable to users. |\n| **3. Symphony** | Seeing the big picture, recognizing patterns, and synthesizing seemingly unrelated ideas across disciplines. | Produces breakthrough cross-domain combinations rather than siloed incremental fixes. |\n| **4. Empathy** | Putting oneself in another person's shoes to sense unspoken needs, frustrations, and context. | Uncovers real human pain points that rigid surveys or specifications miss. |\n| **5. Play** | Engaging in humor, curiosity, experimentation, and joyful exploration without fear of early failure. | Fuels psychological safety and divergent brainstorming, unlocking bold prototypes. |\n| **6. Meaning** | Seeking purpose, fulfillment, and positive human/societal impact beyond short-term profit. | Sustains long-term motivation and guides innovation toward ethical, high-impact goals. |\n\n**Final Answer:** Together, Design, Story, Symphony, Empathy, Play, and Meaning foster innovation by combining human-centered empathy and playful experimentation with cross-disciplinary synthesis, compelling narrative, functional beauty, and purposeful impact.",
+      "commonMistakes": "Define each of the six aptitudes accurately—especially 'Symphony' (big-picture synthesis, not music!)—and state how each fosters innovation."
+    }
+  ]
+}

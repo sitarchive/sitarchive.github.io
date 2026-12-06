@@ -1,0 +1,242 @@
+{
+  "slug": "self-management-i",
+  "title": "Self Management I",
+  "branches": [
+    "CSE-AIML"
+  ],
+  "codes": [
+    "0707250208"
+  ],
+  "distinctPaperCount": 1,
+  "totalFileRefs": 1,
+  "observedFormats": [
+    30
+  ],
+  "defaultTargetMarks": 30,
+  "overview": "Self Management I (0707250208) develops holistic personal effectiveness for engineering students across four themes: appreciation of creation and human potential, balancing body–mind–heart–spirit, perception and positive thinking, and nutrition, physical fitness, and habit/stress management. The 30-mark End-Sem paper comprises six compulsory medium-tier questions (three 4M and three 6M).",
+  "units": [
+    {
+      "unit": "Unit 1: Wonder, Creation & Human Potential",
+      "summary": "Explores the harmony and intricacy of natural creation and the human organism, fostering gratitude, humility, purpose, and stewardship.",
+      "keyFormulas": [
+        "Perspective Shift: Wonder & Gratitude -> Humility -> Purposeful Stewardship",
+        "Human Capacities: Self-Awareness + Conscience + Independent Will + Imagination"
+      ]
+    },
+    {
+      "unit": "Unit 2: Holistic Well-Being & Mind-Body Balance",
+      "summary": "Covers the four-dimensional whole-person framework integrating physical (body), intellectual (mind), emotional/social (heart), and purpose/values (spirit).",
+      "keyFormulas": [
+        "Four Dimensions: Body (Health/Vitality) + Mind (Clarity/Learning) + Heart (Empathy/Relationships) + Spirit (Values/Purpose)",
+        "Sustainable Performance = Balanced Renewal across all four dimensions"
+      ]
+    },
+    {
+      "unit": "Unit 3: Perception, Mindset & Positive Thinking",
+      "summary": "Examines how subjective perception filters reality, how realistic vs. unrealistic expectations shape satisfaction, and how cognitive reframing and optimism support emotional stability.",
+      "keyFormulas": [
+        "Perception Loop: Stimulus -> Mental Filter (Beliefs/Experiences) -> Interpretation -> Emotional Response",
+        "ABC Reframing Model: Adversity -> Belief -> Consequence (change Belief to regulate Consequence)",
+        "Realistic Expectations = Effort + Communication + Acceptance of Uncontrollables"
+      ]
+    },
+    {
+      "unit": "Unit 4: Nutrition, Fitness & Habit Engineering",
+      "summary": "Addresses the physiological link between whole-food nutrition, regular exercise, sleep, habit loops, and practical stress-reduction strategies for students.",
+      "keyFormulas": [
+        "Habit Loop: Cue -> Craving -> Routine (Response) -> Reward",
+        "Stress Mitigation Stack: Box Breathing + Time-Blocking + Physical Exercise + Sleep Hygiene"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Miracles of Creation & Purposeful Living",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Carries 6M (20% of paper) in Q1 (CO1), linking natural/biological design to gratitude, curiosity, and ethical responsibility.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Perception, Expectations & Positive Thinking",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Highest-weightage theme (10M combined across Q3 [4M] and Q6 [6M], CO3), testing subjective perception filters, expectation calibration, and emotional stability.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Food, Physical Fitness & Mind-Body Health",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Carries 6M (20% of paper) in Q4 (CO4), emphasizing balanced nutrition, exercise neurochemistry, and cognitive clarity.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Holistic Balance & Student Stress/Habit Management",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q2 (4M, CO2) and Q5 (4M, CO2/CO3/CO4), connecting the 4-dimension model to actionable daily habits and stress control.",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "self-management-i_c1",
+      "representativeDriveId": "1zU0-wiVN-7J4C28qWkEEvcmB0JaL_4Fh",
+      "driveIds": [
+        "1zU0-wiVN-7J4C28qWkEEvcmB0JaL_4Fh"
+      ],
+      "branchesCovered": [
+        "CSE-AIML"
+      ],
+      "branch": "CSE-AIML",
+      "batch": "2025-29",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Self Management I",
+      "courseCode": "0707250208",
+      "examDate": "2026-06-11",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are necessary.",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Wonder, Creation & Human Potential",
+          "topic": "Miracles of Creation & Life",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss the miracles of creation and their influence on human life.",
+          "solutionMarkdown": "### 1. Dimensions of the Miracles of Creation\n- **Cosmic & Natural Precision:** The fine-tuned laws of physics, Earth's protective atmosphere, seasonal rhythms, and self-sustaining ecosystems (water, carbon, and oxygen cycles) provide the exact conditions required for life.\n- **Biological & Human Complexity:** From DNA encoding billions of instructions in microscopic cells to the human brain's ~86 billion neurons enabling consciousness, memory, language, and creativity, human existence itself is extraordinary.\n- **Interdependence of Living Systems:** Plants, microorganisms, oceans, and humans form a delicate symbiotic web where nothing thrives in isolation.\n\n### 2. Influence on Human Life\n1. **Gratitude & Humility:** Recognizing the intricacy of nature and life counters arrogance and fosters daily gratitude.\n2. **Curiosity & Scientific Discovery:** Observing natural patterns inspires science, engineering, and biomimicry.\n3. **Respect for Life & Ecological Responsibility:** Understanding interdependence motivates environmental stewardship and ethical technology design.\n4. **Sense of Purpose & Resilience:** Viewing human potential as uniquely capable encourages meaningful contribution rather than apathy.\n\n**Final Answer:** The miracles of creation—seen in cosmic order, ecosystems, and human consciousness—cultivate gratitude, humility, scientific curiosity, ethical stewardship, and purposeful living.",
+          "commonMistakes": "Connect observations about nature and biology directly back to how they shape human values, mindset, and behavior rather than listing science facts alone."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Holistic Well-Being & Mind-Body Balance",
+          "topic": "Body, Mind, Heart & Spirit Balance",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the importance of balancing body, mind, heart, and spirit for self-development.",
+          "solutionMarkdown": "### The Four Holistic Dimensions\n| Dimension | Focus Area | Role in Self-Development |\n| :--- | :--- | :--- |\n| **Body (Physical)** | Nutrition, sleep, exercise | Provides sustained stamina, immunity, and physiological energy |\n| **Mind (Intellectual)** | Learning, critical thinking, focus | Drives analytical problem-solving, creativity, and skill mastery |\n| **Heart (Emotional/Social)** | Empathy, self-regulation, relationships | Builds trust, teamwork, emotional intelligence, and resilience |\n| **Spirit (Purpose/Values)** | Ethics, inner peace, life meaning | Anchors integrity, motivation, and clarity during hardship |\n\n### Why Balance Matters\nThese four dimensions reinforce one another: poor physical sleep clouds mental focus; unaddressed emotional stress drains physical health; intellectual brilliance without ethical purpose leads to burnout or misaligned choices. Holistic balance ensures sustainable growth rather than short-lived achievement at the cost of well-being.\n\n**Final Answer:** Balancing body, mind, heart, and spirit aligns physical vitality, intellectual growth, emotional intelligence, and purposeful values so that all four reinforce sustained self-development.",
+          "commonMistakes": "Cover all four dimensions explicitly and explain their mutual interdependence instead of focusing only on physical and mental health."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Perception, Mindset & Positive Thinking",
+          "topic": "Nature of Perception & Expectations",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the nature of perception and validity of expectations.",
+          "solutionMarkdown": "### 1. Nature of Perception\n- **Subjective & Interpretive:** Perception is not a passive camera recording objective truth; the mind actively filters sensory input through past experiences, beliefs, cultural conditioning, and current mood.\n- **Selective & Malleable:** Two individuals witnessing the same event often interpret it differently; recognizing that our perception is a *lens* rather than absolute fact fosters empathy and openness to feedback.\n\n### 2. Validity of Expectations\n- **Valid (Realistic) Expectations:** Grounded in clear communication, proportional effort, honest self-awareness, and respect for boundaries (e.g., expecting steady progress from consistent daily study).\n- **Invalid (Unrealistic) Expectations:** Rigid demands for instant results, perfection without effort, or unspoken assumptions that others must behave as we imagine—often the root cause of disappointment and conflict.\n\n**Final Answer:** Perception is an active, experience-shaped filter rather than raw reality, and calibrating expectations so they are realistic, communicated, and effort-aligned prevents avoidable frustration and improves relationships.",
+          "commonMistakes": "Explicitly address *both* parts of the question—nature of perception and validity of expectations—rather than treating them as identical."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Nutrition, Fitness & Habit Engineering",
+          "topic": "Role of Food & Fitness",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe the role of food and fitness in maintaining a healthy body and mind.",
+          "solutionMarkdown": "### 1. Role of Nutrition (Food)\n- **Sustained Energy & Metabolic Health:** Balanced intake of complex carbohydrates, lean proteins, healthy fats, fiber, vitamins, and hydration prevents blood-sugar spikes and mid-day fatigue.\n- **Brain Function & Mood (Gut–Brain Axis):** Omega-3 fatty acids, B-vitamins, iron, and a healthy gut microbiome support neurotransmitter synthesis (serotonin, dopamine), memory retention, and concentration.\n- **Immunity & Recovery:** Micronutrients repair tissues and protect against illness, whereas excessive ultra-processed sugar and caffeine disrupt sleep and heighten anxiety.\n\n### 2. Role of Physical Fitness\n- **Cardiovascular & Muscular Strength:** Regular aerobic exercise, strength training, and stretching/yoga strengthen the heart, improve posture, and boost daily stamina.\n- **Neurochemical & Cognitive Benefits:** Exercise releases endorphins and Brain-Derived Neurotrophic Factor (BDNF), reduces stress hormone (cortisol) buildup, sharpens executive focus, and promotes deeper restorative sleep.\n\n### 3. Combined Body–Mind Synergy\nGood nutrition supplies the biochemical building blocks while fitness activates circulation, stress clearance, and neural plasticity—together forming the physical foundation for emotional balance and academic performance.\n\n**Final Answer:** Nutrient-dense food fuels cellular repair and neurotransmitter balance while regular physical fitness lowers cortisol, releases endorphins/BDNF, and improves sleep—jointly sustaining a resilient body and sharp mind.",
+          "commonMistakes": "Include cognitive and emotional benefits (focus, mood, sleep, stress hormones) alongside physical health so the 'and mind' requirement is thoroughly answered."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2, CO3, CO4",
+          "unit": "Unit 4: Nutrition, Fitness & Habit Engineering",
+          "topic": "Positive Habits & Stress Management",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Suggest practical methods for developing positive habits and reducing stress in student life.",
+          "solutionMarkdown": "### 1. Practical Methods for Building Positive Habits\n- **Start Small (Two-Minute Rule):** Lower initial friction (e.g., open notes and solve 1 problem daily) so consistency precedes intensity.\n- **Habit Stacking & Time-Blocking:** Anchor new habits onto existing routines (e.g., 25-minute Pomodoro study immediately after breakfast).\n- **Environment Design:** Keep study materials visible and place phone distractions out of reach during focus blocks.\n\n### 2. Practical Stress-Reduction Techniques\n- **Physiological Reset:** Practice 4-4-4-4 box breathing or 10 minutes of mindfulness to calm acute exam anxiety.\n- **Structured Prioritization:** Break large projects into small milestones and prioritize urgent/important tasks using the Eisenhower Matrix to avoid last-minute cramming.\n- **Lifestyle & Support:** Maintain a fixed 7–8 hour sleep schedule, daily movement/sport, screen breaks before bed, and open conversations with peers, family, or mentors.\n\n**Final Answer:** Combining low-friction habit cues (two-minute rule, habit stacking, clean environments) with proactive planning, sleep hygiene, physical movement, and breathing exercises steadily builds positive student habits and controls stress.",
+          "commonMistakes": "Give concrete, actionable student practices rather than vague advice like 'work hard and stop worrying.'"
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Perception, Mindset & Positive Thinking",
+          "topic": "Positive Thinking & Emotional Stability",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Analyse how positive thinking contributes to success and emotional stability.",
+          "solutionMarkdown": "### 1. Meaning of Constructive Positive Thinking\nPositive thinking is not ignoring problems; it is **realistic optimism**—believing that challenges can be navigated through constructive effort, adaptability, and continuous learning.\n\n### 2. Contribution to Emotional Stability\n- **Cognitive Reframing:** Viewing setbacks as temporary and specific rather than permanent personal failures prevents spirals of panic, anger, or helplessness.\n- **Lower Stress Reactivity:** Optimistic appraisal dampens prolonged fight-or-flight responses, keeping judgment calm under high-stakes exams or deadlines.\n- **Self-Compassion & Composure:** Reduces destructive self-criticism and improves interpersonal conflict resolution.\n\n### 3. Contribution to Success\n- **Broadened Problem-Solving:** Calm positive emotion widens attention and creativity, enabling innovative solutions rather than tunnel vision.\n- **Persistence & Growth Mindset:** Encourages deliberate practice after poor results, driving long-term skill compounding.\n- **Stronger Leadership & Collaboration:** Positive, steady individuals inspire confidence and attract supportive teams.\n\n**Final Answer:** Constructive positive thinking stabilizes emotions by reframing setbacks as solvable learning opportunities, which preserves composure under stress and fuels the persistence, creativity, and collaboration required for lasting success.",
+          "commonMistakes": "Distinguish realistic optimism (paired with effort and planning) from passive wishful thinking."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "self-management-i_var_1",
+      "unit": "Unit 3: Perception, Mindset & Positive Thinking",
+      "topic": "Nature of Perception & Expectations",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Distinguish between realistic and unrealistic expectations with one student-life example of each, and explain how shifting perception resolves frustration.",
+      "solutionMarkdown": "### 1. Realistic vs. Unrealistic Expectations\n| Aspect | Realistic Expectations | Unrealistic Expectations |\n| :--- | :--- | :--- |\n| **Basis** | Grounded in effort, capability, time, and external constraints | Based on perfectionism, comparison, or assuming others can read minds |\n| **Example** | Expecting a strong exam score after consistent weekly revision | Expecting top marks after cramming the night before without practice |\n| **Outcome** | Constructive feedback, steady growth, calm focus | Chronic disappointment, burnout, and interpersonal friction |\n\n### 2. Role of Perception Shift\nReplacing rigid demands ('I must never make a mistake') with learning-oriented perceptions ('mistakes pinpoint what to practice next') converts threat responses into actionable problem-solving.\n\n**Final Answer:** Realistic expectations align goals with effort and constraints, whereas unrealistic expectations expect effortless perfection; reframing perception turns setbacks into feedback rather than frustration.",
+      "commonMistakes": "Avoid confusing lowered standards with realistic expectations—realistic expectations stay ambitious while aligning timelines and effort honestly."
+    },
+    {
+      "id": "self-management-i_var_2",
+      "unit": "Unit 2: Holistic Well-Being & Mind-Body Balance",
+      "topic": "Body, Mind, Heart & Spirit Balance",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "How does neglecting any one dimension of the Body–Mind–Heart–Spirit framework degrade academic and personal performance? Illustrate with a balanced weekly renewal plan.",
+      "solutionMarkdown": "### 1. Impact of Imbalance Across the Four Dimensions\n- **Neglecting Body** (sleep deprivation, zero exercise, junk food): Impairs memory consolidation, lowers energy, and triggers irritability.\n- **Neglecting Mind** (no deep reading or curiosity): Causes intellectual stagnation and shallow problem-solving.\n- **Neglecting Heart** (social isolation, poor empathy): Leads to loneliness, team conflict, and weak support networks.\n- **Neglecting Spirit** (loss of core values/purpose): Produces burnout, cynicism, and lack of intrinsic motivation.\n\n### 2. Balanced Weekly Renewal Plan\n| Dimension | Practical Weekly Action |\n| :--- | :--- |\n| **Body** | 7–8 hours sleep nightly + 30 min brisk exercise 4–5 days/week + balanced meals |\n| **Mind** | 90-min distraction-free deep study blocks + reading outside syllabus |\n| **Heart** | Quality check-ins with family/friends + active listening in peer teams |\n| **Spirit** | 10 min daily reflection/journaling on core values and meaningful goals |\n\n**Final Answer:** Because the four dimensions are interdependent, neglecting any single pillar creates a bottleneck across energy, focus, relationships, and purpose; consistent small weekly renewals keep all four aligned.",
+      "commonMistakes": "Do not treat 'spirit' as narrowly religious—explain it in self-management terms as purpose, ethics, inner stillness, and alignment with core values."
+    },
+    {
+      "id": "self-management-i_var_3",
+      "unit": "Unit 4: Nutrition, Fitness & Habit Engineering",
+      "topic": "Positive Habits & Stress Management",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Explain the four-stage Habit Loop (Cue, Craving, Response, Reward) and design a concrete strategy to replace late-night doomscrolling with a restorative study/sleep habit.",
+      "solutionMarkdown": "### 1. The Four-Stage Habit Loop\n1. **Cue:** The trigger (time, location, emotion, or preceding event) that initiates the behavior.\n2. **Craving:** The motivational desire for relief, stimulation, or reward.\n3. **Response (Routine):** The actual thought or action executed.\n4. **Reward:** The satisfying payoff that teaches the brain to repeat the loop.\n\n### 2. Habit Replacement Plan (Doomscrolling $\\to$ Wind-Down Routine)\n| Stage | Old Habit (Doomscrolling) | Replacement Habit (Restorative Sleep) |\n| :--- | :--- | :--- |\n| **Cue** | Getting into bed with phone at 11 PM | Setting a 10:30 PM alarm and plugging phone outside reach |\n| **Craving** | Mental decompression after study | Seeking calm relaxation without blue-light stimulation |\n| **Response** | Scrolling social media feeds | 5 min journaling next-day top 3 tasks + reading 10 pages of paper book |\n| **Reward** | Short-term novelty (followed by fatigue) | Calm closure, deeper sleep, and alert morning energy |\n\n**Final Answer:** Habits are rewired by keeping the underlying cue and craving for relaxation while redesigning the environment to make the bad response hard and the restorative routine easy and immediately rewarding.",
+      "commonMistakes": "Relying purely on willpower without changing the physical cue (like keeping the phone beside the pillow) almost always fails under evening fatigue."
+    },
+    {
+      "id": "self-management-i_var_4",
+      "unit": "Unit 3: Perception, Mindset & Positive Thinking",
+      "topic": "Positive Thinking & Emotional Stability",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Critically distinguish between constructive positive thinking (realistic optimism) and toxic positivity. Using the ABC cognitive reframing framework, demonstrate how emotional stability sustains long-term engineering career success.",
+      "solutionMarkdown": "### 1. Constructive Positive Thinking vs. Toxic Positivity\n| Dimension | Constructive Positive Thinking (Realistic Optimism) | Toxic Positivity |\n| :--- | :--- | :--- |\n| **Acknowledgment of Reality** | Honestly recognizes setbacks, skill gaps, and emotions | Denies or suppresses legitimate difficulty ('just smile') |\n| **Locus of Control** | Focuses energy on controllable actions and learning | Waits passively for good outcomes without corrective effort |\n| **Emotional Health** | Processes disappointment calmly and adapts | Causes guilt, emotional repression, and poor risk awareness |\n\n### 2. ABC Cognitive Reframing Model\n- **A (Adversity):** Failing an important technical interview or project demo.\n- **B (Belief):** Unhelpful belief: *'I am not smart enough for engineering.'* Reframed belief: *'My fundamentals in concurrency had gaps I can systematically fix in 3 weeks.'*\n- **C (Consequence):** Replaces paralysis and self-doubt with focused study, mock interviews, and composure.\n\n### 3. Impact on Long-Term Success & Emotional Stability\n- **Resilience under pressure:** Regulates amygdala/cortisol spikes so working memory stays intact during deadlines and exams.\n- **Better collaboration:** Emotionally steady engineers communicate constructively during production incidents instead of blaming teammates.\n- **Sustained compounding:** Realistic optimists iterate through failures rather than quitting early.\n\n**Final Answer:** Constructive positive thinking pairs honest appraisal of reality with solution-focused cognitive reframing (ABC model), maintaining emotional equilibrium under stress and enabling consistent long-term growth.",
+      "commonMistakes": "Avoid defining positive thinking as ignoring problems; examiners reward distinguishing realistic, action-oriented optimism from naive denial."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "driveId": "1FXhHltdN-hp5hJlCLBygsQPorut4cj3r",
+  "clusterId": "calculus_c6",
+  "subjectSlug": "calculus",
+  "subjectTitle": "Calculus",
+  "courseTitle": "Calculus (Nov 2025)",
+  "courseCode": "0707220201",
+  "examType": "Backlog",
+  "examDate": "2025-11-24",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Short answer type questions. All questions are compulsory.",
+      "totalMarks": 9
+    },
+    {
+      "name": "Section - B",
+      "rule": "Long answer type questions. All questions are compulsory.",
+      "totalMarks": 36
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Multivariable Limits",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\lim_{(x,y) \\to (1,2)} \\frac{3x^2 y}{x^2 + y^2 + 5}$.",
+      "solutionMarkdown": "**Step 1: Check continuity at $(1, 2)$**\nThe denominator $x^2 + y^2 + 5$ evaluated at $(1, 2)$ is $1^2 + 2^2 + 5 = 10 \\neq 0$, so the rational function is continuous at $(1, 2)$.\n\n**Step 2: Direct substitution**\n$$\\lim_{(x,y) \\to (1,2)} \\frac{3x^2 y}{x^2 + y^2 + 5} = \\frac{3(1)^2(2)}{1^2 + 2^2 + 5} = \\frac{6}{10} = \\frac{3}{5}$$\n\n**Final Answer:** $\\frac{3}{5}$.",
+      "commonMistakes": "Do not search for path-dependence when the denominator is non-zero at the limit point—direct substitution applies immediately."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Differentiation Under Integral Sign",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int_0^1 \\frac{x^\\alpha - 1}{\\log x}\\,dx, \\; \\alpha \\ge 0$.",
+      "solutionMarkdown": "**Step 1: Define $I(\\alpha)$ and differentiate wrt $\\alpha$**\nLet:\n$$I(\\alpha) = \\int_0^1 \\frac{x^\\alpha - 1}{\\ln x}\\,dx, \\qquad I(0) = \\int_0^1 0\\,dx = 0$$\nDifferentiating under the integral sign with respect to $\\alpha$:\n$$I'(\\alpha) = \\int_0^1 \\frac{\\partial}{\\partial \\alpha}\\left(\\frac{x^\\alpha - 1}{\\ln x}\\right)dx = \\int_0^1 \\frac{x^\\alpha \\ln x}{\\ln x}\\,dx = \\int_0^1 x^\\alpha\\,dx$$\n\n**Step 2: Evaluate the integral and integrate wrt $\\alpha$**\n$$I'(\\alpha) = \\left[\\frac{x^{\\alpha + 1}}{\\alpha + 1}\\right]_0^1 = \\frac{1}{\\alpha + 1}$$\nIntegrating with respect to $\\alpha$:\n$$I(\\alpha) = \\ln(\\alpha + 1) + C$$\n\n**Step 3: Determine $C$**\nUsing $I(0) = 0$: $\\ln(1) + C = 0 \\implies C = 0$.\n\n**Final Answer:** $\\ln(\\alpha + 1)$.",
+      "commonMistakes": "Differentiate wrt the parameter $\\alpha$ (treating $x$ as constant, so $\\frac{\\partial}{\\partial\\alpha}(x^\\alpha) = x^\\alpha \\ln x$) rather than wrt $x$."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Higher-Order Linear ODEs",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Solve $(D^4 + 4D^2)y = 0$.",
+      "solutionMarkdown": "**Step 1: Solve the Auxiliary Equation**\n$$m^4 + 4m^2 = 0 \\implies m^2(m^2 + 4) = 0 \\implies m = 0, 0, \\pm 2i$$\n\n**Step 2: Write the General Solution**\n- Repeated root $m = 0, 0$ gives $C_1 + C_2 x$\n- Complex conjugate pair $m = 0 \\pm 2i$ gives $C_3 \\cos 2x + C_4 \\sin 2x$\n$$y = C_1 + C_2 x + C_3 \\cos 2x + C_4 \\sin 2x$$\n\n**Final Answer:** $y = C_1 + C_2 x + C_3 \\cos 2x + C_4 \\sin 2x$.",
+      "commonMistakes": "Remember $m^2 = 0$ yields two roots ($0, 0$), giving $C_1 + C_2 x$ rather than only $C_1$."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Partial Derivatives & Identities",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "If $u = (1 - 2xy + y^2)^{-\\frac{1}{2}}$, then prove that $x \\frac{\\partial u}{\\partial x} - y \\frac{\\partial u}{\\partial y} = y^2 u^3$.",
+      "solutionMarkdown": "**Step 1: Compute $\\frac{\\partial u}{\\partial x}$ and $\\frac{\\partial u}{\\partial y}$**\nGiven $u = (1 - 2xy + y^2)^{-1/2}$:\n$$\\frac{\\partial u}{\\partial x} = -\\frac{1}{2}(1 - 2xy + y^2)^{-3/2}(-2y) = y(1 - 2xy + y^2)^{-3/2} = y u^3$$\n$$\\frac{\\partial u}{\\partial y} = -\\frac{1}{2}(1 - 2xy + y^2)^{-3/2}(-2x + 2y) = (x - y)(1 - 2xy + y^2)^{-3/2} = (x - y) u^3$$\n\n**Step 2: Form the required linear combination $x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y}$**\n$$x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = x(y u^3) - y((x - y) u^3)$$\n$$= (xy - xy + y^2)u^3 = y^2 u^3$$\n\n**Final Answer:** $x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = y^2 u^3$ (hence proved).",
+      "commonMistakes": "Factor $(1 - 2xy + y^2)^{-3/2}$ cleanly as $u^3$ right after computing $u_x$ and $u_y$ so the algebra simplifies immediately."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Maxima and Minima (Two Variables)",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Examine $f(x, y) = x^3 + y^3 - 3axy$ for maximum and minimum values.",
+      "solutionMarkdown": "**Step 1: Find first-order partial derivatives and critical points**\nGiven $f(x, y) = x^3 + y^3 - 3axy$:\n$$p = f_x = 3x^2 - 3ay, \\qquad q = f_y = 3y^2 - 3ax$$\nSetting $p = 0$ and $q = 0$ (assuming $a \\neq 0$):\n$$x^2 = ay \\implies y = \\frac{x^2}{a}, \\qquad y^2 = ax$$\nSubstituting $y = \\frac{x^2}{a}$ into $y^2 = ax$:\n$$\\frac{x^4}{a^2} = ax \\implies x(x^3 - a^3) = 0 \\implies x = 0 \\text{ or } x = a$$\n- For $x = 0$, $y = 0$ $\\implies (0, 0)$\n- For $x = a$, $y = a$ $\\implies (a, a)$\n\n**Step 2: Compute second-order partial derivatives**\n$$r = f_{xx} = 6x, \\qquad s = f_{xy} = -3a, \\qquad t = f_{yy} = 6y$$\n\n**Step 3: Classify each critical point using $rt - s^2$**\n\n| Critical Point | $r$ | $s$ | $t$ | $rt - s^2$ | Classification |\n|---|---|---|---|---|---|\n| $(0, 0)$ | $0$ | $-3a$ | $0$ | $-9a^2 < 0$ | Saddle point (no extremum) |\n| $(a, a)$ | $6a$ | $-3a$ | $6a$ | $27a^2 > 0$ | Local min if $a > 0$; Local max if $a < 0$ |\n\n**Step 4: Evaluate the extreme value at $(a, a)$**\n$$f(a, a) = a^3 + a^3 - 3a^3 = -a^3$$\n- If $a > 0$: $r = 6a > 0$, so $f$ has a **local minimum** at $(a, a)$ with value $-a^3$.\n- If $a < 0$: $r = 6a < 0$, so $f$ has a **local maximum** at $(a, a)$ with value $-a^3$.\n- (If $a = 0$, $f(x, y) = x^3 + y^3$ has no extremum at $(0, 0)$.)\n\n**Final Answer:** Saddle point at $(0, 0)$; local minimum $-a^3$ at $(a, a)$ for $a > 0$ (or local maximum $-a^3$ at $(a, a)$ for $a < 0$).",
+      "commonMistakes": "Verify both critical points $(0, 0)$ and $(a, a)$, and clearly state the dependence on the sign of $a$."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Beta and Gamma Functions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int_0^3 \\frac{x^{\\frac{3}{2}}}{\\sqrt{3 - x}}\\,dx \\cdot \\int_0^1 \\frac{dx}{\\sqrt{1 - x^{\\frac{1}{4}}}}$.",
+      "solutionMarkdown": "**Step 1: Evaluate the first integral $I_1 = \\int_0^3 x^{3/2}(3 - x)^{-1/2}\\,dx$**\nSubstitute $x = 3t$ ($dx = 3\\,dt$, limits $t = 0$ to $1$):\n$$I_1 = \\int_0^1 (3t)^{3/2}(3 - 3t)^{-1/2}(3\\,dt) = 3^{3/2 - 1/2 + 1}\\int_0^1 t^{3/2}(1 - t)^{-1/2}\\,dt = 9\\,B\\left(\\frac{5}{2}, \\frac{1}{2}\\right)$$\nConverting to Gamma functions:\n$$I_1 = 9\\,\\frac{\\Gamma\\left(\\frac{5}{2}\\right)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma(3)} = 9\\,\\frac{\\left(\\frac{3}{2}\\cdot\\frac{1}{2}\\sqrt{\\pi}\\right)\\sqrt{\\pi}}{2!} = 9 \\cdot \\frac{3\\pi}{8} = \\frac{27\\pi}{8}$$\n\n**Step 2: Evaluate the second integral $I_2 = \\int_0^1 (1 - x^{1/4})^{-1/2}\\,dx$**\nSubstitute $x^{1/4} = t \\implies x = t^4$, $dx = 4t^3\\,dt$ (limits $t = 0$ to $1$):\n$$I_2 = 4\\int_0^1 t^3 (1 - t)^{-1/2}\\,dt = 4\\,B\\left(4, \\frac{1}{2}\\right)$$\nConverting to Gamma functions:\n$$I_2 = 4\\,\\frac{\\Gamma(4)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma\\left(\\frac{9}{2}\\right)} = 4\\,\\frac{3!\\,\\sqrt{\\pi}}{\\frac{7}{2}\\cdot\\frac{5}{2}\\cdot\\frac{3}{2}\\cdot\\frac{1}{2}\\sqrt{\\pi}} = \\frac{4 \\cdot 6 \\cdot 16}{105} = \\frac{128}{35}$$\n\n**Step 3: Multiply $I_1 \\cdot I_2$**\n$$I_1 \\cdot I_2 = \\frac{27\\pi}{8} \\cdot \\frac{128}{35} = \\frac{27 \\cdot 16}{35}\\pi = \\frac{432\\pi}{35}$$\n\n**Final Answer:** $\\frac{432\\pi}{35}$.",
+      "commonMistakes": "Normalize the upper limit $[0, 3]$ to $[0, 1]$ using $x = 3t$ before matching the Beta function integral, and track all powers of $3$ from $(3-3t)^{-1/2}$ and $dx = 3\\,dt$."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Arc Length of Curves",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the length of the arc of the curve $y = e^x$ from the point $(0, 1)$ to $(1, e)$.",
+      "solutionMarkdown": "**Step 1: Recall the Cartesian arc length formula**\nFor a smooth curve $y = f(x)$ from $x = a$ to $x = b$:\n$$s = \\int_a^b \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}\\,dx$$\n\n**Step 2: Compute $\\frac{dy}{dx}$ and set up the integral**\nGiven $y = e^x$ from $(0, 1)$ to $(1, e)$, the limits are $x = 0$ to $x = 1$ and $\\frac{dy}{dx} = e^x$. Thus:\n$$s = \\int_0^1 \\sqrt{1 + e^{2x}}\\,dx$$\n\n**Step 3: Substitute $u = \\sqrt{1 + e^{2x}}$**\nSquaring both sides gives $u^2 = 1 + e^{2x}$, so $e^{2x} = u^2 - 1$. Differentiating gives:\n$$2u\\,du = 2e^{2x}\\,dx \\implies dx = \\frac{u\\,du}{e^{2x}} = \\frac{u\\,du}{u^2 - 1}$$\nChanging limits:\n- When $x = 0$: $u = \\sqrt{1 + e^0} = \\sqrt{2}$\n- When $x = 1$: $u = \\sqrt{1 + e^2}$\n\n**Step 4: Evaluate the transformed integral**\n$$s = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\frac{u^2}{u^2 - 1}\\,du = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\left(1 + \\frac{1}{u^2 - 1}\\right)du$$\n$$s = \\left[u + \\frac{1}{2}\\ln\\left|\\frac{u - 1}{u + 1}\\right|\\right]_{\\sqrt{2}}^{\\sqrt{1+e^2}}$$\nEvaluating at the limits:\n$$s = \\left(\\sqrt{1+e^2} - \\sqrt{2}\\right) + \\frac{1}{2}\\ln\\left(\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} \\cdot \\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\right)$$\nRationalizing denominators ($\\frac{\\sqrt{u^2}-1}{\\sqrt{u^2}+1} = \\frac{(\\sqrt{u^2}-1)^2}{u^2-1}$):\n$$\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} = \\frac{(\\sqrt{1+e^2}-1)^2}{e^2}, \\qquad \\frac{\\sqrt{2}+1}{\\sqrt{2}-1} = (\\sqrt{2}+1)^2$$\nTaking the half-logarithm simplifies the expression cleanly:\n$$s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right) \\approx 2.0035$$\n\n**Final Answer:** $s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right)$ (approx. $2.0035$ units).",
+      "commonMistakes": "Use $u = \\sqrt{1 + e^{2x}}$ and replace $dx = \\frac{u\\,du}{u^2 - 1}$ carefully."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Exact Differential Equations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve the following exact differential equation: $(2xy \\cos(x^2) - 2xy + 1)dx + (\\sin(x^2) - x^2)dy = 0$.",
+      "solutionMarkdown": "**Step 1: Verify exactness**\nHere $M = 2xy\\cos(x^2) - 2xy + 1$ and $N = \\sin(x^2) - x^2$:\n$$\\frac{\\partial M}{\\partial y} = 2x\\cos(x^2) - 2x, \\qquad \\frac{\\partial N}{\\partial x} = 2x\\cos(x^2) - 2x$$\nSince $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$, the equation is exact.\n\n**Step 2: Integrate $M$ with respect to $x$ (treating $y$ as constant)**\n$$\\int M\\,dx = \\int \\left(2xy\\cos(x^2) - 2xy + 1\\right)dx = y\\sin(x^2) - x^2 y + x$$\n\n**Step 3: Check terms in $N$ free from $x$**\nBoth $\\sin(x^2)$ and $-x^2$ contain $x$, so there are $0$ terms in $N$ free from $x$.\n\n**Final Answer:** $y(\\sin(x^2) - x^2) + x = C$.",
+      "commonMistakes": "Note the arguments $\\cos(x^2)$ and $\\sin(x^2)$ carefully (not $\\cos x$ / $\\sin x$), and do not integrate $N$ wrt $y$ redundantly—only integrate terms of $N$ independent of $x$."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Legendre Linear Differential Equations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve the following Legendre type of differential equation: $(2 + 3x)^2 \\frac{d^2 y}{dx^2} + 3(2 + 3x) \\frac{dy}{dx} - 36y = 3x^2 + 4x + 1$.",
+      "solutionMarkdown": "**Step 1: Apply Legendre's substitution $2 + 3x = e^t$**\nFor $2 + 3x > 0$, let $2 + 3x = e^t$, so $x = \\frac{e^t - 2}{3}$ and $\\theta = \\frac{d}{dt}$. Using the chain rule with scale factor $b = 3$:\n$$(2 + 3x)\\frac{dy}{dx} = 3\\theta y, \\qquad (2 + 3x)^2\\frac{d^2 y}{dx^2} = 3^2 \\theta(\\theta - 1)y = 9\\theta(\\theta - 1)y$$\nTransform the LHS:\n$$\\left[9\\theta(\\theta - 1) + 3(3\\theta) - 36\\right]y = 9(\\theta^2 - 4)y$$\nTransform the RHS:\n$$3\\left(\\frac{e^t - 2}{3}\\right)^2 + 4\\left(\\frac{e^t - 2}{3}\\right) + 1 = \\frac{1}{3}(e^{2t} - 4e^t + 4) + \\frac{4}{3}e^t - \\frac{8}{3} + 1 = \\frac{1}{3}e^{2t} - \\frac{1}{3}$$\nThus the transformed ODE is:\n$$(\\theta^2 - 4)y = \\frac{1}{27}(e^{2t} - 1)$$\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $m^2 - 4 = 0 \\implies m = 2, -2$.\n$$y_c = C_1 e^{2t} + C_2 e^{-2t} = C_1(2 + 3x)^2 + \\frac{C_2}{(2 + 3x)^2}$$\n\n**Step 3: Find the Particular Integral ($y_p$)**\n- For $\\frac{1}{27}e^{2t}$ (case of failure since $2^2 - 4 = 0$):\n$$\\text{PI}_1 = \\frac{1}{(\\theta - 2)(\\theta + 2)}\\left(\\frac{1}{27}e^{2t}\\right) = \\frac{1}{27}\\cdot\\frac{1}{2 + 2}\\cdot t e^{2t} = \\frac{1}{108}t e^{2t} = \\frac{1}{108}(2 + 3x)^2 \\ln(2 + 3x)$$\n- For $-\\frac{1}{27}e^{0t}$:\n$$\\text{PI}_2 = \\frac{-1}{27(0^2 - 4)} = \\frac{1}{108}$$\n\n**Step 4: Write the General Solution**\n$$y = C_1(2 + 3x)^2 + \\frac{C_2}{(2 + 3x)^2} + \\frac{1}{108}(2 + 3x)^2 \\ln(2 + 3x) + \\frac{1}{108}$$\n\n**Final Answer:** $y = C_1(2 + 3x)^2 + \\frac{C_2}{(2 + 3x)^2} + \\frac{1}{108}(2 + 3x)^2 \\ln(2 + 3x) + \\frac{1}{108}$.",
+      "commonMistakes": "Do not omit the inner coefficient $b = 3$ when converting $(2+3x)^n D^n$ into $3^n \\theta(\\theta-1)\\cdots(\\theta-n+1)$, and catch the resonance at $e^{2t}$ in the PI."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "driveId": "1EJ1CGbkqjH7XrLWM0WI7xJQbURGyIHBi",
+  "clusterId": "creative-thinking_c2",
+  "subjectSlug": "creative-thinking",
+  "subjectTitle": "Creative Thinking",
+  "courseTitle": "Creative Thinking",
+  "courseCode": "T6873",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-21",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+      "topic": "Biomimicry & Shark Skin Coating",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Consider how shark skin, with its microscopic ridges, naturally deters the buildup of algae and bacteria. As a product designer, you're challenged to create an innovative hospital surface coating that minimizes infection risks by repelling harmful microbes. Describe the creative thinking skills and processes you would use to design this product, and illustrate your approach using appropriate tools.",
+      "solutionMarkdown": "### 1. Creative Thinking Skills & Biomimicry Process\n1. **Observation & Curiosity (Discover):** Recognizing that shark dermal denticles prevent biofouling *physically* via micro-topography rather than toxic chemicals.\n2. **Analogical Thinking (Abstract):** Translating the riblet geometry (diamond micro-ridges spaced smaller than bacterial cell width) to hospital high-touch surfaces (bed rails, door handles, tray tables).\n3. **Divergent & Convergent Thinking (Ideate & Evaluate):** Generating multiple surface fabrication methods and filtering for hospital-grade durability, wipe-cleanability, and non-toxicity.\n\n### 2. Creative Tools Used to Illustrate the Approach\n- **Mind Mapping:** Branching out from central node *'Anti-Microbial Surface'* into *Physical Topography (Sharklet film)*, *Target Surfaces (ICU rails, switches)*, and *Constraints (alcohol-wipe resistance, cost)*.\n- **SCAMPER Application:** *Substitute* toxic chemical sprays with micro-patterned silicone/polymer adhesive films; *Combine* micro-ridges with easy-peel replaceable sheets for hospital bedrails.\n- **Biomimicry Design Spiral / Prototyping:** Fabricating micro-molded polymer strips and testing bacterial colony adhesion against smooth control surfaces.\n\n**Final Answer:** Combining biomimetic observation, analogical transfer, and divergent-convergent filtering with tools like Mind Mapping, SCAMPER, and the Biomimicry Design Spiral yields a non-toxic, micro-ridged adhesive hospital film.",
+      "commonMistakes": "Note that the question specifically asks for both *skills/processes* AND *appropriate tools* (such as Mind Mapping, SCAMPER, or Design Spiral)."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+      "topic": "Challenging Conventions & Lateral Strategy",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "You are directing an action scene for a movie where a lone warrior must battle a massive crowd. Instead of traditional combat, you decide to challenge conventions and design an unexpected strategy. Describe your creative approach. (This question may or may not be inspired by RRR 😄)",
+      "solutionMarkdown": "### Creative Approach: Assumption Reversal & Lateral Thinking\nTraditional action choreography treats a crowd fight as sequential physical brawling. Challenging that convention shifts the objective from **defeating every opponent by strength** to **disrupting coordination and exploiting environment + psychology**.\n\n### Key Steps & Unexpected Strategy\n1. **Deconstruct & Challenge Assumptions:** Question why the battle must happen in an open space and why the crowd stays united.\n2. **Environmental Reframing:** Move the encounter to a tight vertical bottleneck (scaffolded tower, rope bridge, or burning courtyard) that neutralizes numerical superiority.\n3. **Force Multiplication & Diversion:** Use stealth triggers—cutting a single weight-bearing cable, igniting dry dust/oil for visual cover, or releasing startled animals/gates—to fracture crowd momentum in seconds.\n4. **Visual Storytelling:** Emphasize anticipation, clever timing, and cinematic tension rather than repetitive punches.\n\n**Final Answer:** Using lateral assumption-reversal, the strategy replaces brute-force brawling with chokepoint positioning, environmental chain reactions, and psychological disruption.",
+      "commonMistakes": "Explain the underlying creative methodology (challenging assumptions, lateral thinking) rather than writing only a movie plot summary."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+      "topic": "Six Thinking Hats Smart Jacket",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "You are directing a product design challenge for a smart jacket that does much more than keep you warm—it adapts to changing weather, monitors your vital signs, and even provides power to your devices on the go. Apply the Six Thinking Hats technique to generate innovative ideas from at least three different perspectives.",
+      "solutionMarkdown": "Applying **Edward de Bono's Six Thinking Hats** to the smart adaptive jacket (demonstrating four clear perspectives):\n\n| Thinking Hat | Perspective Focus | Innovative Ideas for the Smart Jacket |\n| :--- | :--- | :--- |\n| **White Hat** *(Data & Facts)* | Technical specs & needs | Target operating range ($-10^\\circ\\text{C}$ to $+30^\\circ\\text{C}$), vital sensors needed (heart rate, skin temperature, $\\text{SpO}_2$), and lightweight flexible Li-Po battery sizing ($5{,}000\\text{ mAh}$). |\n| **Green Hat** *(Creative Ideas)* | Novel mechanisms | Embed phase-change lining + automatic micro-vents that open when skin humidity spikes; weave flexible solar threads into the shoulders and kinetic piezoelectric strips at elbows to top up USB-C device power. |\n| **Black Hat** *(Risks & Caution)* | Safety & usability flaws | Washing damage to sensors, overheating heating-coils, and bulkiness. Mitigation: snap-out waterproof battery pod, auto thermal cutoff at $42^\\circ\\text{C}$, and machine-washable conductive yarn. |\n| **Yellow Hat** *(Benefits & Optimism)* | Value proposition | Ideal for trekkers, cyclists, and emergency responders—prevents hypothermia/heat exhaustion and eliminates dead phones during travel. |\n\n**Final Answer:** Applying White, Green, Black, and Yellow Hats produces a smart jacket featuring phase-change thermoregulation, textile energy harvesting, snap-out washable electronics, and automatic thermal safety cutoffs.",
+      "commonMistakes": "Do not forget the power-generation and vital-monitoring requirements from the prompt when detailing the Green and Black Hat ideas."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+      "topic": "Ecosystem Thermoregulation & Urban Heat",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Your city is facing a serious urban heat challenge, and you are leading a brainstorming session to develop creative solutions. To inspire your team, you decided to look to natural ecosystems and how they naturally regulate temperature.\n\nSelect different ecosystems (for example, forests, wetlands, or deserts) and find how they manage heat and maintain balance.\nPresent you data that maps out the essential elements and processes of these ecosystems, and show how these ideas could translate into practical strategies to reduce urban heat in your community.",
+      "solutionMarkdown": "### Ecosystem-to-City Thermoregulation Mapping\n| Natural Ecosystem | Key Elements | Natural Heat-Management Process | Practical Urban Heat-Reduction Strategy |\n| :--- | :--- | :--- | :--- |\n| **1. Forest Ecosystem** | Multi-layered canopy, broad leaves, dark organic soil | **Shading & Evapotranspiration:** Upper canopy intercepts solar radiation before it hits ground; leaf stomata release water vapor, cooling ambient air. | Create **Miyawaki mini-forests**, shaded tree-lined walkways, and multi-tier vertical green facades on heat-absorbing concrete buildings. |\n| **2. Wetland Ecosystem** | Standing water, aquatic reeds, permeable soil | **High Thermal Mass & Evaporative Cooling:** Water absorbs daytime heat slowly and releases latent cooling via surface evaporation and breeze channels. | Restore **urban lakes/bioswales**, install permeable sponge-pavements to retain rainwater, and build shaded cooling mist plazas along wind corridors. |\n| **3. Desert Ecosystem** | Light-colored sand/rocks, ribbed cacti, nocturnal cooling | **High Albedo & Self-Shading:** Pale surfaces reflect solar energy; pleated cactus ribs self-shade and store water internally without overheating. | Mandate **high-albedo cool roofs/pavements** (reflective white/mineral coatings) and ribbed, self-shading architectural facades. |\n\n### Community Implementation Impact\nCombining **canopy shade (forests)**, **water-retaining permeable corridors (wetlands)**, and **reflective self-shading surfaces (deserts)** lowers neighborhood surface temperatures by $3\\text{--}7^\\circ\\text{C}$ and reduces peak summer energy demand.\n\n**Final Answer:** Mapping forest evapotranspiration/shading, wetland evaporative cooling/permeability, and desert high-albedo/self-shading structures yields practical urban strategies: green corridors, permeable bioswales, and reflective cool-roof building codes.",
+      "commonMistakes": "Explicitly map *elements -> natural process -> practical urban strategy* for at least two to three distinct ecosystems."
+    }
+  ]
+}

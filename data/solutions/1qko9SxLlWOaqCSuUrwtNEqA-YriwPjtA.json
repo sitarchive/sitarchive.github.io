@@ -1,0 +1,172 @@
+{
+  "driveId": "1qko9SxLlWOaqCSuUrwtNEqA-YriwPjtA",
+  "clusterId": "intro-to-ai-and-python_c6",
+  "subjectSlug": "intro-to-ai-and-python",
+  "subjectTitle": "Introduction to AI & Python Programming",
+  "courseTitle": "Introduction to Artificial Intelligence and Python Programming (June 2026)",
+  "courseCode": "0707220106",
+  "examType": "Backlog",
+  "examDate": "2026-06-10",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Answer all the questions (5 x 2 = 10 Marks)",
+      "totalMarks": 10
+    },
+    {
+      "name": "Section - B",
+      "rule": "Answer all the questions (5 x 7 = 35 Marks)",
+      "totalMarks": 35
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Artificial Intelligence, Knowledge Representation & Machine Learning",
+      "topic": "AI Definition & Goals",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define Artificial Intelligence and list any two goals of AI.",
+      "solutionMarkdown": "**Artificial Intelligence (AI)** is the branch of computer science concerned with designing intelligent agents and software systems capable of performing tasks that normally require human intelligence—such as perception, reasoning, learning from experience, natural language understanding, and decision-making.\n\n### Two Primary Goals of AI\n1. **Replicate Human-Like Cognitive Reasoning & Learning:** Build systems that acquire knowledge, recognize patterns, and adapt to new situations without explicit step-by-step hardcoding.\n2. **Solve Complex Real-World Problems Autonomously:** Create expert, advisory, and automated systems (e.g., medical diagnosis, autonomous navigation, fraud detection) that improve accuracy, speed, and efficiency.\n\n**Final Answer:** AI is the simulation of human-like intelligence in machines; two key goals are enabling autonomous learning/reasoning and solving complex real-world problems efficiently.",
+      "commonMistakes": "Do not confuse AI (general intelligent systems) with Machine Learning (a subset of AI focused on learning from data); state both a crisp definition and two distinct goals."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Python Fundamentals, Control Flow & Exception Handling",
+      "topic": "Exception Handling (try-except)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is exception handling? Write the use of try and except blocks in Python.",
+      "solutionMarkdown": "**Exception handling** is a runtime error-management mechanism that catches and handles unexpected errors (exceptions such as `ZeroDivisionError` or `ValueError`) gracefully so the program does not terminate abruptly.\n\n### Use of `try` and `except` Blocks\n- **`try` block:** Encloses code that might raise an exception during execution.\n- **`except` block:** Executes fallback recovery code when a matching exception occurs inside the `try` block.\n\n```python\ntry:\n    num = int(input(\"Enter divisor: \"))\n    print(100 / num)\nexcept ZeroDivisionError:\n    print(\"Error: Cannot divide by zero.\")\nexcept ValueError:\n    print(\"Error: Enter a valid integer.\")\n```\n\n**Final Answer:** Exception handling prevents crashes during runtime errors; `try` monitors risky code while `except` catches and handles the raised exception cleanly.",
+      "commonMistakes": "Avoid writing a bare `except:` without specifying the exception type when illustrating best practices, and clearly state the distinct roles of both `try` and `except`."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Python Data Structures & Strings",
+      "topic": "Tuples vs Lists",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a tuple? Differentiate between list and tuple.",
+      "solutionMarkdown": "A **tuple** in Python is an ordered, **immutable** (unchangeable after creation) collection of elements enclosed in parentheses `(...)`, capable of storing heterogeneous data types and duplicates.\n\n### List vs. Tuple\n| Feature | List | Tuple |\n| :--- | :--- | :--- |\n| **Syntax** | Square brackets `[1, 2, 3]` | Parentheses `(1, 2, 3)` |\n| **Mutability** | **Mutable** (elements can be added, removed, or changed) | **Immutable** (cannot be modified in-place after creation) |\n| **Performance & Memory** | Slightly slower and uses more memory | Faster iteration and smaller memory footprint |\n| **Dictionary Key** | Cannot be used as a dict key (unhashable) | Can be a dict key if all elements are immutable |\n\n**Final Answer:** A tuple is an ordered, immutable sequence `( )`; unlike lists `[ ]`, tuples cannot be modified after creation, making them faster and hashable.",
+      "commonMistakes": "Remember that immutability is the defining contrast between lists and tuples, and a single-element tuple requires a trailing comma like `(5,)`."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: File Handling, Serialization & Regular Expressions",
+      "topic": "Regular Expressions & Metacharacters",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are regular expressions in Python? Mention any two special characters and their use.",
+      "solutionMarkdown": "**Regular expressions (regex)** are sequence patterns used to search, match, extract, or replace text strings efficiently. Python supports regex through its built-in `re` module (e.g., `re.search()`, `re.findall()`, `re.sub()`).\n\n### Two Special Characters (Metacharacters)\n1. **`^` (Caret):** Matches the **start of a string** (e.g., `r\"^Hello\"` matches `\"Hello world\"` but not `\"Say Hello\"`).\n2. **`\\d` (Digit) or `*` (Asterisk):** `\\d` matches any decimal digit `0-9` (e.g., `r\"\\d+\"` matches `\"2026\"`), whereas `*` matches **zero or more** occurrences of the preceding pattern.\n\n**Final Answer:** Regular expressions are pattern-matching rules provided by Python's `re` module; examples include `^` (matches start of string) and `\\d` (matches any digit `0-9`).",
+      "commonMistakes": "Always use raw string literals `r\"...\"` for regex patterns in Python so backslashes like `\\d` or `\\w` are not treated as string escape sequences."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Object-Oriented Programming in Python",
+      "topic": "Inheritance & Polymorphism",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is inheritance and polymorphism?",
+      "solutionMarkdown": "1. **Inheritance:** An Object-Oriented Programming mechanism in which a **child (derived) class** acquires attributes and methods from a **parent (base) class**, promoting code reuse and hierarchical modeling (e.g., `class Dog(Animal):`).\n2. **Polymorphism:** Literally *\"many forms\"*—the ability of a single interface, function, or method name (such as `len()` or an overridden method `speak()`) to behave differently depending on the object or data type on which it operates.\n\n```python\nclass Animal:\n    def speak(self): return \"Sound\"\n\nclass Dog(Animal):  # Inheritance\n    def speak(self): return \"Bark\"  # Method overriding -> Polymorphism\n```\n\n**Final Answer:** Inheritance lets a child class reuse properties and methods of a parent class, while polymorphism lets the same method or operator exhibit different behaviors across different object types.",
+      "commonMistakes": "Give concrete Python terms (`class Child(Parent)` and method overriding / duck typing) rather than abstract definitions alone."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Python Fundamentals, Control Flow & Exception Handling",
+      "topic": "Program Basics & Arithmetic I/O",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "What is a program? Write a Python program to read two numbers from the user and display their sum, difference, product, and division.",
+      "solutionMarkdown": "### What is a Program? (2 Marks)\nA **computer program** is a finite, ordered sequence of precise instructions written in a programming language (such as Python) that tells the computer how to accept input, process data according to defined logic, and produce desired output.\n\n### Python Program for Arithmetic Operations (5 Marks)\nWe read two numbers using `input()`, convert them to `float` (so both integers and decimals work), perform $+$, $-$, $\\times$, and $/$, and guard division against `num2 == 0`.\n\n```python\n# Read two numbers from the user\nnum1 = float(input(\"Enter the first number: \"))\nnum2 = float(input(\"Enter the second number: \"))\n\n# Compute arithmetic results\ntotal = num1 + num2\ndifference = num1 - num2\nproduct = num1 * num2\n\nprint(f\"Sum: {total}\")\nprint(f\"Difference: {difference}\")\nprint(f\"Product: {product}\")\n\nif num2 != 0:\n    division = num1 / num2\n    print(f\"Division: {division:.2f}\")\nelse:\n    print(\"Division: Undefined (cannot divide by zero)\")\n```\n\n### Sample Output\n```text\nEnter the first number: 15\nEnter the second number: 4\nSum: 19.0\nDifference: 11.0\nProduct: 60.0\nDivision: 3.75\n```\n\n**Final Answer:** A program is an executable set of instructions for solving a task; the Python code above reads two `float` inputs and prints their sum, difference, product, and zero-checked division.",
+      "commonMistakes": "Remember `input()` always returns a `str`—forgetting `int()` or `float()` causes `+` to concatenate strings and `-`/`*`/`/` to raise a `TypeError`."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Python Fundamentals, Control Flow & Exception Handling",
+      "topic": "Conditional Statements (if-elif-else)",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Explain if, if-else, and if-elif-else control flow statements in Python. Write a Python program to accept 3 subject marks from the user and display the grade using if-elif-else.",
+      "solutionMarkdown": "### Conditional Control Flow Statements in Python (3 Marks)\n1. **`if` statement:** Evaluates a boolean condition; executes its indented block only when the condition is `True`.\n   ```python\n   if condition:\n       # executed when condition is True\n   ```\n2. **`if-else` statement:** Provides a two-way branch—executes the `if` block when `True`, otherwise executes the `else` block.\n   ```python\n   if condition:\n       # True branch\n   else:\n       # False branch\n   ```\n3. **`if-elif-else` ladder:** Tests multiple mutually exclusive conditions sequentially from top to bottom. The first condition evaluating to `True` executes its block and skips the rest; if none match, `else` runs.\n\n### Python Program: Grade Calculator for 3 Subjects (4 Marks)\nUsing average percentage $P = \\frac{m_1 + m_2 + m_3}{3}$:\n\n```python\nm1 = float(input(\"Enter marks for Subject 1 (0-100): \"))\nm2 = float(input(\"Enter marks for Subject 2 (0-100): \"))\nm3 = float(input(\"Enter marks for Subject 3 (0-100): \"))\n\naverage = (m1 + m2 + m3) / 3\n\nif average >= 90:\n    grade = \"A+\"\nelif average >= 80:\n    grade = \"A\"\nelif average >= 70:\n    grade = \"B\"\nelif average >= 60:\n    grade = \"C\"\nelif average >= 50:\n    grade = \"D\"\nelse:\n    grade = \"F\"\n\nprint(f\"Average Marks: {average:.2f} | Grade: {grade}\")\n```\n\n### Sample Output\n```text\nEnter marks for Subject 1 (0-100): 85\nEnter marks for Subject 2 (0-100): 78\nEnter marks for Subject 3 (0-100): 89\nAverage Marks: 84.00 | Grade: A\n```\n\n**Final Answer:** Python provides `if` (single branch), `if-else` (two-way branch), and `if-elif-else` (multi-way ladder); the program averages three input marks and assigns grades from `A+` down to `F`.",
+      "commonMistakes": "Order `elif` thresholds strictly from highest to lowest (e.g., `>= 90` before `>= 80`), otherwise an input like `95` would match `>= 80` first if checked in ascending order."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Python Data Structures & Strings",
+      "topic": "Python Lists & List Methods",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Define list in Python. Explain different methods used in lists such as append(), insert(), extend(), remove(), pop(), sort(), and reverse() with suitable programs and output.",
+      "solutionMarkdown": "### Definition of a Python List (1 Mark)\nA **list** is an ordered, **mutable**, indexed sequence of elements enclosed in square brackets `[...]` that allows duplicate values and mixed data types.\n\n### Seven Key List Methods (6 Marks)\n| Method | Purpose | Return Value |\n| :--- | :--- | :--- |\n| `append(x)` | Adds single element `x` to the end | `None` (in-place) |\n| `insert(i, x)` | Inserts `x` at index `i`, shifting right | `None` (in-place) |\n| `extend(iter)` | Appends all items from iterable `iter` | `None` (in-place) |\n| `remove(x)` | Removes first occurrence of value `x` | `None` (raises `ValueError` if absent) |\n| `pop([i])` | Removes & returns item at index `i` (default last) | Removed element |\n| `sort()` | Sorts list ascending (or `reverse=True` descending) | `None` (in-place) |\n| `reverse()` | Reverses element order in-place | `None` (in-place) |\n\n### Demonstration Program\n```python\nnums = [30, 10, 20]\nprint(\"Initial:\", nums)\n\nnums.append(40)            # 1. append\nprint(\"After append(40):\", nums)\n\nnums.insert(1, 15)         # 2. insert at index 1\nprint(\"After insert(1, 15):\", nums)\n\nnums.extend([50, 20])      # 3. extend with iterable\nprint(\"After extend([50, 20]):\", nums)\n\nnums.remove(20)            # 4. remove first occurrence of 20\nprint(\"After remove(20):\", nums)\n\npopped = nums.pop(2)       # 5. pop element at index 2\nprint(f\"After pop(2) (removed {popped}):\", nums)\n\nnums.sort()                # 6. sort ascending\nprint(\"After sort():\", nums)\n\nnums.reverse()             # 7. reverse order\nprint(\"After reverse():\", nums)\n```\n\n### Output\n```text\nInitial: [30, 10, 20]\nAfter append(40): [30, 10, 20, 40]\nAfter insert(1, 15): [30, 15, 10, 20, 40]\nAfter extend([50, 20]): [30, 15, 10, 20, 40, 50, 20]\nAfter remove(20): [30, 15, 10, 40, 50, 20]\nAfter pop(2) (removed 10): [30, 15, 40, 50, 20]\nAfter sort(): [15, 20, 30, 40, 50]\nAfter reverse(): [50, 40, 30, 20, 15]\n```\n\n**Final Answer:** A list is a mutable ordered collection `[...]`; `append`, `insert`, and `extend` add items, `remove` and `pop` delete items (by value vs. index), and `sort` and `reverse` reorder the list in-place.",
+      "commonMistakes": "Never write `nums = nums.sort()` or `nums = nums.append(40)`—all these methods except `pop()` mutate in-place and return `None`."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: File Handling, Serialization & Regular Expressions",
+      "topic": "Text File Handling Operations",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Write a Python program to demonstrate file handling operations by creating a text file, writing data into it, and appending new data to the file. Display the output after each operation.",
+      "solutionMarkdown": "### Key Concepts (2 Marks)\nPython's built-in `open(filename, mode)` function opens files in specific modes:\n- **`\"w\"` (Write mode):** Creates a new file (or overwrites if it exists) and writes content.\n- **`\"a\"` (Append mode):** Opens an existing file (or creates it) and adds new content at the end without erasing prior data.\n- **`\"r\"` (Read mode):** Opens the file for reading via `.read()`.\nUsing `with open(...) as f:` automatically flushes and closes the file.\n\n### Python Program (5 Marks)\n```python\nfilename = \"student_notes.txt\"\n\n# Step 1: Create file and write initial data ('w' mode)\nwith open(filename, \"w\") as f:\n    f.write(\"Course: Introduction to AI & Python\\n\")\n    f.write(\"Unit 4: File Handling Operations\\n\")\n\n# Display file contents after write\nwith open(filename, \"r\") as f:\n    print(\"--- Contents After Writing ---\")\n    print(f.read())\n\n# Step 2: Append new data ('a' mode)\nwith open(filename, \"a\") as f:\n    f.write(\"Status: Completed lab exercise.\\n\")\n\n# Display file contents after append\nwith open(filename, \"r\") as f:\n    print(\"--- Contents After Appending ---\")\n    print(f.read())\n```\n\n### Output\n```text\n--- Contents After Writing ---\nCourse: Introduction to AI & Python\nUnit 4: File Handling Operations\n\n--- Contents After Appending ---\nCourse: Introduction to AI & Python\nUnit 4: File Handling Operations\nStatus: Completed lab exercise.\n```\n\n**Final Answer:** Open the file in `\"w\"` mode to create and write initial text, read in `\"r\"` mode to verify, then reopen in `\"a\"` mode to append new lines without overwriting earlier content.",
+      "commonMistakes": "Do not open in `\"w\"` mode when you intend to append—`\"w\"` truncates all existing data to zero length."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Object-Oriented Programming in Python",
+      "topic": "Classes, Objects & Constructors",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Write a Python program to create a class Library using a constructor method to initialize accession number, title, author, and publisher details. Create an object and display the book details.",
+      "solutionMarkdown": "### Key Concepts (2 Marks)\n- **`class Library:`** Blueprint encapsulating book attributes and display behavior.\n- **`__init__(self, ...)`:** Special constructor method automatically invoked when an instance (object) is created, initializing instance attributes using `self`.\n\n### Python Program (5 Marks)\n```python\nclass Library:\n    def __init__(self, accession_no, title, author, publisher):\n        self.accession_no = accession_no\n        self.title = title\n        self.author = author\n        self.publisher = publisher\n\n    def display_details(self):\n        print(\"=== Book Details ===\")\n        print(f\"Accession Number : {self.accession_no}\")\n        print(f\"Title            : {self.title}\")\n        print(f\"Author           : {self.author}\")\n        print(f\"Publisher        : {self.publisher}\")\n\n\n# Create an object (instance) of Library\nbook1 = Library(\n    accession_no=\"ACC-1042\",\n    title=\"Artificial Intelligence: A Modern Approach\",\n    author=\"Stuart Russell & Peter Norvig\",\n    publisher=\"Pearson\"\n)\n\n# Display the book details\nbook1.display_details()\n```\n\n### Output\n```text\n=== Book Details ===\nAccession Number : ACC-1042\nTitle            : Artificial Intelligence: A Modern Approach\nAuthor           : Stuart Russell & Peter Norvig\nPublisher        : Pearson\n```\n\n**Final Answer:** Define `class Library` with `__init__(self, accession_no, title, author, publisher)` to store instance attributes, define a display method, instantiate `book1 = Library(...)`, and invoke `book1.display_details()`.",
+      "commonMistakes": "Always use double underscores `__init__` (not `_init_`) and include `self` as the first parameter of every instance method."
+    }
+  ]
+}

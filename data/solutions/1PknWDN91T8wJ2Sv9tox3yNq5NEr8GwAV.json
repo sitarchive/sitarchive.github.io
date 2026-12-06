@@ -1,0 +1,130 @@
+{
+  "driveId": "1PknWDN91T8wJ2Sv9tox3yNq5NEr8GwAV",
+  "clusterId": "linear-algebra_c2",
+  "subjectSlug": "linear-algebra",
+  "subjectTitle": "Linear Algebra",
+  "courseTitle": "Linear Algebra",
+  "courseCode": "0707250101",
+  "examType": "End-Sem",
+  "examDate": "2025-12-22",
+  "batch": "2025-29",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Short answer type questions. All questions are compulsory. (3x3 = 09 Marks)",
+      "totalMarks": 9
+    },
+    {
+      "name": "Section - B",
+      "rule": "Long answer type questions. All questions are compulsory. (4x9 = 36 Marks)",
+      "totalMarks": 36
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Matrix Rank & Echelon Form",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Find the rank of the following matrix by reducing to Echelon form: $$\\begin{bmatrix} 1 & 2 & 3 & -1 \\\\ -2 & -1 & -3 & -1 \\\\ 1 & 0 & 1 & 1 \\\\ 0 & 1 & 1 & -1 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Eliminate entries below the pivot in column 1\nApplying $R_2 \\leftarrow R_2 + 2R_1$ and $R_3 \\leftarrow R_3 - R_1$:\n$$A \\sim \\begin{bmatrix} 1 & 2 & 3 & -1 \\\\ 0 & 3 & 3 & -3 \\\\ 0 & -2 & -2 & 2 \\\\ 0 & 1 & 1 & -1 \\end{bmatrix}$$\n\n### Step 2: Simplify Row 2 and eliminate below the second pivot\nApplying $R_2 \\leftarrow \\frac{1}{3}R_2$, then $R_3 \\leftarrow R_3 + 2R_2$ and $R_4 \\leftarrow R_4 - R_2$:\n$$A \\sim \\begin{bmatrix} 1 & 2 & 3 & -1 \\\\ 0 & 1 & 1 & -1 \\\\ 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 0 \\end{bmatrix}$$\n\nThis row-echelon matrix has **2 non-zero rows**.\n\n**Final Answer:** $\\operatorname{rank}(A) = 2$.",
+      "commonMistakes": "Divide Row 2 by 3 before eliminating Rows 3 and 4 to immediately reveal that Rows 2, 3, and 4 are scalar multiples of $(0, 1, 1, -1)$."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Eigenvalues, Eigenvectors & Diagonalization",
+      "topic": "Algebraic & Geometric Multiplicity",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Determine the algebraic and geometric multiplicity of eigenvalues of the matrix: $$A = \\begin{bmatrix} 1 & 2 & 2 \\\\ 0 & 2 & 1 \\\\ -1 & 2 & 2 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Characteristic equation and Algebraic Multiplicity (AM)\n$$|A - \\lambda I| = \\begin{vmatrix} 1-\\lambda & 2 & 2 \\\\ 0 & 2-\\lambda & 1 \\\\ -1 & 2 & 2-\\lambda \\end{vmatrix} = 0$$\nExpanding along column 1:\n$$(1-\\lambda)\\big[(2-\\lambda)^2 - 2\\big] - 1\\big[2 - 2(2-\\lambda)\\big] = (1-\\lambda)(\\lambda^2 - 4\\lambda + 2) - (2\\lambda - 2) = (1-\\lambda)(\\lambda - 2)^2 = 0$$\nEigenvalues:\n- $\\lambda_1 = 1$: $\\text{AM}(1) = 1$\n- $\\lambda_2 = 2$: $\\text{AM}(2) = 2$\n\n### Step 2: Geometric Multiplicity (GM) via $\\text{GM}(\\lambda) = 3 - \\operatorname{rank}(A - \\lambda I)$\n- **For $\\lambda_1 = 1$:** Since $1 \\le \\text{GM}(1) \\le \\text{AM}(1) = 1$, $\\text{GM}(1) = 1$.\n  *(Explicitly, $A - I = \\begin{bmatrix} 0 & 2 & 2 \\\\ 0 & 1 & 1 \\\\ -1 & 2 & 1 \\end{bmatrix}$ has rank $2$, eigenspace spanned by $(-1, -1, 1)^T$.)*\n- **For $\\lambda_2 = 2$:**\n  $$A - 2I = \\begin{bmatrix} -1 & 2 & 2 \\\\ 0 & 0 & 1 \\\\ -1 & 2 & 0 \\end{bmatrix} \\xrightarrow{R_3 \\leftarrow R_3 - R_1} \\begin{bmatrix} -1 & 2 & 2 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -2 \\end{bmatrix} \\xrightarrow{R_3 \\leftarrow R_3 + 2R_2} \\begin{bmatrix} -1 & 2 & 2 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}$$\n  Hence $\\operatorname{rank}(A - 2I) = 2$, so $\\text{GM}(2) = 3 - 2 = 1$ (eigenspace spanned by $(2, 1, 0)^T$).\n\n**Final Answer:**\n- For $\\lambda = 1$: $\\text{AM} = 1$, $\\text{GM} = 1$.\n- For $\\lambda = 2$: $\\text{AM} = 2$, $\\text{GM} = 1$.",
+      "commonMistakes": "Always verify $\\text{GM}(\\lambda) = n - \\operatorname{rank}(A - \\lambda I)$ directly for any eigenvalue with $\\text{AM} > 1$; for $\\text{AM} = 1$, $\\text{GM}$ is automatically $1$."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Quadratic Forms & Canonical Reduction",
+      "topic": "Matrix of Quadratic Form",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write down the Quadratic Form of the following matrix: $$A = \\begin{bmatrix} 0 & 1 & 2 & 3 \\\\ 1 & 2 & 3 & 4 \\\\ 2 & 3 & 4 & 5 \\\\ 3 & 4 & 5 & 6 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Apply $Q(X) = X^T A X$\nLet $X = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\\\ x_4 \\end{bmatrix}$. Since $A$ is symmetric ($a_{ij} = a_{ji}$):\n$$Q(X) = \\sum_{i=1}^{4} a_{ii} x_i^2 + \\sum_{1 \\le i < j \\le 4} 2 a_{ij} x_i x_j$$\n\n### Step 2: Substitute the diagonal and upper-triangular entries\n- **Diagonal terms:** $0\\cdot x_1^2 + 2x_2^2 + 4x_3^2 + 6x_4^2$\n- **Cross terms ($2a_{ij}x_ix_j$):**\n  - $2(1)x_1x_2 + 2(2)x_1x_3 + 2(3)x_1x_4 = 2x_1x_2 + 4x_1x_3 + 6x_1x_4$\n  - $2(3)x_2x_3 + 2(4)x_2x_4 = 6x_2x_3 + 8x_2x_4$\n  - $2(5)x_3x_4 = 10x_3x_4$\n\n**Final Answer:**\n$$Q(x_1, x_2, x_3, x_4) = 2x_2^2 + 4x_3^2 + 6x_4^2 + 2x_1x_2 + 4x_1x_3 + 6x_1x_4 + 6x_2x_3 + 8x_2x_4 + 10x_3x_4$$",
+      "commonMistakes": "Remember to double every symmetric off-diagonal entry ($2a_{ij}$) when expanding $X^T A X$, while keeping diagonal entries $a_{ii}$ unmultiplied."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Parametric Linear Systems",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the real value of $\\lambda$ for which the following system of equations has non-zero solutions: $x + 2y + 3z = \\lambda x$, $3x + y + 2z = \\lambda y$, and $2x + 3y + z = \\lambda z$. Also, solve the system of equations.",
+      "solutionMarkdown": "### Step 1: Rewrite as a homogeneous linear system $(A - \\lambda I)X = 0$\n$$\\begin{cases}\n(1 - \\lambda)x + 2y + 3z = 0 \\\\\n3x + (1 - \\lambda)y + 2z = 0 \\\\\n2x + 3y + (1 - \\lambda)z = 0\n\\end{cases}$$\n\n### Step 2: Condition for non-zero (non-trivial) solutions\nA homogeneous system has non-zero solutions iff $\\det(A - \\lambda I) = 0$:\n$$\\begin{vmatrix} 1-\\lambda & 2 & 3 \\\\ 3 & 1-\\lambda & 2 \\\\ 2 & 3 & 1-\\lambda \\end{vmatrix} = 0$$\nAdd columns 2 and 3 into column 1 ($C_1 \\leftarrow C_1 + C_2 + C_3$):\n$$\\begin{vmatrix} 6-\\lambda & 2 & 3 \\\\ 6-\\lambda & 1-\\lambda & 2 \\\\ 6-\\lambda & 3 & 1-\\lambda \\end{vmatrix} = (6-\\lambda)\\begin{vmatrix} 1 & 2 & 3 \\\\ 1 & 1-\\lambda & 2 \\\\ 1 & 3 & 1-\\lambda \\end{vmatrix} = 0$$\nApply $R_2 \\leftarrow R_2 - R_1$ and $R_3 \\leftarrow R_3 - R_1$:\n$$(6-\\lambda)\\begin{vmatrix} 1 & 2 & 3 \\\\ 0 & -1-\\lambda & -1 \\\\ 0 & 1 & -2-\\lambda \\end{vmatrix} = (6-\\lambda)\\big[(1+\\lambda)(2+\\lambda) + 1\\big] = (6-\\lambda)(\\lambda^2 + 3\\lambda + 3) = 0$$\nSince the discriminant of $\\lambda^2 + 3\\lambda + 3$ is $\\Delta = 3^2 - 4(1)(3) = -3 < 0$, its other two roots $\\lambda = \\frac{-3 \\pm i\\sqrt{3}}{2}$ are complex.\nThus, the only **real value** is $\\lambda = 6$.\n\n### Step 3: Solve the system for $\\lambda = 6$\nSubstituting $\\lambda = 6$ into $(A - 6I)X = 0$:\n$$\\begin{bmatrix} -5 & 2 & 3 \\\\ 3 & -5 & 2 \\\\ 2 & 3 & -5 \\end{bmatrix} \\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix} = \\begin{bmatrix} 0 \\\\ 0 \\\\ 0 \\end{bmatrix}$$\nNotice $R_1 + R_2 + R_3 = [0, 0, 0]$, so $R_3$ is redundant. Using the first two equations:\n- $-5x + 2y + 3z = 0$\n- $3x - 5y + 2z = 0$\nEliminating $y$ via $5R_1 + 2R_2$: $-19x + 19z = 0 \\implies x = z$.\nSubstituting $x = z$ into $R_1$: $-5z + 2y + 3z = 0 \\implies 2y = 2z \\implies y = z$.\n\nLet $z = t$ ($t \\in \\mathbb{R}$). Then $(x, y, z) = (t, t, t)$.\n\n**Final Answer:** The real value is $\\lambda = 6$, and the non-zero solutions are $x = y = z = t$ for any non-zero $t \\in \\mathbb{R}$ (general solution $(t, t, t)$, $t \\in \\mathbb{R}$).",
+      "commonMistakes": "Read carefully that the question asks for the *real* value of $\\lambda$: adding all columns via $C_1 \\leftarrow C_1+C_2+C_3$ immediately factors out $(6-\\lambda)$ and exposes the negative discriminant of $\\lambda^2+3\\lambda+3$."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Eigenvalues, Eigenvectors & Diagonalization",
+      "topic": "Matrix Diagonalization & Modal Matrix",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Show that matrix $A$ is similar to a diagonal matrix. Then find the diagonal matrix and modal matrix of $A$: $$A = \\begin{bmatrix} 4 & 2 & -2 \\\\ -5 & 3 & 2 \\\\ -2 & 4 & 1 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Find the characteristic polynomial and eigenvalues\n$$|A - \\lambda I| = \\begin{vmatrix} 4-\\lambda & 2 & -2 \\\\ -5 & 3-\\lambda & 2 \\\\ -2 & 4 & 1-\\lambda \\end{vmatrix} = 0$$\nExpanding directly:\n$$(4-\\lambda)\\big[(3-\\lambda)(1-\\lambda) - 8\\big] - 2\\big[-5(1-\\lambda) + 4\\big] - 2\\big[-20 + 2(3-\\lambda)\\big] = 0$$\n$$(4-\\lambda)(\\lambda^2 - 4\\lambda - 5) - 2(5\\lambda - 1) - 2(-2\\lambda - 14) = 0$$\n$$-\\lambda^3 + 8\\lambda^2 - 17\\lambda + 10 = -(\\lambda - 1)(\\lambda - 2)(\\lambda - 5) = 0$$\nThe eigenvalues are $\\lambda_1 = 1,\\ \\lambda_2 = 2,\\ \\lambda_3 = 5$. Since all 3 eigenvalues are **distinct**, $A$ has 3 linearly independent eigenvectors and is **similar to a diagonal matrix**.\n\n### Step 2: Find the eigenvector for each eigenvalue\n1. **For $\\lambda_1 = 1$:**\n   $$A - I = \\begin{bmatrix} 3 & 2 & -2 \\\\ -5 & 2 & 2 \\\\ -2 & 4 & 0 \\end{bmatrix} \\xrightarrow{R_1 + R_2} \\begin{bmatrix} -2 & 4 & 0 \\\\ -5 & 2 & 2 \\\\ -2 & 4 & 0 \\end{bmatrix}$$\n   From $-2x + 4y = 0 \\implies x = 2y$, and $-5(2y) + 2y + 2z = 0 \\implies z = 4y$. Taking $y = 1$: $X_1 = \\begin{bmatrix} 2 \\\\ 1 \\\\ 4 \\end{bmatrix}$.\n\n2. **For $\\lambda_2 = 2$:**\n   $$A - 2I = \\begin{bmatrix} 2 & 2 & -2 \\\\ -5 & 1 & 2 \\\\ -2 & 4 & -1 \\end{bmatrix} \\xrightarrow{R_1 \\leftarrow \\frac{1}{2}R_1} \\begin{bmatrix} 1 & 1 & -1 \\\\ -5 & 1 & 2 \\\\ -2 & 4 & -1 \\end{bmatrix} \\sim \\begin{bmatrix} 1 & 1 & -1 \\\\ 0 & 6 & -3 \\\\ 0 & 6 & -3 \\end{bmatrix}$$\n   So $2y = z$ and $x = z - y = y$. Taking $y = 1$: $X_2 = \\begin{bmatrix} 1 \\\\ 1 \\\\ 2 \\end{bmatrix}$.\n\n3. **For $\\lambda_3 = 5$:**\n   $$A - 5I = \\begin{bmatrix} -1 & 2 & -2 \\\\ -5 & -2 & 2 \\\\ -2 & 4 & -4 \\end{bmatrix} \\xrightarrow{R_1 + R_2} \\begin{bmatrix} -6 & 0 & 0 \\\\ -1 & 2 & -2 \\\\ -2 & 4 & -4 \\end{bmatrix}$$\n   So $x = 0$ and $y = z$. Taking $y = 1$: $X_3 = \\begin{bmatrix} 0 \\\\ 1 \\\\ 1 \\end{bmatrix}$.\n\n### Step 3: Form modal matrix $P$ and verify $D = P^{-1}AP$\n$$P = \\begin{bmatrix} 2 & 1 & 0 \\\\ 1 & 1 & 1 \\\\ 4 & 2 & 1 \\end{bmatrix},\\qquad D = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 5 \\end{bmatrix}$$\nWith $\\det(P) = 2(1-2) - 1(1-4) = 1 \\neq 0$, $P^{-1} = \\begin{bmatrix} -1 & -1 & 1 \\\\ 3 & 2 & -2 \\\\ -2 & 0 & 1 \\end{bmatrix}$ and $P^{-1} A P = D$.\n\n**Final Answer:** Since $A$ has 3 distinct eigenvalues ($1, 2, 5$), $A$ is diagonalizable with modal matrix $P = \\begin{bmatrix} 2 & 1 & 0 \\\\ 1 & 1 & 1 \\\\ 4 & 2 & 1 \\end{bmatrix}$ and diagonal matrix $D = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 5 \\end{bmatrix}$.",
+      "commonMistakes": "Keep column ordering consistent between the modal matrix $P = [X_1\\ X_2\\ X_3]$ and the diagonal entries of $D = \\operatorname{diag}(\\lambda_1, \\lambda_2, \\lambda_3)$."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Quadratic Forms & Canonical Reduction",
+      "topic": "Canonical Reduction (Orthogonal)",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Reduce the following quadratic form to canonical form by orthogonal transformation. Also find the rank, index, signature and value class (nature) of the quadratic form: $$Q = 2x_1^2 + 2x_2^2 + 2x_3^2 + 2x_1x_3$$",
+      "solutionMarkdown": "### Step 1: Write the symmetric matrix $A$ and find eigenvalues\n$$A = \\begin{bmatrix} 2 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 2 \\end{bmatrix}$$\n$$|A - \\lambda I| = \\begin{vmatrix} 2-\\lambda & 0 & 1 \\\\ 0 & 2-\\lambda & 0 \\\\ 1 & 0 & 2-\\lambda \\end{vmatrix} = (2-\\lambda)\\big[(2-\\lambda)^2 - 1\\big] = (2-\\lambda)(1-\\lambda)(3-\\lambda) = 0$$\nEigenvalues: $\\lambda_1 = 1,\\ \\lambda_2 = 2,\\ \\lambda_3 = 3$.\n\n### Step 2: Find orthonormal eigenvectors\n1. **For $\\lambda_1 = 1$:** $(A - I)X = 0 \\implies \\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1 \\end{bmatrix} X = 0 \\implies y = 0,\\ x = -z$.\n   Unit vector: $u_1 = \\frac{1}{\\sqrt{2}}\\begin{bmatrix} -1 \\\\ 0 \\\\ 1 \\end{bmatrix}$.\n2. **For $\\lambda_2 = 2$:** $(A - 2I)X = 0 \\implies \\begin{bmatrix} 0 & 0 & 1 \\\\ 0 & 0 & 0 \\\\ 1 & 0 & 0 \\end{bmatrix} X = 0 \\implies x = z = 0$.\n   Unit vector: $u_2 = \\begin{bmatrix} 0 \\\\ 1 \\\\ 0 \\end{bmatrix}$.\n3. **For $\\lambda_3 = 3$:** $(A - 3I)X = 0 \\implies \\begin{bmatrix} -1 & 0 & 1 \\\\ 0 & -1 & 0 \\\\ 1 & 0 & -1 \\end{bmatrix} X = 0 \\implies y = 0,\\ x = z$.\n   Unit vector: $u_3 = \\frac{1}{\\sqrt{2}}\\begin{bmatrix} 1 \\\\ 0 \\\\ 1 \\end{bmatrix}$.\n\n### Step 3: Orthogonal modal matrix $P$ and canonical form\n$$P = \\begin{bmatrix} -\\frac{1}{\\sqrt{2}} & 0 & \\frac{1}{\\sqrt{2}} \\\\ 0 & 1 & 0 \\\\ \\frac{1}{\\sqrt{2}} & 0 & \\frac{1}{\\sqrt{2}} \\end{bmatrix}$$\nSince $P^T P = I$, under the orthogonal transformation $X = PY$:\n$$Q = Y^T (P^T A P) Y = y_1^2 + 2y_2^2 + 3y_3^2$$\n\n### Step 4: Rank, index, signature, and nature\n- **Rank ($r$):** $3$\n- **Index ($p$):** $3$\n- **Signature ($s$):** $3 - 0 = 3$\n- **Value class (Nature):** **Positive definite** (all eigenvalues $1, 2, 3 > 0$).\n\n**Final Answer:** Canonical form $= y_1^2 + 2y_2^2 + 3y_3^2$ under orthogonal matrix $P = \\begin{bmatrix} -1/\\sqrt{2} & 0 & 1/\\sqrt{2} \\\\ 0 & 1 & 0 \\\\ 1/\\sqrt{2} & 0 & 1/\\sqrt{2} \\end{bmatrix}$; Rank $= 3$, Index $= 3$, Signature $= 3$, Nature = **Positive definite**.",
+      "commonMistakes": "For an *orthogonal* transformation you must normalize every eigenvector to unit length so $P^T = P^{-1}$; an unnormalized modal matrix gives $P^T A P \\neq \\operatorname{diag}(\\lambda_i)$."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Basis & Dimension",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Let $W \\subset \\mathbb{R}^4$ be the subspace generated by the vectors: $v_1 = (3, 8, -3, -5)$, $v_2 = (1, -2, 5, -3)$, $v_3 = (2, 3, 1, -4)$. Find the Basis and Dimension of $W$.",
+      "solutionMarkdown": "### Step 1: Form a matrix whose rows are $v_1, v_2, v_3$\n$$M = \\begin{bmatrix} 3 & 8 & -3 & -5 \\\\ 1 & -2 & 5 & -3 \\\\ 2 & 3 & 1 & -4 \\end{bmatrix}$$\n\n### Step 2: Reduce $M$ to row-echelon form\nSwap $R_1 \\leftrightarrow R_2$:\n$$M \\sim \\begin{bmatrix} 1 & -2 & 5 & -3 \\\\ 3 & 8 & -3 & -5 \\\\ 2 & 3 & 1 & -4 \\end{bmatrix}$$\nApply $R_2 \\leftarrow R_2 - 3R_1$ and $R_3 \\leftarrow R_3 - 2R_1$:\n$$M \\sim \\begin{bmatrix} 1 & -2 & 5 & -3 \\\\ 0 & 14 & -18 & 4 \\\\ 0 & 7 & -9 & 2 \\end{bmatrix}$$\nApply $R_2 \\leftarrow \\frac{1}{2}R_2$, then $R_3 \\leftarrow R_3 - R_2$:\n$$M \\sim \\begin{bmatrix} 1 & -2 & 5 & -3 \\\\ 0 & 7 & -9 & 2 \\\\ 0 & 0 & 0 & 0 \\end{bmatrix}$$\n\n### Step 3: Extract basis and dimension\nThe row-echelon form has **2 non-zero rows**, so $\\operatorname{rank}(M) = 2$ (note $v_3 = \\frac{1}{2}v_1 + \\frac{1}{2}v_2$, so $v_1, v_2$ are linearly independent and span $W$).\n- **Basis of $W$:** $\\{(1, -2, 5, -3),\\ (0, 7, -9, 2)\\}$ (or equivalently the original independent vectors $\\{(3, 8, -3, -5),\\ (1, -2, 5, -3)\\}$).\n- **Dimension of $W$:** $\\dim(W) = 2$.\n\n**Final Answer:** Basis $= \\{(3, 8, -3, -5),\\ (1, -2, 5, -3)\\}$ (or $\\{(1, -2, 5, -3),\\ (0, 7, -9, 2)\\}$), and $\\dim(W) = 2$.",
+      "commonMistakes": "Row operations preserve the row space, so any non-zero rows of the row-echelon form—as well as the original pivot vectors—form a valid basis; never apply column operations when using rows for vectors."
+    }
+  ]
+}

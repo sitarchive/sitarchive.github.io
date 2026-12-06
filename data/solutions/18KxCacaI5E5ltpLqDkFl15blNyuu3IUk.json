@@ -1,0 +1,99 @@
+{
+  "driveId": "18KxCacaI5E5ltpLqDkFl15blNyuu3IUk",
+  "clusterId": "critical-thinking_c1",
+  "subjectSlug": "critical-thinking",
+  "subjectTitle": "Critical Thinking",
+  "courseTitle": "Critical Thinking",
+  "courseCode": "T6732",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2024-10-18",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML",
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Elements of Thought & Critical Thinking Foundations",
+      "topic": "Paul-Elder Elements of Thought",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Discuss the elements of thought that are crucial in the critical thinking process. Provide relevant examples.",
+      "solutionMarkdown": "According to the **Paul-Elder Critical Thinking Framework**, all reasoning involves **eight interrelated Elements of Thought**:\n\n1. **Purpose:** The goal or objective of reasoning *(e.g., choosing the best cloud architecture for a startup)*.\n2. **Question at Issue:** The specific problem being addressed *(e.g., \"Should we deploy a monolith or microservices initially?\")*.\n3. **Information:** Verifiable facts, metrics, and observations *(e.g., team size of 4 developers, 500 daily users)*.\n4. **Interpretation and Inference:** Conclusions drawn from the data *(e.g., inferring that microservices overhead outweighs benefits at low traffic)*.\n5. **Concepts:** Theories, definitions, and principles guiding analysis *(e.g., latency, operational complexity, scalability)*.\n6. **Assumptions:** Beliefs taken for granted *(e.g., assuming user growth will remain moderate for 6 months)*.\n7. **Implications and Consequences:** Downstream outcomes if a conclusion is adopted *(e.g., faster release velocity now, modular refactoring later)*.\n8. **Point of View:** The frame of reference *(e.g., evaluating from backend engineer, finance, and end-user perspectives)*.\n\n**Final Answer:** The eight Paul-Elder elements—**Purpose, Question at Issue, Information, Interpretation/Inference, Concepts, Assumptions, Implications/Consequences, and Point of View**—structure objective reasoning from problem framing to consequence evaluation.",
+      "commonMistakes": "Do not list only generic qualities like 'logic' or 'clarity'; clearly name the eight Paul-Elder Elements of Thought and illustrate them with a concrete example."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Learning Domains & Cognitive Biases",
+      "topic": "Bloom's Taxonomy Learning Domains",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between cognitive domain, psychomotor domain, and affective domain with appropriate example.",
+      "solutionMarkdown": "Bloom's Taxonomy classifies educational objectives into three complementary learning domains:\n\n| Dimension | Cognitive Domain | Affective Domain | Psychomotor Domain |\n| :--- | :--- | :--- | :--- |\n| **Core Focus** | Intellectual knowledge, comprehension, analysis, and reasoning (**Head**) | Attitudes, values, motivation, empathy, and ethical commitment (**Heart**) | Physical coordination, manual dexterity, and procedural motor skills (**Hands**) |\n| **Key Levels** | Remember, Understand, Apply, Analyze, Evaluate, Create | Receiving, Responding, Valuing, Organizing, Characterizing | Imitation, Manipulation, Precision, Articulation, Naturalization |\n| **Appropriate Example** | Understanding sorting algorithms and analyzing their $O(n\\log n)$ time complexity | Respecting academic integrity and collaborating empathetically in team reviews | Performing precision soldering on a PCB or executing CPR chest compressions |\n\n**Final Answer:** The **Cognitive** domain governs mental knowledge and analysis, the **Affective** domain governs values and attitudes, and the **Psychomotor** domain governs physical/procedural skills.",
+      "commonMistakes": "Include a distinct, concrete example for all three domains rather than giving examples only for cognitive skills."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Learning Domains & Cognitive Biases",
+      "topic": "Sociocentrism & Ethnocentrism Barriers",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Describe socio-centrism and ethnocentrism and explain how they hinder critical thinking.",
+      "solutionMarkdown": "### 1. Definitions\n- **Sociocentrism:** The tendency to view one's own social group (peer circle, organization, political group, or institution) as inherently superior, leading to uncritical conformity with group norms.\n- **Ethnocentrism:** A specific form of sociocentrism in which a person evaluates and judges other cultures, languages, or practices strictly by the standards of their own ethnic or cultural background.\n\n### 2. How They Hinder Critical Thinking\n1. **Suppresses Objectivity & Evidence:** Ideas are accepted or rejected based on group loyalty rather than factual merit.\n2. **Creates Confirmation Bias & Groupthink:** Dissenting viewpoints are labeled disloyal or inferior, preventing error correction.\n3. **Distorts Interpretation:** Out-group behaviors are stereotyped or misread instead of understood in context *(e.g., designing software assuming every user shares one cultural calendar or communication style)*.\n\n**Final Answer:** **Sociocentrism** (in-group bias) and **Ethnocentrism** (cultural superiority bias) hinder critical thinking by replacing evidence-based judgment with conformity, stereotyping, and closed-mindedness.",
+      "commonMistakes": "Clearly separate general group conformity (sociocentrism) from cultural/ethnic judging (ethnocentrism) before explaining their impact on reasoning."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Intellectual Traits & Creative vs. Critical Thinking",
+      "topic": "Paul-Elder Intellectual Traits",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "How do intellectual traits contribute to effective critical thinking? Discuss in detail.",
+      "solutionMarkdown": "Skills alone can be used selfishly (*weak-sense* critical thinking); **Paul-Elder's eight Intellectual Traits** cultivate fair-minded (*strong-sense*) critical thinking:\n\n1. **Intellectual Humility:** Recognizing the limits of one's knowledge helps avoid overconfidence and invites fact-checking.\n2. **Intellectual Courage:** Willingness to examine unpopular ideas or question authority when evidence demands it.\n3. **Intellectual Empathy:** Putting oneself in others' shoes to understand opposing arguments accurately.\n4. **Intellectual Autonomy:** Thinking independently rather than passively following crowd consensus.\n5. **Intellectual Integrity:** Applying the same rigorous standards of proof to one's own claims as to others'.\n6. **Intellectual Perseverance:** Working through complex ambiguities instead of abandoning difficult problems prematurely.\n7. **Confidence in Reason:** Trusting well-reasoned evidence over emotional bias or intimidation.\n8. **Fairmindedness:** Treating all viewpoints impartially without vested-interest distortion.\n\n**Final Answer:** Intellectual traits ensure critical thinking is **ethical, unbiased, self-correcting, and resilient**, turning analytical skills into fair-minded judgment.",
+      "commonMistakes": "Do not just list the trait names—explicitly explain *how* each trait improves reasoning quality and counteracts bias."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Intellectual Traits & Creative vs. Critical Thinking",
+      "topic": "Creative vs. Critical Thinking",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Discuss the difference between creative thinking and critical thinking.",
+      "solutionMarkdown": "Creative thinking and critical thinking are complementary cognitive processes with distinct roles:\n\n| Basis | Creative Thinking | Critical Thinking |\n| :--- | :--- | :--- |\n| **Nature** | **Divergent** — expands outward to generate many novel options | **Convergent** — narrows inward to select the strongest option |\n| **Primary Purpose** | Producing new ideas, perspectives, and possibilities | Analyzing, testing, and evaluating ideas against evidence and logic |\n| **Judgment Approach** | Suspends judgment initially to avoid killing fresh ideas | Applies objective criteria, assumptions check, and evidence rigor |\n| **Mindset** | Imaginative, exploratory, associative (*\"What if?\"*) | Skeptical, systematic, analytical (*\"Does this hold up?\"*) |\n| **Example** | Brainstorming 15 ways to reduce campus plastic waste | Evaluating those 15 ideas by cost, adoption rate, and feasibility to pick the top 2 |\n\n**Final Answer:** **Creative thinking** is divergent and generative (creating possibilities), whereas **critical thinking** is convergent and evaluative (assessing validity and feasibility); together they drive sound innovation.",
+      "commonMistakes": "Avoid framing critical thinking as 'negative' or 'finding faults'—it is constructive, criteria-based evaluation."
+    }
+  ]
+}

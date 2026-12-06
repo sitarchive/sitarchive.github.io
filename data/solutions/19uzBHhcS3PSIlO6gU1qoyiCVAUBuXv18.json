@@ -1,0 +1,83 @@
+{
+  "driveId": "19uzBHhcS3PSIlO6gU1qoyiCVAUBuXv18",
+  "clusterId": "data-structures-and-algorithms_c1",
+  "subjectSlug": "data-structures-and-algorithms",
+  "subjectTitle": "Data Structures and Algorithms",
+  "courseTitle": "Data Structures and Algorithms",
+  "courseCode": "0707250302",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-22",
+  "batch": "2025-29",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 12,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Binary Search Trace & Complexity",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Consider the sorted array A = [10, 20, 30, 40, 50, 60, 70]. Use Binary Search to search for 50. Show the comparisons made and state the worst-case time complexity of Binary Search.",
+      "solutionMarkdown": "### Step-by-Step Binary Search Trace\nArray $A$ (0-based indices $0$ to $6$): `A = [10, 20, 30, 40, 50, 60, 70]`, Target $= 50$, formula $\\text{mid} = \\lfloor(\\text{low} + \\text{high})/2\\rfloor$.\n\n| Pass | `low` | `high` | `mid` | `A[mid]` | Comparison & Next Action |\n| :---: | :---: | :---: | :---: | :---: | :--- |\n| 1 | 0 | 6 | 3 | 40 | Compare $50$ vs $40$: since $50 > 40$, discard left half $\\implies \\text{low} = 3 + 1 = 4$ |\n| 2 | 4 | 6 | 5 | 60 | Compare $50$ vs $60$: since $50 < 60$, discard right half $\\implies \\text{high} = 5 - 1 = 4$ |\n| 3 | 4 | 4 | 4 | 50 | Compare $50$ vs $50$: **Match found at index 4** (5th position)! |\n\n- **Comparisons Made:** 3 comparisons ($50$ vs $40$, $50$ vs $60$, $50$ vs $50$).\n- **Worst-Case Time Complexity:** In the worst case (key absent or at a leaf of the search tree), the search interval halves at each comparison: $T(n) = T(n/2) + O(1) \\implies \\mathbf{O(\\log_2 n)}$ (at most $\\lfloor \\log_2 n \\rfloor + 1$ comparisons).\n\n**Final Answer:** Key $50$ is found at index $4$ (5th element) after 3 comparisons ($40 \\to 60 \\to 50$); the worst-case time complexity of Binary Search is $O(\\log n)$.",
+      "commonMistakes": "Do not forget to explicitly list every intermediate comparison (`40`, `60`, `50`) and state the worst-case $O(\\log n)$ complexity."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linked Lists & Stacks",
+      "topic": "Stack PUSH/POP Using Singly Linked List",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the code for PUSH and POP operations of a Stack implemented using a singly linked list. Mention the time complexity of each operation.",
+      "solutionMarkdown": "### C Implementation (Head of Singly Linked List as `top`)\nBy inserting and deleting at the head (`top`) of the singly linked list, both `PUSH` and `POP` avoid traversing the list.\n\n```c\n#include <stdio.h>\n#include <stdlib.h>\n\nstruct Node {\n    int data;\n    struct Node *next;\n};\n\nstruct Node *top = NULL;\n\n// PUSH operation: insert new node at top (head)\nvoid push(int value) {\n    struct Node *newNode = (struct Node *)malloc(sizeof(struct Node));\n    if (newNode == NULL) {\n        printf(\"Stack Overflow (Memory allocation failed)\\n\");\n        return;\n    }\n    newNode->data = value;\n    newNode->next = top;\n    top = newNode;\n}\n\n// POP operation: remove and return node at top (head)\nint pop() {\n    if (top == NULL) {\n        printf(\"Stack Underflow\\n\");\n        return -1;\n    }\n    struct Node *temp = top;\n    int poppedVal = temp->data;\n    top = top->next;\n    free(temp);\n    return poppedVal;\n}\n```\n\n### Time Complexity\n- **`PUSH`:** **$O(1)$** (constant time—allocates one node and updates `top`).\n- **`POP`:** **$O(1)$** (constant time—advances `top` and frees the previous top node).\n\n**Final Answer:** Performing `PUSH` and `POP` at the head (`top`) of a singly linked list yields **$O(1)$** worst-case time complexity for both operations.",
+      "commonMistakes": "Never implement `push`/`pop` at the *tail* of a singly linked list—that degrades `pop` to $O(n)$."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linked Lists & Stacks",
+      "topic": "Insert Node After Given Node in SLL",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the code to insert a new node after a given node in a singly linked list. Clearly show the pointer modifications involved.",
+      "solutionMarkdown": "### Pointer Modifications (Critical Ordering)\nAssume `prevNode` points to the given node after which `newNode` is inserted.\n1. **Step 1:** Point `newNode->next` to `prevNode->next` *(preserves the rest of the list)*.\n2. **Step 2:** Point `prevNode->next` to `newNode`.\n\n```text\nBefore:  [ prevNode ] ------------------> [ nextNode ]\n\nStep 1:                      [ newNode ] -+\n                                          v\n         [ prevNode ] ------------------> [ nextNode ]\n\nStep 2:  [ prevNode ] ---> [ newNode ] ---> [ nextNode ]\n```\n\n### C Code\n```c\nstruct Node {\n    int data;\n    struct Node *next;\n};\n\nvoid insertAfter(struct Node *prevNode, int newData) {\n    if (prevNode == NULL) {\n        printf(\"Error: Given previous node cannot be NULL.\\n\");\n        return;\n    }\n    struct Node *newNode = (struct Node *)malloc(sizeof(struct Node));\n    newNode->data = newData;\n    newNode->next = prevNode->next;  // Pointer modification 1\n    prevNode->next = newNode;        // Pointer modification 2\n}\n```\n- **Complexity:** $O(1)$ time and $O(1)$ auxiliary space given `prevNode`.\n\n**Final Answer:** Inserting after `prevNode` sets `newNode->next = prevNode->next` first and `prevNode->next = newNode` second in $O(1)$ time.",
+      "commonMistakes": "Reversing the two pointer lines (`prevNode->next = newNode` before `newNode->next = prevNode->next`) orphans the entire rest of the linked list."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Trees & Threaded Binary Trees",
+      "topic": "Binary Tree Preorder & Postorder Traversals",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Analyze the given binary tree and determine its Preorder and Postorder traversals.\n\n```text\n          A\n        /   \\\n       B     C\n      / \\   / \\\n     D   E F   G\n```",
+      "solutionMarkdown": "### Given Binary Tree from Paper\n```text\n          A\n        /   \\\n       B     C\n      / \\   / \\\n     D   E F   G\n```\n*(Root `A` with left child `B` and right child `C`; `B` has children `D, E`; `C` has children `F, G`.)*\n\n### 1. Preorder Traversal (`Root -> Left -> Right`)\n- Visit Root: `A`\n- Traverse Left Subtree (`B`): Visit `B`, then `D`, then `E` $\\implies$ `B, D, E`\n- Traverse Right Subtree (`C`): Visit `C`, then `F`, then `G` $\\implies$ `C, F, G`\n- **Sequence:** **`A, B, D, E, C, F, G`**\n\n### 2. Postorder Traversal (`Left -> Right -> Root`)\n- Traverse Left Subtree (`B`): Visit `D`, then `E`, then `B` $\\implies$ `D, E, B`\n- Traverse Right Subtree (`C`): Visit `F`, then `G`, then `C` $\\implies$ `F, G, C`\n- Visit Root: `A`\n- **Sequence:** **`D, E, B, F, G, C, A`**\n\n**Final Answer:** Preorder traversal is `A, B, D, E, C, F, G` and Postorder traversal is `D, E, B, F, G, C, A`.",
+      "commonMistakes": "Do not confuse Postorder (`Left, Right, Root`) with Reverse Level-order (`G, F, E, D, C, B, A`)."
+    }
+  ]
+}

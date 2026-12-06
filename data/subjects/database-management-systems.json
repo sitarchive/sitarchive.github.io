@@ -1,0 +1,560 @@
+{
+  "slug": "database-management-systems",
+  "title": "Database Management Systems",
+  "branches": [
+    "CSE",
+    "CSE-AIML",
+    "CST"
+  ],
+  "codes": [
+    "0707210303",
+    "0707210403",
+    "0707240403",
+    "0707250304"
+  ],
+  "distinctPaperCount": 3,
+  "totalFileRefs": 4,
+  "observedFormats": [
+    16,
+    20,
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "Database Management Systems at SIT Hyderabad (Sem III & Sem IV across CSE, CSE-AIML, and CST) covers database models and ER modeling, relational algebra, integrity constraints, SQL (DDL/DML, filtering, HAVING, Joins, Subqueries), functional dependencies and 3NF normalization, transaction ACID properties with log-based/shadow-paging recovery, and file organization methods. ER modeling, SQL Joins/Queries, integrity keys, and 3NF decomposition appear most frequently.",
+  "units": [
+    {
+      "unit": "Unit 1: Database Fundamentals & ER Modeling",
+      "summary": "Covers DBMS vs. file-processing advantages, hierarchical data model, entity vs. attribute distinctions, and designing Chen-style ER diagrams with primary keys, relationships, descriptive attributes, and cardinalities.",
+      "keyFormulas": [
+        "DBMS Core Advantages: Controlled Redundancy, Data Independence, Concurrent Access, ACID/Integrity & Security",
+        "ER Mapping: Strong Entity -> Table, M:N Relationship -> Junction Table with both PKs + descriptive attrs, 1:N -> FK on N-side"
+      ]
+    },
+    {
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "summary": "Covers primary key/entity integrity and referential integrity constraints, Relational Algebra Cartesian product, DDL/DML (`CREATE TABLE`, `INSERT`), `WHERE`/`BETWEEN`/`HAVING`, SQL Joins (`INNER`, `LEFT`, `RIGHT`, `FULL`), and nested subqueries.",
+      "keyFormulas": [
+        "|R \\times S| = |R| \\times |S|,\\quad \\text{deg}(R \\times S) = \\text{deg}(R) + \\text{deg}(S)",
+        "SQL Execution Order: FROM/JOIN -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY",
+        "Referential Integrity: Every non-NULL FK value in child table must match an existing PK/candidate key in parent table"
+      ]
+    },
+    {
+      "unit": "Unit 3: Functional Dependencies & Normalization",
+      "summary": "Covers normalization purpose (eliminating insertion/update/deletion anomalies), finding candidate keys via attribute closure, identifying partial and transitive dependencies, and lossless, dependency-preserving 3NF decomposition.",
+      "keyFormulas": [
+        "2NF: In 1NF and no non-prime attribute is partially dependent on any candidate key",
+        "3NF: For every non-trivial FD X -> Y, either X is a superkey OR every attribute in Y is prime",
+        "BCNF: For every non-trivial FD X -> Y, X is a superkey"
+      ]
+    },
+    {
+      "unit": "Unit 4: Transactions & Recovery Management",
+      "summary": "Covers ACID transaction properties (Atomicity, Consistency, Isolation, Durability) and crash recovery techniques including write-ahead log-based recovery (deferred/immediate modification, UNDO/REDO, checkpoints) and shadow paging.",
+      "keyFormulas": [
+        "ACID: Atomicity (all-or-nothing) | Consistency (valid state transitions) | Isolation (serializable effect) | Durability (persisted post-commit)",
+        "Write-Ahead Logging (WAL): Log record <Ti, X, old, new> flushed to stable storage before data page write"
+      ]
+    },
+    {
+      "unit": "Unit 5: File Organization & Indexing",
+      "summary": "Covers physical storage layouts of database records on disk: Heap (unordered), Sequential (sorted), Hash file organization (static & dynamic buckets), Clustered, and B+/B-Tree indexed file organizations.",
+      "keyFormulas": [
+        "Heap File: O(1) insert, O(B) linear scan; Sequential File: O(log2 B) binary search on sort key",
+        "Hash File: O(1) average exact-match lookup via h(key), unsuitable for range queries"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "ER Diagram Modeling (Entities, Keys, Relationships & Cardinalities)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Major long-answer question in both End-Sem (7M Hospital ER diagram) and CSE-AIML Mid-Term (8M University Students/Courses/Faculty ER diagram), plus Entity vs. Attribute (2M CSE Mid-Term).",
+      "tier": "long"
+    },
+    {
+      "concept": "SQL Joins & Subqueries / Filtering (`WHERE`, `BETWEEN`, `HAVING`)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested extensively in both End-Sem (2M HAVING, 2M CREATE/INSERT, 7M SQL Joins) and CSE Mid-Term (2M Salary filter, 2M Join types, 3M BETWEEN, 3M Nested Subquery).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Functional Dependencies, Candidate Keys & 3NF Decomposition",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "High-weight problem in both End-Sem (2M Normalization definition + 7M 3NF check/decomposition on R(P,Q,R,S,T)) and CSE-AIML Mid-Term (6M Candidate key, partial/transitive FDs & 3NF decomposition).",
+      "tier": "long"
+    },
+    {
+      "concept": "Integrity Constraints (Primary Key / Entity Integrity & Referential Integrity)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Appears as 2M questions in End-Sem (referential integrity) and CSE Mid-Term (primary key & entity integrity).",
+      "tier": "short"
+    },
+    {
+      "concept": "Transactions (ACID), Log-Based/Shadow Recovery & File Organization",
+      "seenInCount": 1,
+      "outOfDistinct": 3,
+      "notes": "Tested across End-Sem Part A & Part B (2M ACID + 7M Log-based recovery vs Shadow paging + 7M File organization methods), representing the Sem IV End-Sem back-half syllabus.",
+      "tier": "long"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "database-management-systems_c1",
+      "representativeDriveId": "1hBarHGBix8_jmefEzm0JjGynRSojmCQ0",
+      "driveIds": [
+        "1hBarHGBix8_jmefEzm0JjGynRSojmCQ0",
+        "1Cph6JDYgqyqu6wiEZHOVx8h-S8Ln9bGh"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 4",
+      "examType": "End-Sem",
+      "courseTitle": "Database Management Systems",
+      "courseCode": "0707210403",
+      "examDate": "2026-06-09",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Part A",
+          "rule": "Answer all questions.",
+          "totalMarks": 10
+        },
+        {
+          "name": "Part B",
+          "rule": "Answer all questions.",
+          "totalMarks": 35
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "Referential Integrity Constraint",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain referential integrity constraint.",
+          "solutionMarkdown": "### Definition\n**Referential Integrity** is a relational database constraint ensuring consistency between two linked tables via a **Foreign Key (FK)** and a **Primary Key (PK)** (or candidate key).\n\n### Rule & SQL Example\nIf a child table $R_1$ holds a foreign key referencing the primary key of parent table $R_2$, every value in $R_1.\\text{FK}$ must either:\n1. Match an existing primary key value in $R_2$, **OR**\n2. Be **`NULL`** (if permitted).\n\n```sql\nCREATE TABLE EMP (\n    EID INT PRIMARY KEY,\n    DeptID INT REFERENCES DEPT(DeptID) ON DELETE RESTRICT\n);\n```\nThis prevents *dangling references* (e.g., an employee assigned to a non-existent `DeptID`).\n\n**Final Answer:** Referential integrity requires every non-NULL foreign key value in a referencing table to match an existing primary/candidate key value in the referenced parent table, preventing orphan records.",
+          "commonMistakes": "Do not omit the `NULL` exception—a foreign key may legitimately be `NULL` unless also declared `NOT NULL`."
+        },
+        {
+          "qNo": "2",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "Purpose of HAVING Clause in SQL",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the purpose of the HAVING clause in SQL?",
+          "solutionMarkdown": "### Purpose of `HAVING`\nThe **`HAVING` clause** filters **grouped rows** formed by `GROUP BY` based on aggregate function conditions (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`). Unlike `WHERE` (which filters individual rows *before* grouping and cannot use aggregates), `HAVING` operates *after* grouping.\n\n```sql\nSELECT DeptID, COUNT(*) AS EmpCount\nFROM EMPLOYEE\nGROUP BY DeptID\nHAVING COUNT(*) > 5;\n```\n\n**Final Answer:** `HAVING` filters groups created by `GROUP BY` using aggregate conditions (e.g., `HAVING COUNT(*) > 5`), whereas `WHERE` filters individual tuples prior to grouping.",
+          "commonMistakes": "Explicitly contrast `HAVING` (post-grouping, allows aggregates) with `WHERE` (pre-grouping, row-level)."
+        },
+        {
+          "qNo": "3",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functional Dependencies & Normalization",
+          "topic": "Normalization Definition & Purpose",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define normalization and state its purpose.",
+          "solutionMarkdown": "### Definition\n**Normalization** is the systematic process of organizing relational schemas and decomposing large tables into smaller, well-structured relations based on functional dependencies (1NF, 2NF, 3NF, BCNF).\n\n### Core Purpose\n1. **Minimize Data Redundancy:** Avoid repeating identical facts across multiple rows.\n2. **Eliminate Data Anomalies:** Prevent **Insertion anomalies** (unable to add an entity without unrelated data), **Update anomalies** (inconsistent edits across duplicates), and **Deletion anomalies** (unintended loss of unrelated data).\n3. **Ensure Data Integrity:** Preserve lossless joins and functional dependencies cleanly.\n\n**Final Answer:** Normalization is the decomposition of relations using functional dependencies to minimize data redundancy and eliminate insertion, update, and deletion anomalies.",
+          "commonMistakes": "Name all three anomalies—insertion, update, and deletion—when stating the purpose of normalization."
+        },
+        {
+          "qNo": "4",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Transactions & Recovery Management",
+          "topic": "ACID Properties in Transactions",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are ACID properties in transactions?",
+          "solutionMarkdown": "**ACID** represents four guarantees ensuring reliable database transaction processing:\n1. **Atomicity (All-or-Nothing):** Either every operation of a transaction executes completely or none take effect (rolled back on failure).\n2. **Consistency:** A transaction transforms the database from one valid consistent state to another, preserving all integrity constraints.\n3. **Isolation:** Concurrent transactions execute without interfering with each other; intermediate states remain hidden until commit.\n4. **Durability:** Once a transaction commits, its changes persist permanently in non-volatile storage even across power/system crashes.\n\n**Final Answer:** ACID stands for **Atomicity** (all-or-nothing), **Consistency** (constraint preservation), **Isolation** (concurrent independence), and **Durability** (permanent commit persistence).",
+          "commonMistakes": "Do not confuse *Consistency* (preserving database invariants/constraints) with *Durability* (persisting committed data across crashes)."
+        },
+        {
+          "qNo": "5",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO6",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "SQL CREATE TABLE & INSERT",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Write an SQL query to create an EMPLOYEE table with attributes EID, ENAME, and SALARY. Insert any two records into the table.",
+          "solutionMarkdown": "```sql\n-- 1. Create EMPLOYEE table\nCREATE TABLE EMPLOYEE (\n    EID INT PRIMARY KEY,\n    ENAME VARCHAR(50) NOT NULL,\n    SALARY DECIMAL(10, 2)\n);\n\n-- 2. Insert two records\nINSERT INTO EMPLOYEE (EID, ENAME, SALARY)\nVALUES (101, 'Aarav', 55000.00);\n\nINSERT INTO EMPLOYEE (EID, ENAME, SALARY)\nVALUES (102, 'Diya', 68000.00);\n```\n\n**Final Answer:** `CREATE TABLE EMPLOYEE (EID INT PRIMARY KEY, ENAME VARCHAR(50), SALARY DECIMAL(10, 2));` followed by two `INSERT INTO EMPLOYEE VALUES ...;` statements.",
+          "commonMistakes": "Always specify valid SQL data types (`INT`, `VARCHAR`, `DECIMAL`/`NUMBER`) and quote string literals (`'Aarav'`) in `INSERT`."
+        },
+        {
+          "qNo": "6",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Database Fundamentals & ER Modeling",
+          "topic": "Hospital Management System ER Diagram",
+          "tier": "long",
+          "hasDiagram": true,
+          "questionText": "A hospital management system needs to store information about doctors, patients, departments, appointments, and prescribed treatments. Each doctor belongs to one department, a patient can consult multiple doctors, and each appointment may result in multiple treatments. Design a suitable ER diagram showing entities, attributes, primary keys, relationships, and cardinality constraints.",
+          "solutionMarkdown": "### 1. Entities, Primary Keys & Attributes\n| Entity | Primary Key (Underlined) | Other Attributes |\n| :--- | :--- | :--- |\n| **DEPARTMENT** | `Dept_ID` | `Dept_Name`, `Location` |\n| **DOCTOR** | `Doc_ID` | `Name`, `Specialization`, `Phone` |\n| **PATIENT** | `Pat_ID` | `Name`, `DOB`, `Gender`, `Phone` |\n| **APPOINTMENT** | `Appt_ID` | `Appt_Date`, `Appt_Time`, `Status` |\n| **TREATMENT** | `Treat_ID` | `Diagnosis`, `Medication`, `Cost` |\n\n*(Modeling `APPOINTMENT` as an associative entity resolves the M:N consultation between `DOCTOR` and `PATIENT` cleanly while letting each appointment link directly to multiple prescribed `TREATMENT` records.)*\n\n### 2. ER Diagram (Chen Style)\n```text\n  [DEPARTMENT] ---- 1 ---- < Belongs_To > ---- N ---- [DOCTOR]\n  (Dept_ID*,                                          (Doc_ID*, Name,\n   Dept_Name, Location)                                Specialization, Phone)\n                                                           |\n                                                           1\n                                                           |\n                                                    < Attends >\n                                                           |\n                                                           N\n  [PATIENT] ---- 1 ---- < Books > ---- N ---- [APPOINTMENT]\n  (Pat_ID*, Name,                             (Appt_ID*, Appt_Date,\n   DOB, Gender, Phone)                         Appt_Time, Status)\n                                                     |\n                                                     1\n                                                     |\n                                              < Prescribes >\n                                                     |\n                                                     N\n                                                [TREATMENT]\n                                                (Treat_ID*, Diagnosis,\n                                                 Medication, Cost)\n```\n*(Note: `*` indicates Primary Key. `PATIENT` and `DOCTOR` share an effective **M:N** consultation relationship mediated through `APPOINTMENT`.)*\n\n### 3. Relationship & Cardinality Summary\n1. **`Belongs_To` (`DEPARTMENT` 1 : N `DOCTOR`):** One department employs multiple doctors; every doctor belongs to exactly one department.\n2. **`Books` (`PATIENT` 1 : N `APPOINTMENT`) & `Attends` (`DOCTOR` 1 : N `APPOINTMENT`):** Together allow a patient to consult multiple doctors and a doctor to see multiple patients across dated appointments (**M:N** overall).\n3. **`Prescribes` (`APPOINTMENT` 1 : N `TREATMENT`):** One appointment may yield zero or more prescribed treatments; each treatment record belongs to one appointment.\n\n**Final Answer:** The ER model captures `DEPARTMENT`, `DOCTOR`, `PATIENT`, `APPOINTMENT`, and `TREATMENT` with primary keys and cardinalities (`DEPARTMENT` 1:N `DOCTOR`, `PATIENT`/`DOCTOR` M:N via `APPOINTMENT`, and `APPOINTMENT` 1:N `TREATMENT`).",
+          "commonMistakes": "Avoid drawing a direct M:N line between `DOCTOR` and `PATIENT` while leaving `APPOINTMENT` disconnected—use `APPOINTMENT` as the bridge entity linking both to `TREATMENT`."
+        },
+        {
+          "qNo": "7",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "Types of SQL Joins with Examples",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Explain different types of joins in SQL with suitable examples.",
+          "solutionMarkdown": "### Sample Tables\n- **`EMP(EID, Name, DeptID)`:** `(1, 'Anu', 10)`, `(2, 'Raj', 20)`, `(3, 'Mia', NULL)`\n- **`DEPT(DeptID, DName)`:** `(10, 'CSE')`, `(30, 'ECE')`\n\n### 1. `INNER JOIN`\nReturns only tuples with matching join-key values in **both** tables.\n```sql\nSELECT e.Name, d.DName\nFROM EMP e INNER JOIN DEPT d ON e.DeptID = d.DeptID;\n```\n*Result:* `('Anu', 'CSE')`.\n\n### 2. `LEFT (OUTER) JOIN`\nReturns **all rows from the left table** (`EMP`) plus matched rows from the right table (`DEPT`), filling unmatched right columns with `NULL`.\n```sql\nSELECT e.Name, d.DName\nFROM EMP e LEFT JOIN DEPT d ON e.DeptID = d.DeptID;\n```\n*Result:* `('Anu', 'CSE')`, `('Raj', NULL)`, `('Mia', NULL)`.\n\n### 3. `RIGHT (OUTER) JOIN`\nReturns **all rows from the right table** (`DEPT`) plus matched rows from the left table (`EMP`), filling unmatched left columns with `NULL`.\n```sql\nSELECT e.Name, d.DName\nFROM EMP e RIGHT JOIN DEPT d ON e.DeptID = d.DeptID;\n```\n*Result:* `('Anu', 'CSE')`, `(NULL, 'ECE')`.\n\n### 4. `FULL (OUTER) JOIN`\nReturns all rows from **both** tables, matching pairs where possible and padding unmatched rows with `NULL`.\n```sql\nSELECT e.Name, d.DName\nFROM EMP e FULL OUTER JOIN DEPT d ON e.DeptID = d.DeptID;\n```\n*Result:* `('Anu', 'CSE')`, `('Raj', NULL)`, `('Mia', NULL)`, `(NULL, 'ECE')`.\n\n### 5. `CROSS JOIN` & `SELF JOIN`\n- **`CROSS JOIN`:** Cartesian product returning all $m \\times n$ combinations (`SELECT * FROM EMP CROSS JOIN DEPT;`).\n- **`SELF JOIN`:** Joins a table to itself using aliases (e.g., matching employees to their managers in `EMP`).\n\n**Final Answer:** SQL supports `INNER JOIN` (intersection), `LEFT`/`RIGHT`/`FULL OUTER JOIN` (preserving unmatched rows with `NULL`s), `CROSS JOIN` (Cartesian product), and `SELF JOIN` (same-table alias join).",
+          "commonMistakes": "Always show concrete result outputs (including `NULL` rows for outer joins) alongside the SQL syntax for full 7-mark credit."
+        },
+        {
+          "qNo": "8",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functional Dependencies & Normalization",
+          "topic": "3NF Check & Decomposition for R(P,Q,R,S,T)",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Consider the relation R(P, Q, R, S, T) with functional dependencies P → Q, QR → S, S → T, and T → P. Check whether the relation is in Third Normal Form (3NF), and decompose it into suitable 3NF relations if required.",
+          "solutionMarkdown": "### Step 1: Find All Candidate Keys of $R(P, Q, R, S, T)$\nGiven $F = \\{P \\to Q,\\ QR \\to S,\\ S \\to T,\\ T \\to P\\}$.\nNotice that attribute **$R$ does not appear on the RHS of any FD**, so every candidate key **must contain $R$**.\n\nComputing attribute closures containing $R$:\n- $(PR)^+ = \\{P, R\\} \\xrightarrow{P \\to Q} \\{P, Q, R\\} \\xrightarrow{QR \\to S} \\{P, Q, R, S\\} \\xrightarrow{S \\to T} \\{P, Q, R, S, T\\}$ (Superkey; neither $P^+$ nor $R^+$ is $R$ $\\implies$ **`PR` is a Candidate Key**)\n- $(QR)^+ = \\{Q, R\\} \\xrightarrow{QR \\to S} \\{Q, R, S\\} \\xrightarrow{S \\to T} \\{Q, R, S, T\\} \\xrightarrow{T \\to P} \\{P, Q, R, S, T\\}$ $\\implies$ **`QR` is a Candidate Key**\n- $(SR)^+ = \\{S, R\\} \\xrightarrow{S \\to T} \\{S, R, T\\} \\xrightarrow{T \\to P} \\{P, R, S, T\\} \\xrightarrow{P \\to Q} \\{P, Q, R, S, T\\}$ $\\implies$ **`SR` is a Candidate Key**\n- $(TR)^+ = \\{T, R\\} \\xrightarrow{T \\to P} \\{P, R, T\\} \\xrightarrow{P \\to Q} \\{P, Q, R, T\\} \\xrightarrow{QR \\to S} \\{P, Q, R, S, T\\}$ $\\implies$ **`TR` is a Candidate Key**\n\nThus, **Candidate Keys = $\\{PR, QR, SR, TR\\}$**.\n- **Prime Attributes** (attributes belonging to at least one candidate key) $= \\mathbf{\\{P, Q, R, S, T\\}}$ *(all attributes are prime!)*.\n- **Non-Prime Attributes** $= \\emptyset$.\n\n### Step 2: Check Third Normal Form (3NF)\nA relation is in **3NF** if for every non-trivial FD $X \\to A$ in $F^+$, **either** (i) $X$ is a superkey, **or** (ii) $A$ is a prime attribute.\n\n| FD | Is LHS a Superkey? | Is RHS a Prime Attribute? | Satisfies 3NF? | Satisfies BCNF? |\n| :--- | :---: | :---: | :---: | :---: |\n| $P \\to Q$ | No | Yes ($Q \\in QR$) | **Yes** | No |\n| $QR \\to S$ | Yes ($QR$ is CK) | Yes ($S \\in SR$) | **Yes** | Yes |\n| $S \\to T$ | No | Yes ($T \\in TR$) | **Yes** | No |\n| $T \\to P$ | No | Yes ($P \\in PR$) | **Yes** | No |\n\nBecause **every attribute of $R$ is prime**, there are no non-prime attributes at all, so **no partial or transitive dependency onto a non-prime attribute exists**.\n\n### Step 3: Conclusion on Decomposition\n- **For 3NF:** **$R(P, Q, R, S, T)$ is ALREADY in 3NF**, so **no further decomposition is required**.\n- *(Remark for BCNF / Canonical 3NF Synthesis Comparison)*: Note that $R$ is **not** in BCNF because $P, S, T$ are not superkeys. A dependency-preserving 3NF synthesis from the minimal cover would split $R$ into $R_1(\\underline{P}, Q)$, $R_2(\\underline{Q, R}, S)$, $R_3(\\underline{S}, T)$, $R_4(\\underline{T}, P)$ (which preserves all FDs and achieves lossless join via $QR$), though $R$ itself already passes the formal 3NF definition.\n\n**Final Answer:** The candidate keys of $R$ are $PR, QR, SR, TR$, making all five attributes $\\{P, Q, R, S, T\\}$ prime. Hence **$R$ is already in 3NF** and no 3NF decomposition is required.",
+          "commonMistakes": "Check *all* candidate keys (`PR, QR, SR, TR`), not just `PR`—missing `QR, SR, TR` falsely makes `Q, S, T` look non-prime."
+        },
+        {
+          "qNo": "9",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Transactions & Recovery Management",
+          "topic": "Log-Based Recovery & Shadow Paging",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Explain log-based recovery and shadow paging techniques.",
+          "solutionMarkdown": "### 1. Log-Based Recovery\nA **system log** stored on stable non-volatile storage records every transaction update sequentially before database pages are overwritten (**Write-Ahead Logging, WAL**). Key log records are `<Ti, start>`, `<Ti, X, old_val, new_val>`, `<Ti, commit>`, and `<Ti, abort>`.\n\n- **Deferred Database Modification (No-UNDO / REDO):**\n  Updates are buffered and written to disk **only after `<Ti, commit>`** is logged. On crash, uncommitted transactions never touched disk (no UNDO needed); committed transactions after the last checkpoint are **REDOne** using `new_val`.\n- **Immediate Database Modification (UNDO / REDO):**\n  Buffer writes may flush to disk *before* commit, provided the log record (`old_val` and `new_val`) is flushed first. On crash:\n  - **UNDO** uncommitted transactions backward using `old_val`.\n  - **REDO** committed transactions forward using `new_val`.\n- **Checkpointing:** Periodically flushes dirty pages and writes `<checkpoint L>` to bound recovery scan distance.\n\n### 2. Shadow Paging\n**Shadow Paging** maintains **two page tables** instead of a write-ahead log:\n1. **Shadow Page Table:** Points to the original consistent disk pages before the transaction starts (never modified during execution; kept on non-volatile disk).\n2. **Current Page Table:** Used for active operations. Whenever a page is modified (**Copy-on-Write**), a **new shadow-free disk page** is allocated and the Current Page Table points to the new copy while the original page remains untouched.\n- **Commit:** Flush modified pages to disk and atomically switch the single disk root pointer from Shadow Page Table to Current Page Table.\n- **Crash / Abort:** Simply discard the Current Page Table; the intact Shadow Page Table instantly restores the pre-transaction state without UNDO/REDO.\n\n### 3. Quick Comparison\n| Aspect | Log-Based Recovery | Shadow Paging |\n| :--- | :--- | :--- |\n| **Overhead** | Log I/O + UNDO/REDO scan on crash | No log; fast recovery, but fragments contiguous disk blocks |\n| **Concurrency** | Excellent (supports high concurrency + ARIES) | Poor for concurrent multi-user transactions |\n\n**Final Answer:** Log-based recovery records `<Ti, X, old, new>` before disk writes and recovers crashes via UNDO/REDO (deferred or immediate modification), whereas shadow paging uses copy-on-write over dual Shadow/Current page tables and commits by atomically swapping the page-table pointer.",
+          "commonMistakes": "Explain *both* deferred and immediate modification under log-based recovery, and emphasize the dual page tables + Copy-on-Write swap in shadow paging."
+        },
+        {
+          "qNo": "10",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: File Organization & Indexing",
+          "topic": "File Organization Methods in DBMS",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Explain different file organization methods used in DBMS.",
+          "solutionMarkdown": "**File organization** determines how database records are physically stored inside disk blocks and accessed efficiently.\n\n### 1. Heap (Unordered) File Organization\n- **Mechanism:** New records are appended at the end of the file (or first free slot) in no particular order.\n- **Performance:** Insertions are **$O(1)$** (very fast), but searching or sorting requires a full linear scan ($O(B)$ blocks).\n- **Use Case:** Bulk loading, small tables, or staging logs.\n\n### 2. Sequential (Ordered) File Organization\n- **Mechanism:** Records are stored physically sorted by a **search key** (or chained logically with overflow blocks).\n- **Performance:** Supports fast **binary search** ($O(\\log_2 B)$) and sequential range scans, but insertions/deletions are costly due to record shifting or overflow chains.\n- **Use Case:** Batch processing and sorted report generation.\n\n### 3. Hash File Organization\n- **Mechanism:** A hash function $h(K)$ maps each record's search key directly to a disk bucket address (using static buckets or extensible/linear dynamic hashing for overflow).\n- **Performance:** **$O(1)$ average** for exact-match queries (`WHERE ID = 105`), but **unsuitable for range queries** (`BETWEEN`) because keys are scattered.\n\n### 4. Indexed (B-Tree / B+-Tree) File Organization\n- **Mechanism:** Stores an auxiliary multi-level search tree (typically a **B+-Tree**) mapping keys to record pointers (or storing records directly inside leaf nodes for clustered indexes).\n- **Performance:** Logarithmic $O(\\log_f B)$ search, insert, and delete, plus fast range queries via linked leaf pages.\n\n### 5. Clustered File Organization\n- **Mechanism:** Related records from multiple frequently joined tables (e.g., `DEPT` and its `EMP` rows) are physically co-located within the **same disk blocks** based on a shared cluster key (`DeptID`).\n- **Performance:** Dramatically speeds up joins on the cluster key by minimizing block I/O, though full scans on individual tables become slower.\n\n**Final Answer:** Major DBMS file organizations are **Heap** ($O(1)$ insert, linear scan), **Sequential** (sorted key, fast range scan), **Hashing** ($O(1)$ equality search), **B+-Tree Indexed** ($O(\\log B)$ balanced equality & range), and **Clustered** (co-locating joined tables in shared blocks).",
+          "commonMistakes": "Include at least 4–5 distinct methods with explicit pros, cons, and query suitability (exact match vs. range scan vs. insert cost)."
+        }
+      ]
+    },
+    {
+      "clusterId": "database-management-systems_c2",
+      "representativeDriveId": "1SxxQSB9X9qaC0TTOJuQuVmSbGEwBU3yl",
+      "driveIds": [
+        "1SxxQSB9X9qaC0TTOJuQuVmSbGEwBU3yl"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 3",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Data Base Management Systems",
+      "courseCode": "0707210303",
+      "examDate": "2026-09-23",
+      "maximumMarks": 16,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 16
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Database Fundamentals & ER Modeling",
+          "topic": "DBMS Definition & Advantages",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define a DBMS and state any two advantages of a DBMS over a file-processing system.",
+          "solutionMarkdown": "### Definition\nA **Database Management System (DBMS)** is a software system that enables users to define, create, store, query, update, and administer interrelated databases efficiently and securely (e.g., PostgreSQL, MySQL, Oracle).\n\n### Two Key Advantages Over File-Processing Systems\n1. **Reduced Data Redundancy & Inconsistency:** Centralized schema control eliminates duplicate copies scattered across separate application files, ensuring edits apply consistently everywhere.\n2. **Data Independence, Concurrency & Crash Recovery:** Applications remain insulated from physical storage changes, multiple users can access data safely using locking/ACID transactions, and logs protect against crashes.\n\n**Final Answer:** A DBMS is software for creating and managing structured databases; two major advantages over file systems are **minimized redundancy/inconsistency** and **built-in concurrency control, security, and recovery**.",
+          "commonMistakes": "Provide both a crisp definition and at least two clear comparative advantages over flat file-processing systems."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Database Fundamentals & ER Modeling",
+          "topic": "Entity vs Attribute",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between an entity and an attribute with one suitable example for each.",
+          "solutionMarkdown": "| Feature | Entity | Attribute |\n| :--- | :--- | :--- |\n| **Definition** | A real-world object, person, place, or concept with independent existence in the domain. | A property, characteristic, or field that describes an entity (or relationship). |\n| **ER Symbol** | **Rectangle** | **Oval / Ellipse** |\n| **Relational Mapping** | Becomes a **Table (Relation)** | Becomes a **Column (Field)** |\n| **Example** | `STUDENT` (e.g., a student named Anu) | `Student_ID`, `Name`, `GPA` describing `STUDENT` |\n\n**Final Answer:** An **entity** is a distinct domain object mapped to a table (e.g., `STUDENT`), whereas an **attribute** is a descriptive property mapped to a column (e.g., `Name` or `Student_ID`).",
+          "commonMistakes": "Give a distinct concrete example for each (`STUDENT` vs. `Student_ID`/`Name`)."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "Primary Key & Entity Integrity",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a primary key? State its role in maintaining entity integrity.",
+          "solutionMarkdown": "### Definition of Primary Key\nA **Primary Key (PK)** is a minimal attribute (or set of attributes) chosen to **uniquely identify every tuple (row)** in a relation (e.g., `Student_ID` in `STUDENT`).\n\n### Role in Entity Integrity\nThe **Entity Integrity Constraint** states that **no primary key attribute may take a `NULL` value** and every value must be **unique**. Because every row must be uniquely identifiable in order to be referenced or updated reliably, the primary key enforces non-nullability and uniqueness across the entire table.\n\n**Final Answer:** A primary key uniquely identifies each row in a table and enforces **entity integrity** by forbidding both `NULL` values and duplicate primary key entries.",
+          "commonMistakes": "Mention *both* uniqueness and `NOT NULL` when explaining how a primary key enforces entity integrity."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "SQL Query Filtering Salary",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Write an SQL query to display the Name and Salary of employees whose salary is greater than 50,000.",
+          "solutionMarkdown": "Assuming table `EMPLOYEE(EID, Name, Salary)`:\n\n```sql\nSELECT Name, Salary\nFROM EMPLOYEE\nWHERE Salary > 50000;\n```\n\n**Final Answer:** `SELECT Name, Salary FROM EMPLOYEE WHERE Salary > 50000;`",
+          "commonMistakes": "Do not put commas inside numeric literals in SQL (`50000`, NOT `50,000`), and select only `Name, Salary` rather than `SELECT *`."
+        },
+        {
+          "qNo": "Q.5",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "SQL Join Definition & Types",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a join in SQL? Name any two types of joins.",
+          "solutionMarkdown": "### Definition\nAn **SQL `JOIN`** is a clause used to combine rows from two or more tables based on a related column (typically matching a foreign key to a primary key) in a single query result.\n\n### Two Types of Joins\n1. **`INNER JOIN`:** Returns only rows where the join condition matches in **both** tables.\n2. **`LEFT (OUTER) JOIN`:** Returns **all rows from the left table** along with matching rows from the right table (or `NULL` where no match exists).\n\n*(Other valid types: `RIGHT JOIN`, `FULL OUTER JOIN`, `CROSS JOIN`, `SELF JOIN`.)*\n\n**Final Answer:** An SQL Join combines tuples from multiple tables over a related column; two standard types are **`INNER JOIN`** and **`LEFT OUTER JOIN`**.",
+          "commonMistakes": "Distinguish what rows are kept in each named join type rather than just listing names."
+        },
+        {
+          "qNo": "Q.6",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "SQL Range Query with BETWEEN",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Consider STUDENT (Student_ID, Name, Marks). Write an SQL query to display students whose Marks are between 60 and 80.",
+          "solutionMarkdown": "In SQL, `BETWEEN 60 AND 80` is inclusive of both endpoints ($60 \\le \\text{Marks} \\le 80$):\n\n```sql\nSELECT Student_ID, Name, Marks\nFROM STUDENT\nWHERE Marks BETWEEN 60 AND 80;\n```\n*(Equivalent form using comparison operators: `SELECT Student_ID, Name, Marks FROM STUDENT WHERE Marks >= 60 AND Marks <= 80;`)*\n\n**Final Answer:** `SELECT Student_ID, Name, Marks FROM STUDENT WHERE Marks BETWEEN 60 AND 80;`",
+          "commonMistakes": "Remember `BETWEEN` requires `AND` (not `TO` or `,`), and `Marks BETWEEN 60 AND 80` includes 60 and 80."
+        },
+        {
+          "qNo": "Q.7",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "Nested Subquery in SQL",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a nested query (subquery)? Write an SQL example to find employees whose salary is greater than the average salary.",
+          "solutionMarkdown": "### Definition\nA **nested query (subquery)** is an SQL query embedded inside another SQL statement (`SELECT`, `INSERT`, `UPDATE`, or `DELETE`), typically inside a `WHERE`, `FROM`, or `HAVING` clause. The inner query executes to supply values used by the outer query.\n\n### SQL Example (`Salary > Average Salary`)\nAssuming `EMPLOYEE(EID, Name, Salary)`:\n```sql\nSELECT EID, Name, Salary\nFROM EMPLOYEE\nWHERE Salary > (\n    SELECT AVG(Salary)\n    FROM EMPLOYEE\n);\n```\nHere, the inner scalar subquery computes `AVG(Salary)` first, and the outer query filters rows exceeding that scalar average.\n\n**Final Answer:** A nested query is a query inside another query; employees above average salary are found via `SELECT EID, Name, Salary FROM EMPLOYEE WHERE Salary > (SELECT AVG(Salary) FROM EMPLOYEE);`.",
+          "commonMistakes": "Do NOT write `WHERE Salary > AVG(Salary)` directly—SQL forbids aggregate functions in `WHERE`, so `AVG(Salary)` must sit inside a subquery."
+        }
+      ]
+    },
+    {
+      "clusterId": "database-management-systems_c3",
+      "representativeDriveId": "1dUAI5I2rcmxwEhd2lCDmIyvWiJXITKZQ",
+      "driveIds": [
+        "1dUAI5I2rcmxwEhd2lCDmIyvWiJXITKZQ"
+      ],
+      "branchesCovered": [
+        "CSE-AIML"
+      ],
+      "branch": "CSE-AIML",
+      "batch": "2025-29",
+      "semester": "Sem 3",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Data Base Management Systems",
+      "courseCode": "0707250304",
+      "examDate": "2026-09-23",
+      "maximumMarks": 20,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 20
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Database Fundamentals & ER Modeling",
+          "topic": "Hierarchical Data Model Representation",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Consider a database containing Departments, Faculty Members and Courses. Explain how these data items can be represented using a hierarchical data model. Draw a simple hierarchical structure showing the parent-child relationships.",
+          "solutionMarkdown": "### Hierarchical Data Model Representation\nIn the **Hierarchical Data Model**, data records are organized as an upside-down **tree** using strict **one-to-many (`1:N`) parent-child links** (pointers):\n- **Root / Top Parent:** `Department` (e.g., CSE, AIML).\n- **Child of Department (`1:N`):** Each `Department` has multiple `Faculty Members` (each faculty record has one parent department).\n- **Child of Faculty Member (`1:N`):** Each `Faculty Member` handles multiple `Courses` (leaf nodes).\n\n### Parent-Child Tree Diagram\n```text\n                     [ Department: CSE ]          <-- Root Parent\n                      /               \\\n                     v                 v\n          [ Faculty: Dr. Rao ]   [ Faculty: Prof. Sen ]   <-- Child (1:N)\n            /           \\                 |\n           v             v                v\n     [ Course: DBMS ] [ Course: OS ] [ Course: AI ]       <-- Grandchild (1:N)\n```\n*(Note: Because hierarchical trees forbid a child from having two parents, a course shared by two faculty members would require record duplication or virtual pointers.)*\n\n**Final Answer:** The hierarchical model arranges `Department` (root parent) $\\to$ `Faculty Members` (child) $\\to$ `Courses` (grandchild) as a strict `1:N` parent-child tree.",
+          "commonMistakes": "In a pure hierarchical tree, every child node must have **at most one parent** (strict tree, not a network DAG)."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Relational Algebra, Keys & SQL",
+          "topic": "Relational Algebra Cartesian Product",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Consider the following relations:\nSTUDENT(SID, Name): (S1, Anu), (S2, Ravi), (S3, Mary)\nCOURSE(CID, CourseName): (C1, DBMS), (C2, AI), (C3, DSA)\n\nUsing relational algebra, perform the Cartesian product:\na) Write the relational algebra expression. [1 Mark]\nb) Show the resulting relation with all tuples. [2 Marks]\nc) State the number of tuples in the resulting relation. [1 Mark]",
+          "solutionMarkdown": "### a) Relational Algebra Expression (1 Mark)\n$$\\text{STUDENT} \\times \\text{COURSE}$$\n\n### b) Resulting Relation with All Tuples (2 Marks)\nEach tuple in `STUDENT` pairs with every tuple in `COURSE`, producing attributes `(SID, Name, CID, CourseName)`:\n\n| SID | Name | CID | CourseName |\n| :---: | :--- | :---: | :--- |\n| S1 | Anu | C1 | DBMS |\n| S1 | Anu | C2 | AI |\n| S1 | Anu | C3 | DSA |\n| S2 | Ravi | C1 | DBMS |\n| S2 | Ravi | C2 | AI |\n| S2 | Ravi | C3 | DSA |\n| S3 | Mary | C1 | DBMS |\n| S3 | Mary | C2 | AI |\n| S3 | Mary | C3 | DSA |\n\n### c) Number of Tuples (1 Mark)\n$$|\\text{STUDENT} \\times \\text{COURSE}| = |\\text{STUDENT}| \\times |\\text{COURSE}| = 3 \\times 3 = \\mathbf{9\\text{ tuples}}$$\n*(Degree $= 2 + 2 = 4$ attributes.)*\n\n**Final Answer:** Expression is $\\text{STUDENT} \\times \\text{COURSE}$; the result contains **9 tuples** across 4 columns (`SID, Name, CID, CourseName`) as tabulated above.",
+          "commonMistakes": "Do NOT filter pairs like `(S1, C1)` only—Cartesian product (`×`) includes all $m \\times n = 9$ combinations, unlike natural join."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 1: Database Fundamentals & ER Modeling",
+          "topic": "University Management ER Diagram",
+          "tier": "long",
+          "hasDiagram": true,
+          "questionText": "A university wants to develop a database for managing students, courses and faculty. The following requirements are given:\nEach Student has a unique Student_ID, Name, Email and Programme. Each Course has a unique Course_ID, Course_Name and Credits. Each Faculty member has a unique Faculty_ID, Name and Department. A student can enroll in many courses, and each course can have many students. For every enrolment, the database must store the Semester and Grade. Each course is taught by one faculty member, while a faculty member may teach several courses.\nDesign an appropriate ER diagram for the above system.",
+          "solutionMarkdown": "### 1. Entities, Attributes & Primary Keys\n| Entity | Primary Key (`*`) | Attributes |\n| :--- | :--- | :--- |\n| **STUDENT** | `Student_ID` | `Name`, `Email`, `Programme` |\n| **COURSE** | `Course_ID` | `Course_Name`, `Credits` |\n| **FACULTY** | `Faculty_ID` | `Name`, `Department` |\n\n### 2. Relationships, Descriptive Attributes & Cardinalities\n1. **`Enrolls_In` (`STUDENT` M : N `COURSE`):**\n   - A student enrolls in many courses; a course has many enrolled students (**Many-to-Many `M:N`**).\n   - Descriptive attributes attached directly to the `Enrolls_In` relationship diamond: **`Semester`**, **`Grade`**.\n2. **`Teaches` (`FACULTY` 1 : N `COURSE`):**\n   - One faculty member teaches several courses; each course is taught by **one** faculty member (**One-to-Many `1:N`**).\n\n### 3. ER Diagram (Chen Style)\n```text\n                           (Semester)   (Grade)\n                               \\         /\n   [STUDENT] ------ M ------ < Enrolls_In > ------ N ------ [COURSE]\n   (Student_ID*,                                            (Course_ID*,\n    Name, Email,                                             Course_Name,\n    Programme)                                               Credits)\n                                                                |\n                                                                N\n                                                                |\n                                                           < Teaches >\n                                                                |\n                                                                1\n                                                                |\n                                                            [FACULTY]\n                                                           (Faculty_ID*,\n                                                            Name, Department)\n```\n*(Note: `*` indicates Primary Key attributes.)*\n\n### 4. Relational Schema Mapping Note\n- `STUDENT(Student_ID, Name, Email, Programme)`\n- `FACULTY(Faculty_ID, Name, Department)`\n- `COURSE(Course_ID, Course_Name, Credits, Faculty_ID [FK])`\n- `ENROLMENT(Student_ID [FK], Course_ID [FK], Semester, Grade)` — composite PK `(Student_ID, Course_ID, Semester)`.\n\n**Final Answer:** The ER diagram models three entities (`STUDENT`, `COURSE`, `FACULTY`) connected via an `M:N` `Enrolls_In` relationship (carrying `Semester` and `Grade`) and a `1:N` `Teaches` relationship from `FACULTY` to `COURSE`.",
+          "commonMistakes": "Attach `Semester` and `Grade` to the `Enrolls_In` M:N relationship (NOT onto `STUDENT` or `COURSE` entities), because grades depend on the specific student-course pairing."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functional Dependencies & Normalization",
+          "topic": "Candidate Keys, Partial/Transitive FDs & 3NF",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Consider the relation\nR(StudentID, CourseID, StudentName, DeptID, DeptName, CourseName, InstructorID, InstructorName, Grade)\nwith the following functional dependencies:\nStudentID → StudentName, DeptID\nDeptID → DeptName\nCourseID → CourseName, InstructorID\nInstructorID → InstructorName\n(StudentID, CourseID) → Grade\n\na) Determine the candidate key of the relation and identify the partial and transitive dependencies present. [3 Marks]\nb) Decompose the relation into relations satisfying Third Normal Form (3NF). Clearly specify the primary key of each resulting relation. [3 Marks]",
+          "solutionMarkdown": "### a) Candidate Key, Partial & Transitive Dependencies (3 Marks)\n1. **Candidate Key Determination:**\n   - Neither `StudentID` nor `CourseID` appears on the RHS of any FD, so every candidate key must contain `{StudentID, CourseID}`.\n   - Computing closure `(StudentID, CourseID)+`:\n     - `StudentID -> StudentName, DeptID` and `DeptID -> DeptName`\n     - `CourseID -> CourseName, InstructorID` and `InstructorID -> InstructorName`\n     - `(StudentID, CourseID) -> Grade`\n   - Closure yields all 9 attributes of $R$, and neither single attribute reaches all 9 attributes.\n   - **Unique Candidate Key:** **`(StudentID, CourseID)`**.\n   - **Prime Attributes:** `{StudentID, CourseID}` | **Non-Prime Attributes:** `{StudentName, DeptID, DeptName, CourseName, InstructorID, InstructorName, Grade}`.\n\n2. **Partial Dependencies** *(non-prime attributes depending on a proper subset of candidate key `(StudentID, CourseID)` — violates 2NF)*:\n   - `StudentID -> StudentName, DeptID` *(and via transitivity, `StudentID -> DeptName`)*\n   - `CourseID -> CourseName, InstructorID` *(and via transitivity, `CourseID -> InstructorName`)*\n\n3. **Transitive Dependencies** *(non-prime attribute determining another non-prime attribute — violates 3NF)*:\n   - `StudentID -> DeptID` and `DeptID -> DeptName` $\\implies$ **`StudentID -> DeptID -> DeptName`**\n   - `CourseID -> InstructorID` and `InstructorID -> InstructorName` $\\implies$ **`CourseID -> InstructorID -> InstructorName`**\n\n### b) 3NF Decomposition (3 Marks)\nGrouping the canonical FDs by their determinant produces **5 relations in 3NF** (lossless join & dependency-preserving):\n\n| Relation | Attributes & Primary Key (Underlined) | Foreign Key Reference |\n| :--- | :--- | :--- |\n| **$R_1$ (`STUDENT`)** | $R_1(\\underline{\\text{StudentID}},\\ \\text{StudentName},\\ \\text{DeptID})$ | `DeptID` $\\to R_2$ |\n| **$R_2$ (`DEPARTMENT`)** | $R_2(\\underline{\\text{DeptID}},\\ \\text{DeptName})$ | — |\n| **$R_3$ (`COURSE`)** | $R_3(\\underline{\\text{CourseID}},\\ \\text{CourseName},\\ \\text{InstructorID})$ | `InstructorID` $\\to R_4$ |\n| **$R_4$ (`INSTRUCTOR`)** | $R_4(\\underline{\\text{InstructorID}},\\ \\text{InstructorName})$ | — |\n| **$R_5$ (`ENROLMENT`)** | $R_5(\\underline{\\text{StudentID},\\ \\text{CourseID}},\\ \\text{Grade})$ | `StudentID` $\\to R_1$, `CourseID` $\\to R_3$ |\n\n*(In every $R_i$, the LHS of every FD is a superkey/PK, so all five relations satisfy 3NF and BCNF, while $R_5$ contains the original candidate key ensuring a lossless join.)*\n\n**Final Answer:** Candidate key is **`(StudentID, CourseID)`**; partial dependencies are `StudentID -> StudentName, DeptID` and `CourseID -> CourseName, InstructorID`; transitive dependencies are `StudentID -> DeptID -> DeptName` and `CourseID -> InstructorID -> InstructorName`. The 3NF relations with PKs are `R1(StudentID*, StudentName, DeptID)`, `R2(DeptID*, DeptName)`, `R3(CourseID*, CourseName, InstructorID)`, `R4(InstructorID*, InstructorName)`, and `R5(StudentID*, CourseID*, Grade)`.",
+          "commonMistakes": "Do NOT leave `DeptName` inside `R1` or `InstructorName` inside `R3`—that only achieves 2NF, not 3NF!"
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "dbms_var_1",
+      "unit": "Unit 1: Database Fundamentals & ER Modeling",
+      "topic": "E-Commerce ER Diagram Design",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Medium",
+      "questionText": "Design an ER diagram for an Online Library System tracking Members, Books, Categories, and Loans. Each Book belongs to one Category, a Member can borrow multiple Books across different Loans, and each Loan records Issue_Date and Due_Date. Identify all entities, primary keys, relationships, and cardinalities.",
+      "solutionMarkdown": "### 1. Entities & Attributes\n- **CATEGORY** (`Category_ID` [PK], `Category_Name`)\n- **BOOK** (`Book_ID` [PK], `Title`, `Author`, `ISBN`)\n- **MEMBER** (`Member_ID` [PK], `Name`, `Email`, `Phone`)\n- **LOAN** (`Loan_ID` [PK], `Issue_Date`, `Due_Date`, `Return_Date`)\n\n### 2. ER Diagram (Chen Notation)\n```text\n [CATEGORY] ---1---< Belongs_To >---N--- [BOOK]\n (Category_ID*,                          (Book_ID*, Title,\n  Category_Name)                          Author, ISBN)\n                                            |\n                                            1\n                                            |\n                                       < Issued_In >\n                                            |\n                                            N\n [MEMBER] ---1---< Borrows >---N--- [LOAN]\n (Member_ID*, Name,                  (Loan_ID*, Issue_Date,\n  Email, Phone)                       Due_Date, Return_Date)\n```\n*(Asterisk `*` denotes Primary Key.)*\n\n### 3. Relationships & Cardinality Constraints\n| Relationship | Participating Entities | Cardinality | Explanation |\n| :--- | :--- | :---: | :--- |\n| `Belongs_To` | `CATEGORY` — `BOOK` | `1 : N` | One category contains many books; each book belongs to one category. |\n| `Borrows` | `MEMBER` — `LOAN` | `1 : N` | One member initiates many loans; each loan belongs to one member. |\n| `Issued_In` | `BOOK` — `LOAN` | `1 : N` | Each loan copy refers to one book (or M:N if multi-book loans are allowed). |\n\n**Final Answer:** The ER model uses four strong entities (`CATEGORY`, `BOOK`, `MEMBER`, `LOAN`) linked by `1:N` relationships (`Belongs_To`, `Borrows`, `Issued_In`) with underlined primary keys and loan date attributes.",
+      "commonMistakes": "Always label cardinality ratios (`1:N`, `M:N`) on every relationship line and mark primary keys explicitly."
+    },
+    {
+      "id": "dbms_var_2",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "SQL Joins, HAVING & Nested Subqueries",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Given schemas `EMP(EID, Name, DeptID, Salary)` and `DEPT(DeptID, DName)`:\na) Write an SQL query to display each department name along with its average salary, including only departments whose average salary exceeds 60,000. (3 Marks)\nb) Write a nested SQL query to find employees earning more than the highest salary in department `D02`. (3 Marks)",
+      "solutionMarkdown": "### a) SQL `INNER JOIN` + `GROUP BY` + `HAVING` (3 Marks)\n```sql\nSELECT d.DName, AVG(e.Salary) AS Avg_Salary\nFROM DEPT d\nINNER JOIN EMP e ON d.DeptID = e.DeptID\nGROUP BY d.DeptID, d.DName\nHAVING AVG(e.Salary) > 60000;\n```\n*(Note: `HAVING` is required because `AVG(e.Salary)` is an aggregate computed after `GROUP BY`.)*\n\n### b) Nested Subquery with `MAX()` (3 Marks)\n```sql\nSELECT EID, Name, Salary\nFROM EMP\nWHERE Salary > (\n    SELECT MAX(Salary)\n    FROM EMP\n    WHERE DeptID = 'D02'\n);\n```\n\n**Final Answer:** Part (a) joins `DEPT` and `EMP`, groups by department, and filters groups via `HAVING AVG(e.Salary) > 60000`; part (b) compares `Salary > (SELECT MAX(Salary) FROM EMP WHERE DeptID = 'D02')`.",
+      "commonMistakes": "Never put aggregate conditions like `AVG(Salary) > 60000` inside `WHERE`; aggregate group filters always belong in `HAVING`."
+    },
+    {
+      "id": "dbms_var_3",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "Relational Algebra Cartesian Product & Selection",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Given `A(X, Y) = {(1, p), (2, q)}` and `B(Z) = {10, 20, 30}`, compute the relational algebra expression $\\sigma_{Z > 15}(A \\times B)$ and state its degree and cardinality.",
+      "solutionMarkdown": "1. **Cartesian Product $A \\times B$** ($2 \\times 3 = 6$ tuples, degree $= 2 + 1 = 3$):\n   `{(1, p, 10), (1, p, 20), (1, p, 30), (2, q, 10), (2, q, 20), (2, q, 30)}`\n2. **Selection $\\sigma_{Z > 15}$** (retains tuples with $Z \\in \\{20, 30\\}$):\n\n| X | Y | Z |\n| :---: | :---: | :---: |\n| 1 | p | 20 |\n| 1 | p | 30 |\n| 2 | q | 20 |\n| 2 | q | 30 |\n\n- **Degree:** $3$ attributes (`X, Y, Z`).\n- **Cardinality:** $4$ tuples.\n\n**Final Answer:** The resulting relation has 4 tuples `{(1,p,20), (1,p,30), (2,q,20), (2,q,30)}` with degree 3 and cardinality 4.",
+      "commonMistakes": "Remember `degree` = number of columns/attributes (`3`), while `cardinality` = number of rows/tuples (`4`)."
+    },
+    {
+      "id": "dbms_var_4",
+      "unit": "Unit 3: Functional Dependencies & Normalization",
+      "topic": "Candidate Keys, 2NF & 3NF Decomposition",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Consider $R(A, B, C, D, E, F)$ with FDs: $A \\to BC$, $C \\to D$, $(A, E) \\to F$.\na) Find the candidate key(s) of $R$. (2 Marks)\nb) Identify partial and transitive dependencies and normalize $R$ into 3NF, verifying lossless join and dependency preservation. (5 Marks)",
+      "solutionMarkdown": "### a) Candidate Key Identification\n- Attributes $A$ and $E$ never appear on the RHS of any FD, so every candidate key must include $\\{A, E\\}$.\n- Closure $(AE)^+ = \\{A, E\\} \\xrightarrow{A \\to BC} \\{A, B, C, E\\} \\xrightarrow{C \\to D} \\{A, B, C, D, E\\} \\xrightarrow{AE \\to F} \\{A, B, C, D, E, F\\} = R$.\n- Neither $A^+$ nor $E^+$ equals $R$. Hence the unique **Candidate Key is `(A, E)`**.\n- Prime attributes: `{A, E}`; Non-prime attributes: `{B, C, D, F}`.\n\n### b) Partial/Transitive Dependencies & 3NF Decomposition\n- **Partial Dependency (violates 2NF):** $A \\to BC$ (proper subset $A$ of key $AE$ determines non-prime $B, C$; also transitively $D$).\n- **Transitive Dependency (violates 3NF):** $A \\to C$ and $C \\to D$ (non-prime $C$ determines non-prime $D$).\n- **3NF Decomposition (via canonical cover $A \\to B, A \\to C, C \\to D, AE \\to F$):**\n  1. $R_1(\\underline{A}, B, C)$ — PK: `A`\n  2. $R_2(\\underline{C}, D)$ — PK: `C`\n  3. $R_3(\\underline{A, E}, F)$ — Composite PK: `(A, E)`\n- **Verification:**\n  - *Dependency Preserving:* All FDs ($A \\to BC$ in $R_1$, $C \\to D$ in $R_2$, $AE \\to F$ in $R_3$) hold within single tables.\n  - *Lossless Join:* $R_3$ contains candidate key `(A, E)`, and joins $R_3 \\bowtie R_1$ on $A$ (key of $R_1$) and $R_1 \\bowtie R_2$ on $C$ (key of $R_2$) are lossless.\n\n**Final Answer:** Candidate key is `(A, E)`; partial dependency is $A \\to BC$ and transitive dependency is $A \\to C \\to D$; 3NF decomposition is $R_1(\\underline{A},B,C)$, $R_2(\\underline{C},D)$, $R_3(\\underline{A,E},F)$.",
+      "commonMistakes": "Always verify whether at least one decomposed table contains a candidate key of the original relation to guarantee a lossless join."
+    },
+    {
+      "id": "dbms_var_5",
+      "unit": "Unit 4: Transactions & Recovery Management",
+      "topic": "Log-Based Recovery (UNDO/REDO) & ACID",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Suppose a system crashes with log records: `<T1, start>`, `<T1, A, 100, 150>`, `<T1, commit>`, `<T2, start>`, `<T2, B, 200, 260>`, `<T3, start>`, `<T3, C, 50, 80>` (system crash occurs here before T2 or T3 commits). Using immediate-modification log-based recovery, state which transactions are UNDOne vs. REDOne and give the recovered values of A, B, C.",
+      "solutionMarkdown": "### Immediate-Modification Recovery Rule\n- **REDO list:** Transactions with both `<Ti, start>` and `<Ti, commit>` in the log (must ensure their committed new values are on disk).\n- **UNDO list:** Transactions with `<Ti, start>` but **no** `<Ti, commit>` (or `<Ti, abort>`) at crash time (must restore old values in reverse log order).\n\n### Analysis of Log Records\n| Transaction | Log Status | Recovery Action | Variable Value Restored/Applied |\n| :---: | :--- | :---: | :--- |\n| `T1` | Committed (`<T1, commit>` present) | **REDO** | `A = 150` (new value) |\n| `T2` | Uncommitted (no commit) | **UNDO** | `B = 200` (old value) |\n| `T3` | Uncommitted (no commit) | **UNDO** | `C = 50` (old value) |\n\n*(Recovery runs UNDO backwards: `C <- 50`, `B <- 200`, then REDO forwards: `A <- 150`, preserving Atomicity and Durability.)*\n\n**Final Answer:** **REDO `T1`** and **UNDO `T2, T3`**; recovered values are $A = 150$, $B = 200$, and $C = 50$.",
+      "commonMistakes": "Do not REDO uncommitted transactions or skip REDO for committed transactions—under immediate modification, committed writes might still be in memory buffers only."
+    },
+    {
+      "id": "dbms_var_6",
+      "unit": "Unit 5: File Organization & Indexing",
+      "topic": "Sequential vs Hashing vs B+-Tree File Organization",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Compare Sequential, Hash, and B+-Tree Indexed file organizations on equality search, range queries, and insertion overhead.",
+      "solutionMarkdown": "| File Organization | Equality Search | Range Queries (`BETWEEN`) | Insertion Overhead |\n| :--- | :--- | :--- | :--- |\n| **Sequential (Ordered)** | $O(\\log_2 B)$ binary search on sort key | **Fast** (contiguous disk blocks) | **High** (requires shifting records or overflow chains) |\n| **Hash File** | **$O(1)$** average via $h(k)$ bucket lookup | **Poor** ($O(B)$ full scan; hashes scatter keys) | **Low** ($O(1)$ except bucket overflow/rehash) |\n| **B+-Tree Indexed** | $O(\\log_f B)$ balanced tree lookup | **Fast** (linked leaf-level sequential scan) | **Moderate** ($O(\\log_f B)$ with rare node splits) |\n\n**Final Answer:** Hashing excels at $O(1)$ equality lookups but fails on range queries; sequential files support range scans with high insert cost; B+-Trees balance $O(\\log B)$ inserts/equality lookups with fast leaf-linked range scans.",
+      "commonMistakes": "Note that Hash file organization is *unsuitable for range queries* because hash functions destroy key ordering."
+    }
+  ]
+}

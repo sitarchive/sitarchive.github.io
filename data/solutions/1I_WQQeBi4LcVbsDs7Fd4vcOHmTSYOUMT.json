@@ -1,0 +1,145 @@
+{
+  "driveId": "1I_WQQeBi4LcVbsDs7Fd4vcOHmTSYOUMT",
+  "clusterId": "computer-organization_c2",
+  "subjectSlug": "computer-organization",
+  "subjectTitle": "Computer Organization",
+  "courseTitle": "Computer Organization",
+  "courseCode": "0707210302",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-10-30",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 15,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Answer all the questions.",
+      "totalMarks": 9
+    },
+    {
+      "name": "Section - B",
+      "rule": "Answer all the questions.",
+      "totalMarks": 6
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 1.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Main Components of Computer System",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "List the main components of a computer system",
+      "solutionMarkdown": "The four main hardware components of a computer system are:\n1. **Central Processing Unit (CPU):** Consists of the **Control Unit (CU)**, **Arithmetic Logic Unit (ALU)**, and **Registers**.\n2. **Main Memory (Primary Memory):** RAM and ROM storing active instructions and data.\n3. **Input/Output (I/O) Subsystem:** Input devices (keyboard, mouse), output devices (VDU, printer), and secondary storage.\n4. **System Bus (Interconnection):** Data, Address, and Control buses connecting CPU, memory, and I/O.\n\n**Final Answer:** CPU (CU, ALU, Registers), Main Memory, Input/Output (I/O) Modules, and the System Bus.",
+      "commonMistakes": "Avoid listing only peripheral accessories (mouse, monitor); include the core architectural units—CPU, Memory, I/O, and System Bus."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 1.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Generations of Computers",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "List the five generations of computers.",
+      "solutionMarkdown": "The five generations of computers, classified by core switching technology, are:\n1. **First Generation (1940s–1956):** Vacuum Tubes (e.g., ENIAC, UNIVAC I).\n2. **Second Generation (1956–1963):** Transistors (e.g., IBM 1401, IBM 7094).\n3. **Third Generation (1964–1971):** Integrated Circuits (SSI/MSI ICs) (e.g., IBM System/360).\n4. **Fourth Generation (1971–Present):** Microprocessors using VLSI/ULSI (e.g., Intel 4004, modern PCs).\n5. **Fifth Generation (Present & Beyond):** ULSI with Parallel Processing and Artificial Intelligence (AI) (e.g., multicore/GPU AI accelerators, quantum research).\n\n**Final Answer:** 1st: Vacuum Tubes, 2nd: Transistors, 3rd: Integrated Circuits (ICs), 4th: Microprocessors (VLSI), 5th: AI & Parallel Processing (ULSI).",
+      "commonMistakes": "Ensure each generation names its defining hardware technology (Vacuum Tubes -> Transistors -> ICs -> VLSI Microprocessors -> ULSI/AI)."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 1.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Fetch-Decode-Execute Cycle",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What does \"fetch-decode-execute\" cycle mean?",
+      "solutionMarkdown": "The **fetch-decode-execute cycle** (instruction cycle) is the repeated operational loop by which the CPU processes every machine instruction:\n1. **Fetch:** The CPU places the Program Counter (`PC`) address into `MAR`, reads the instruction from memory into `MBR` and `IR`, and increments `PC` to point to the next instruction.\n2. **Decode:** The Control Unit interprets the opcode and addressing mode bits in `IR` to determine the required operation and operands.\n3. **Execute:** The Control Unit issues control signals to fetch operands (if needed), perform the ALU/data-transfer/branch operation, and store the result.\n\n**Final Answer:** It is the fundamental CPU instruction cycle consisting of fetching an instruction from memory via `PC`, decoding its opcode in `IR`, and executing the operation via ALU/memory/I/O control signals.",
+      "commonMistakes": "Remember that `PC` is incremented during the Fetch stage (before execution) so branching instructions simply overwrite `PC` if taken."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 1.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 4: Memory Hierarchy, Cache & Virtual Memory",
+      "topic": "ROM vs RAM Comparison",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between ROM and RAM.",
+      "solutionMarkdown": "| Feature | RAM (Random Access Memory) | ROM (Read-Only Memory) |\n| :--- | :--- | :--- |\n| **Volatility** | **Volatile** (loses data when power is off) | **Non-volatile** (retains data without power) |\n| **Read/Write** | Both **Read and Write** operations | Primarily **Read-Only** (or slow special erase/write in EEPROM/Flash) |\n| **Purpose** | Holds active OS, running programs, and working data | Stores permanent firmware (BIOS/UEFI, bootloader) |\n| **Speed & Types** | Faster; types include **SRAM** and **DRAM** | Slower than SRAM/DRAM; types include **PROM, EPROM, EEPROM** |\n\n**Final Answer:** RAM is fast, volatile read-write working memory for running programs, whereas ROM is non-volatile memory storing permanent boot/firmware instructions.",
+      "commonMistakes": "Do not confuse RAM with secondary storage (SSD/HDD)—both RAM and ROM are primary/main-board semiconductor memories."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 1.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 5: Input/Output Subsystem & Peripherals",
+      "topic": "Synchronous vs Asynchronous Data Transfer",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between synchronous and asynchronous data transfer.",
+      "solutionMarkdown": "| Parameter | Synchronous Data Transfer | Asynchronous Data Transfer |\n| :--- | :--- | :--- |\n| **Clocking** | Sender and receiver share a **common clock** signal | **No common clock**; each side uses its own internal clock |\n| **Synchronization** | Data transfers occur on fixed clock edges | Uses **handshaking (Strobe / Req-Ack)** or **start/stop bits** |\n| **Speed Compatibility** | Devices must operate at a matching fixed clock rate | Easily connects devices running at different speeds |\n| **Throughput & Use** | Higher speed, lower overhead (CPU-memory buses) | Lower overhead efficiency; ideal for external I/O (UART, peripherals) |\n\n**Final Answer:** Synchronous transfer uses a shared clock for fixed-rate, high-speed communication, while asynchronous transfer uses handshaking (Strobe or Request/Acknowledge) or start/stop bits without a shared clock.",
+      "commonMistakes": "Avoid confusing bus-level asynchronous handshaking (Strobe/Req-Ack) with software async/await programming."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - A",
+      "marks": 1.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 5: Input/Output Subsystem & Peripherals",
+      "topic": "FireWire & Hot-Swappable Devices",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is meant by \"hot swappable\" in FireWire?",
+      "solutionMarkdown": "In **FireWire (IEEE 1394)**, **hot swappable** (hot-plugging) means external devices (such as camcorders or external drives) can be **connected to or disconnected from the bus while the computer is powered on and running**, without shutting down, rebooting, or damaging electrical circuits.\n\n- **How it works:** Connector power/ground pins make contact slightly before data pins to prevent surges, and whenever a device is added or removed, the FireWire bus triggers an automatic **bus reset** and re-enumerates the Plug-and-Play device topology dynamically.\n\n**Final Answer:** Hot swappable in FireWire (IEEE 1394) means devices can be safely plugged in or unplugged while the system is powered on, with automatic bus reset and Plug-and-Play reconfiguration.",
+      "commonMistakes": "Mention both electrical safety (no shutdown needed) AND automatic bus re-enumeration upon connection/removal."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Von Neumann Architecture",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain Von Neumann Architecture with a Neat Diagram",
+      "solutionMarkdown": "**Von Neumann Architecture** (1945) is the **stored-program computer model** in which **both program instructions and data reside in the same unified read-write memory** and share a single common bus.\n\n### Neat Block Diagram\n```text\n               +-------------------------------+\n               |      Central Processing Unit  |\n               |  +-------------------------+  |\n               |  |      Control Unit       |  |\n               |  +-------------------------+  |\n               |  +-------------------------+  |\n +---------+   |  |  Arithmetic Logic Unit  |  |   +----------+\n |  Input  |-->|  |         (ALU)           |  |-->|  Output  |\n +---------+   |  +-------------------------+  |   +----------+\n               |  +-------------------------+  |\n               |  |  Registers (PC, IR, AC) |  |\n               |  +-------------------------+  |\n               +---------------+---------------+\n                               ^  Single Shared Bus\n                               v  (Instructions & Data)\n               +-------------------------------+\n               |   Unified Memory Unit (RAM)   |\n               |  [Instructions + Data]        |\n               +-------------------------------+\n```\n\n### Key Characteristics\n1. **Stored-Program Concept:** Instructions are encoded in binary and stored alongside data in a single unified memory.\n2. **Sequential Execution:** Instructions are fetched one after another using the Program Counter (`PC`), decoded, and executed.\n3. **Von Neumann Bottleneck:** Because instructions and data share one memory bus, the CPU cannot fetch an instruction and read/write data simultaneously, limiting throughput.\n\n**Final Answer:** Von Neumann Architecture uses a single unified memory and shared bus for both instructions and data, executed sequentially by a CPU (CU, ALU, Registers) connected to Input and Output units.",
+      "commonMistakes": "Do not draw separate instruction and data memories—that describes Harvard Architecture, not Von Neumann Architecture."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 5: Input/Output Subsystem & Peripherals",
+      "topic": "I/O Subsystem & Architecture",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the I/O subsystem and its importance in computer architecture",
+      "solutionMarkdown": "The **Input/Output (I/O) Subsystem** consists of I/O interface modules (controllers), device drivers, buses, and peripheral devices (keyboards, displays, storage drives, network cards) that mediate communication between the CPU/memory and the external world.\n\n### Key Functions of I/O Modules\n1. **Control & Timing:** Coordinates data flow between internal system buses and external devices.\n2. **CPU & Device Communication:** Decodes CPU commands, reports device status (Busy/Ready/Error), and transfers data via **Programmed I/O**, **Interrupt-Driven I/O**, or **DMA (Direct Memory Access)**.\n3. **Data Buffering:** Smooths out large speed mismatches between fast CPU/RAM and slower mechanical/serial peripherals.\n4. **Error Detection:** Detects parity, framing, or transmission errors.\n\n### Importance in Computer Architecture\n- **Speed & Format Matching:** Bridges wide disparities in speed (GHz CPU vs. ms disks), word width, and electrical signaling.\n- **CPU Offloading:** Interrupts and DMA allow the CPU to execute computations instead of busy-waiting during slow I/O.\n- **Standardization & Modularity:** Abstracts hardware diversity behind uniform bus interfaces (PCIe, USB, SATA) so peripherals remain interchangeable.\n\n**Final Answer:** The I/O subsystem provides standardized I/O modules, buffering, control, and transfer modes (Programmed, Interrupt, DMA) to bridge speed/format gaps between peripherals and the CPU while preventing CPU stalls.",
+      "commonMistakes": "Be sure to mention why peripherals cannot connect directly to the system bus (speed mismatch, diverse data formats, and differing electrical/control protocols)."
+    }
+  ]
+}

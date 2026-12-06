@@ -1,0 +1,83 @@
+{
+  "driveId": "1fhWm1VHxLFuN1zIXMj1Mcs4pT0F-nDi8",
+  "clusterId": "probability-and-random-processes_c1",
+  "subjectSlug": "probability-and-random-processes",
+  "subjectTitle": "Probability and Random Processes",
+  "courseTitle": "Probability and Random Processes",
+  "courseCode": "0707250301",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-21",
+  "batch": "2025-29",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 12,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1a",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Probability Distributions",
+      "topic": "Binomial Distribution Pass Probability",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "The overall percentage of failures in a certain examination is $20$. If six candidates appear in the examination, what is the probability that at least five candidates pass?",
+      "solutionMarkdown": "Let $X$ denote the number of candidates who **pass** out of $n = 6$.\n- Probability of failure $q = 20\\% = 0.20 \\implies$ Probability of passing $p = 1 - 0.20 = 0.80$.\n- $X \\sim \\text{Binomial}(n = 6,\\, p = 0.80)$:\n  $$P(X = k) = \\binom{6}{k} (0.8)^k (0.2)^{6-k}$$\n\nWe need $P(X \\ge 5) = P(X = 5) + P(X = 6)$:\n- $P(X = 5) = \\binom{6}{5} (0.8)^5 (0.2)^1 = 6 \\times 0.32768 \\times 0.2 = 0.393216$\n- $P(X = 6) = \\binom{6}{6} (0.8)^6 (0.2)^0 = 1 \\times 0.262144 = 0.262144$\n\n$$P(X \\ge 5) = 0.393216 + 0.262144 = 0.65536 = \\frac{2048}{3125}$$\n\n**Final Answer:** $P(\\text{at least 5 pass}) = 0.65536$ (or $\\frac{2048}{3125}$).",
+      "commonMistakes": "Define success carefully: 20% is the failure rate (q = 0.20), so the pass probability is p = 0.80, not 0.20."
+    },
+    {
+      "qNo": "Q.1b",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Probability Distributions",
+      "topic": "Normal Distribution Standardization",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "X is a normal variate with mean $30$ and standard deviation $5$. Find the probabilities that a) $26 \\le X \\le 40$, b) $X \\ge 45$, c) $|X - 30| > 5$.\nGiven that $P(Z \\le 0.8) = 0.7881$, $P(Z \\le 2) = 0.9772$, $P(Z \\le 3) = 0.9987$, $P(Z \\ge 1) = 0.1587$.",
+      "solutionMarkdown": "Given $X \\sim N(\\mu = 30,\\, \\sigma^2 = 5^2)$, standardize via $Z = \\frac{X - 30}{5}$:\n\n### a) $P(26 \\le X \\le 40)$\n- $z_1 = \\frac{26 - 30}{5} = -0.8$, $\\quad z_2 = \\frac{40 - 30}{5} = 2$\n- By symmetry, $P(Z < -0.8) = P(Z > 0.8) = 1 - P(Z \\le 0.8) = 1 - 0.7881 = 0.2119$\n$$P(26 \\le X \\le 40) = P(-0.8 \\le Z \\le 2) = P(Z \\le 2) - P(Z < -0.8) = 0.9772 - 0.2119 = 0.7653$$\n\n### b) $P(X \\ge 45)$\n- $z = \\frac{45 - 30}{5} = 3$\n$$P(X \\ge 45) = P(Z \\ge 3) = 1 - P(Z \\le 3) = 1 - 0.9987 = 0.0013$$\n\n### c) $P(|X - 30| > 5)$\n- Dividing by $\\sigma = 5$: $P\\left(\\left|\\frac{X - 30}{5}\\right| > 1\\right) = P(|Z| > 1) = P(Z > 1) + P(Z < -1)$\n- By symmetry, $P(Z < -1) = P(Z > 1) = P(Z \\ge 1) = 0.1587$:\n$$P(|X - 30| > 5) = 2 \\times 0.1587 = 0.3174$$\n\n**Final Answer:** a) $0.7653$, b) $0.0013$, c) $0.3174$.",
+      "commonMistakes": "Note carefully that P(Z >= 1) = 0.1587 is already a one-tailed probability, so |X - 30| > 5 doubles it to 2 * 0.1587 = 0.3174."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "topic": "Continuous Joint PDF & Marginals",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Let the joint probability density function for $(X, Y)$ be $$f(x, y) = \\begin{cases} \\dfrac{x+y}{2}, & x > 0,\\, y > 0,\\, 3x + y < 3 \\\\ 0, & \\text{otherwise} \\end{cases}$$ Then find the marginal probability distribution functions of $X$ and $Y$.",
+      "solutionMarkdown": "The support is the triangle bounded by $x > 0$, $y > 0$, and $3x + y < 3$ (vertices $(0,0), (1,0), (0,3)$).\n*(Check normalization: $\\int_0^1 \\int_0^{3-3x} \\frac{x+y}{2}\\,dy\\,dx = 1$.)*\n\n### 1. Marginal Distribution of $X$ ($0 < x < 1$)\nFor fixed $x \\in (0, 1)$, $y$ ranges from $0$ to $3 - 3x$:\n$$f_X(x) = \\int_0^{3-3x} \\frac{x + y}{2}\\,dy = \\frac{1}{2}\\left[xy + \\frac{y^2}{2}\\right]_{0}^{3-3x} = \\frac{1}{2}\\left[x(3-3x) + \\frac{9(1-x)^2}{2}\\right]$$\n$$= \\frac{1}{4}\\left[6x - 6x^2 + 9 - 18x + 9x^2\\right] = \\frac{3x^2 - 12x + 9}{4} = \\frac{3}{4}(1 - x)(3 - x)$$\nThus $f_X(x) = \\frac{3}{4}(x^2 - 4x + 3)$ for $0 < x < 1$ (and $0$ otherwise), with marginal CDF:\n$$F_X(x) = \\int_0^x f_X(t)\\,dt = \\frac{x^3 - 6x^2 + 9x}{4}\\quad (0 < x < 1;\\ 0\\text{ for } x\\le 0,\\ 1\\text{ for } x\\ge 1)$$\n\n### 2. Marginal Distribution of $Y$ ($0 < y < 3$)\nFor fixed $y \\in (0, 3)$, $x$ ranges from $0$ to $\\frac{3-y}{3} = 1 - \\frac{y}{3}$:\n$$f_Y(y) = \\int_0^{(3-y)/3} \\frac{x + y}{2}\\,dx = \\frac{1}{2}\\left[\\frac{x^2}{2} + xy\\right]_0^{(3-y)/3} = \\frac{1}{4}\\left[\\frac{(3-y)^2}{9} + \\frac{2y(3-y)}{3}\\right]$$\n$$= \\frac{(9 - 6y + y^2) + (18y - 6y^2)}{36} = \\frac{9 + 12y - 5y^2}{36}$$\nThus $f_Y(y) = \\frac{9 + 12y - 5y^2}{36}$ for $0 < y < 3$ (and $0$ otherwise), with marginal CDF:\n$$F_Y(y) = \\int_0^y f_Y(t)\\,dt = \\frac{27y + 18y^2 - 5y^3}{108}\\quad (0 < y < 3;\\ 0\\text{ for } y\\le 0,\\ 1\\text{ for } y\\ge 3)$$\n\n**Final Answer:** Marginal PDFs are $f_X(x) = \\frac{3}{4}(x^2 - 4x + 3)$ for $0<x<1$ and $f_Y(y) = \\frac{9 + 12y - 5y^2}{36}$ for $0<y<3$ (with marginal CDFs $F_X(x) = \\frac{x^3-6x^2+9x}{4}$ and $F_Y(y) = \\frac{27y+18y^2-5y^3}{108}$ on their respective supports).",
+      "commonMistakes": "Determine the variable integration limits carefully from 3x + y = 3: y goes from 0 to 3 - 3x (for 0 < x < 1) and x goes from 0 to (3 - y)/3 (for 0 < y < 3)."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "topic": "Contingency Table Marginals & Probability",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Suppose we have a contingency table on smoking behaviour $X$ ($1=$ never smoking, $2=$ smoking sometimes, and $3=$ smoking regularly) and education level $Y$ ($1=$ primary education, $2=$ secondary education, and $3=$ tertiary education). Find the Marginal distributions of $X$ and $Y$; and evaluate $P((X + Y) \\ge 3)$.\n\n| $X \\backslash Y$ | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: |\n| **$1$** | $0.10$ | $0.20$ | $0.3$ |\n| **$2$** | $0.10$ | $0.10$ | $0.1$ |\n| **$3$** | $0.08$ | $0.01$ | $0.01$ |",
+      "solutionMarkdown": "### 1. Marginal Distributions of $X$ and $Y$\nSumming rows gives $p_X(x)$ and summing columns gives $p_Y(y)$:\n\n- **Marginal Distribution of $X$ (Smoking Behaviour):**\n  - $P(X = 1) = 0.10 + 0.20 + 0.30 = 0.60$\n  - $P(X = 2) = 0.10 + 0.10 + 0.10 = 0.30$\n  - $P(X = 3) = 0.08 + 0.01 + 0.01 = 0.10$\n  *(Total $= 0.60 + 0.30 + 0.10 = 1.00$)*\n\n- **Marginal Distribution of $Y$ (Education Level):**\n  - $P(Y = 1) = 0.10 + 0.10 + 0.08 = 0.28$\n  - $P(Y = 2) = 0.20 + 0.10 + 0.01 = 0.31$\n  - $P(Y = 3) = 0.30 + 0.10 + 0.01 = 0.41$\n  *(Total $= 0.28 + 0.31 + 0.41 = 1.00$)*\n\n### 2. Evaluate $P((X + Y) \\ge 3)$\nSince $X, Y \\in \\{1, 2, 3\\}$, the minimum sum is $1 + 1 = 2$, so the only pair with $X + Y < 3$ is $(X=1, Y=1)$:\n$$P(X + Y \\ge 3) = 1 - P(X = 1,\\, Y = 1) = 1 - 0.10 = 0.90$$\n\n**Final Answer:** $p_X = \\{0.60, 0.30, 0.10\\}$, $p_Y = \\{0.28, 0.31, 0.41\\}$, and $P((X + Y) \\ge 3) = 0.90$.",
+      "commonMistakes": "Use the complement 1 - P(X=1, Y=1) for P(X + Y >= 3) instead of risking arithmetic errors adding eight separate cells."
+    }
+  ]
+}

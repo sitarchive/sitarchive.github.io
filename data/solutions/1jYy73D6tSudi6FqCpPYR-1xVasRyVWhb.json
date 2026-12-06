@@ -1,0 +1,126 @@
+{
+  "driveId": "1jYy73D6tSudi6FqCpPYR-1xVasRyVWhb",
+  "clusterId": "statistics-and-probability_c1",
+  "subjectSlug": "statistics-and-probability",
+  "subjectTitle": "Statistics and Probability",
+  "courseTitle": "Statistics and Probability",
+  "courseCode": "0707210209",
+  "examType": "End-Sem",
+  "examDate": "2025-05-23",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Use of calculator is allowed without sharing.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Measures of Central Tendency",
+      "topic": "Missing Frequencies & Median",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The Expenditure details of 1000 families are given below:\n\n| Expenditure in Rs. | 40–60 | 60–80 | 80–100 | 100–120 | 120–140 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| No. of families | 50 | ? | 500 | ? | 50 |\n\nThe median of the distribution is Rs. 87. Determine the missing frequencies.",
+      "solutionMarkdown": "Let the missing frequencies for classes $60\\text{–}80$ and $100\\text{–}120$ be $f_1$ and $f_2$ respectively.\n\n**Step 1: Total frequency equation ($N = 1000$)**\n$$50 + f_1 + 500 + f_2 + 50 = 1000 \\implies f_1 + f_2 = 400 \\quad \\text{--- (1)}$$\n\n**Step 2: Locate median class and apply median formula**\nSince $\\text{Median} = 87$, it lies in the class **$80\\text{–}100$**:\n- $L = 80$, $h = 20$, $f = 500$, $\\frac{N}{2} = 500$\n- Cumulative frequency before median class: $cf = 50 + f_1$\n\n$$\\text{Median} = L + \\left(\\frac{\\frac{N}{2} - cf}{f}\\right) \\times h$$\n$$87 = 80 + \\left(\\frac{500 - (50 + f_1)}{500}\\right) \\times 20$$\n$$7 = \\frac{450 - f_1}{25} \\implies 450 - f_1 = 175 \\implies f_1 = 275$$\n\n**Step 3: Find $f_2$ from equation (1)**\n$$f_2 = 400 - 275 = 125$$\n\n**Final Answer:** The missing frequencies are **$275$** (for $60\\text{–}80$) and **$125$** (for $100\\text{–}120$).",
+      "commonMistakes": "Ensure the cumulative frequency cf used in the median formula is only the sum of frequencies strictly before the median class (50 + f1)."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+      "topic": "Moments, Skewness & Kurtosis",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "The first four moments of a frequency distribution about the value $4$ are $1$, $4$, $10$, and $45$. Discuss the skewness and kurtosis of the distribution.",
+      "solutionMarkdown": "**Given:** Moments about $A = 4$ are $\\mu_1' = 1,\\; \\mu_2' = 4,\\; \\mu_3' = 10,\\; \\mu_4' = 45$.\n\n**Step 1: Convert raw moments about $A=4$ to central moments**\n- $\\mu_1 = 0$\n- $\\mu_2 = \\mu_2' - (\\mu_1')^2 = 4 - 1^2 = 3$\n- $\\mu_3 = \\mu_3' - 3\\mu_2'\\mu_1' + 2(\\mu_1')^3 = 10 - 3(4)(1) + 2(1)^3 = 10 - 12 + 2 = 0$\n- $\\mu_4 = \\mu_4' - 4\\mu_3'\\mu_1' + 6\\mu_2'(\\mu_1')^2 - 3(\\mu_1')^4 = 45 - 4(10)(1) + 6(4)(1)^2 - 3(1)^4 = 45 - 40 + 24 - 3 = 26$\n\n**Step 2: Measure Skewness ($\\beta_1, \\gamma_1$)**\n$$\\beta_1 = \\frac{\\mu_3^2}{\\mu_2^3} = \\frac{0^2}{3^3} = 0, \\quad \\gamma_1 = \\sqrt{\\beta_1} = 0$$\nSince $\\mu_3 = 0$ and $\\beta_1 = 0$, the distribution is **symmetrical** (zero skewness).\n\n**Step 3: Measure Kurtosis ($\\beta_2, \\gamma_2$)**\n$$\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{26}{3^2} = \\frac{26}{9} \\approx 2.8889$$\n$$\\gamma_2 = \\beta_2 - 3 = \\frac{26}{9} - 3 = -\\frac{1}{9} \\approx -0.1111$$\nSince $\\beta_2 \\approx 2.8889 < 3$ ($\\gamma_2 < 0$), the distribution is **platykurtic** (slightly flatter peak than normal).\n\n**Final Answer:** Central moments are $\\mu_2 = 3,\\; \\mu_3 = 0,\\; \\mu_4 = 26$. The distribution is **symmetrical** ($\\beta_1 = 0$) and **platykurtic** ($\\beta_2 = 26/9 \\approx 2.889 < 3$, $\\gamma_2 \\approx -0.111$).",
+      "commonMistakes": "Remember to convert moments about 4 into central moments first; using mu_4'/mu_2'^2 directly instead of mu_4/mu_2^2 gives a wrong kurtosis value."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+      "topic": "Corrected Mean & Standard Deviation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The arithmetic mean and variance of a set of 10 figures are known to be 17 and 33 respectively. Of the 10 figures, one figure (i.e., 26) was subsequently found inaccurate, and was weeded out. What is the resulting arithmetic mean and standard deviation.",
+      "solutionMarkdown": "**Given:** $n = 10,\\; \\bar{x}_{\\text{old}} = 17,\\; \\sigma^2_{\\text{old}} = 33$, and observation $26$ is removed ($n_{\\text{new}} = 9$).\n\n**Step 1: Find original $\\sum x$ and $\\sum x^2$**\n$$\\sum x_{\\text{old}} = n \\cdot \\bar{x}_{\\text{old}} = 10 \\times 17 = 170$$\n$$\\sigma^2_{\\text{old}} = \\frac{\\sum x^2_{\\text{old}}}{n} - \\bar{x}^2_{\\text{old}} \\implies \\sum x^2_{\\text{old}} = 10(33 + 17^2) = 10(33 + 289) = 3220$$\n\n**Step 2: Remove the inaccurate observation $26$**\n$$\\sum x_{\\text{new}} = 170 - 26 = 144$$\n$$\\sum x^2_{\\text{new}} = 3220 - 26^2 = 3220 - 676 = 2544$$\n\n**Step 3: Compute the resulting arithmetic mean and standard deviation ($n_{\\text{new}} = 9$)**\n$$\\bar{x}_{\\text{new}} = \\frac{144}{9} = 16$$\n$$\\sigma^2_{\\text{new}} = \\frac{\\sum x^2_{\\text{new}}}{9} - \\bar{x}^2_{\\text{new}} = \\frac{2544}{9} - 16^2 = 282.6667 - 256 = 26.6667 = \\frac{80}{3}$$\n$$\\sigma_{\\text{new}} = \\sqrt{\\frac{80}{3}} \\approx 5.1640$$\n\n**Final Answer:** Resulting arithmetic mean $= \\mathbf{16}$ and resulting standard deviation $= \\mathbf{5.164}$ (variance $= 26.67$).",
+      "commonMistakes": "When an item is weeded out, divide the updated sums by 9 (not 10) and subtract 26^2 from sum(x^2) before computing the new variance."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Linear Regression & Estimation",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "For 10 observations on price ($X$) and supply ($Y$) the following data were obtained: $\\sum X = 130$, $\\sum Y = 220$, $\\sum X^2 = 2288$, $\\sum Y^2 = 5506$, $\\sum XY = 3467$. Then estimate the value of supply when the price is 25 units.",
+      "solutionMarkdown": "To estimate supply ($Y$) for a given price ($X = 25$), we fit the **regression line of $Y$ on $X$**.\n\n**Step 1: Compute means ($n = 10$)**\n$$\\bar{X} = \\frac{130}{10} = 13, \\quad \\bar{Y} = \\frac{220}{10} = 22$$\n\n**Step 2: Compute regression coefficient $b_{YX}$**\n$$b_{YX} = \\frac{n\\sum XY - (\\sum X)(\\sum Y)}{n\\sum X^2 - (\\sum X)^2} = \\frac{10(3467) - (130)(220)}{10(2288) - 130^2}$$\n$$b_{YX} = \\frac{34670 - 28600}{22880 - 16900} = \\frac{6070}{5980} = \\frac{607}{598} \\approx 1.0151$$\n\n**Step 3: Form the regression equation of $Y$ on $X$**\n$$Y - \\bar{Y} = b_{YX}(X - \\bar{X})$$\n$$Y - 22 = 1.01505(X - 13) \\implies Y = 1.01505X + 8.8043$$\n\n**Step 4: Estimate supply $Y$ when price $X = 25$**\n$$\\hat{Y} = 22 + \\frac{607}{598}(25 - 13) = 22 + \\frac{7284}{598} \\approx 22 + 12.1806 = 34.1806$$\n\n**Final Answer:** The estimated supply when price is 25 units is **$34.18$ units**.",
+      "commonMistakes": "Use the regression line of Y on X (denominator n*sum(X^2) - (sum X)^2) to predict Y from X; using b_XY and solving for Y gives an incorrect estimate."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Spearman Rank Correlation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The rankings of ten students in two subjects $A$ and $B$ are as follows:\n\n| $A$ | 3 | 5 | 8 | 4 | 7 | 10 | 2 | 1 | 6 | 9 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $B$ | 6 | 4 | 9 | 8 | 1 | 2 | 3 | 10 | 5 | 7 |\n\nEvaluate the rank correlation coefficient.",
+      "solutionMarkdown": "Here $n = 10$ and the ranks $R_A$ and $R_B$ are already given with no ties.\n\n| Student | $R_A$ | $R_B$ | $d = R_A - R_B$ | $d^2$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 3 | 6 | -3 | 9 |\n| 2 | 5 | 4 | 1 | 1 |\n| 3 | 8 | 9 | -1 | 1 |\n| 4 | 4 | 8 | -4 | 16 |\n| 5 | 7 | 1 | 6 | 36 |\n| 6 | 10 | 2 | 8 | 64 |\n| 7 | 2 | 3 | -1 | 1 |\n| 8 | 1 | 10 | -9 | 81 |\n| 9 | 6 | 5 | 1 | 1 |\n| 10 | 9 | 7 | 2 | 4 |\n| | | | **$\\sum d = 0$** | **$\\sum d^2 = 214$** |\n\n**Apply Spearman's formula:**\n$$\\rho = 1 - \\frac{6\\sum d^2}{n(n^2 - 1)} = 1 - \\frac{6 \\times 214}{10(10^2 - 1)} = 1 - \\frac{1284}{990} = 1 - 1.29697 = -0.29697$$\n\n**Final Answer:** The Spearman rank correlation coefficient is **$\\rho = -\\frac{49}{165} \\approx -0.297$** (weak negative rank correlation).",
+      "commonMistakes": "Since the values 1 to 10 are already ranks, do not re-rank them; always verify sum(d) = 0 as an arithmetic sanity check."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Probability Distributions",
+      "topic": "Binomial Distribution",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "If on average 8 ships out of 10 arrive safely at ports, obtain mean and standard deviation of ships returning safely out of 25 ships.",
+      "solutionMarkdown": "Let $X$ denote the number of ships arriving safely out of $n = 25$ independent ships. Then $X \\sim \\text{Binomial}(n, p)$ where:\n- Probability of safe arrival (success): $p = \\frac{8}{10} = 0.8$\n- Probability of failure: $q = 1 - p = 0.2$\n- Number of trials: $n = 25$\n\n**Step 1: Mean of Binomial Distribution**\n$$\\mu = np = 25 \\times 0.8 = 20$$\n\n**Step 2: Variance and Standard Deviation**\n$$\\sigma^2 = npq = 25 \\times 0.8 \\times 0.2 = 4$$\n$$\\sigma = \\sqrt{npq} = \\sqrt{4} = 2$$\n\n**Final Answer:** Mean $= \\mathbf{20}$ ships and Standard Deviation $= \\mathbf{2}$ ships.",
+      "commonMistakes": "Do not forget to take the square root of variance (npq = 4) to obtain the standard deviation (2)."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Probability Distributions",
+      "topic": "Normal Distribution Applications",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "The average monthly sales of 5000 firms are normally distributed with mean and standard deviation Rs. 36000 and Rs. 10000 respectively. Evaluate:\na) The number of firms having sales over Rs. 40000. (3 Marks)\nb) The percentage of firms having sales between Rs. 38500 and Rs. 41000. (3 Marks)\nc) The number of firms having sales between Rs. 30000 and Rs. 40000. (3 Marks)\n\nThe relevant extract of the Area Table is given below:\n\n| $z$ | 0.25 | 0.40 | 0.5 | 0.6 |\n| :--- | :---: | :---: | :---: | :---: |\n| Area under the curve left to $z$ | 0.59871 | 0.65542 | 0.69146 | 0.72575 |",
+      "solutionMarkdown": "Let $X \\sim N(\\mu = 36000, \\sigma = 10000)$, with $N = 5000$ firms and $Z = \\frac{X - 36000}{10000}$.\n\n**a) Number of firms having sales over Rs. 40000**\n$$z = \\frac{40000 - 36000}{10000} = 0.40$$\nFrom the table, $\\Phi(0.40) = P(Z \\le 0.40) = 0.65542$.\n$$P(X > 40000) = P(Z > 0.40) = 1 - 0.65542 = 0.34458$$\nNumber of firms $= 5000 \\times 0.34458 = 1722.9 \\approx 1723$.\n\n**b) Percentage of firms having sales between Rs. 38500 and Rs. 41000**\n$$z_1 = \\frac{38500 - 36000}{10000} = 0.25, \\quad z_2 = \\frac{41000 - 36000}{10000} = 0.50$$\n$$P(38500 < X < 41000) = \\Phi(0.50) - \\Phi(0.25) = 0.69146 - 0.59871 = 0.09275$$\nPercentage $= 0.09275 \\times 100 = 9.275\\%$.\n\n**c) Number of firms having sales between Rs. 30000 and Rs. 40000**\n$$z_1 = \\frac{30000 - 36000}{10000} = -0.60, \\quad z_2 = \\frac{40000 - 36000}{10000} = 0.40$$\nBy symmetry, $\\Phi(-0.60) = 1 - \\Phi(0.60) = 1 - 0.72575 = 0.27425$.\n$$P(30000 < X < 40000) = \\Phi(0.40) - \\Phi(-0.60) = 0.65542 - 0.27425 = 0.38117$$\nNumber of firms $= 5000 \\times 0.38117 = 1905.85 \\approx 1906$.\n\n**Final Answer:** a) **$1723$ firms** ($1722.9$), b) **$9.275\\%$**, c) **$1906$ firms** ($1905.85$).",
+      "commonMistakes": "Pay attention that the table gives cumulative area LEFT of z (Phi(z)), not area from 0 to z; for negative z = -0.6, compute 1 - Phi(0.6)."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "driveId": "1ofnFThdbclis59ePtns2CRJIrRtfiLCi",
+  "clusterId": "discrete-mathematics-and-graph-theory_c1",
+  "subjectSlug": "discrete-mathematics-and-graph-theory",
+  "subjectTitle": "Discrete Mathematics & Graph Theory",
+  "courseTitle": "Discrete Mathematics and Graph Theory",
+  "courseCode": "0707210301",
+  "examType": "End-Sem",
+  "examDate": "2025-11-24",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 60,
+  "durationMinutes": 150,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary. Use of calculators is allowed.",
+      "totalMarks": 60
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Sets, Relations, Posets & Lattices",
+      "topic": "Equivalence Relations & Digraphs",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Let $X = \\{1, 2, 3, 4, 5, 6, 7\\}$ and $R = \\{(x, y) \\mid (x - y) \\text{ is divisible by } 3\\}$. Is $R$ an equivalence relation? Draw the digraph of $R$.",
+      "solutionMarkdown": "To determine whether $R$ is an **equivalence relation** on $X = \\{1, 2, 3, 4, 5, 6, 7\\}$, we check reflexivity, symmetry, and transitivity.\n\n### Step 1: Verify Equivalence Properties\n1. **Reflexive:** For every $x \\in X$, $x - x = 0 = 3 \\cdot 0$, which is divisible by $3$. Thus $(x, x) \\in R$ for all $x \\in X$. **$R$ is reflexive.**\n2. **Symmetric:** Suppose $(x, y) \\in R$. Then $x - y = 3k$ for some $k \\in \\mathbb{Z}$. Multiplying by $-1$ gives $y - x = 3(-k)$, so $3 \\mid (y - x)$ and $(y, x) \\in R$. **$R$ is symmetric.**\n3. **Transitive:** Suppose $(x, y) \\in R$ and $(y, z) \\in R$. Then $x - y = 3k_1$ and $y - z = 3k_2$ for integers $k_1, k_2$. Adding these gives:\n   $$x - z = (x - y) + (y - z) = 3(k_1 + k_2)$$\n   Hence $3 \\mid (x - z)$, so $(x, z) \\in R$. **$R$ is transitive.**\n\nSince $R$ is reflexive, symmetric, and transitive, **$R$ is an equivalence relation**.\n\n### Step 2: Equivalence Classes & Ordered Pairs\nGrouping elements of $X$ by remainder modulo $3$ yields three disjoint equivalence classes:\n- $[1] = \\{1, 4, 7\\}$\n- $[2] = \\{2, 5\\}$\n- $[3] = \\{3, 6\\}$\n\nTotal pairs in $R$ ($|R| = 3^2 + 2^2 + 2^2 = 17$):\n$$R = \\{(1,1),(4,4),(7,7),(1,4),(4,1),(1,7),(7,1),(4,7),(7,4),\\ (2,2),(5,5),(2,5),(5,2),\\ (3,3),(6,6),(3,6),(6,3)\\}$$\n\n### Step 3: Digraph of $R$\nThe digraph consists of **3 disconnected components**, where every vertex has a self-loop and every pair in the same component has bidirectional directed edges:\n\n```text\nComponent [1]: {1, 4, 7}         Component [2]: {2, 5}      Component [3]: {3, 6}\n     (loop)                           (loop)                     (loop)\n      ┌─┐                              ┌─┐                        ┌─┐\n      ▼ │                              ▼ │                        ▼ │\n     ( 1 ) <═══> ( 4 )                ( 2 ) <═══> ( 5 )          ( 3 ) <═══> ( 6 )\n       ▲           ▲                    │           │              │           │\n       └────┐ ┌────┘                    └─┘         └─┘            └─┘         └─┘\n            ▼ ▼                        (loops)     (loops)        (loops)     (loops)\n           ( 7 )\n           └─▲─┘ (loop)\n```\n*(In Component `[1]`, vertices `1`, `4`, and `7` also have bidirectional edges `1 <-> 7` and `4 <-> 7`, plus self-loops at `1`, `4`, and `7`.)*\n\n**Final Answer:** Yes, $R$ is an **equivalence relation** on $X$ partitioning it into $[1]=\\{1,4,7\\}$, $[2]=\\{2,5\\}$, and $[3]=\\{3,6\\}$, with $17$ directed edges (including self-loops on all $7$ vertices and bidirectional edges within each equivalence class).",
+      "commonMistakes": "Do not forget self-loops on all 7 vertices and bidirectional edges between non-adjacent pairs like $(1,7)$ and $(7,1)$ when drawing the digraph of an equivalence relation."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 3: Counting, Recurrence Relations & Pigeonhole Principle",
+      "topic": "Inclusion-Exclusion Principle",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "How many natural numbers below $100$ are divisible by $2$, $3$, or $7$?",
+      "solutionMarkdown": "Consider the natural numbers strictly below $100$: $U = \\{1, 2, 3, \\dots, 99\\}$ (using $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$; total $99$ numbers).\n\nLet:\n- $A$ = multiples of $2$ in $U$\n- $B$ = multiples of $3$ in $U$\n- $C$ = multiples of $7$ in $U$\n\n### Step 1: Individual Counts\n- $|A| = \\left\\lfloor \\frac{99}{2} \\right\\rfloor = 49$\n- $|B| = \\left\\lfloor \\frac{99}{3} \\right\\rfloor = 33$\n- $|C| = \\left\\lfloor \\frac{99}{7} \\right\\rfloor = 14$\n\n### Step 2: Pairwise Intersections (using $\\operatorname{lcm}$)\n- $|A \\cap B| = \\left\\lfloor \\frac{99}{\\operatorname{lcm}(2,3)} \\right\\rfloor = \\left\\lfloor \\frac{99}{6} \\right\\rfloor = 16$\n- $|A \\cap C| = \\left\\lfloor \\frac{99}{\\operatorname{lcm}(2,7)} \\right\\rfloor = \\left\\lfloor \\frac{99}{14} \\right\\rfloor = 7$\n- $|B \\cap C| = \\left\\lfloor \\frac{99}{\\operatorname{lcm}(3,7)} \\right\\rfloor = \\left\\lfloor \\frac{99}{21} \\right\\rfloor = 4$\n\n### Step 3: Triple Intersection\n- $|A \\cap B \\cap C| = \\left\\lfloor \\frac{99}{\\operatorname{lcm}(2,3,7)} \\right\\rfloor = \\left\\lfloor \\frac{99}{42} \\right\\rfloor = 2$ (specifically $42$ and $84$)\n\n### Step 4: Apply the Principle of Inclusion-Exclusion\n$$|A \\cup B \\cup C| = |A| + |B| + |C| - |A \\cap B| - |A \\cap C| - |B \\cap C| + |A \\cap B \\cap C|$$\n$$|A \\cup B \\cup C| = 49 + 33 + 14 - (16 + 7 + 4) + 2 = 96 - 27 + 2 = 71$$\n\n*(Note: Under the convention $\\mathbb{N}_0 = \\{0, 1, 2, \\dots\\}$, $0$ is also divisible by $2, 3, 7$, giving $72$.)*\n\n**Final Answer:** **$71$** natural numbers below $100$ (from $\\{1, \\dots, 99\\}$) are divisible by $2$, $3$, or $7$.",
+      "commonMistakes": "Use $99$ (not $100$) as the numerator in $\\lfloor 99 / d \\rfloor$ because the question specifies natural numbers strictly **below** $100$."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Propositional Logic & Proof Techniques",
+      "topic": "Principal Disjunctive Normal Form (PDNF)",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Obtain the PDNF for $(P \\land Q) \\lor (\\neg P \\land R) \\lor (Q \\land R)$.",
+      "solutionMarkdown": "Let $F(P, Q, R) = (P \\land Q) \\lor (\\neg P \\land R) \\lor (Q \\land R)$.\n\n### Method 1: Algebraic Expansion to Minterms\nIntroduce the missing variable in each term using the identity $X \\lor \\neg X \\equiv \\mathbf{T}$:\n\n1. **First term $(P \\land Q)$** (missing $R$):\n   $$(P \\land Q) \\land (R \\lor \\neg R) \\equiv (P \\land Q \\land R) \\lor (P \\land Q \\land \\neg R)$$\n2. **Second term $(\\neg P \\land R)$** (missing $Q$):\n   $$(\\neg P \\land R) \\land (Q \\lor \\neg Q) \\equiv (\\neg P \\land Q \\land R) \\lor (\\neg P \\land \\neg Q \\land R)$$\n3. **Third term $(Q \\land R)$** (missing $P$):\n   $$(Q \\land R) \\land (P \\lor \\neg P) \\equiv (P \\land Q \\land R) \\lor (\\neg P \\land Q \\land R)$$\n\nCombining all terms and removing duplicates via idempotence ($A \\lor A \\equiv A$):\n$$\\text{PDNF} = (\\neg P \\land \\neg Q \\land R) \\lor (\\neg P \\land Q \\land R) \\lor (P \\land Q \\land \\neg R) \\lor (P \\land Q \\land R)$$\n\n### Method 2: Truth Table Verification\n| $P$ | $Q$ | $R$ | $P \\land Q$ | $\\neg P \\land R$ | $Q \\land R$ | $F$ | Minterm |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |\n| 0 | 0 | 0 | 0 | 0 | 0 | **0** | — |\n| 0 | 0 | 1 | 0 | 1 | 0 | **1** | $m_1: \\neg P \\land \\neg Q \\land R$ |\n| 0 | 1 | 0 | 0 | 0 | 0 | **0** | — |\n| 0 | 1 | 1 | 0 | 1 | 1 | **1** | $m_3: \\neg P \\land Q \\land R$ |\n| 1 | 0 | 0 | 0 | 0 | 0 | **0** | — |\n| 1 | 0 | 1 | 0 | 0 | 0 | **0** | — |\n| 1 | 1 | 0 | 1 | 0 | 0 | **1** | $m_6: P \\land Q \\land \\neg R$ |\n| 1 | 1 | 1 | 1 | 0 | 1 | **1** | $m_7: P \\land Q \\land R$ |\n\n**Final Answer:** The PDNF is $(\\neg P \\land \\neg Q \\land R) \\lor (\\neg P \\land Q \\land R) \\lor (P \\land Q \\land \\neg R) \\lor (P \\land Q \\land R)$, or $\\sum m(1, 3, 6, 7)$.",
+      "commonMistakes": "Every minterm in a 3-variable PDNF must contain **all three** literals ($P, Q, R$ or their negations); do not leave 2-literal product terms unexpanded."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Propositional Logic & Proof Techniques",
+      "topic": "Converse, Inverse & Contrapositive",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Give the converse, inverse and contrapositive of the proposition $P \\to (Q \\land R)$.",
+      "solutionMarkdown": "For a conditional statement of the form $A \\to B$, where here the antecedent is $A = P$ and the consequent is $B = (Q \\land R)$:\n\n1. **Converse ($B \\to A$):** Swap antecedent and consequent:\n   $$(Q \\land R) \\to P$$\n\n2. **Inverse ($\\neg A \\to \\neg B$):** Negate both antecedent and consequent:\n   $$\\neg P \\to \\neg (Q \\land R)$$\n   Applying De Morgan's Law ($\\neg(Q \\land R) \\equiv \\neg Q \\lor \\neg R$), this is equivalently:\n   $$\\neg P \\to (\\neg Q \\lor \\neg R)$$\n\n3. **Contrapositive ($\\neg B \\to \\neg A$):** Swap and negate both parts (logically equivalent to the original proposition):\n   $$\\neg (Q \\land R) \\to \\neg P$$\n   Applying De Morgan's Law, this simplifies to:\n   $$(\\neg Q \\lor \\neg R) \\to \\neg P$$\n\n| Form | Template | Expression | Equivalent Simplified Form |\n| :--- | :--- | :--- | :--- |\n| **Original** | $A \\to B$ | $P \\to (Q \\land R)$ | $P \\to (Q \\land R)$ |\n| **Converse** | $B \\to A$ | $(Q \\land R) \\to P$ | $(Q \\land R) \\to P$ |\n| **Inverse** | $\\neg A \\to \\neg B$ | $\\neg P \\to \\neg(Q \\land R)$ | $\\neg P \\to (\\neg Q \\lor \\neg R)$ |\n| **Contrapositive** | $\\neg B \\to \\neg A$ | $\\neg(Q \\land R) \\to \\neg P$ | $(\\neg Q \\lor \\neg R) \\to \\neg P$ |\n\n**Final Answer:** Converse: $(Q \\land R) \\to P$; Inverse: $\\neg P \\to (\\neg Q \\lor \\neg R)$; Contrapositive: $(\\neg Q \\lor \\neg R) \\to \\neg P$.",
+      "commonMistakes": "When negating $(Q \\land R)$ in the inverse and contrapositive, remember De Morgan's Law turns $\\land$ into $\\lor$: $\\neg(Q \\land R) \\equiv \\neg Q \\lor \\neg R$, not $\\neg Q \\land \\neg R$."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Counting, Recurrence Relations & Pigeonhole Principle",
+      "topic": "Permutations & Combinations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "A Club consists of $20$ members, of which $9$ are male and $11$ are female. Seven members will be selected to form an event-planning committee. How many committees of $4$ females and $3$ males can be formed?",
+      "solutionMarkdown": "Since committee selection is order-independent, we use combinations:\n\n- Total females $= 11$, number of females to choose $= 4$.\n- Total males $= 9$, number of males to choose $= 3$.\n\n### Step 1: Choose $4$ Females from $11$\n$$\\binom{11}{4} = \\frac{11!}{4!\\,7!} = \\frac{11 \\times 10 \\times 9 \\times 8}{4 \\times 3 \\times 2 \\times 1} = 11 \\times 10 \\times 3 = 330$$\n\n### Step 2: Choose $3$ Males from $9$\n$$\\binom{9}{3} = \\frac{9!}{3!\\,6!} = \\frac{9 \\times 8 \\times 7}{3 \\times 2 \\times 1} = 3 \\times 4 \\times 7 = 84$$\n\n### Step 3: Total Committees (Product Rule)\n$$\\text{Total committees} = \\binom{11}{4} \\times \\binom{9}{3} = 330 \\times 84 = 27{,}720$$\n\n**Final Answer:** **$27{,}720$** committees of $4$ females and $3$ males can be formed.",
+      "commonMistakes": "Use combinations ($C(n,r)$) rather than permutations ($P(n,r)$) because committee members have no distinct ranks or ordered roles, and multiply—do not add—the independent choices."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Graph Theory Fundamentals, Isomorphism & Coloring",
+      "topic": "Adjacency Matrices & Graph Isomorphism",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Find the adjacency matrix of graphs $G_1$ and $G_2$ and hence determine whether these graphs are isomorphic or not.\n\n```text\nGraph G1 (vertices {a, b, c, d, e}):\n  Edges: (a,b), (a,d), (b,c), (b,d), (b,e), (c,d), (c,e)\n\nGraph G2 (vertices {1, 2, 3, 4, 5}):\n  Edges: (1,2), (1,4), (1,5), (2,4), (3,4), (3,5), (4,5)\n```",
+      "solutionMarkdown": "### Step 1: Adjacency Matrices in Natural Vertex Order\nFor $G_1$ with vertex order $(a, b, c, d, e)$:\n$$A(G_1) = \\begin{pmatrix}\n0 & 1 & 0 & 1 & 0 \\\\\n1 & 0 & 1 & 1 & 1 \\\\\n0 & 1 & 0 & 1 & 1 \\\\\n1 & 1 & 1 & 0 & 0 \\\\\n0 & 1 & 1 & 0 & 0\n\\end{pmatrix}$$\n\nFor $G_2$ with vertex order $(1, 2, 3, 4, 5)$:\n$$A(G_2) = \\begin{pmatrix}\n0 & 1 & 0 & 1 & 1 \\\\\n1 & 0 & 0 & 1 & 0 \\\\\n0 & 0 & 0 & 1 & 1 \\\\\n1 & 1 & 1 & 0 & 1 \\\\\n1 & 0 & 1 & 1 & 0\n\\end{pmatrix}$$\n\n### Step 2: Check Graph Invariants\n- **Number of vertices:** $|V(G_1)| = |V(G_2)| = 5$.\n- **Number of edges:** $|E(G_1)| = |E(G_2)| = 7$.\n- **Degree sequences:**\n  - $G_1$: $\\deg(b)=4,\\ \\deg(c)=3,\\ \\deg(d)=3,\\ \\deg(a)=2,\\ \\deg(e)=2 \\implies (4, 3, 3, 2, 2)$.\n  - $G_2$: $\\deg(4)=4,\\ \\deg(1)=3,\\ \\deg(5)=3,\\ \\deg(2)=2,\\ \\deg(3)=2 \\implies (4, 3, 3, 2, 2)$.\n\n### Step 3: Construct Bijection & Verify Adjacency Matrix Match\nMatching unique degrees and neighbor degrees:\n- $b$ (deg $4$) $\\longleftrightarrow 4$ (deg $4$)\n- $a$ (deg $2$, neighbors $\\{b, d\\}$ of deg $4, 3$) $\\longleftrightarrow 2$ (deg $2$, neighbors $\\{4, 1\\}$ of deg $4, 3$)\n- $d$ (deg $3$, neighbor of $a$) $\\longleftrightarrow 1$ (deg $3$, neighbor of $2$)\n- $c$ (remaining deg $3$) $\\longleftrightarrow 5$ (remaining deg $3$)\n- $e$ (remaining deg $2$, neighbors $\\{b, c\\}$) $\\longleftrightarrow 3$ (remaining deg $2$, neighbors $\\{4, 5\\}$)\n\nSo define $f: V(G_1) \\to V(G_2)$ by:\n$$f(a)=2,\\quad f(b)=4,\\quad f(c)=5,\\quad f(d)=1,\\quad f(e)=3$$\n\nReordering rows and columns of $A(G_2)$ in the mapped sequence $(2, 4, 5, 1, 3)$ gives:\n$$A'(G_2) = \\begin{pmatrix}\n0 & 1 & 0 & 1 & 0 \\\\\n1 & 0 & 1 & 1 & 1 \\\\\n0 & 1 & 0 & 1 & 1 \\\\\n1 & 1 & 1 & 0 & 0 \\\\\n0 & 1 & 1 & 0 & 0\n\\end{pmatrix} = A(G_1)$$\n\nBecause there exists a permutation matrix $P$ such that $P A(G_1) P^T = A(G_2)$, every edge is preserved.\n\n**Final Answer:** **$G_1$ and $G_2$ are isomorphic** under the bijection $a \\leftrightarrow 2,\\ b \\leftrightarrow 4,\\ c \\leftrightarrow 5,\\ d \\leftrightarrow 1,\\ e \\leftrightarrow 3$, producing identical reordered adjacency matrices.",
+      "commonMistakes": "Do not conclude two graphs are non-isomorphic merely because $A(G_1) \\neq A(G_2)$ in their given labeling—you must test whether a row/column permutation aligns the matrices."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Graph Theory Fundamentals, Isomorphism & Coloring",
+      "topic": "Chromatic Polynomial & Chromatic Number",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Find the chromatic polynomial of the given graph, hence find its chromatic number.\n\n```text\n      (v2)\n     / | \\\n  (v1) |  \\\n     \\ |   (v5)\n      (v3) /\n     (with v2—v4 and v3—v4 as well)\n\nExplicit graph: 5 vertices {v1, v2, v3, v4, v5}\nEdges: (v1,v2), (v1,v3), (v2,v4), (v3,v4), (v2,v5), (v3,v5)  [i.e., K_{2,3}]\n```",
+      "solutionMarkdown": "Label the top and bottom vertices as $A = \\{v_2, v_3\\}$ and the left, inner-right, and far-right vertices as $B = \\{v_1, v_4, v_5\\}$. Every vertex in $A$ is connected to every vertex in $B$, and there are no edges inside $A$ or inside $B$, so the graph is the complete bipartite graph $G \\cong K_{2,3}$ ($|V|=5, |E|=6$).\n\n### Step 1: Derive Chromatic Polynomial $P(G, k)$\nAssume $k$ available colors ($k \\ge 1$). Color $v_2$ and $v_3$ first, considering two mutually exclusive cases:\n\n1. **Case 1 ($v_2$ and $v_3$ have the SAME color):**\n   - Choices for $(v_2, v_3)$: $k$ ways.\n   - Each of $v_1, v_4, v_5$ cannot use that single color, leaving $(k - 1)$ choices each: $(k - 1)^3$ ways.\n   - Subtotal: $k(k - 1)^3$.\n\n2. **Case 2 ($v_2$ and $v_3$ have DIFFERENT colors):**\n   - Choices for $(v_2, v_3)$: $k(k - 1)$ ways.\n   - Each of $v_1, v_4, v_5$ cannot use either of those $2$ colors, leaving $(k - 2)$ choices each: $(k - 2)^3$ ways.\n   - Subtotal: $k(k - 1)(k - 2)^3$.\n\nSumming both cases gives the chromatic polynomial:\n$$P(G, k) = k(k - 1)^3 + k(k - 1)(k - 2)^3$$\n$$P(G, k) = k(k - 1)\\left[(k - 1)^2 + (k - 2)^3\\right]$$\nExpanding inside the brackets:\n$$(k^2 - 2k + 1) + (k^3 - 6k^2 + 12k - 8) = k^3 - 5k^2 + 10k - 7$$\nMultiplying by $k(k - 1) = k^2 - k$:\n$$P(G, k) = k^5 - 6k^4 + 15k^3 - 17k^2 + 7k$$\n*(Sanity checks: degree $= |V| = 5$, leading coefficient $= 1$, coefficient of $k^4 = -|E| = -6$, alternating signs.)*\n\n### Step 2: Find the Chromatic Number $\\chi(G)$\nEvaluate $P(G, k)$ at the smallest positive integers:\n- $P(G, 1) = 1 - 6 + 15 - 17 + 7 = 0$ (no valid $1$-coloring).\n- $P(G, 2) = 2(1)[1^2 + 0^3] = 2 > 0$ (two valid $2$-colorings).\n\nTherefore, $\\chi(G) = 2$ (consistent with $K_{2,3}$ being a bipartite graph with at least one edge).\n\n**Final Answer:** Chromatic polynomial $P(G, k) = k(k - 1)^3 + k(k - 1)(k - 2)^3 = k^5 - 6k^4 + 15k^3 - 17k^2 + 7k$, and chromatic number **$\\chi(G) = 2$**.",
+      "commonMistakes": "Do not split only on $v_1$ or treat the two cycles $(v_1,v_2,v_4,v_3)$ and $(v_4,v_2,v_5,v_3)$ independently without conditioning on whether the shared vertices $v_2, v_3$ share a color."
+    },
+    {
+      "qNo": "8",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Graph Algorithms & Traversals",
+      "topic": "Dijkstra's Shortest Path Algorithm",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Applying Dijkstra's Algorithm, find the shortest path to all vertices from the vertex $S$ (also mention the path).\n\n```text\nDirected weighted graph on vertices {S, a, b, c, d, e}:\n  S -> a (1),  S -> b (5)\n  a -> b (2),  a -> c (2),  a -> d (1)\n  b -> d (2)\n  c -> d (3),  c -> e (1)\n  d -> e (2)\n```",
+      "solutionMarkdown": "We initialize $d[S] = 0$, $d[v] = \\infty$ for all $v \\neq S$, and $\\text{pred}[v] = \\text{null}$. At each step, we select the unvisited vertex $u$ with the smallest tentative distance $d[u]$ and relax its outgoing edges $(u \\to v, w)$.\n\n### Step-by-Step Execution Table\n\n| Step | Finalized Vertex $u$ | $d[S]$ | $d[a]$ | $d[b]$ | $d[c]$ | $d[d]$ | $d[e]$ | Relaxations Performed |\n| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |\n| Init | — | **0** | $\\infty$ | $\\infty$ | $\\infty$ | $\\infty$ | $\\infty$ | Source $S$ initialized to $0$ |\n| 1 | **$S$** ($0$) | **0** | 1 $(S)$ | 5 $(S)$ | $\\infty$ | $\\infty$ | $\\infty$ | $S \\to a\\,(1)$, $S \\to b\\,(5)$ |\n| 2 | **$a$** ($1$) | **0** | **1** $(S)$ | 3 $(a)$ | 3 $(a)$ | 2 $(a)$ | $\\infty$ | $b: \\min(5, 1+2)=3$; $c: 1+2=3$; $d: 1+1=2$ |\n| 3 | **$d$** ($2$) | **0** | **1** $(S)$ | 3 $(a)$ | 3 $(a)$ | **2** $(a)$ | 4 $(d)$ | $d \\to e$: $2+2=4$ |\n| 4 | **$b$** ($3$) | **0** | **1** $(S)$ | **3** $(a)$ | 3 $(a)$ | **2** $(a)$ | 4 $(d)$ | $b \\to d$: $3+2=5 \\not< 2$ (no change) |\n| 5 | **$c$** ($3$) | **0** | **1** $(S)$ | **3** $(a)$ | **3** $(a)$ | **2** $(a)$ | 4 $(d/c)$ | $c \\to d$: $3+3=6 \\not< 2$; $c \\to e$: $3+1=4$ (tie with $4$) |\n| 6 | **$e$** ($4$) | **0** | **1** $(S)$ | **3** $(a)$ | **3** $(a)$ | **2** $(a)$ | **4** | No outgoing edges |\n\n### Shortest Distances and Paths from $S$\n\n| Target Vertex | Shortest Distance | Shortest Path |\n| :---: | :---: | :--- |\n| $S$ | $0$ | $S$ |\n| $a$ | $1$ | $S \\to a$ |\n| $b$ | $3$ | $S \\to a \\to b$ |\n| $c$ | $3$ | $S \\to a \\to c$ |\n| $d$ | $2$ | $S \\to a \\to d$ |\n| $e$ | $4$ | $S \\to a \\to d \\to e$ *(or $S \\to a \\to c \\to e$, both length $4$)* |\n\n**Final Answer:** Shortest distances from $S$ are $d(S)=0$, $d(a)=1\\,(S \\to a)$, $d(b)=3\\,(S \\to a \\to b)$, $d(c)=3\\,(S \\to a \\to c)$, $d(d)=2\\,(S \\to a \\to d)$, and $d(e)=4\\,(S \\to a \\to d \\to e\\text{ or }S \\to a \\to c \\to e)$.",
+      "commonMistakes": "Watch the edge directions carefully ($a \\to b$ goes downward, not upward) and remember to list both the shortest distance and the reconstructed path for every vertex."
+    },
+    {
+      "qNo": "9",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Graph Algorithms & Traversals",
+      "topic": "Graph Traversals: DFS and BFS",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Find the DFS and BFS for the given graph starting at $a$.\n\n```text\nPetersen graph on 10 vertices {a, b, c, d, e, f, g, h, i, j}:\n  Outer 5-cycle: a—b—c—d—e—a\n  Spokes:        a—f, b—g, c—h, d—i, e—j\n  Inner 5-star:  f—h—j—g—i—f\n```",
+      "solutionMarkdown": "Using alphabetical tie-breaking for neighbor selection, the adjacency lists are:\n- $a: [b, e, f]$, $b: [a, c, g]$, $c: [b, d, h]$, $d: [c, e, i]$, $e: [a, d, j]$\n- $f: [a, h, i]$, $g: [b, i, j]$, $h: [c, f, j]$, $i: [d, f, g]$, $j: [e, g, h]$\n\n### 1. Breadth-First Search (BFS) Starting at $a$ (Queue-Based)\n\n| Step | Dequeued | Unvisited Neighbors Enqueued | Queue After Step | Visited Order So Far |\n| :---: | :---: | :--- | :--- | :--- |\n| 0 | — | Start at $a$ | $[a]$ | $a$ |\n| 1 | $a$ | $b, e, f$ | $[b, e, f]$ | $a, b, e, f$ |\n| 2 | $b$ | $c, g$ | $[e, f, c, g]$ | $a, b, e, f, c, g$ |\n| 3 | $e$ | $d, j$ | $[f, c, g, d, j]$ | $a, b, e, f, c, g, d, j$ |\n| 4 | $f$ | $h, i$ | $[c, g, d, j, h, i]$ | $a, b, e, f, c, g, d, j, h, i$ |\n| 5–10 | $c, g, d, j, h, i$ | None (all neighbors visited) | $[]$ | $a, b, e, f, c, g, d, j, h, i$ |\n\n- **BFS Order:** $a, b, e, f, c, g, d, j, h, i$\n\n### 2. Depth-First Search (DFS) Starting at $a$ (Recursive / Alphabetical)\n\n| Step | Current Vertex | Next Unvisited Neighbor | Action |\n| :---: | :---: | :---: | :--- |\n| 1 | $a$ | $b$ | Visit $a \\to b$ |\n| 2 | $b$ | $c$ | Visit $c$ |\n| 3 | $c$ | $d$ | Visit $d$ |\n| 4 | $d$ | $e$ | Visit $e$ |\n| 5 | $e$ | $j$ ($a, d$ already visited) | Visit $j$ |\n| 6 | $j$ | $g$ | Visit $g$ |\n| 7 | $g$ | $i$ ($b, j$ visited) | Visit $i$ |\n| 8 | $i$ | $f$ ($d, g$ visited) | Visit $f$ |\n| 9 | $f$ | $h$ ($a, i$ visited) | Visit $h$ |\n| 10 | $h$ | None ($c, f, j$ all visited) | Backtrack completely to $a$; terminate |\n\n- **DFS Order:** $a, b, c, d, e, j, g, i, f, h$\n\n*(Note: If an explicit iterative stack pushing neighbors in forward alphabetical order is used instead of recursion, it visits the reverse order $[a, f, i, g, j, h, c, d, e, b]$; stating the tie-breaking rule makes the trace unambiguous.)*\n\n**Final Answer:** Starting at $a$ (alphabetical neighbor order), **BFS** is **$a, b, e, f, c, g, d, j, h, i$** and **DFS** is **$a, b, c, d, e, j, g, i, f, h$**.",
+      "commonMistakes": "Always state your tie-breaking convention (alphabetical order) and mark vertices as visited when **enqueued** in BFS so you do not push duplicates onto the queue."
+    }
+  ]
+}

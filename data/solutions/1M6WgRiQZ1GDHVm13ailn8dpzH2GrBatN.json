@@ -1,0 +1,172 @@
+{
+  "driveId": "1M6WgRiQZ1GDHVm13ailn8dpzH2GrBatN",
+  "clusterId": "data-structures-and-algorithms_c3",
+  "subjectSlug": "data-structures-and-algorithms",
+  "subjectTitle": "Data Structures and Algorithms",
+  "courseTitle": "Data Structures and Algorithms",
+  "courseCode": "0707220302",
+  "examType": "Backlog",
+  "examDate": "2026-06-12",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Attempt All the Questions",
+      "totalMarks": 10
+    },
+    {
+      "name": "Section - B",
+      "rule": "Attempt All the Questions",
+      "totalMarks": 35
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Selection Sort Pass-by-Pass Trace",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "After two passes of Selection Sort on A=[29,10,14,37,13], what does A look like?",
+      "solutionMarkdown": "Initial array: `A = [29, 10, 14, 37, 13]`\n\n1. **Pass 1 ($i = 0$):** Find minimum in `A[0..4]` (`[29, 10, 14, 37, 13]`): minimum is **`10`** at index $1$.\n   - Swap `A[0]` (`29`) and `A[1]` (`10`) $\\implies$ **`[10, 29, 14, 37, 13]`**.\n2. **Pass 2 ($i = 1$):** Find minimum in `A[1..4]` (`[29, 14, 37, 13]`): minimum is **`13`** at index $4$.\n   - Swap `A[1]` (`29`) and `A[4]` (`13`) $\\implies$ **`[10, 13, 14, 37, 29]`**.\n\n**Final Answer:** After two passes of Selection Sort, $A = [10, 13, 14, 37, 29]$.",
+      "commonMistakes": "Selection Sort swaps only *once per pass* (the global minimum of the unsorted suffix into position `i`), unlike Bubble Sort or Insertion Sort."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linked Lists & Stacks",
+      "topic": "Singly Linked List Node Struct & Syntax",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the structure definition (struct) and syntax for a singly linked list node that stores an integer value.",
+      "solutionMarkdown": "### C Structure Definition (Self-Referential Struct)\n```c\nstruct Node {\n    int data;           // stores the integer payload\n    struct Node *next;  // pointer to the next Node in the list\n};\n```\n\n### Optional `typedef` & Dynamic Node Allocation Syntax\n```c\ntypedef struct Node {\n    int data;\n    struct Node *next;\n} Node;\n\n// Creating a node dynamically:\nNode *newNode = (Node *)malloc(sizeof(Node));\nnewNode->data = 10;\nnewNode->next = NULL;\n```\n\n**Final Answer:** A singly linked list node in C is defined using a self-referential struct `struct Node { int data; struct Node *next; };`.",
+      "commonMistakes": "Inside the struct body, you must write `struct Node *next;` (not just `Node *next;` if `typedef` hasn't finished declaring the alias yet)."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Trees & Threaded Binary Trees",
+      "topic": "Perfect vs Complete Binary Tree",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between a perfect binary tree and a complete binary tree.",
+      "solutionMarkdown": "| Feature | Perfect Binary Tree | Complete Binary Tree |\n| :--- | :--- | :--- |\n| **Definition** | Every internal node has **exactly 2 children** AND **all leaves lie at the exact same level**. | Every level except possibly the last is completely filled, and all last-level nodes are packed **as far left as possible**. |\n| **Node Count (Height $h$)** | Exactly $2^{h+1} - 1$ nodes. | Between $2^h$ and $2^{h+1} - 1$ nodes. |\n| **Relationship** | Every perfect binary tree is automatically complete. | A complete binary tree is *not* necessarily perfect. |\n| **Example** | `A(B(D,E), C(F,G))` (7 nodes). | `A(B(D,E), C(F,-))` (6 nodes, left-filled). |\n\n**Final Answer:** A perfect binary tree has all internal nodes of degree 2 and all leaves at the same depth ($2^{h+1}-1$ nodes), whereas a complete binary tree only requires all levels above the last to be full and the last level filled from left to right.",
+      "commonMistakes": "Do not confuse a *full/strict* binary tree (0 or 2 children per node) with a *perfect* or *complete* binary tree."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Graphs, Traversals & Shortest Paths",
+      "topic": "Adjacency Matrix vs Adjacency List",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Compare adjacency matrix and adjacency list representations of graphs.",
+      "solutionMarkdown": "| Metric | Adjacency Matrix | Adjacency List |\n| :--- | :--- | :--- |\n| **Representation** | $V \\times V$ 2D array `M[u][v]` storing `1/weight` or `0`. | Array of $V$ linked lists/vectors storing each vertex's neighbors. |\n| **Space Complexity** | $O(V^2)$ (independent of $E$). | $O(V + E)$ (proportional to actual edges). |\n| **Check Edge $(u, v)$** | $O(1)$ direct lookup. | $O(\\deg(u))$ linear scan of $u$'s list. |\n| **Iterate Neighbors of $u$** | $O(V)$ (must scan entire row). | $O(\\deg(u))$ (visits only incident edges). |\n| **Best Suited For** | **Dense graphs** ($E \\approx V^2$). | **Sparse graphs** ($E \\ll V^2$). |\n\n**Final Answer:** Adjacency matrices use $O(V^2)$ space with $O(1)$ edge lookup (best for dense graphs), whereas adjacency lists use $O(V+E)$ space and $O(\\deg(u))$ neighbor iteration (best for sparse graphs).",
+      "commonMistakes": "Remember BFS/DFS take $O(V + E)$ on an adjacency list but $O(V^2)$ on an adjacency matrix."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: AVL Trees, Heaps & Symbol Tables",
+      "topic": "Applications of Symbol Tables",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "State any two applications of symbol tables.",
+      "solutionMarkdown": "A **symbol table** is an associative dictionary data structure storing `(key, value/attributes)` pairs with fast lookup, insert, and delete (typically via hash tables or balanced BSTs).\n\n### Two Key Applications\n1. **Compilers (Lexical, Syntax & Semantic Analysis):** Stores identifiers (variables, functions, constants) along with their **data type, scope level, memory offset, and declaration status** to perform type-checking and code generation.\n2. **Assemblers & Linkers:** Maps **symbolic labels and function names** to resolved memory addresses so forward jumps and external library references can be linked accurately.\n\n*(Additional examples: Interpreter variable-scope environments, DNS hostname-to-IP lookup tables, and auto-complete dictionaries.)*\n\n**Final Answer:** Two primary applications of symbol tables are (1) **compilers** (tracking variable types, scopes, and offsets) and (2) **assemblers/linkers** (resolving symbolic labels to memory addresses).",
+      "commonMistakes": "Explain *what metadata* is mapped to each symbol (type, scope, address), rather than writing one-word answers."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Quick Sort Algorithm & 4-Partition Trace",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Consider the array: A=[9,3,7,6,2,8]. The array is sorted using Quick Sort, where the first element of each sub-array is always chosen as the pivot. Write the Quick Sort algorithm (partitioning version) and trace the execution to show the state of the array after the fourth partition step.",
+      "solutionMarkdown": "### 1. Quick Sort Algorithm (First-Element Pivot Partitioning)\n```c\nint partition(int A[], int low, int high) {\n    int pivot = A[low];\n    int i = low + 1;\n    int j = high;\n\n    while (1) {\n        while (i <= high && A[i] <= pivot) i++;\n        while (j >= low + 1 && A[j] > pivot) j--;\n        if (i < j) {\n            swap(&A[i], &A[j]);\n        } else {\n            break;\n        }\n    }\n    swap(&A[low], &A[j]); // place pivot in its sorted index j\n    return j;\n}\n\nvoid quickSort(int A[], int low, int high) {\n    if (low < high) {\n        int pIdx = partition(A, low, high);\n        quickSort(A, low, pIdx - 1);\n        quickSort(A, pIdx + 1, high);\n    }\n}\n```\n\n### 2. Step-by-Step Execution Trace on `A = [9, 3, 7, 6, 2, 8]`\n- **Initial Array:** `[9, 3, 7, 6, 2, 8]`\n- **Partition Step 1 (`low = 0, high = 5`, subarray `[9, 3, 7, 6, 2, 8]`, `pivot = 9`):**\n  - `i` scans right past `3, 7, 6, 2, 8` and stops at $i = 6 > \\text{high}$.\n  - `j` starts at $5$ (`A[5] = 8 <= 9`). Since $i > j$, swap `A[0]` (`9`) and `A[5]` (`8`).\n  - **Array after Partition 1:** **`[8, 3, 7, 6, 2, 9]`** (`pivot = 9` fixed at index $5$). Recurse left on `[0..4]`.\n- **Partition Step 2 (`low = 0, high = 4`, subarray `[8, 3, 7, 6, 2]`, `pivot = 8`):**\n  - `i` scans right past `3, 7, 6, 2` and stops at $i = 5 > \\text{high}$.\n  - `j` stays at $4$ (`A[4] = 2 <= 8`). Swap `A[0]` (`8`) and `A[4]` (`2`).\n  - **Array after Partition 2:** **`[2, 3, 7, 6, 8, 9]`** (`pivot = 8` fixed at index $4$). Recurse left on `[0..3]`.\n- **Partition Step 3 (`low = 0, high = 3`, subarray `[2, 3, 7, 6]`, `pivot = 2`):**\n  - `i` stops at $1$ (`3 > 2`); `j` scans left past `6, 7, 3` and stops at $j = 0$ (`2 <= 2`).\n  - Since $i > j$, swap `A[0]` with `A[0]` (no change).\n  - **Array after Partition 3:** **`[2, 3, 7, 6, 8, 9]`** (`pivot = 2` fixed at index $0$). Recurse right on `[1..3]`.\n- **Partition Step 4 (`low = 1, high = 3`, subarray `[3, 7, 6]`, `pivot = 3`):**\n  - `i` stops at $2$ (`7 > 3`); `j` scans left past `6, 7` and stops at $j = 1$ (`3 <= 3`).\n  - Since $i > j$, swap `A[1]` with `A[1]` (no change).\n  - **Array after Partition 4:** **`[2, 3, 7, 6, 8, 9]`** (`pivot = 3` fixed at index $1$).\n\n*(Note: One final Partition Step 5 on `[7, 6]` completes the sort to `[2, 3, 6, 7, 8, 9]`.)*\n\n**Final Answer:** After the fourth partition step, the state of the array is **`[2, 3, 7, 6, 8, 9]`**.",
+      "commonMistakes": "Only call `partition` when `low < high`; do not count single-element base cases (`[2]` or empty right subarrays) as partition steps."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linked Lists & Stacks",
+      "topic": "Linked-List Stack Representation & PUSH/POP",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Draw the lists representation of a stack and write the logic for both PUSH and POP operations.",
+      "solutionMarkdown": "### 1. Singly Linked List Representation of a Stack\nA linked stack uses a singly linked list where the **`top` pointer always points to the head node** (the most recently pushed element). All insertions (`PUSH`) and deletions (`POP`) occur at `top` in $O(1)$ time, eliminating fixed-capacity overflow limits.\n\n```text\n   top\n    |\n    v\n +----+------+     +----+------+     +----+------+\n | 30 | next | --> | 20 | next | --> | 10 | NULL |\n +----+------+     +----+------+     +----+------+\n   (Top / Head)                        (Bottom)\n```\n\n### 2. Logic & Algorithm for `PUSH(val)`\n1. Allocate memory for `newNode`.\n2. If `newNode == NULL`, report **Stack Overflow** (heap full) and return.\n3. Set `newNode->data = val`.\n4. Link `newNode->next = top`.\n5. Update `top = newNode`.\n\n### 3. Logic & Algorithm for `POP()`\n1. If `top == NULL`, report **Stack Underflow** (empty stack) and return.\n2. Save `temp = top` and `val = temp->data`.\n3. Advance `top = top->next`.\n4. Free `temp` to prevent memory leaks and return `val`.\n\n### 4. C Implementation & Complexity\n```c\nstruct Node { int data; struct Node *next; };\nstruct Node *top = NULL;\n\nvoid push(int val) {\n    struct Node *newNode = (struct Node *)malloc(sizeof(struct Node));\n    if (!newNode) { printf(\"Overflow\\n\"); return; }\n    newNode->data = val;\n    newNode->next = top;\n    top = newNode;\n}\n\nint pop() {\n    if (!top) { printf(\"Underflow\\n\"); return -1; }\n    struct Node *temp = top;\n    int val = temp->data;\n    top = top->next;\n    free(temp);\n    return val;\n}\n```\n- **Time Complexity:** Both `PUSH` and `POP` run in **$O(1)$** time.\n\n**Final Answer:** In a linked-list stack, `top` references the head node; `PUSH` prepends a node (`newNode->next = top; top = newNode`) and `POP` detaches and frees `top` (`top = top->next`) in $O(1)$ time.",
+      "commonMistakes": "Always label `top` clearly in the diagram and free the popped node in `POP` to avoid memory leaks."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Trees & Threaded Binary Trees",
+      "topic": "Binary Tree Traversals on Given Tree",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Summarize and perform all the binary tree traversals on the given binary tree and write the correct sequence of nodes for each traversal.\n\n```text\n            A\n          /   \\\n         B     C\n        / \\   / \\\n       D   F G   H\n      / \\     \\\n     I   J     K\n```",
+      "solutionMarkdown": "### Given Binary Tree from Paper\n```text\n            A\n          /   \\\n         B     C\n        / \\   / \\\n       D   F G   H\n      / \\     \\\n     I   J     K\n```\n*(Children map: `A -> (B, C)`, `B -> (D, F)`, `C -> (G, H)`, `D -> (I, J)`, `G -> (-, K)`, leaves `I, J, F, K, H`.)*\n\n### Summary of Binary Tree Traversals\n| Traversal | Visiting Rule | Primary Use Case |\n| :--- | :--- | :--- |\n| **Preorder (NLR)** | Root $\\to$ Left $\\to$ Right | Tree copying / serialization, prefix expressions |\n| **Inorder (LNR)** | Left $\\to$ Root $\\to$ Right | Sorted order in BSTs, infix expressions |\n| **Postorder (LRN)** | Left $\\to$ Right $\\to$ Root | Tree deletion, postfix evaluation, folder size calculation |\n| **Level-Order (BFS)** | Level by level, left to right (Queue) | Shortest path / breadth-wise serialization |\n\n### Step-by-Step Traversal Sequences\n1. **Preorder (`Root -> Left -> Right`):**\n   - `A`, then left subtree `B -> D -> I -> J -> F`, then right subtree `C -> G -> K -> H`\n   - **Preorder:** **`A, B, D, I, J, F, C, G, K, H`**\n2. **Inorder (`Left -> Root -> Right`):**\n   - Left subtree of `B` (`I, D, J`), then `B`, then `F`, then root `A`, then `G` (`left` empty, `G`, right `K`), then `C`, then `H`\n   - **Inorder:** **`I, D, J, B, F, A, G, K, C, H`**\n3. **Postorder (`Left -> Right -> Root`):**\n   - Left subtree of `A` (`I, J, D, F, B`), then right subtree of `A` (`K, G, H, C`), then root `A`\n   - **Postorder:** **`I, J, D, F, B, K, G, H, C, A`**\n4. **Level-Order (BFS):**\n   - Level 0: `A` | Level 1: `B, C` | Level 2: `D, F, G, H` | Level 3: `I, J, K`\n   - **Level-Order:** **`A, B, C, D, F, G, H, I, J, K`**\n\n**Final Answer:**\n- **Preorder:** `A, B, D, I, J, F, C, G, K, H`\n- **Inorder:** `I, D, J, B, F, A, G, K, C, H`\n- **Postorder:** `I, J, D, F, B, K, G, H, C, A`\n- **Level-Order:** `A, B, C, D, F, G, H, I, J, K`",
+      "commonMistakes": "Look carefully at the paper's node labels (`E` is absent, and `K` is the *right* child of `G`, so Inorder visits `G` before `K`)."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Graphs, Traversals & Shortest Paths",
+      "topic": "Dijkstra's Shortest Path Algorithm",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Apply Dijkstra's Algorithm on the given graph to find the shortest path from vertex 1 to all other vertices.\n\nDirected weighted edges:\n- `1 -> 2 (10)`, `1 -> 4 (25)`, `1 -> 6 (30)`\n- `2 -> 3 (20)`, `3 -> 5 (5)`\n- `4 -> 3 (15)`, `4 -> 5 (12)`, `4 -> 7 (20)`\n- `5 -> 7 (7)`, `6 -> 7 (35)`",
+      "solutionMarkdown": "### Given Weighted Directed Graph from Paper\nDirected edges with non-negative weights:\n- `1 -> 2 (10)`, `1 -> 4 (25)`, `1 -> 6 (30)`\n- `2 -> 3 (20)`\n- `3 -> 5 (5)`\n- `4 -> 3 (15)`, `4 -> 5 (12)`, `4 -> 7 (20)`\n- `5 -> 7 (7)`\n- `6 -> 7 (35)`\n\n### Step-by-Step Dijkstra Execution (Source = `1`)\nAt each step, select the unvisited vertex $u$ with minimum `dist[u]` and relax its outgoing edges `if dist[u] + w(u,v) < dist[v]`:\n\n| Step | Selected $u$ | Visited Set | $d[1]$ | $d[2]$ | $d[3]$ | $d[4]$ | $d[5]$ | $d[6]$ | $d[7]$ |\n| :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Init | — | $\\emptyset$ | **0** | $\\infty$ | $\\infty$ | $\\infty$ | $\\infty$ | $\\infty$ | $\\infty$ |\n| 1 | `1` ($0$) | `{1}` | 0 | **10** (`1`) | $\\infty$ | 25 (`1`) | $\\infty$ | 30 (`1`) | $\\infty$ |\n| 2 | `2` ($10$) | `{1, 2}` | 0 | 10 (`1`) | **30** (`2`) | **25** (`1`) | $\\infty$ | 30 (`1`) | $\\infty$ |\n| 3 | `4` ($25$) | `{1, 2, 4}` | 0 | 10 (`1`) | **30** (`2`) | 25 (`1`) | 37 (`4`) | 30 (`1`) | 45 (`4`) |\n| 4 | `3` ($30$) | `{1, 2, 3, 4}` | 0 | 10 (`1`) | 30 (`2`) | 25 (`1`) | **35** (`3`) | **30** (`1`) | 45 (`4`) |\n| 5 | `6` ($30$) | `{1, 2, 3, 4, 6}` | 0 | 10 (`1`) | 30 (`2`) | 25 (`1`) | **35** (`3`) | 30 (`1`) | 45 (`4`) |\n| 6 | `5` ($35$) | `{1..6}` | 0 | 10 (`1`) | 30 (`2`) | 25 (`1`) | 35 (`3`) | 30 (`1`) | **42** (`5`) |\n| 7 | `7` ($42$) | `{1..7}` | 0 | 10 | 30 | 25 | 35 | 30 | 42 |\n\n**Key Relaxation Checks:**\n- From `4` ($25$): `4 -> 3` gives $25 + 15 = 40 > 30$ (no update); `4 -> 5` sets $d[5]=37$; `4 -> 7` sets $d[7]=45$.\n- From `3` ($30$): `3 -> 5` gives $30 + 5 = 35 < 37$ $\\implies$ improves $d[5]$ to **35**.\n- From `6` ($30$): `6 -> 7` gives $30 + 35 = 65 > 45$ (no update).\n- From `5` ($35$): `5 -> 7` gives $35 + 7 = 42 < 45$ $\\implies$ improves $d[7]$ to **42**.\n\n### Shortest Paths & Total Weights from Vertex `1`\n| Destination | Shortest Distance | Shortest Path |\n| :---: | :---: | :--- |\n| **2** | **10** | `1 -> 2` |\n| **3** | **30** | `1 -> 2 -> 3` |\n| **4** | **25** | `1 -> 4` |\n| **5** | **35** | `1 -> 2 -> 3 -> 5` |\n| **6** | **30** | `1 -> 6` |\n| **7** | **42** | `1 -> 2 -> 3 -> 5 -> 7` |\n\n**Final Answer:** Shortest distances from vertex `1` are: `d[1]=0`, `d[2]=10`, `d[3]=30`, `d[4]=25`, `d[5]=35`, `d[6]=30`, and `d[7]=42`.",
+      "commonMistakes": "Check arrow directions carefully (`4 -> 3` points into `3`, and `5 -> 7` points into `7`) and relax `5` again when `3` improves `35 < 37`, which in turn lowers `7` from `45` to `42`."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: AVL Trees, Heaps & Symbol Tables",
+      "topic": "AVL Tree Rotations (LL, RR, LR, RL)",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Illustrate all four AVL rotations: LL, RR, LR, RL with diagrams.",
+      "solutionMarkdown": "An **AVL tree** maintains $|\\text{BF}(x)| = |h(\\text{left}) - h(\\text{right})| \\le 1$ at every node. When an insertion creates $\\text{BF} = \\pm 2$ at an ancestor $z$, one of **four rotations** restores balance in $O(1)$ pointer updates.\n\n### 1. LL Rotation (Single Right Rotation)\n*Occurs when a node is inserted into the **Left subtree of the Left child** ($\\text{BF}(z) = +2$, $\\text{BF}(y) = +1$).*\n```text\n       30 (+2)               20 (0)\n       /                     /    \\\n     20 (+1)   --Right-->  10(0)  30(0)\n     /\n   10 (0)\n```\n- **Pointer update:** `y = z.left; z.left = y.right; y.right = z;`\n\n### 2. RR Rotation (Single Left Rotation)\n*Occurs when a node is inserted into the **Right subtree of the Right child** ($\\text{BF}(z) = -2$, $\\text{BF}(y) = -1$).*\n```text\n   10 (-2)                   20 (0)\n     \\                       /    \\\n     20 (-1)   --Left-->   10(0)  30(0)\n       \\\n       30 (0)\n```\n- **Pointer update:** `y = z.right; z.right = y.left; y.left = z;`\n\n### 3. LR Rotation (Left-Right Double Rotation)\n*Occurs when a node is inserted into the **Right subtree of the Left child** ($\\text{BF}(z) = +2$, $\\text{BF}(y) = -1$). Fix: **Left rotate `y`**, then **Right rotate `z`**.*\n```text\n     30 (+2)              30 (+2)               20 (0)\n     /                    /                    /    \\\n   10 (-1)   --L(10)--> 20 (+1)   --R(30)--> 10(0)  30(0)\n     \\                  /\n     20 (0)           10 (0)\n```\n\n### 4. RL Rotation (Right-Left Double Rotation)\n*Occurs when a node is inserted into the **Left subtree of the Right child** ($\\text{BF}(z) = -2$, $\\text{BF}(y) = +1$). Fix: **Right rotate `y`**, then **Left rotate `z`**.*\n```text\n   10 (-2)              10 (-2)                 20 (0)\n     \\                    \\                    /    \\\n     30 (+1)  --R(30)-->  20 (-1)  --L(10)--> 10(0)  30(0)\n     /                      \\\n   20 (0)                   30 (0)\n```\n\n**Final Answer:** Single **LL** (right rotation) and **RR** (left rotation) fix outer-child imbalances, while double **LR** (left-then-right) and **RL** (right-then-left) rotations fix inner-child imbalances in $O(1)$ time.",
+      "commonMistakes": "Remember that LR performs Left rotation on the *child* first and Right rotation on the *parent* second (not the reverse), and always show Balance Factors on the diagrams."
+    }
+  ]
+}

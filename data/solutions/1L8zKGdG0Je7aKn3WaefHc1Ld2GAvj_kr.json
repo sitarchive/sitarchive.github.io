@@ -1,0 +1,130 @@
+{
+  "driveId": "1L8zKGdG0Je7aKn3WaefHc1Ld2GAvj_kr",
+  "clusterId": "mathematics-i_c5",
+  "subjectSlug": "mathematics-i",
+  "subjectTitle": "Mathematics I",
+  "courseTitle": "Mathematics I (June 2026)",
+  "courseCode": "0707210101",
+  "examType": "Backlog",
+  "examDate": "2026-06-15",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (3 x 3 = 09 Marks)",
+      "totalMarks": 9
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (4 x 9 = 36 Marks)",
+      "totalMarks": 36
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Differential Calculus & Series Expansions",
+      "topic": "Successive Differentiation (nth Derivative)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Find $y_n$, if $y = \\frac{x}{(x + 1)^4}$.",
+      "solutionMarkdown": "### Step 1: Split into simpler powers of $(x + 1)$\nWrite $x = (x + 1) - 1$:\n$$y = \\frac{(x + 1) - 1}{(x + 1)^4} = (x + 1)^{-3} - (x + 1)^{-4}$$\n\n### Step 2: Apply $D^n[(x + a)^{-m}] = (-1)^n\\frac{(m + n - 1)!}{(m - 1)!}(x + a)^{-(m + n)}$\n- For $(x + 1)^{-3}$ ($m = 3$): $(-1)^n\\frac{(n + 2)!}{2!}(x + 1)^{-(n + 3)}$\n- For $(x + 1)^{-4}$ ($m = 4$): $(-1)^n\\frac{(n + 3)!}{3!}(x + 1)^{-(n + 4)}$\n\nCombining and factoring:\n$$y_n = (-1)^n\\left[\\frac{(n + 2)!}{2(x + 1)^{n + 3}} - \\frac{(n + 3)!}{6(x + 1)^{n + 4}}\\right]$$\n$$y_n = \\frac{(-1)^n (n + 2)!}{6(x + 1)^{n + 4}}\\big[3(x + 1) - (n + 3)\\big] = \\frac{(-1)^n (n + 2)!\\,(3x - n)}{6(x + 1)^{n + 4}}$$\n\n**Final Answer:** $y_n = \\frac{(-1)^n (n + 2)!\\,(3x - n)}{6(x + 1)^{n + 4}}$.",
+      "commonMistakes": "Writing $x = (x + 1) - 1$ gives $(x+1)^{-3} - (x+1)^{-4}$ directly without needing a 4-unknown partial-fraction system or Leibnitz's theorem."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Multivariable Calculus, Jacobians & Extrema",
+      "topic": "Euler's Theorem (Homogeneous Functions)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "If $u = \\log(\\tan x + \\tan y + \\tan z)$, then show that $\\sin 2x \\frac{\\partial u}{\\partial x} + \\sin 2y \\frac{\\partial u}{\\partial y} + \\sin 2z \\frac{\\partial u}{\\partial z} = 2$.",
+      "solutionMarkdown": "Let $S = \\tan x + \\tan y + \\tan z$, so $u = \\log S$.\n\n### Step 1: Compute the first-order partial derivatives\n$$\\frac{\\partial u}{\\partial x} = \\frac{\\sec^2 x}{S}, \\qquad \\frac{\\partial u}{\\partial y} = \\frac{\\sec^2 y}{S}, \\qquad \\frac{\\partial u}{\\partial z} = \\frac{\\sec^2 z}{S}$$\n\n### Step 2: Substitute into the LHS\nNotice that $\\sin 2\\theta \\cdot \\sec^2\\theta = (2\\sin\\theta\\cos\\theta)\\cdot\\frac{1}{\\cos^2\\theta} = 2\\tan\\theta$. Therefore:\n$$\\sin 2x\\frac{\\partial u}{\\partial x} + \\sin 2y\\frac{\\partial u}{\\partial y} + \\sin 2z\\frac{\\partial u}{\\partial z} = \\frac{\\sin 2x\\sec^2 x + \\sin 2y\\sec^2 y + \\sin 2z\\sec^2 z}{\\tan x + \\tan y + \\tan z}$$\n$$= \\frac{2\\tan x + 2\\tan y + 2\\tan z}{\\tan x + \\tan y + \\tan z} = \\frac{2(\\tan x + \\tan y + \\tan z)}{\\tan x + \\tan y + \\tan z} = 2$$\n\n**Final Answer:** Proved that $\\sin 2x \\frac{\\partial u}{\\partial x} + \\sin 2y \\frac{\\partial u}{\\partial y} + \\sin 2z \\frac{\\partial u}{\\partial z} = 2$.",
+      "commonMistakes": "Expand $\\sin 2x = 2\\sin x\\cos x$ before multiplying by $\\sec^2 x = 1/\\cos^2 x$ so that each term collapses to $2\\tan x$."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Matrices, Linear Systems & Eigenvalues",
+      "topic": "Eigenvalues and Eigenvectors",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Find Eigenvalues of the matrix: $\\begin{bmatrix} 1 & 2 & 2 \\\\ 0 & 2 & 1 \\\\ -1 & 2 & 2 \\end{bmatrix}$.",
+      "solutionMarkdown": "Let $A = \\begin{bmatrix} 1 & 2 & 2 \\\\ 0 & 2 & 1 \\\\ -1 & 2 & 2 \\end{bmatrix}$.\n\n### Step 1: Compute trace, sum of principal minors, and determinant\n- $S_1 = \\text{tr}(A) = 1 + 2 + 2 = 5$\n- $S_2 = \\begin{vmatrix} 2 & 1 \\\\ 2 & 2 \\end{vmatrix} + \\begin{vmatrix} 1 & 2 \\\\ -1 & 2 \\end{vmatrix} + \\begin{vmatrix} 1 & 2 \\\\ 0 & 2 \\end{vmatrix} = (4 - 2) + (2 + 2) + 2 = 8$\n- $|A| = 1(4 - 2) - 2(0 + 1) + 2(0 + 2) = 2 - 2 + 4 = 4$\n\n### Step 2: Solve the Characteristic Equation\n$$\\lambda^3 - 5\\lambda^2 + 8\\lambda - 4 = 0$$\nSince $\\lambda = 1$ gives $1 - 5 + 8 - 4 = 0$, $(\\lambda - 1)$ is a factor:\n$$(\\lambda - 1)(\\lambda^2 - 4\\lambda + 4) = 0 \\implies (\\lambda - 1)(\\lambda - 2)^2 = 0$$\n\n**Final Answer:** The eigenvalues are $\\lambda = 1, 2, 2$.",
+      "commonMistakes": "Check $\\sum \\lambda_i = 1 + 2 + 2 = 5 = \\text{tr}(A)$ and $\\prod \\lambda_i = 1\\cdot 2\\cdot 2 = 4 = \\det(A)$."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Differential Calculus & Series Expansions",
+      "topic": "Maclaurin's Series Expansion",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "If $x = y(1 + y^2)$, then by using Maclaurin's Series, prove that $y = x - x^3 + 3x^5 + \\cdots$.",
+      "solutionMarkdown": "Given $x = y + y^3$, treat $y = y(x)$ near $x = 0$ (where $y(0) = 0$).\n\n### Step 1: Compute derivatives $y_1, y_2, y_3, y_4, y_5$ at $x = 0$\nDifferentiate $y + y^3 = x$ w.r.t. $x$:\n$$(1 + 3y^2)y_1 = 1 \\implies y_1(0) = 1$$\nDifferentiate again:\n$$(1 + 3y^2)y_2 + 6y y_1^2 = 0 \\implies y_2(0) = 0$$\nDifferentiate a third time:\n$$(1 + 3y^2)y_3 + 18y y_1 y_2 + 6y_1^3 = 0 \\implies y_3(0) = -6(1)^3 = -6$$\nDifferentiate a fourth time:\n$$(1 + 3y^2)y_4 + 24y y_1 y_3 + 18y y_2^2 + 36y_1^2 y_2 = 0 \\implies y_4(0) = 0$$\nDifferentiate a fifth time (keeping non-zero terms at $y = 0, y_2 = 0, y_4 = 0$):\n$$(1 + 3y^2)y_5 + 30y y_1 y_4 + 60y_1^2 y_3 + (\\text{terms containing } y \\text{ or } y_2) = 0$$\nAt $x = 0$: $y_5(0) + 60(1)^2(-6) = 0 \\implies y_5(0) = 360$.\n\n### Step 2: Substitute into Maclaurin's series\n$$y(x) = y(0) + xy_1(0) + \\frac{x^2}{2!}y_2(0) + \\frac{x^3}{3!}y_3(0) + \\frac{x^4}{4!}y_4(0) + \\frac{x^5}{5!}y_5(0) + \\cdots$$\n$$y(x) = 0 + x(1) + 0 + \\frac{-6}{6}x^3 + 0 + \\frac{360}{120}x^5 + \\cdots = x - x^3 + 3x^5 + \\cdots$$\n\n**Final Answer:** Proved that $y = x - x^3 + 3x^5 + \\cdots$.",
+      "commonMistakes": "Do not differentiate $y_1 = \\frac{1}{1+3y^2}$ as a quotient repeatedly—keep $(1+3y^2)y_1 = 1$ in implicit product form and differentiate cleanly."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Multivariable Calculus, Jacobians & Extrema",
+      "topic": "Jacobians & Functional Inverse",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Verify that $J \\cdot J^* = 1$ for the following functions: $x = u$, $y = u\\tan v$, $z = w$. Where $J$ is the Jacobian of $x, y, z$ and $J^*$ is the Jacobian of $u, v, w$.",
+      "solutionMarkdown": "### Step 1: Compute $J = \\frac{\\partial(x, y, z)}{\\partial(u, v, w)}$\nGiven $x = u$, $y = u\\tan v$, $z = w$:\n$$J = \\begin{vmatrix} \\frac{\\partial x}{\\partial u} & \\frac{\\partial x}{\\partial v} & \\frac{\\partial x}{\\partial w} \\\\ \\frac{\\partial y}{\\partial u} & \\frac{\\partial y}{\\partial v} & \\frac{\\partial y}{\\partial w} \\\\ \\frac{\\partial z}{\\partial u} & \\frac{\\partial z}{\\partial v} & \\frac{\\partial z}{\\partial w} \\end{vmatrix} = \\begin{vmatrix} 1 & 0 & 0 \\\\ \\tan v & u\\sec^2 v & 0 \\\\ 0 & 0 & 1 \\end{vmatrix} = u\\sec^2 v$$\n\n### Step 2: Solve for $u, v, w$ and compute $J^* = \\frac{\\partial(u, v, w)}{\\partial(x, y, z)}$\nFrom the given equations:\n$$u = x, \\qquad v = \\tan^{-1}\\left(\\frac{y}{x}\\right), \\qquad w = z$$\nCompute the partial derivatives:\n$$\\frac{\\partial v}{\\partial x} = \\frac{-y}{x^2 + y^2}, \\qquad \\frac{\\partial v}{\\partial y} = \\frac{x}{x^2 + y^2}, \\qquad \\frac{\\partial v}{\\partial z} = 0$$\nTherefore:\n$$J^* = \\begin{vmatrix} 1 & 0 & 0 \\\\ -\\frac{y}{x^2 + y^2} & \\frac{x}{x^2 + y^2} & 0 \\\\ 0 & 0 & 1 \\end{vmatrix} = \\frac{x}{x^2 + y^2}$$\nSubstituting $x = u$ and $y = u\\tan v$:\n$$J^* = \\frac{u}{u^2(1 + \\tan^2 v)} = \\frac{1}{u\\sec^2 v}$$\n\n### Step 3: Verify $J \\cdot J^* = 1$\n$$J \\cdot J^* = (u\\sec^2 v)\\left(\\frac{1}{u\\sec^2 v}\\right) = 1$$\n\n**Final Answer:** $J = u\\sec^2 v$, $J^* = \\frac{1}{u\\sec^2 v}$, and $J \\cdot J^* = 1$.",
+      "commonMistakes": "Express $J^*$ in terms of $u, v, w$ using $1 + \\tan^2 v = \\sec^2 v$ before multiplying by $J$."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Matrices, Linear Systems & Eigenvalues",
+      "topic": "Rank of a Matrix",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Reduce the matrix $A = \\begin{bmatrix} 1 & 2 & 3 & -1 \\\\ -1 & -1 & -3 & -1 \\\\ 1 & 0 & 1 & 1 \\\\ 0 & 1 & 1 & -1 \\end{bmatrix}$ to Normal form and hence find its rank.",
+      "solutionMarkdown": "Given:\n$$A = \\begin{bmatrix} 1 & 2 & 3 & -1 \\\\ -1 & -1 & -3 & -1 \\\\ 1 & 0 & 1 & 1 \\\\ 0 & 1 & 1 & -1 \\end{bmatrix}$$\n\n### Step 1: Clear column 1 and row 1 around pivot $a_{11} = 1$\nApply $R_2 \\leftarrow R_2 + R_1$ and $R_3 \\leftarrow R_3 - R_1$:\n$$A \\sim \\begin{bmatrix} 1 & 2 & 3 & -1 \\\\ 0 & 1 & 0 & -2 \\\\ 0 & -2 & -2 & 2 \\\\ 0 & 1 & 1 & -1 \\end{bmatrix}$$\nApply $C_2 \\leftarrow C_2 - 2C_1$, $C_3 \\leftarrow C_3 - 3C_1$, $C_4 \\leftarrow C_4 + C_1$:\n$$A \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & -2 \\\\ 0 & -2 & -2 & 2 \\\\ 0 & 1 & 1 & -1 \\end{bmatrix}$$\n\n### Step 2: Clear column 2 and row 2 around pivot $a_{22} = 1$\nApply $R_3 \\leftarrow R_3 + 2R_2$ and $R_4 \\leftarrow R_4 - R_2$:\n$$A \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & -2 \\\\ 0 & 0 & -2 & -2 \\\\ 0 & 0 & 1 & 1 \\end{bmatrix}$$\nApply $C_4 \\leftarrow C_4 + 2C_2$:\n$$A \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\\\ 0 & 0 & -2 & -2 \\\\ 0 & 0 & 1 & 1 \\end{bmatrix}$$\n\n### Step 3: Clear column 3 and row 3\nApply $R_3 \\leftarrow -\\frac{1}{2}R_3$ and then $R_4 \\leftarrow R_4 - R_3$:\n$$A \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\\\ 0 & 0 & 1 & 1 \\\\ 0 & 0 & 0 & 0 \\end{bmatrix}$$\nFinally apply $C_4 \\leftarrow C_4 - C_3$:\n$$A \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\\\ 0 & 0 & 1 & 0 \\\\ 0 & 0 & 0 & 0 \\end{bmatrix} = \\begin{bmatrix} I_3 & O \\\\ O & O \\end{bmatrix}$$\n\n**Final Answer:** The Normal form is $\\begin{bmatrix} I_3 & O \\\\ O & O \\end{bmatrix}$, hence $\\text{rank}(A) = 3$.",
+      "commonMistakes": "Unlike row-echelon form, Normal form $\\begin{bmatrix} I_r & O \\\\ O & O \\end{bmatrix}$ requires both elementary row AND column operations to zero out above and right of pivots."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Vector Spaces & Linear Transformations",
+      "topic": "Basis, Dimension & Extension",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Show that the set $S = \\{(2, 1, 4),\\; (1, -1, 2),\\; (3, 1, -2)\\}$ form a basis of $\\mathbb{R}^3$.",
+      "solutionMarkdown": "Since $\\dim(\\mathbb{R}^3) = 3$ and $|S| = 3$, it suffices to show that the vectors in $S$ are linearly independent (which automatically implies they also span $\\mathbb{R}^3$).\n\n### Step 1: Test Linear Independence\nSet $c_1(2, 1, 4) + c_2(1, -1, 2) + c_3(3, 1, -2) = (0, 0, 0)$:\n$$\\begin{bmatrix} 2 & 1 & 3 \\\\ 1 & -1 & 1 \\\\ 4 & 2 & -2 \\end{bmatrix} \\begin{bmatrix} c_1 \\\\ c_2 \\\\ c_3 \\end{bmatrix} = \\begin{bmatrix} 0 \\\\ 0 \\\\ 0 \\end{bmatrix}$$\nCompute the determinant of the matrix $M$:\n$$\\det(M) = 2(2 - 2) - 1(-2 - 4) + 3(2 + 4) = 0 + 6 + 18 = 24 \\neq 0$$\nSince $\\det(M) \\neq 0$, the homogeneous system has only the trivial solution $c_1 = c_2 = c_3 = 0$, so $S$ is linearly independent.\n\n### Step 2: Verify Spanning of $\\mathbb{R}^3$\nFor any arbitrary $(a, b, c) \\in \\mathbb{R}^3$, the system $M\\mathbf{c} = (a, b, c)^T$ has a unique solution $\\mathbf{c} = M^{-1}(a, b, c)^T$ because $\\det(M) = 24 \\neq 0$:\n- $c_1 = \\frac{1}{12}(3b + 2c)$ (or equivalently via Cramer's rule / Gaussian elimination: $S$ spans all of $\\mathbb{R}^3$).\n\n**Final Answer:** Because $S$ consists of $3$ linearly independent vectors ($\\det(M) = 24 \\neq 0$) that span $\\mathbb{R}^3$, $S$ forms a basis of $\\mathbb{R}^3$.",
+      "commonMistakes": "For full 9-mark justification, mention both linear independence ($\\det \\neq 0$) and spanning (either via $\\dim(\\mathbb{R}^3) = 3$ theorem or existence of unique $M^{-1}(a,b,c)^T$)."
+    }
+  ]
+}

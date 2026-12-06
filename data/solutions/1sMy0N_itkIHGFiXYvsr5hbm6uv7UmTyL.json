@@ -1,0 +1,173 @@
+{
+  "driveId": "1sMy0N_itkIHGFiXYvsr5hbm6uv7UmTyL",
+  "clusterId": "sensors-and-microcontrollers_c1",
+  "subjectSlug": "sensors-and-microcontrollers",
+  "subjectTitle": "Sensors and Microcontrollers",
+  "courseTitle": "Sensors and Microcontrollers",
+  "courseCode": "0707210307",
+  "examType": "End-Sem",
+  "examDate": "2025-11-28",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section A",
+      "rule": "Answer all the questions (Each question carries equal marks).",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section B",
+      "rule": "Answer all the questions (Each question carries equal marks).",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "A1",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+      "topic": "Breadboard & Jumper Wires",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define the purpose of using jumper wires in a breadboard and list the types of jumper wires.",
+      "solutionMarkdown": "### 1. Purpose of Jumper Wires\n**Jumper wires** are insulated electrical wires with connector pins at each end used to establish **temporary, solderless electrical connections** between components on a breadboard or between a breadboard and microcontroller headers (e.g., Arduino/NodeMCU) during circuit prototyping and testing.\n\n### 2. Types of Jumper Wires (by Connector Ends)\n1. **Male-to-Male (M–M):** Pins on both ends; used to interconnect two breadboard tie-points or breadboard to female Arduino headers.\n2. **Male-to-Female (M–F):** One pin end and one socket end; used to connect male sensor/module header pins (e.g., HC-SR04, NodeMCU pins) into a breadboard.\n3. **Female-to-Female (F–F):** Sockets on both ends; used to connect two male header pins directly without a breadboard (e.g., Raspberry Pi GPIO to sensor module).\n\n*(By wire construction, they are also categorized as **solid-core** rigid wires that stay flat on breadboards and **stranded** flexible Dupont wires.)*\n\n**Final Answer:** Jumper wires create quick, reusable, solderless interconnections on breadboards and microcontroller pins; the three connector types are **Male-to-Male**, **Male-to-Female**, and **Female-to-Female**.",
+      "commonMistakes": "State both the connector-based types (M-M, M-F, F-F) and where each is used (breadboard holes vs. male module headers)."
+    },
+    {
+      "qNo": "A2",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+      "topic": "TCP/IP Model",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "List and label the layers of the TCP/IP Model.",
+      "solutionMarkdown": "### 1. Layers of the TCP/IP Model (4-Layer Standard Architecture)\n```text\n+-----------------------------------------------------+\n| 4. Application Layer  (HTTP, MQTT, CoAP, DNS, SMTP) |\n+-----------------------------------------------------+\n| 3. Transport Layer    (TCP, UDP)                    |\n+-----------------------------------------------------+\n| 2. Internet Layer     (IPv4, IPv6, ICMP, ARP)       |\n+-----------------------------------------------------+\n| 1. Network Access /   (Ethernet, Wi-Fi, IEEE 802.15)|\n|    Link Layer                                       |\n+-----------------------------------------------------+\n```\n*(Note: In the 5-layer updated TCP/IP model used in some textbooks, Layer 1 is split into Physical Layer and Data Link Layer.)*\n\n### 2. Brief Layer Roles\n1. **Network Access (Host-to-Network) Layer:** Handles physical bit signaling and MAC-level frame delivery across the local link.\n2. **Internet Layer:** Performs logical IP addressing and packet routing across interconnected networks.\n3. **Transport Layer:** Provides end-to-end process delivery (`TCP` reliable stream or `UDP` lightweight datagrams).\n4. **Application Layer:** Supplies user/IoT protocols and data formats directly to applications.\n\n**Final Answer:** From bottom to top, the four layers of the TCP/IP model are **Network Access (Link) Layer**, **Internet Layer**, **Transport Layer**, and **Application Layer**.",
+      "commonMistakes": "Do not confuse the 4-layer TCP/IP model with the 7-layer OSI model (Session and Presentation are merged into the Application layer in TCP/IP)."
+    },
+    {
+      "qNo": "A3",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "LiDAR Sensing",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "State the working principle of LIDAR and list the LIDAR types.",
+      "solutionMarkdown": "### 1. Working Principle of LiDAR\n**LiDAR (Light Detection and Ranging)** is an active optical remote-sensing method that emits rapid laser pulses (typically near-infrared, e.g., $905\\text{ nm}$ or $1550\\text{ nm}$) toward a target and measures the **Time-of-Flight ($\\Delta t$)** or phase shift of the reflected photons returning to a photodetector. Target distance $d$ is computed as:\n$$d = \\frac{c \\cdot \\Delta t}{2}$$\nwhere $c \\approx 3 \\times 10^8\\text{ m/s}$ is the speed of light. Combining range with scan angles builds high-resolution 3D point clouds.\n\n### 2. Types of LiDAR\n- **By Platform / Deployment:**\n  1. **Airborne LiDAR** (Topographic and Bathymetric mapping from drones/aircraft).\n  2. **Terrestrial LiDAR** (Static tripod scanners and Mobile vehicle-mounted scanners).\n- **By Scanning / Architecture Mechanism:**\n  1. **Mechanical (Spinning) LiDAR** (360° rotating mirror/emitter assembly).\n  2. **Solid-State / MEMS LiDAR** (Flash LiDAR, Optical Phased Array, or MEMS micro-mirrors with no macroscopic moving parts).\n\n**Final Answer:** LiDAR determines 3D distance via $d = \\frac{c \\cdot \\Delta t}{2}$ using reflected laser pulses; primary types include Airborne (Topographic/Bathymetric), Terrestrial (Static/Mobile), Mechanical, and Solid-State (Flash/MEMS/OPA) LiDAR.",
+      "commonMistakes": "Always state the factor of 1/2 in d = c * Delta t / 2 because the laser light makes a round trip to the object and back."
+    },
+    {
+      "qNo": "A4",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+      "topic": "Arduino Architecture",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Identify the basic components of Arduino architecture.",
+      "solutionMarkdown": "An **Arduino Uno** board is built around the 8-bit **ATmega328P** microcontroller and comprises the following core components:\n\n1. **Microcontroller Unit (MCU — ATmega328P):** Contains the CPU core, $32\\text{ KB}$ Flash program memory, $2\\text{ KB}$ SRAM, and $1\\text{ KB}$ EEPROM.\n2. **Clock / Crystal Oscillator ($16\\text{ MHz}$):** Generates precise timing pulses synchronizing instruction execution.\n3. **Power Supply & Voltage Regulator:** Barrel jack ($7\\text{--}12\\text{ V}$ input), USB $5\\text{ V}$ input, $5\\text{ V}$ & $3.3\\text{ V}$ regulators, and `VIN`/`5V`/`3.3V`/`GND` power pins.\n4. **Digital I/O Pins (`D0`–`D13`):** 14 GPIO pins (6 supporting PWM output: `3, 5, 6, 9, 10, 11`), plus UART (`0, 1`), SPI (`10–13`).\n5. **Analog Input Pins (`A0`–`A5`):** 6 channels connected to an internal 10-bit ADC (also `A4=SDA`, `A5=SCL` for $\\text{I}^2\\text{C}$).\n6. **USB-to-Serial Interface & ICSP Header / Reset Button:** Enables sketch uploading from a PC via UART bootloader and in-circuit programming/reset.\n\n**Final Answer:** The basic components of Arduino architecture are the **ATmega328P MCU** (Flash/SRAM/EEPROM), **$16\\text{ MHz}$ oscillator**, **power & voltage regulator block**, **14 Digital I/O (6 PWM) pins**, **6 Analog ADC pins**, **USB-to-Serial bridge**, and **Reset/ICSP circuitry**.",
+      "commonMistakes": "Name the actual microcontroller IC (ATmega328P) and specify pin counts (14 digital I/O with 6 PWM, 6 analog inputs) rather than giving vague descriptions."
+    },
+    {
+      "qNo": "A5",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: IoT Applications & Smart Systems",
+      "topic": "Industry 4.0 IoT Applications",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Mention any two IoT applications in the field of Industry 4.0.",
+      "solutionMarkdown": "Two key Industrial IoT (IIoT) applications in **Industry 4.0** are:\n\n1. **Predictive Maintenance of Machinery:**\n   - Vibration (accelerometer), acoustic, and temperature sensors mounted on turbines, pumps, and CNC motors stream real-time health telemetry.\n   - Edge/cloud ML models detect early bearing wear or overheating trends and trigger maintenance *before* unexpected breakdown, cutting downtime and repair costs.\n\n2. **Smart Inventory Tracking & Automated Logistics:**\n   - RFID tags, BLE beacons, and smart shelf weight/optical sensors track raw materials and finished goods across warehouses automatically.\n   - Integrates directly with ERP and AGV (Automated Guided Vehicle) fleets for just-in-time replenishment and zero manual stock-taking errors.\n\n**Final Answer:** Two major Industry 4.0 IoT applications are **Predictive Maintenance** (sensor-based fault forecasting on factory equipment) and **Smart Inventory & Asset Tracking** (RFID/sensor-automated warehouse and supply-chain visibility).",
+      "commonMistakes": "Specify which sensors are used and what operational problem is solved (e.g., accelerometers for predictive maintenance) instead of giving generic labels."
+    },
+    {
+      "qNo": "B1",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+      "topic": "Digital Multimeter Measurements",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the working of a multi-meter and demonstrate how it can be used to test circuit continuity, current, and voltage.",
+      "solutionMarkdown": "### 1. Working Principle of a Digital Multimeter (DMM)\nA **Digital Multimeter (DMM)** integrates a voltmeter, ammeter, and ohmmeter into one instrument using an internal **Analog-to-Digital Converter (ADC)** and LCD readout:\n- **Input Conditioning:** The rotary selector switch routes the input through calibrated precision voltage-divider resistors (for voltage), low-resistance shunt resistors (for current), or a known constant current source (for resistance/continuity).\n- **ADC & Display:** The conditioned analog voltage is digitized by a dual-slope or successive-approximation ADC and displayed numerically with polarity and unit.\n\n### 2. Measurement Procedures & Terminal Connections\n\n1. **Testing Circuit Continuity:**\n   - **Preparation:** **Power OFF** the circuit and discharge capacitors.\n   - **Setup:** Black probe in `COM`, red probe in `VΩmA`. Turn dial to **Continuity (`🔊` / diode symbol)**.\n   - **Action:** Touch probes across the two ends of the wire/trace/fuse. A continuous beep (resistance $< \\sim 50\\ \\Omega$) indicates an intact closed path; silence indicates an open circuit.\n\n2. **Measuring Voltage (DC/AC):**\n   - **Setup:** Black probe in `COM`, red probe in `VΩmA`. Select `V⎓` (DC) or `V~` (AC) at a range above expected voltage.\n   - **Connection:** Connect **in parallel** across the component/battery terminals (high internal impedance $\\sim 10\\text{ M}\\Omega$ draws negligible current).\n\n3. **Measuring Current:**\n   - **Setup:** Black probe in `COM`, red probe in `mA` (small currents) or `10A` (high currents). Select `A⎓` or `A~`.\n   - **Connection:** Power off, break the circuit branch, and connect the meter **in series** so all branch current flows through the internal shunt resistor, then power on and read.\n\n**Final Answer:** A DMM converts conditioned voltage, shunt-current drop, or constant-current resistance drop via an internal ADC to an LCD readout: test **continuity** unpowered across points, **voltage in parallel**, and **current in series**.",
+      "commonMistakes": "Explicitly emphasize powering off the circuit before continuity testing and breaking the circuit to place the DMM in series for current (vs. parallel for voltage)."
+    },
+    {
+      "qNo": "B2",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+      "topic": "IPv4 vs IPv6 Addressing",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Differentiate between IPv4 and IPv6 addressing with suitable examples.",
+      "solutionMarkdown": "### 1. Comparison: IPv4 vs. IPv6 Addressing\n\n| Parameter | IPv4 | IPv6 |\n| :--- | :--- | :--- |\n| **Address Length** | 32 bits (4 bytes) | 128 bits (16 bytes) |\n| **Address Space** | $2^{32} \\approx 4.29 \\times 10^9$ addresses | $2^{128} \\approx 3.4 \\times 10^{38}$ addresses |\n| **Notation Format** | Dotted-decimal (4 octets, 0–255) | Colon-hexadecimal (eight 16-bit groups) |\n| **Header Structure** | Variable 20–60 bytes (12–14 fields + options) | Fixed 40 bytes (8 fields, simplified routing) |\n| **Configuration** | Manual or DHCP | Built-in SLAAC (Stateless Autoconfiguration) or DHCPv6 |\n| **NAT Requirement** | Heavily relies on NAT due to address exhaustion | Eliminates NAT; true end-to-end reachability |\n| **Broadcast Support** | Supports Broadcast, Unicast, Multicast | No Broadcast; uses Unicast, Multicast, Anycast |\n| **Security (IPsec)** | Optional | Integrated / native framework support |\n\n### 2. Suitable Address Examples\n- **IPv4 Examples:**\n  - Private LAN address: `192.168.1.25`\n  - Loopback address: `127.0.0.1`\n- **IPv6 Examples:**\n  - Full global unicast: `2001:0db8:85a3:0000:0000:8a2e:0370:7334`\n  - Zero-compressed form: `2001:db8:85a3::8a2e:370:7334`\n  - Loopback address: `::1`\n\n**Final Answer:** IPv4 uses 32-bit dotted-decimal addresses (e.g., `192.168.1.25`) with ~$4.3\\text{ billion}$ addresses and relies on NAT, whereas IPv6 uses 128-bit colon-hexadecimal addresses (e.g., `2001:db8::1`) with $2^{128}$ addresses, fixed 40-byte headers, SLAAC, and no broadcast.",
+      "commonMistakes": "Remember that IPv6 replaces broadcast with multicast/anycast and allows `::` zero-compression only once in an address."
+    },
+    {
+      "qNo": "B3",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "CO2 Gas Sensors",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Describe the working principle of an NDIR $\\text{CO}_2$ Sensor and a Semiconductor $\\text{CO}_2$ Sensor with the help of neat diagrams.",
+      "solutionMarkdown": "### 1. NDIR (Non-Dispersive Infrared) $\\text{CO}_2$ Sensor\n- **Working Principle:** $\\text{CO}_2$ molecules strongly absorb infrared (IR) light at a characteristic wavelength of $\\lambda = 4.26\\ \\mu\\text{m}$. An IR source shines broadband light through a gas sample chamber; a narrow optical bandpass filter passes only $4.26\\ \\mu\\text{m}$ light to a thermopile detector. As $\\text{CO}_2$ concentration $c$ increases, transmitted IR intensity drops exponentially per the Beer–Lambert law ($I = I_0 e^{-\\alpha c L}$).\n```text\n             +-------------------------------------+\n  [IR Lamp]  |   Optical Sample Tube (CO2 gas)     |  [4.26 um Filter]  [IR Detector]\n   ( )))  ==>|   o  CO2   o       o   CO2   o      |===> [||||] =======> [ Thermopile ]\n             +-------------------------------------+         |\n                   ^  Gas Diffusion Ports ^                  v\n                                                       [ Signal Amp -> ppm ]\n```\n\n### 2. Semiconductor (Metal-Oxide / MOS) $\\text{CO}_2$ Sensor\n- **Working Principle:** Uses a thin metal-oxide semiconductor film (e.g., $\\text{SnO}_2$ or doped metal oxide) heated to $250\\text{--}400^\\circ\\text{C}$ by an integrated micro-heater. In clean air, adsorbed oxygen captures free electrons from the oxide, creating a high baseline resistance. When $\\text{CO}_2$ interacts with the heated sensing surface (often via carbonate/hydroxyl surface reactions), charge carrier concentration changes, producing a measurable electrical resistance change across sensing electrodes read via a voltage divider.\n```text\n           Gas Molecules (CO2)\n             v      v      v\n    +-----------------------------------+\n    |  Metal-Oxide Sensing Film (SnO2)  | <-- Electrode A / Electrode B\n    +-----------------------------------+\n    |       Alumina Ceramic Substrate   |\n    +-----------------------------------+\n    |  ~~~~~ Heater Coil (Vh) ~~~~~     |\n    +-----------------------------------+\n```\n\n**Final Answer:** An **NDIR sensor** measures $4.26\\ \\mu\\text{m}$ infrared attenuation across a gas chamber via the Beer–Lambert law, whereas a **semiconductor sensor** measures resistance changes in a heated metal-oxide layer caused by surface gas adsorption.",
+      "commonMistakes": "Include the optical bandpass filter (4.26 um) in the NDIR diagram and the heating coil in the MOS semiconductor sensor diagram."
+    },
+    {
+      "qNo": "B4",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+      "topic": "NodeMCU vs Arduino Architecture",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss the architecture of NodeMCU including power pins, $\\text{I}^2\\text{C}$ pins, SPI, and GPIO, and explain its advantages over Arduino.",
+      "solutionMarkdown": "### 1. NodeMCU (ESP8266-12E) Architecture\nNodeMCU is an open-source IoT development board built around Espressif's **ESP8266EX** 32-bit Tensilica L106 RISC SoC ($80/160\\text{ MHz}$) with integrated $2.4\\text{ GHz}$ Wi-Fi (`802.11 b/g/n`), $4\\text{ MB}$ external SPI Flash, CP2102/CH340 USB-UART bridge, and onboard $3.3\\text{ V}$ LDO regulator.\n\n### 2. Pin Groups on NodeMCU\n- **Power Pins:**\n  - `VIN`: $5\\text{ V}$ external unregulated input (fed into onboard $3.3\\text{ V}$ regulator).\n  - `3V3`: Regulated $3.3\\text{ V}$ output/supply rails for sensors and logic.\n  - `GND`: Ground reference pins.\n- **GPIO Pins:** `D0`–`D8` (plus `SD2`, `SD3`, `RX`/`D9`, `TX`/`D10`) provide $3.3\\text{ V}$ digital I/O, software PWM, and interrupt support (`D1`–`D8`). Includes 1 analog input `A0` (10-bit ADC).\n- **$\\text{I}^2\\text{C}$ Pins:** Software/default `Wire` bus mapped to `D1` (`GPIO5` = **SCL** clock) and `D2` (`GPIO4` = **SDA** data).\n- **SPI Pins (HSPI User Interface):** `D5` (`GPIO14` = **SCLK**), `D6` (`GPIO12` = **MISO**), `D7` (`GPIO13` = **MOSI**), `D8` (`GPIO15` = **CS/SS**).\n\n### 3. Advantages of NodeMCU over Arduino Uno\n\n| Feature | NodeMCU (ESP8266) | Arduino Uno (ATmega328P) |\n| :--- | :--- | :--- |\n| **Wireless Connectivity** | Integrated Wi-Fi (`802.11 b/g/n`) built in | None (requires external Wi-Fi shield/ESP01) |\n| **Processor & Clock** | 32-bit RISC @ $80\\text{--}160\\text{ MHz}$ | 8-bit AVR @ $16\\text{ MHz}$ |\n| **Memory** | $4\\text{ MB}$ Flash, $\\sim 80\\text{ KB}$ user DRAM | $32\\text{ KB}$ Flash, $2\\text{ KB}$ SRAM |\n| **IoT Readiness & Cost** | Compact, low cost per Wi-Fi node | Bulkier & pricier once Wi-Fi shield added |\n\n**Final Answer:** NodeMCU (ESP8266) combines a $3.3\\text{ V}$ 32-bit MCU and built-in Wi-Fi with `VIN`/`3V3`/`GND` power pins, `D1`/`D2` ($\\text{I}^2\\text{C}$), `D5`–`D8` (SPI), and `D0`–`D8` GPIOs, offering built-in Wi-Fi, 5–10x faster clock, and vastly larger memory than Arduino Uno.",
+      "commonMistakes": "Note that NodeMCU GPIO pins are 3.3 V logic (not 5 V tolerant like Arduino Uno) and explicitly map board labels (D1, D2, D5-D8) to their GPIO numbers."
+    },
+    {
+      "qNo": "B5",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: IoT Applications & Smart Systems",
+      "topic": "IoT in Healthcare",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the applications of IoT in healthcare systems with two real-world examples.",
+      "solutionMarkdown": "### 1. Role of IoT in Healthcare (IoMT — Internet of Medical Things)\nHealthcare IoT connects wearable biosensors, implantable medical devices, and hospital equipment over wireless links (BLE, Wi-Fi, cellular) to cloud analytics dashboards, enabling **continuous remote patient monitoring**, **early anomaly alerts**, **automated clinical data logging**, and **reduced hospital readmissions**.\n\n### 2. Real-World Examples\n1. **Continuous Glucose Monitoring (CGM) & Automated Insulin Delivery (e.g., Dexcom / FreeStyle Libre + Smart Insulin Pumps):**\n   - A tiny subcutaneous electrochemical sensor measures interstitial glucose levels every few minutes.\n   - A BLE transmitter streams readings to the patient's smartphone and cloud portal, alerting patients/caregivers of hypoglycemia/hyperglycemia and dynamically modulating insulin pump dosing.\n\n2. **Smart Cardiac Telemetry & Wearable ECG Patches (e.g., Apple Watch ECG / iRhythm Zio / ICU Telemetry):**\n   - Photoplethysmography (PPG) and single-lead ECG electrodes continuously track heart rate variability, atrial fibrillation (AFib), and $\\text{SpO}_2$.\n   - Real-time edge filtering flags arrhythmias and notifies cardiologists immediately with time-stamped ECG strips, enabling timely intervention outside clinic walls.\n\n**Final Answer:** Healthcare IoT enables continuous remote vitals monitoring, automated emergency alerts, and proactive treatment, exemplified by **BLE Continuous Glucose Monitors (CGM)** for diabetes management and **Wearable ECG/Cardiac Telemetry patches** for arrhythmia detection.",
+      "commonMistakes": "Explain the full IoT loop—sensor acquisition, wireless transmission (BLE/Wi-Fi), cloud processing, and clinical action—for each real-world example."
+    }
+  ]
+}

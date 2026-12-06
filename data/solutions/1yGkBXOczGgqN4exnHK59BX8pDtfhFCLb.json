@@ -1,0 +1,173 @@
+{
+  "driveId": "1yGkBXOczGgqN4exnHK59BX8pDtfhFCLb",
+  "clusterId": "beee_c3",
+  "subjectSlug": "beee",
+  "subjectTitle": "Basic Electrical & Electronics Engineering",
+  "courseTitle": "Basic Electrical and Electronics Engineering (Nov 2025)",
+  "courseCode": "0707210104",
+  "examType": "Backlog",
+  "examDate": "2025-11-28",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section A",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 23
+    },
+    {
+      "name": "Section B",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 22
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "Circuit Elements Classification",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the difference between Active and Passive Element with examples.",
+      "solutionMarkdown": "Comparison between **Active** and **Passive** circuit elements:\n\n| Feature | Active Element | Passive Element |\n| :--- | :--- | :--- |\n| **Definition** | An element capable of **supplying/generating energy** or providing **power amplification** to a circuit. | An element that **absorbs, dissipates, or stores energy** without supplying net average energy or power gain. |\n| **Power Flow** | Can deliver net positive average power ($P_{\\text{delivered}} > 0$). | Cannot supply net power over a full cycle. |\n| **Control / Gain** | Can control electron/current flow and amplify signals. | Cannot amplify signals on its own. |\n| **Examples** | Independent voltage/current sources, batteries, generators, BJTs, MOSFETs, Op-Amps. | Resistors ($R$), Inductors ($L$), Capacitors ($C$), Transformers. |\n\n**Final Answer:** Active elements (e.g., voltage sources, batteries, BJTs, Op-Amps) can supply or amplify electrical energy, whereas passive elements (e.g., resistors, inductors, capacitors) only dissipate or store energy.",
+      "commonMistakes": "State clearly that active elements can supply net energy or power gain while passive elements only absorb, store, or dissipate energy."
+    },
+    {
+      "qNo": "2",
+      "part": "Section A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "AC Input Impedance Analysis",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Evaluate the expression $Z_{in}$ given $\\omega=50\\text{ rad/sec}$",
+      "solutionMarkdown": "We need to find the input impedance $Z_{\\text{in}}$ at $\\omega = 50\\text{ rad/s}$:\n\n```text\n          C1 = 2 mF          L = 0.2 H\n  o--------||---------+------UUUUUU------+\n                      |                  |\n   Z_in              [ ] 3 Ω            [ ] 8 Ω\n   --->               |                  |\n                     === C2 = 10 mF      |\n                      |                  |\n  o-------------------+------------------+\n```\n\n**Step 1: Convert every reactive element to impedance at $\\omega = 50\\text{ rad/s}$**\n- Series capacitor $C_1 = 2\\text{ mF} = 2 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C1} = \\frac{1}{j\\omega C_1} = \\frac{-j}{50 \\times 2 \\times 10^{-3}} = \\frac{-j}{0.1} = -j10\\,\\Omega$$\n- Middle capacitor $C_2 = 10\\text{ mF} = 10 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C2} = \\frac{1}{j\\omega C_2} = \\frac{-j}{50 \\times 10 \\times 10^{-3}} = \\frac{-j}{0.5} = -j2\\,\\Omega$$\n- Inductor $L = 0.2\\text{ H}$:\n  $$Z_L = j\\omega L = j(50)(0.2) = j10\\,\\Omega$$\n\n**Step 2: Write the impedances of the two parallel branches**\n- Middle vertical branch ($3\\,\\Omega$ in series with $C_2$):\n  $$Z_1 = 3 - j2\\,\\Omega$$\n- Right branch ($8\\,\\Omega$ in series with $L$):\n  $$Z_2 = 8 + j10\\,\\Omega$$\n\n**Step 3: Combine the parallel branches $Z_p = Z_1 \\parallel Z_2$**\n$$Z_p = \\frac{Z_1 Z_2}{Z_1 + Z_2} = \\frac{(3 - j2)(8 + j10)}{(3 - j2) + (8 + j10)}$$\n- Numerator: $(3)(8) + j30 - j16 - j^2(20) = 24 + 20 + j14 = 44 + j14$\n- Denominator: $11 + j8$\n\nRationalize using the complex conjugate $(11 - j8)$:\n$$Z_p = \\frac{(44 + j14)(11 - j8)}{11^2 + 8^2} = \\frac{484 - j352 + j154 + 112}{121 + 64} = \\frac{596 - j198}{185} \\approx 3.2216 - j1.0703\\,\\Omega$$\n\n**Step 4: Add the series capacitor $Z_{C1}$**\n$$Z_{\\text{in}} = Z_{C1} + Z_p = -j10 + (3.2216 - j1.0703) = 3.2216 - j11.0703\\,\\Omega$$\n\nIn polar form:\n$$|Z_{\\text{in}}| = \\sqrt{3.2216^2 + (-11.0703)^2} \\approx 11.53\\,\\Omega, \\quad \\theta = \\tan^{-1}\\left(\\frac{-11.0703}{3.2216}\\right) \\approx -73.77^\\circ$$\n\n**Final Answer:** $Z_{\\text{in}} = 3.22 - j11.07\\,\\Omega$ (or $11.53\\angle -73.77^\\circ\\,\\Omega$).",
+      "commonMistakes": "Convert $\\text{mF}$ to Farads ($10^{-3}\\text{ F}$) accurately and remember $Z_C = -j/(\\omega C)$ has a negative imaginary sign."
+    },
+    {
+      "qNo": "3",
+      "part": "Section A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "DC Dependent Source Analysis",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Find $i_o$",
+      "solutionMarkdown": "Let us analyze the single-loop circuit shown below:\n\n```text\n         i_o       4 Ω\n     +--->----[\\/\\/\\/]----+\n     |                    |\n   ( + )                 /+\\\n36 V |                  <   > 5 i_o\n   ( - )                 \\-/\n     |                    |\n     +--------------------+\n```\n\n**Step 1: Identify the loop current and dependent source**\n- A single closed loop carries the clockwise current $i_o$.\n- The independent voltage source provides $36\\text{ V}$ (rising from $-$ to $+$ in the clockwise direction).\n- The dependent voltage source has value $5i_o$ (with $+$ at the top and $-$ at the bottom, so traversing clockwise from top to bottom represents a voltage drop).\n\n**Step 2: Apply Kirchhoff's Voltage Law (KVL) clockwise around the loop**\n$$\\sum V = 0 \\implies +36 - 4 i_o - 5 i_o = 0$$\n\n**Step 3: Solve for $i_o$**\n$$36 - 9 i_o = 0$$\n$$9 i_o = 36 \\implies i_o = \\frac{36}{9} = 4\\text{ A}$$\n\n**Step 4: Power-Balance Check**\n- Power supplied by the $36\\text{ V}$ source: $P_{\\text{sup}} = 36 \\times 4 = 144\\text{ W}$\n- Power absorbed by the $4\\,\\Omega$ resistor: $P_R = i_o^2 R = 4^2 \\times 4 = 64\\text{ W}$\n- Power absorbed by the dependent source ($V_{\\text{dep}} = 5i_o = 20\\text{ V}$): $P_{\\text{dep}} = 20 \\times 4 = 80\\text{ W}$\n- Total absorbed $= 64 + 80 = 144\\text{ W}$ (balanced).\n\n**Final Answer:** $i_o = 4\\text{ A}$.",
+      "commonMistakes": "Include the dependent voltage drop $-5i_o$ in your KVL equation rather than forgetting its contribution to the loop."
+    },
+    {
+      "qNo": "4",
+      "part": "Section A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "topic": "DC Generator Principles",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is a DC generator? Explain the basic working principle of a DC Generator",
+      "solutionMarkdown": "**Definition:**\nA **DC Generator** is an electromechanical machine that converts **mechanical energy** (supplied by a prime mover such as a steam turbine, diesel engine, or motor) into **direct current (DC) electrical energy**.\n\n**Basic Working Principle:**\nIt works on **Faraday's Law of Electromagnetic Induction**, which states that when an armature conductor moves through a magnetic field and cuts magnetic flux, a dynamically induced EMF is generated in the conductor:\n$$e = B l v \\sin\\theta \\quad \\text{or} \\quad e = -N\\frac{d\\Phi}{dt}$$\nThe direction of the induced EMF is determined by **Fleming's Right-Hand Rule**.\n\n**Step-by-step Operation & Commutation:**\n1. **Field Excitation:** Stationary stator field poles establish a steady magnetic flux $\\Phi$ from North to South.\n2. **Rotation & Internal AC Induction:** As the prime mover rotates the armature coil, each coil side alternately passes under North and South poles, so the EMF induced inside the armature winding is inherently alternating (AC).\n3. **Rectification via Split-Ring Commutator:** A **split-ring commutator** attached to the armature shaft reverses the external coil connections every half-revolution (at the magnetic neutral plane).\n4. **DC Output at Brushes:** Stationary **carbon brushes** press against the rotating commutator segments and deliver a continuous **unidirectional (DC) current** to the external load.\n\n```text\n  [Prime Mover] ---> (Rotating Armature in B-Field) ---> Internal AC EMF\n                                                               |\n                                                               v\n                     Unidirectional DC Output <--- [Brushes] <--- [Split-Ring Commutator]\n```\n\n**Final Answer:** A DC generator converts mechanical energy into DC electrical energy using Faraday's law of electromagnetic induction ($e = Blv\\sin\\theta$), with a split-ring commutator and stationary brushes rectifying the internal AC EMF into unidirectional DC.",
+      "commonMistakes": "Clearly explain that the induced EMF inside the armature coil is AC and the split-ring commutator converts it into DC at the terminals."
+    },
+    {
+      "qNo": "5",
+      "part": "Section A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "topic": "Induction Motor & RMF",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the concept of \\\"rotating magnetic field\\\" in the context of induction motors.",
+      "solutionMarkdown": "**Rotating Magnetic Field (RMF) in an Induction Motor:**\nA **Rotating Magnetic Field (RMF)** is a magnetic field of constant resultant magnitude whose magnetic poles continuously revolve around the stator air gap at **synchronous speed ($N_s$)**.\n\n**How the RMF is Produced:**\n1. The stator has three identical windings ($R, Y, B$) placed **$120^\\circ$ electrical apart** in space.\n2. When connected to a balanced 3-phase AC supply, the currents are **$120^\\circ$ out of phase** in time:\n   $$i_R = I_m \\sin(\\omega t), \\quad i_Y = I_m \\sin(\\omega t - 120^\\circ), \\quad i_B = I_m \\sin(\\omega t - 240^\\circ)$$\n3. Each phase produces an alternating sinusoidal flux along its winding axis. At every instant $\\omega t$, the vector sum of the three fluxes has a **constant magnitude $1.5\\,\\Phi_m$** and rotates smoothly at synchronous speed:\n   $$N_s = \\frac{120 f}{P}\\text{ rpm}$$\n   where $f$ is supply frequency and $P$ is the number of poles.\n\n**How It Drives the Rotor:**\n- The rotating stator flux cuts the stationary rotor bars, inducing rotor EMF (Faraday's law) and rotor currents.\n- The interaction between rotor currents and the RMF creates electromagnetic torque (Lorentz force) in the direction of the RMF, accelerating the rotor to speed $N_r < N_s$.\n\n**Final Answer:** A balanced 3-phase supply applied to $120^\\circ$ displaced stator windings generates a resultant flux of constant amplitude $1.5\\,\\Phi_m$ rotating at $N_s = \\frac{120f}{P}$, which induces rotor currents and torque to rotate the motor.",
+      "commonMistakes": "State both $120^\\circ$ spatial displacement of stator windings and $120^\\circ$ time phase difference of the 3-phase currents along with $N_s = 120f/P$."
+    },
+    {
+      "qNo": "6",
+      "part": "Section A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "topic": "Transformer Principles & Numericals",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "In a transformer, if the primary side has $1000$ turns and the secondary side has $500$ turns, calculate the secondary voltage when the primary voltage is $400\\text{ V}$.",
+      "solutionMarkdown": "**Given:**\n- Primary turns, $N_1 = 1000$\n- Secondary turns, $N_2 = 500$\n- Primary voltage, $V_1 = 400\\text{ V}$\n\n**Formula:**\nFor an ideal transformer, the voltage ratio equals the turns ratio:\n$$\\frac{V_2}{V_1} = \\frac{N_2}{N_1}$$\n\n**Calculation:**\n$$V_2 = V_1 \\times \\frac{N_2}{N_1} = 400 \\times \\frac{500}{1000} = 400 \\times 0.5 = 200\\text{ V}$$\n\nSince $N_2 < N_1$, it acts as a step-down transformer.\n\n**Final Answer:** The secondary voltage is $V_2 = 200\\text{ V}$.",
+      "commonMistakes": "Match $V_2/V_1 = N_2/N_1$ directly—do not invert the turns ratio."
+    },
+    {
+      "qNo": "7",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "Rectifiers & AC Waveforms",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the working principle of a full-wave rectifier with the help of appropriate diagram and waveform. What is the difference between a half-wave and a full-wave rectifier?",
+      "solutionMarkdown": "**Working Principle of a Center-Tapped Full-Wave Rectifier:**\nA full-wave rectifier converts both the positive and negative half-cycles of an AC input signal into unidirectional pulsating DC output.\n\n**Circuit Diagram & Waveforms:**\n```text\n         Center-Tapped Transformer\n  AC     +----|>|---- D1 ----+\n  In  ===|                   +----[ RL ]----+---> V_out (+)\n      ===|----o (CT = GND) --|--------------+---> GND (-)\n         +----|>|---- D2 ----+\n\n  Input Vin:    /\\      /\\        Output Vout:  /\\  /\\  /\\  /\\\n               /  \\    /  \\                    /  \\/  \\/  \\/  \\\n                   \\  /    \\  /               -----------------\n                    \\/      \\/\n```\n\n**Operation:**\n1. **Positive Half-Cycle:** Top secondary terminal is positive and bottom terminal is negative relative to the center tap. Diode $D_1$ is forward biased and conducts through $R_L$; $D_2$ is reverse biased.\n2. **Negative Half-Cycle:** Polarities reverse (bottom terminal positive, top negative). Diode $D_2$ is forward biased and drives current through $R_L$ in the **same direction**, while $D_1$ is reverse biased.\n3. Thus, full-wave rectified output appears across $R_L$ with $V_{dc} = \\frac{2V_m}{\\pi}$ and ripple frequency $2f_{\\text{in}}$.\n\n**Difference between Half-Wave and Full-Wave Rectifier:**\n\n| Feature | Half-Wave Rectifier | Full-Wave Rectifier |\n| :--- | :--- | :--- |\n| **Diodes Needed** | 1 | 2 (center-tapped) or 4 (bridge) |\n| **Conduction** | One half-cycle only | Both half-cycles |\n| **DC Output ($V_{dc}$)** | $V_m / \\pi \\approx 0.318\\,V_m$ | $2V_m / \\pi \\approx 0.636\\,V_m$ |\n| **Max Efficiency ($\\eta$)** | $40.6\\%$ | $81.2\\%$ |\n| **Ripple Factor ($\\gamma$)** | $1.21$ | $0.482$ |\n| **Ripple Frequency** | $f_{\\text{in}}$ | $2 f_{\\text{in}}$ |\n\n**Final Answer:** A full-wave rectifier conducts on both AC half-cycles so current flows through $R_L$ in one direction continuously ($81.2\\%$ max efficiency, $\\gamma = 0.482$, $V_{dc} = 2V_m/\\pi$), doubling the output DC level and halving ripple compared to a half-wave rectifier.",
+      "commonMistakes": "Draw both the input AC and output DC waveforms clearly and include the key comparative metrics ($\\eta$, ripple factor, $V_{dc}$, PIV)."
+    },
+    {
+      "qNo": "8",
+      "part": "Section B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "BJT Configurations & Parameters",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the three basic configurations of a BJT amplifier? Show with the help of appropriate diagram. For a BJT with: $\\alpha=0.99$, $I_C=10\\text{ mA}$. Find the base current $I_B$",
+      "solutionMarkdown": "**Part 1: Three Basic Configurations of a BJT Amplifier**\nDepending on which terminal is common to both the input and output loops, a BJT has three configurations:\n\n```text\n  (a) Common Base (CB)      (b) Common Emitter (CE)    (c) Common Collector (CC)\n     In: E-B, Out: C-B         In: B-E, Out: C-E          In: B-C, Out: E-C\n      E --->|   |---> C               C                     C (V_CC)\n            | B |               B --->|                     |\n            +---+                     |---> E (GND)   B --->|---> E (Out)\n```\n\n| Property | Common Base (CB) | Common Emitter (CE) | Common Collector (CC / Emitter Follower) |\n| :--- | :--- | :--- | :--- |\n| **Input / Output** | Emitter / Collector | Base / Collector | Base / Emitter |\n| **Current Gain** | Low ($\\alpha < 1$) | High ($\\beta \\approx 50\\text{–}300$) | Highest ($\\gamma = \\beta + 1$) |\n| **Voltage Gain** | High | High | $\\approx 1$ (Unity) |\n| **Input Impedance** | Very low | Medium | Very high |\n| **Output Impedance** | Very high | High | Very low |\n| **Phase Shift** | $0^\\circ$ | $180^\\circ$ | $0^\\circ$ |\n| **Primary Application** | High-frequency / impedance buffer | General-purpose voltage & power amplifier | Impedance matching / buffer stage |\n\n**Part 2: Numerical Calculation**\nGiven $\\alpha = 0.99$ and $I_C = 10\\text{ mA}$:\n$$I_E = \\frac{I_C}{\\alpha} = \\frac{10\\text{ mA}}{0.99} \\approx 10.101\\text{ mA}$$\n$$I_B = I_E - I_C = 10.101\\text{ mA} - 10\\text{ mA} = 0.101\\text{ mA} = 101.01\\,\\mu\\text{A}$$\n\n**Final Answer:** The three BJT configurations are Common Base (CB), Common Emitter (CE), and Common Collector (CC); for $\\alpha = 0.99$ and $I_C = 10\\text{ mA}$, the base current is $I_B \\approx 0.101\\text{ mA}$ ($101.01\\,\\mu\\text{A}$).",
+      "commonMistakes": "Do not forget to solve the numerical sub-part ($I_B \\approx 0.101\\text{ mA}$) after drawing and explaining CB, CE, and CC configurations."
+    },
+    {
+      "qNo": "9",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Digital Logic & Number Systems",
+      "topic": "Number System Conversions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Convert the binary number 101011 to decimal, octal and hexadecimal number system",
+      "solutionMarkdown": "Given binary number: $(101011)_2$.\n\n**1. Binary to Decimal:**\n$$(101011)_2 = (1 \\times 2^5) + (0 \\times 2^4) + (1 \\times 2^3) + (0 \\times 2^2) + (1 \\times 2^1) + (1 \\times 2^0)$$\n$$= 32 + 0 + 8 + 0 + 2 + 1 = (43)_{10}$$\n\n**2. Binary to Octal (group in 3 bits from right to left):**\n$$\\underbrace{101}_{5}\\;\\underbrace{011}_{3} \\implies (53)_8$$\n\n**3. Binary to Hexadecimal (group in 4 bits from right to left, pad leading zeros):**\n$$\\underbrace{0010}_{2}\\;\\underbrace{1011}_{11=\\text{B}} \\implies (2\\text{B})_{16}$$\n\n**Final Answer:** $(101011)_2 = (43)_{10} = (53)_8 = (2\\text{B})_{16}$.",
+      "commonMistakes": "Group binary digits from right to left (3 bits for octal, 4 bits for hexadecimal) and pad leading zeros on the left, not on the right."
+    },
+    {
+      "qNo": "10",
+      "part": "Section B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Digital Logic & Number Systems",
+      "topic": "Universal Gate Implementation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Which gates are called Universal gate? Implement OR and AND gate using only NOR gates",
+      "solutionMarkdown": "**Universal Gates:**\n**NAND** and **NOR** gates are called **Universal Gates** because any basic logic gate (NOT, AND, OR) or any arbitrary Boolean function can be realized using only NAND gates or only NOR gates.\n\n**1. OR Gate using only NOR gates (2 NOR gates):**\n$$Y = \\overline{\\overline{A + B}} = A + B$$\n```text\n  A ----\\            \\\n         ) NOR o------+---\\\n  B ----/             |    ) NOR o---- Y = A + B\n                      +---/\n```\n\n**2. AND Gate using only NOR gates (3 NOR gates):**\nBy De Morgan's Law, $A \\cdot B = \\overline{\\overline{A} + \\overline{B}}$.\n- Invert $A$ and $B$ individually using NOR gates with tied inputs, then feed into a third NOR gate:\n```text\n  A ---+---\\\n       |    ) NOR o---\\\n       +---/           \\\n                        ) NOR o---- Y = A · B\n  B ---+---\\           /\n       |    ) NOR o---/\n       +---/\n```\n\n**Truth Table Verification:**\n\n| $A$ | $B$ | OR ($A+B$) | AND ($A\\cdot B$) |\n| :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 1 | 1 |\n\n**Final Answer:** NAND and NOR are universal gates; an OR gate uses 2 NOR gates ($Y = \\overline{\\overline{A+B}}$) and an AND gate uses 3 NOR gates ($Y = \\overline{\\overline{A}+\\overline{B}} = A\\cdot B$).",
+      "commonMistakes": "Name both NAND and NOR as universal gates, and double-check that AND using NOR requires 3 NOR gates while OR using NOR requires 2 NOR gates."
+    }
+  ]
+}

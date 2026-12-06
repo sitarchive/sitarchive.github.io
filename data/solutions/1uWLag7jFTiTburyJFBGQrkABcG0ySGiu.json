@@ -1,0 +1,70 @@
+{
+  "driveId": "1uWLag7jFTiTburyJFBGQrkABcG0ySGiu",
+  "clusterId": "statistics-and-probability_c2",
+  "subjectSlug": "statistics-and-probability",
+  "subjectTitle": "Statistics and Probability",
+  "courseTitle": "Statistics and Probability",
+  "courseCode": "0707210209",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-24",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. The use of calculators is allowed without sharing.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Bounds of Correlation Coefficient",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Prove that Karl-Pearson's coefficient of correlation lies between $-1$ and $1$.",
+      "solutionMarkdown": "**Step 1: Define deviations from the means**\nLet $u_i = x_i - \\bar{x}$ and $v_i = y_i - \\bar{y}$ for $i = 1, 2, \\dots, n$. Karl Pearson's correlation coefficient is:\n$$r = \\frac{\\sum_{i=1}^n u_i v_i}{\\sqrt{\\sum_{i=1}^n u_i^2 \\cdot \\sum_{i=1}^n v_i^2}}$$\n\n**Step 2: Apply the Cauchy–Schwarz inequality**\nFor any real constant $k$, consider the non-negative sum of squares:\n$$\\sum_{i=1}^n (u_i - k v_i)^2 \\ge 0$$\nExpanding gives a quadratic in $k$ that is always $\\ge 0$:\n$$k^2 \\sum v_i^2 - 2k \\sum u_i v_i + \\sum u_i^2 \\ge 0$$\nChoosing $k = \\frac{\\sum u_i v_i}{\\sum v_i^2}$ (assuming $\\sum v_i^2 > 0$):\n$$\\frac{(\\sum u_i v_i)^2}{\\sum v_i^2} - 2\\frac{(\\sum u_i v_i)^2}{\\sum v_i^2} + \\sum u_i^2 \\ge 0 \\implies (\\sum u_i v_i)^2 \\le \\left(\\sum u_i^2\\right)\\left(\\sum v_i^2\\right)$$\n\n**Step 3: Conclude the bounds on $r$**\nDividing both sides by $\\left(\\sum u_i^2\\right)\\left(\\sum v_i^2\\right) > 0$:\n$$r^2 = \\frac{(\\sum u_i v_i)^2}{\\left(\\sum u_i^2\\right)\\left(\\sum v_i^2\\right)} \\le 1 \\implies |r| \\le 1 \\implies -1 \\le r \\le 1$$\nEquality ($r = \\pm 1$) holds if and only if $u_i = k v_i$ for all $i$ (perfect linear relationship).\n\n**Final Answer:** By the Cauchy–Schwarz inequality, $r^2 \\le 1$, hence **$-1 \\le r \\le 1$**.",
+      "commonMistakes": "Remember to state what u_i and v_i represent (deviations from means) and address the equality condition r = +/-1."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+      "topic": "Mean & Standard Deviation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Calculate the mean and standard deviation for the following table, giving the age distribution of 542 members:\n\n| Age in years | 20–30 | 30–40 | 40–50 | 50–60 | 60–70 | 70–80 | 80–90 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Number of members | 3 | 61 | 132 | 153 | 140 | 51 | 2 |",
+      "solutionMarkdown": "Use the step-deviation method with assumed mean $A = 55$ and class width $h = 10$, where $d_i = \\frac{x_i - 55}{10}$.\n\n| Age | Mid-point ($x_i$) | $f_i$ | $d_i$ | $f_i d_i$ | $f_i d_i^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 20–30 | 25 | 3 | -3 | -9 | 27 |\n| 30–40 | 35 | 61 | -2 | -122 | 244 |\n| 40–50 | 45 | 132 | -1 | -132 | 132 |\n| 50–60 | 55 | 153 | 0 | 0 | 0 |\n| 60–70 | 65 | 140 | 1 | 140 | 140 |\n| 70–80 | 75 | 51 | 2 | 102 | 204 |\n| 80–90 | 85 | 2 | 3 | 6 | 18 |\n| **Total** | | **$N = 542$** | | **$\\sum f_i d_i = -15$** | **$\\sum f_i d_i^2 = 765$** |\n\n**Step 1: Mean**\n$$\\bar{x} = A + \\frac{\\sum f_i d_i}{N} \\times h = 55 + \\frac{-15}{542} \\times 10 = 55 - 0.2768 = 54.7232 \\text{ years}$$\n\n**Step 2: Standard Deviation**\n$$\\sigma = h \\sqrt{\\frac{\\sum f_i d_i^2}{N} - \\left(\\frac{\\sum f_i d_i}{N}\\right)^2} = 10 \\sqrt{\\frac{765}{542} - \\left(\\frac{-15}{542}\\right)^2}$$\n$$\\sigma = 10 \\sqrt{1.411439 - 0.000766} = 10 \\sqrt{1.410673} \\approx 11.8772 \\text{ years}$$\n\n**Final Answer:** Mean $= \\mathbf{54.72\\text{ years}}$ and Standard Deviation $= \\mathbf{11.88\\text{ years}}$.",
+      "commonMistakes": "Do not forget to multiply by class width h = 10 inside/outside the square root when computing standard deviation via step-deviation."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Spearman Rank Correlation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Obtain the rank correlation coefficient for the following data:\n\n| $x$ | 68 | 64 | 15 | 50 | 64 | 80 | 75 | 40 | 55 | 64 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $y$ | 62 | 58 | 68 | 45 | 81 | 60 | 68 | 48 | 50 | 70 |",
+      "solutionMarkdown": "Rank values in descending order ($1 =$ highest, $n = 10$):\n- In $x$: $64$ appears **3 times** (positions 4, 5, 6), so each gets average rank $\\frac{4+5+6}{3} = 5$. ($m_1 = 3$)\n- In $y$: $68$ appears **2 times** (positions 3, 4), so each gets average rank $\\frac{3+4}{2} = 3.5$. ($m_2 = 2$)\n\n| $x$ | $y$ | $R_x$ | $R_y$ | $d = R_x - R_y$ | $d^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 68 | 62 | 3 | 5 | -2.0 | 4.00 |\n| 64 | 58 | 5 | 7 | -2.0 | 4.00 |\n| 15 | 68 | 10 | 3.5 | 6.5 | 42.25 |\n| 50 | 45 | 8 | 10 | -2.0 | 4.00 |\n| 64 | 81 | 5 | 1 | 4.0 | 16.00 |\n| 80 | 60 | 1 | 6 | -5.0 | 25.00 |\n| 75 | 68 | 2 | 3.5 | -1.5 | 2.25 |\n| 40 | 48 | 9 | 9 | 0.0 | 0.00 |\n| 55 | 50 | 7 | 8 | -1.0 | 1.00 |\n| 64 | 70 | 5 | 2 | 3.0 | 9.00 |\n| | | | | **$\\sum d = 0$** | **$\\sum d^2 = 107.5$** |\n\n**Tie Correction Factor:**\n$$CF = \\frac{3^3 - 3}{12} + \\frac{2^3 - 2}{12} = 2 + 0.5 = 2.5$$\n\n**Spearman's Rank Correlation Formula:**\n$$\\rho = 1 - \\frac{6(\\sum d^2 + CF)}{n(n^2 - 1)} = 1 - \\frac{6(107.5 + 2.5)}{10(99)} = 1 - \\frac{660}{990} = 1 - \\frac{2}{3} = \\frac{1}{3} \\approx 0.3333$$\n*(Note: Exact Pearson correlation on midranks yields $0.3385$; the textbook tie-correction formula gives $1/3 = 0.3333$.)*\n\n**Final Answer:** The rank correlation coefficient is **$\\rho = \\frac{1}{3} \\approx 0.3333$**.",
+      "commonMistakes": "Spot the ties in BOTH variables (64 appears 3 times in x and 68 appears 2 times in y) and assign average ranks rather than arbitrary sequential ranks."
+    }
+  ]
+}

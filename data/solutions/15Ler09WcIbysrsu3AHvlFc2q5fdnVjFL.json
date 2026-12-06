@@ -1,0 +1,97 @@
+{
+  "driveId": "15Ler09WcIbysrsu3AHvlFc2q5fdnVjFL",
+  "clusterId": "python-programming_c1",
+  "subjectSlug": "python-programming",
+  "subjectTitle": "Python Programming",
+  "courseTitle": "Python Programming",
+  "courseCode": "0707210207",
+  "examType": "End-Sem",
+  "examDate": "2026-06-12",
+  "batch": "2025-29",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Python Data Structures (Lists & Tuples)",
+      "topic": "Lists, Tuples, Indexing & Slicing",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss Python lists and tuples in detail. Explain indexing, slicing, and commonly used methods with appropriate examples.",
+      "solutionMarkdown": "### 1. Python Lists vs. Tuples\n| Feature | List (`list`) | Tuple (`tuple`) |\n| :--- | :--- | :--- |\n| **Syntax** | Square brackets `[1, 2, 3]` | Parentheses `(1, 2, 3)` (single item: `(1,)`) |\n| **Mutability** | **Mutable** (elements can be added, updated, deleted) | **Immutable** (cannot be modified in place after creation) |\n| **Hashability** | Unhashable (cannot be dictionary keys) | Hashable if all elements are hashable (usable as dict keys/set items) |\n| **Performance** | Slightly larger memory overhead | Smaller memory footprint & faster iteration |\n| **Use Case** | Homogeneous/dynamic collections | Fixed records, coordinates, function multi-returns |\n\n### 2. Indexing & Slicing\n- **Positive Indexing:** Starts at `0` from the left (`seq[0]`).\n- **Negative Indexing:** Starts at `-1` from the right (`seq[-1]` is the last element).\n- **Slicing `seq[start:stop:step]`:** Extracts items from `start` up to `stop - 1` (excluding `stop`) with stride `step`.\n```python\nfruits = ['apple', 'banana', 'cherry', 'date', 'elderberry']\ncoords = (10, 20, 30, 40)\n\nprint(fruits[0], fruits[-1])     # apple elderberry\nprint(fruits[1:4])               # ['banana', 'cherry', 'date']\nprint(fruits[::-1])              # reversed copy\nprint(coords[1:3], coords[-2])   # (20, 30) 30\n```\n\n### 3. Commonly Used Methods\n**List Methods:** `append(x)`, `extend(iter)`, `insert(i, x)`, `remove(x)`, `pop(i)`, `sort()`, `reverse()`, `index(x)`, `count(x)`.\n**Tuple Methods:** Because tuples are immutable, they only support read-only methods: `count(x)` and `index(x)`.\n```python\nnums = [3, 1, 4]\nnums.append(2)        # [3, 1, 4, 2]\nnums.insert(1, 9)     # [3, 9, 1, 4, 2]\nnums.remove(9)        # [3, 1, 4, 2]\nlast = nums.pop()     # 2, nums is [3, 1, 4]\nnums.sort()           # [1, 3, 4]\n\nt = (10, 20, 10, 30)\nprint(t.count(10))    # 2\nprint(t.index(20))    # 1\n```\n\n**Final Answer:** Lists are mutable dynamic sequences supporting in-place modification methods (`append`, `insert`, `pop`, `sort`), whereas tuples are immutable fixed sequences supporting only `count` and `index`, while both share zero-based/negative indexing and `seq[start:stop:step]` slicing.",
+      "commonMistakes": "Writing `(5)` instead of `(5,)` creates an integer rather than a single-element tuple, and calling `lst = lst.sort()` overwrites `lst` with `None` because `.sort()` mutates in place."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Functions & Recursion",
+      "topic": "Recursive Functions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are recursive functions in Python? Explain recursion with a suitable example program.",
+      "solutionMarkdown": "### 1. Definition & Key Components\nA **recursive function** is a function that calls itself directly or indirectly to solve a problem by breaking it down into smaller, self-similar subproblems.\n\nEvery valid recursive function requires two parts:\n1. **Base Case:** A terminating condition that returns a direct result without making another recursive call (prevents infinite recursion and `RecursionError`, default limit `1000` frames in CPython).\n2. **Recursive Case:** Reduces the input toward the base case and invokes the function on the smaller subproblem.\n\n### 2. Example Program: Factorial Calculation\nMathematically, $n! = n \\times (n - 1)!$ for $n \\ge 1$, with base case $0! = 1$.\n```python\ndef factorial(n: int) -> int:\n    if n < 0:\n        raise ValueError('Factorial is undefined for negative integers.')\n    if n == 0 or n == 1:       # Base case\n        return 1\n    return n * factorial(n - 1)  # Recursive case\n\nnum = 4\nprint(f'Factorial of {num} is {factorial(num)}')\n```\n\n### 3. Call Stack Execution Trace (`factorial(4)`)\n```text\nfactorial(4)\n  -> 4 * factorial(3)\n    -> 3 * factorial(2)\n      -> 2 * factorial(1)\n        -> returns 1  (base case reached)\n      <- returns 2 * 1 = 2\n    <- returns 3 * 2 = 6\n  <- returns 4 * 6 = 24\n```\n**Output:** `Factorial of 4 is 24`\n\n**Final Answer:** A recursive function solves problems by calling itself on smaller inputs until hitting a terminating base case, as illustrated by `factorial(n)` returning `n * factorial(n - 1)` down to `n <= 1`.",
+      "commonMistakes": "Omitting the base case (or failing to move the argument closer to it) causes infinite stack growth until Python raises `RecursionError`."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Object-Oriented Programming & Constructors",
+      "topic": "Constructors & Class Design",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain constructors in Python. Create a class to find the student grade using constructor input.",
+      "solutionMarkdown": "### 1. Constructors in Python\nIn Python, the constructor/initializer method **`__init__(self, ...)`** is automatically invoked whenever a new object of a class is instantiated. Its primary role is to initialize the instance's attributes using `self` (which refers to the newly created object).\n\n**Types of Constructors:**\n- **Default Constructor:** Takes only `self` (no external data arguments) and sets default values.\n- **Parameterized Constructor:** Accepts arguments alongside `self` to initialize each object with custom state.\n\n### 2. Python Program: Student Grade Calculator\n```python\nclass Student:\n    def __init__(self, name: str, roll_no: str, marks: list[float]):\n        self.name = name\n        self.roll_no = roll_no\n        self.marks = marks\n\n    def compute_average(self) -> float:\n        return sum(self.marks) / len(self.marks) if self.marks else 0.0\n\n    def find_grade(self) -> str:\n        avg = self.compute_average()\n        if avg >= 90:\n            return 'O'\n        elif avg >= 80:\n            return 'A+'\n        elif avg >= 70:\n            return 'A'\n        elif avg >= 60:\n            return 'B'\n        elif avg >= 50:\n            return 'C'\n        else:\n            return 'F'\n\n    def display_report(self) -> None:\n        avg = self.compute_average()\n        print(f'Student: {self.name} ({self.roll_no}) | Avg: {avg:.2f} | Grade: {self.find_grade()}')\n\n# Constructor input example\ns1 = Student('Ananya', '25CSE014', [88, 92, 85, 90, 84])\ns1.display_report()\n```\n\n**Output:**\n```text\nStudent: Ananya (25CSE014) | Avg: 87.80 | Grade: A+\n```\n\n**Final Answer:** Python uses `__init__(self, ...)` to initialize instance attributes upon object creation, and the `Student` class above accepts marks via its parameterized constructor to compute the average and assign the corresponding grade.",
+      "commonMistakes": "Forgetting `self` as the first parameter of `__init__` or instance methods causes a `TypeError` when instantiating or calling the method."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Modules & Packages",
+      "topic": "Creating & Importing Packages",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Create a Python package named `mypackage` containing two modules: `math_utils.py` for arithmetic operations and `string_utils.py` for string operations. Write a Python program to import and use both modules.",
+      "solutionMarkdown": "### 1. Package Directory Structure\n```text\nproject_root/\n├── mypackage/\n│   ├── __init__.py\n│   ├── math_utils.py\n│   └── string_utils.py\n└── main.py\n```\n\n### 2. Package Initialization (`mypackage/__init__.py`)\n```python\n# Marks mypackage as a Python package and exposes convenience imports\nfrom . import math_utils, string_utils\n```\n\n### 3. Module 1: `mypackage/math_utils.py`\n```python\ndef add(a: float, b: float) -> float:\n    return a + b\n\ndef subtract(a: float, b: float) -> float:\n    return a - b\n\ndef multiply(a: float, b: float) -> float:\n    return a * b\n\ndef divide(a: float, b: float) -> float:\n    if b == 0:\n        raise ZeroDivisionError('Cannot divide by zero.')\n    return a / b\n```\n\n### 4. Module 2: `mypackage/string_utils.py`\n```python\ndef reverse_string(s: str) -> str:\n    return s[::-1]\n\ndef is_palindrome(s: str) -> bool:\n    cleaned = s.lower().replace(' ', '')\n    return cleaned == cleaned[::-1]\n\ndef count_vowels(s: str) -> int:\n    return sum(1 for ch in s.lower() if ch in 'aeiou')\n```\n\n### 5. Main Program (`main.py`)\n```python\nfrom mypackage import math_utils, string_utils\n\nprint('Addition:', math_utils.add(12, 8))\nprint('Division:', math_utils.divide(15, 3))\nprint('Reversed:', string_utils.reverse_string('Python'))\nprint('Palindrome:', string_utils.is_palindrome('Madam'))\nprint('Vowels:', string_utils.count_vowels('Symbiosis'))\n```\n\n**Output:**\n```text\nAddition: 20\nDivision: 5.0\nReversed: nohtyP\nPalindrome: True\nVowels: 3\n```\n\n**Final Answer:** Organizing `math_utils.py` and `string_utils.py` inside a `mypackage/` folder containing `__init__.py` enables clean modular imports via `from mypackage import math_utils, string_utils`.",
+      "commonMistakes": "Running `main.py` from inside the `mypackage/` directory fails `from mypackage import ...` because Python searches the parent directory (`project_root/`) for `mypackage`."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: File Handling & Directory Operations",
+      "topic": "File Handling & Reading Directory Files",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the advantages and disadvantages of file handling in Python. Write a Python program to read all `.txt` files from a given folder and display their contents.",
+      "solutionMarkdown": "### 1. Advantages of File Handling in Python\n- **Data Persistence:** Stores program output permanently on disk beyond process termination.\n- **Simple & Readable API:** Built-in `open()` with modes (`'r'`, `'w'`, `'a'`, `'b'`) and the `with` context manager automatically flushes and closes file handles.\n- **Memory Efficiency:** Iterating line-by-line (`for line in f:`) processes multi-gigabyte files lazily without loading the entire file into RAM.\n- **Cross-Platform Path & Format Support:** Modules like `pathlib`, `os`, `csv`, and `json` work seamlessly across Windows, macOS, and Linux.\n\n### 2. Disadvantages of File Handling\n- **Slower I/O Speed:** Disk read/write latency is orders of magnitude slower than in-memory data structures.\n- **Concurrency & Locking Hazards:** Simultaneous writes by multiple processes without explicit locking can corrupt files.\n- **Runtime & Encoding Errors:** Missing files (`FileNotFoundError`), permission issues (`PermissionError`), or mismatched character encodings (`UnicodeDecodeError`) require careful exception handling.\n- **Limited Querying:** Flat text files lack indexing, transactions, and relational joins compared to databases.\n\n### 3. Python Program to Read All `.txt` Files in a Folder\n```python\nfrom pathlib import Path\n\ndef display_txt_files(folder_path: str) -> None:\n    folder = Path(folder_path)\n    if not folder.is_dir():\n        print(f'Error: {folder_path} is not a valid directory.')\n        return\n\n    txt_files = sorted(folder.glob('*.txt'))\n    if not txt_files:\n        print('No .txt files found in the folder.')\n        return\n\n    for file_path in txt_files:\n        print(f'--- {file_path.name} ---')\n        try:\n            with file_path.open('r', encoding='utf-8') as f:\n                print(f.read())\n        except OSError as exc:\n            print(f'Could not read {file_path.name}: {exc}')\n\ndisplay_txt_files('./sample_notes')\n```\n\n**Final Answer:** Python file handling provides persistent, memory-efficient storage via context managers (`with open`), though it incurs disk latency and concurrency/encoding risks; `Path(folder).glob('*.txt')` cleanly iterates and displays all text files.",
+      "commonMistakes": "Always use `with open(...)` rather than bare `open()` without `.close()`, and filter specifically for `.txt` files so subdirectories or binary files are not opened as text."
+    }
+  ]
+}

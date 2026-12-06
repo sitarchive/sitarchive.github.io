@@ -1,0 +1,83 @@
+{
+  "driveId": "1bnO2x2pacyk8EuoxS7wMC2xQ24FpU3Pk",
+  "clusterId": "creative-thinking_c1",
+  "subjectSlug": "creative-thinking",
+  "subjectTitle": "Creative Thinking",
+  "courseTitle": "Critical Thinking",
+  "courseCode": "T6873",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-21",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+      "topic": "Biomimicry & Lotus Effect Material",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Consider how lotus leaves remain impeccably clean even when immersed in muddy water, as water droplets roll off, taking dirt along with them. As a product designer, you're challenged to create a new type of building material that repels water and resists dirt accumulation. Describe what creative thinking skills needed to design he product.",
+      "solutionMarkdown": "### 1. Biological Insight (The Lotus Effect)\nLotus leaves achieve superhydrophobicity (water contact angle $> 150^\\circ$) through a **two-tier structure**: microscopic bumps (papillae) coated with hydrophobic nano-scale wax crystals. Water droplets bead up and roll off, picking up surface dirt.\n\n### 2. Creative Thinking Skills Needed to Design the Building Material\n1. **Keen Observation & Curiosity:** Noticing natural self-cleaning phenomena in muddy environments and asking *'how can a rigid wall imitate a living leaf?'*\n2. **Analogical / Biomimetic Thinking:** Abstracting the principle of micro-roughness + low surface energy from botany into materials science (e.g., $\\text{SiO}_2$/$\\text{TiO}_2$ nanoparticle exterior paints or textured concrete cladding).\n3. **Divergent Thinking (Ideation):** Brainstorming multiple embodiment options—self-cleaning facade coatings, hydrophobic glass tiles, or micro-textured roof panels—without premature filtering.\n4. **Convergent Thinking & Critical Evaluation:** Filtering ideas against real building constraints: UV durability, abrasion resistance, cost per square meter, and rainwater runoff safety.\n5. **Iterative Experimentation & Prototyping:** Testing droplet roll-off angles and dust-wash simulations across micro-texture prototypes.\n\n**Final Answer:** Designing a lotus-inspired self-cleaning building material requires observation/curiosity, biomimetic analogical thinking, divergent ideation across coatings/textures, convergent constraint evaluation (durability/cost), and iterative prototyping.",
+      "commonMistakes": "Connect each named creative thinking skill explicitly to the lotus-inspired building material rather than listing generic soft skills."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+      "topic": "Challenging Conventions & Lateral Strategy",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "You are directing an action scene for a movie where a lone warrior must battle a massive crowd. Instead of traditional combat, you decide to challenge conventions and design an unexpected strategy. Describe your creative thinking approach and steps involved. (This question may or may not be inspired by RRR 😄.)",
+      "solutionMarkdown": "### 1. Creative Thinking Approach: Lateral Thinking & Assumption Reversal\nRather than matching brute force with brute force, the director uses **assumption challenging**, **environment reframing**, and **storytelling** to transform the crowd's numerical advantage into a liability.\n\n### 2. Step-by-Step Creative Process\n1. **Identify Conventional Clichés:** Standard scenes rely on sequential 1-vs-1 fistfights where attackers wait politely in turns.\n2. **Challenge Core Assumptions:** Ask: *'Does the warrior have to physically defeat everyone?'* and *'Can the environment, momentum, or crowd psychology do the work instead?'*\n3. **Divergent Brainstorming (SCAMPER / Environment Mapping):**\n   - *Terrain bottleneck:* Lure the crowd onto a narrow bridge, slippery mud slope, or scaffolding so only 1–2 pursuers can engage at once.\n   - *Psychological diversion:* Use smoke, fire, mirrors, or captured symbols/alarms to trigger panic and turn crowd density into self-blocking chaos.\n   - *Chain-reaction physics:* Cut a single support rope, overturn barrels, or redirect water/dust to neutralize dozens in one strategic move.\n4. **Select & Storyboard (Convergent Step):** Combine a narrow chokepoint + released flood/smoke screen + target extraction so the warrior achieves the goal using wit and physics.\n\n**Final Answer:** By applying lateral thinking—identifying combat clichés, reversing force assumptions, brainstorming terrain/psychological chain reactions, and storyboarding a chokepoint + diversion strategy—the lone warrior outsmarts the crowd instead of fighting linearly.",
+      "commonMistakes": "Do not just narrate a cool fight move; explicitly explain the creative thinking steps (challenging assumptions, diverging, selecting)."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+      "topic": "Bio-Inspired Sustainable Packaging",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "You are part of a design team tasked with developing a sustainable packaging solution for a new product. To spark your creativity, you decided to consider how living organisms naturally protect and enclose themselves.\n\nIdentify three examples from nature where protection or packaging is achieved in unique ways, and describe the strategies they use.\nPresent your data on how these natural strategies can inspire your packaging design. Highlight the key features and potential benefits of your innovative solution.",
+      "solutionMarkdown": "### 1. Three Natural Packaging Examples & Bio-Inspired Translation\n| Natural Organism / Structure | Natural Protection Strategy | Translation to Sustainable Packaging Design |\n| :--- | :--- | :--- |\n| **1. Coconut Fruit (Husk + Shell)** | Multi-layer gradient defense: fibrous spongy mesocarp absorbs impact drops while hard lignified endocarp resists puncture. | **Dual-layer molded mycelium/coir cradle:** outer fibrous bio-foam absorbs shock during shipping; thin compressed bio-cellulose shell prevents crushing. |\n| **2. Beehive Honeycomb** | Repeating hexagonal lattice maximizes internal volume and compressive strength using minimum wall material. | **Hexagonal corrugated kraft-paper inserts** replace expanded polystyrene (EPS) foam while supporting heavy stacking loads. |\n| **3. Pomegranate / Pea Pod** | Compartmentalized tension membranes cradle delicate seeds individually, and pods split cleanly along natural seams without tools. | **Molded pulp micro-compartments + tear-tab seam** that cushions fragile electronics/glassware without tape, glue, or plastic bubble wrap. |\n\n### 2. Key Features & Potential Benefits of the Innovative Solution\n- **Key Features:** Glue-free origami hexagonal pulp shell, coconut-coir/mycelium shock-absorbing corner bumpers, and single-pull tear-seam opening.\n- **Environmental Benefits:** $100\\%$ home-compostable and plastic-free (eliminates EPS thermocol waste).\n- **Operational Benefits:** Up to $30\\%$ lighter shipping weight, flat-pack storage efficiency, and lower damage rates due to multi-axis impact absorption.\n\n**Final Answer:** Combining coconut multi-layer cushioning, honeycomb hexagonal strength-to-weight geometry, and pea-pod compartmentalized tear-seams yields a glue-free, biodegradable, shock-resistant packaging system.",
+      "commonMistakes": "Include *three* distinct natural examples with clear mapping from biological strategy to packaging feature and benefit."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+      "topic": "Six Thinking Hats Smart Backpack",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "You are designing a smart backpack that not only carries your books but also helps you stay organized, tracks your daily schedule, and reminds you of important deadlines. Apply the Six Thinking Hats technique to suggest ideas from at least three different perspectives.",
+      "solutionMarkdown": "Applying **Edward de Bono's Six Thinking Hats** to the smart student backpack (covering four complementary perspectives to exceed the minimum three):\n\n| Thinking Hat | Perspective Focus | Suggested Ideas & Design Decisions |\n| :--- | :--- | :--- |\n| **White Hat** *(Facts & Information)* | Objective specs & user data | Average student carry load ($4\\text{--}6\\text{ kg}$), typical 15-inch laptop + 3 textbooks dimensions, daily timetable data synced via university calendar APIs, and required battery runtime ($\\ge 7\\text{ days}$). |\n| **Green Hat** *(Creativity & Innovation)* | Novel product features | Add RFID/NFC pocket tags that automatically verify *'Lab Coat & Calculator packed for Tuesday's 10 AM lab'* and flash a gentle LED handle indicator by the door; integrate a small solar flap to trickle-charge the reminder module. |\n| **Black Hat** *(Caution & Risks)* | Potential flaws & mitigations | Risks include rain/water damage to electronics, added battery weight, and annoying audio alarms inside quiet classrooms. Mitigation: IPX4 waterproofing, ultra-light e-ink strap display + silent haptic vibration alerts instead of beeps. |\n| **Yellow Hat** *(Benefits & Value)* | Positive outcomes & feasibility | Eliminates forgotten assignments/ID cards, cuts morning rush stress, distributes weight ergonomically, and improves academic punctuality. |\n\n**Final Answer:** Using White (specs/load data), Green (RFID checklist & solar trickle-charge), Black (waterproofing & silent haptic strap alerts), and Yellow (reduced stress & punctuality) Hats produces a practical, student-friendly smart backpack.",
+      "commonMistakes": "Clearly label each hat color and keep each perspective strictly aligned with its role (e.g., Black = risks, Green = creative ideas, White = facts)."
+    }
+  ]
+}

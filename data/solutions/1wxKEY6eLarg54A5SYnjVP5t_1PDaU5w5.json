@@ -1,0 +1,98 @@
+{
+  "driveId": "1wxKEY6eLarg54A5SYnjVP5t_1PDaU5w5",
+  "clusterId": "sensors-and-microcontrollers_c2",
+  "subjectSlug": "sensors-and-microcontrollers",
+  "subjectTitle": "Sensors and Microcontrollers",
+  "courseTitle": "Sensors and Microcontrollers",
+  "courseCode": "TE7745",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-08-29",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "Answer the questions to get up to 10 marks.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+      "topic": "Digital Multimeter Measurements",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain how to measure voltage, current, and resistance using a digital multi-meter with proper terminal connections.",
+      "solutionMarkdown": "| Quantity | Black Probe Terminal | Red Probe Terminal | Dial Setting | Circuit Connection |\n| :--- | :--- | :--- | :--- | :--- |\n| **Voltage ($V$)** | `COM` | `VΩmA` | `V⎓` (DC) or `V~` (AC) | **Parallel** across component (power ON) |\n| **Current ($I$)** | `COM` | `mA` or `10A` | `A⎓` or `A~` | **Series** in broken circuit branch (power ON after connecting) |\n| **Resistance ($R$)** | `COM` | `VΩmA` | `Ω` (Ohms) | **Parallel** across isolated component (**power OFF**) |\n\n**Final Answer:** Plug the black lead into `COM` and red into `VΩmA` (`mA`/`10A` for current); measure **voltage in parallel** (powered), **current in series** (break loop), and **resistance in parallel** with circuit power turned OFF.",
+      "commonMistakes": "Do not forget to specify moving the red probe to the `10A`/`mA` jack for current and turning power OFF before measuring resistance."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "Sensor Classification",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define a sensor. Explain in detail how sensors are classified based on their working principles and applications.",
+      "solutionMarkdown": "### 1. Definition\nA **sensor** is a physical device (input transducer) that detects changes in a physical, chemical, or biological quantity (such as temperature, pressure, light, motion, or gas concentration) and converts it into a measurable electrical signal (voltage, current, resistance, or capacitance).\n\n### 2. Classification of Sensors\n- **Based on Working Principle (Transduction Mechanism):**\n  - *Resistive:* Thermistor, LDR, Strain gauge ($\\Delta R$).\n  - *Capacitive:* Capacitive accelerometer, proximity/humidity sensor ($\\Delta C$).\n  - *Inductive / Electromagnetic:* LVDT, Hall-effect sensor.\n  - *Piezoelectric / Optical:* Piezo vibration sensor, photodiode, NDIR/LiDAR.\n  - *(Also Active vs. Passive, and Analog vs. Digital output.)*\n- **Based on Applications:**\n  - *Environmental / Gas:* DHT11 (humidity/temp), MQ-2 / NDIR $\\text{CO}_2$.\n  - *Automotive / Robotics:* LiDAR, ultrasonic, MPU6050 IMU.\n  - *Healthcare / Industrial:* ECG/SpO2, RTD/thermocouples, pressure sensors.\n\n**Final Answer:** A sensor converts a physical/chemical stimulus into an electrical signal; sensors are classified by **working principle** (resistive, capacitive, inductive, piezoelectric, optical; active/passive) and by **application domain** (environmental, automotive, healthcare, industrial).",
+      "commonMistakes": "Cover both classification axes explicitly requested—working principles AND applications—rather than only listing active/passive and analog/digital."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "Accelerometer & Piezoelectric Sensors",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "What is an accelerometer sensor? Explain the working principle of a capacitive accelerometer with the help of a neat diagram.",
+      "solutionMarkdown": "### 1. Accelerometer Sensor\nAn **accelerometer** is an electromechanical sensor that measures **proper acceleration** (static gravitational tilt and dynamic motion/vibration) along one or more axes ($x, y, z$).\n\n### 2. Capacitive Accelerometer Working & Diagram\n- A suspended silicon **proof mass** attached to micro-springs sits between fixed stator plates, forming two differential capacitors $C_1 = \\frac{\\varepsilon A}{d_1}$ and $C_2 = \\frac{\\varepsilon A}{d_2}$.\n- When accelerated ($F = m a$), the proof mass deflects by $\\Delta d$, decreasing one gap ($d - \\Delta d$) and increasing the other ($d + \\Delta d$), creating a measurable capacitance difference $\\Delta C = C_1 - C_2 \\propto a$.\n\n```text\n  Fixed Plate 1      Movable Proof Mass       Fixed Plate 2\n  |           |      +----------------+       |           |\n  |===========|<-d1->|   m (Spring)   |<-d2-->|===========|\n  |           |      +----------------+       |           |\n        C1 = eA/(d - dx)                C2 = eA/(d + dx)\n                   Acceleration a ---> (Mass shifts left)\n```\n\n**Final Answer:** An accelerometer measures static and dynamic acceleration; a **capacitive accelerometer** senses inertial deflection of a spring-mounted proof mass between stator plates as a differential capacitance shift $\\Delta C \\propto a$.",
+      "commonMistakes": "Show both plates forming differential capacitors C1 and C2 around the moving proof mass rather than a single-plate diagram."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "Temperature Sensors",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "List the different types of temperature sensors. Explain any two sensors in detail along with their construction, working principle, and applications.",
+      "solutionMarkdown": "### 1. Types of Temperature Sensors\n- **Contact Sensors:** Thermocouples, Resistance Temperature Detectors (RTDs), Thermistors (NTC/PTC), Semiconductor IC sensors (e.g., LM35, DS18B20).\n- **Non-Contact Sensors:** Infrared (IR) pyrometers / thermal cameras.\n\n### 2. Detailed Explanation of Two Temperature Sensors\n\n**A. Thermocouple**\n- **Construction:** Two dissimilar metal wires (e.g., Chromel & Alumel for Type-K) joined at a sensing (hot) junction and terminated at a reference (cold) junction.\n- **Working Principle:** Operates on the **Seebeck effect**—a temperature difference between the hot and cold junctions generates a proportional millivolt EMF ($V \\propto \\Delta T$).\n- **Applications:** Industrial furnaces, kilns, jet engine exhaust, and gas appliances ($-200^\\circ\\text{C}$ to $+1800^\\circ\\text{C}$).\n\n**B. Resistance Temperature Detector (RTD — e.g., Pt100)**\n- **Construction:** High-purity platinum wire wound on a ceramic/glass bobbin (or thin-film platinum on ceramic) inside a protective metal sheath.\n- **Working Principle:** Electrical resistance of platinum increases linearly with temperature: $R_T = R_0[1 + \\alpha(T - T_0)]$, where $R_0 = 100\\ \\Omega$ at $0^\\circ\\text{C}$.\n- **Applications:** Precision HVAC, pharmaceutical reactors, food processing, and laboratory calibration.\n\n**Final Answer:** Major temperature sensor types are thermocouples, RTDs, thermistors, IC sensors, and IR sensors; **thermocouples** generate Seebeck EMF for ultra-high temperatures while **RTDs** measure linear metal resistance changes for high accuracy.",
+      "commonMistakes": "Explicitly organize each chosen sensor under Construction, Working Principle, and Applications so no rubric section is missed."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "LiDAR Sensing",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is LiDAR? Explain its working principle in detail and classify different LiDAR technologies based on their functionality and applications.",
+      "solutionMarkdown": "### 1. Definition & Working Principle\n**LiDAR (Light Detection and Ranging)** is an active optical sensing technology that illuminates targets with pulsed laser light and measures the return **Time-of-Flight ($\\Delta t$)** via a sensitive photodetector (e.g., APD/SPAD):\n$$d = \\frac{c \\cdot \\Delta t}{2}$$\nRapidly sweeping laser beams across azimuth and elevation creates dense 3D spatial point clouds.\n\n### 2. Classification by Functionality & Applications\n1. **Based on Functionality (Scanning & Detection):**\n   - *Mechanical Spinning LiDAR:* Rotating mirror/laser head for $360^\\circ$ perception.\n   - *Solid-State LiDAR (MEMS, Optical Phased Array, Flash):* Compact, vibration-resistant beam steering or wide-area single-pulse illumination.\n   - *ToF Pulsed vs. FMCW (Frequency-Modulated Continuous-Wave):* Direct pulse timing vs. coherent Doppler velocity + range detection.\n2. **Based on Applications:**\n   - *Topographic Airborne LiDAR:* Terrain elevation mapping (DEM), forestry, urban planning.\n   - *Bathymetric LiDAR:* Dual green ($532\\text{ nm}$) and IR lasers for coastal/underwater seafloor mapping.\n   - *Terrestrial / Automotive LiDAR:* Autonomous driving obstacle detection (ADAS), robotics SLAM, and heritage 3D scanning.\n\n**Final Answer:** LiDAR measures distance via laser Time-of-Flight ($d = \\frac{c\\Delta t}{2}$) to build 3D point clouds, classified functionally into mechanical, solid-state (MEMS/Flash/OPA), and FMCW LiDAR, and by application into topographic, bathymetric, terrestrial, and automotive LiDAR.",
+      "commonMistakes": "Make sure to include both functional classification (mechanical vs. solid-state/FMCW) and application classification (topographic, bathymetric, terrestrial/automotive)."
+    }
+  ]
+}

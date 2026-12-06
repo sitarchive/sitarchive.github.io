@@ -1,0 +1,173 @@
+{
+  "driveId": "1cVRTeDXT2rFdKVjQ5HgswrZ9Xcn0gAMU",
+  "clusterId": "data-structures_c3",
+  "subjectSlug": "data-structures",
+  "subjectTitle": "Data Structures",
+  "courseTitle": "Data Structures",
+  "courseCode": "0707210303",
+  "examType": "Backlog",
+  "examDate": "2026-06-16",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Answer all the Questions.",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section - B",
+      "rule": "Answer all the Questions.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Sequential vs Binary Search",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "When should Binary Search be preferred over Sequential Search?",
+      "solutionMarkdown": "Binary Search should be preferred over Sequential Search when:\n1. **The dataset is already sorted** (or sorted once upfront and queried repeatedly so sorting cost is amortized).\n2. **Random $O(1)$ indexing is supported** (stored in an array/vector rather than a linked list).\n3. **The dataset size $n$ is large**, where $O(\\log_2 n)$ comparisons dramatically outperform $O(n)$ (e.g., for $n = 10^6$, binary search needs at most $\\approx 20$ comparisons vs. $1{,}000{,}000$).\n\n**Final Answer:** Prefer Binary Search when the data is **sorted**, stored in a **random-access array**, and **large or searched frequently**, reducing worst-case lookups from $O(n)$ to $O(\\log_2 n)$.",
+      "commonMistakes": "Do not prefer binary search for a single search on an unsorted array—sorting first takes $O(n \\log n)$, which is slower than one $O(n)$ sequential scan."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Circular Linked List",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a circular linked list?",
+      "solutionMarkdown": "A **Circular Linked List (CLL)** is a variation of a linked list in which the **last node points back to the first node (`head`)** instead of pointing to `NULL`, forming a continuous closed loop.\n\n```text\n   +-> [ 10 | * ] ---> [ 20 | * ] ---> [ 30 | * ] --+\n   |                                                 |\n   +-------------------------------------------------+\n```\n\n- **Key Properties:**\n  1. No node contains a `NULL` next link (for a non-empty list); traversal starts at any node and stops when returning to the starting pointer (`do ... while (p != head)`).\n  2. Maintaining a single `tail` pointer makes **both** insertion at front (`tail->next`) and insertion at end $O(1)$.\n  3. Commonly used in **round-robin CPU scheduling**, multiplayer turn queues, and circular buffers.\n\n**Final Answer:** A circular linked list is a linked list whose final node's `next` pointer references the `head` node instead of `NULL`, enabling continuous cyclic traversal and round-robin scheduling.",
+      "commonMistakes": "In traversal loops on a circular linked list, check `p != head` with a `do-while` loop; a naive `while (p != NULL)` causes an infinite loop."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Binary Trees, Traversals & BST",
+      "topic": "Binary Tree Traversals",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the different types of tree traversals?",
+      "solutionMarkdown": "Tree traversal visits every node of a binary tree systematically in a defined order, grouped into **Depth-First** and **Breadth-First** strategies:\n\n1. **Inorder Traversal (Left $\\rightarrow$ Root $\\rightarrow$ Right):** Produces sorted keys on a Binary Search Tree.\n2. **Preorder Traversal (Root $\\rightarrow$ Left $\\rightarrow$ Right):** Used to clone trees and generate prefix expressions.\n3. **Postorder Traversal (Left $\\rightarrow$ Right $\\rightarrow$ Root):** Used to delete/free trees safely and evaluate postfix expressions.\n4. **Level-Order Traversal (Breadth-First):** Visits nodes level by level from top to bottom, left to right, using a Queue.\n\n**Final Answer:** The main binary tree traversals are **Inorder (L-Root-R)**, **Preorder (Root-L-R)**, **Postorder (L-R-Root)**, and **Level-Order (BFS)**.",
+      "commonMistakes": "Do not omit Level-Order (Breadth-First) traversal when listing all standard tree traversal types."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Graphs & Minimum Spanning Trees",
+      "topic": "Graph Representation & Adjacency Matrix",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is an adjacency matrix representation of a graph?",
+      "solutionMarkdown": "An **Adjacency Matrix** represents a graph $G = (V, E)$ with $|V| = n$ vertices as an **$n \\times n$ 2D matrix** $A$:\n- **Unweighted graph:** $A[i][j] = 1$ if there is an edge from vertex $i$ to vertex $j$, and $0$ otherwise.\n- **Weighted graph:** $A[i][j] = w(i, j)$ if edge $(i, j)$ exists, and $0$ or $\\infty$ otherwise.\n- **Undirected graph:** $A$ is symmetric ($A[i][j] = A[j][i]$).\n\n```text\nVertices {0,1,2}, edges (0,1),(1,2):\n    0 1 2\n0 [ 0 1 0 ]\n1 [ 1 0 1 ]\n2 [ 0 1 0 ]\n```\n\n- **Complexity:** $O(V^2)$ space; $O(1)$ edge existence check; best for dense graphs.\n\n**Final Answer:** An adjacency matrix is a $|V| \\times |V|$ table $A$ where $A[i][j]$ indicates the presence (or weight) of edge $(i, j)$, allowing $O(1)$ edge lookup in $O(V^2)$ space.",
+      "commonMistakes": "Note that for sparse graphs ($|E| \\ll |V|^2$), an adjacency matrix wastes $O(V^2)$ space compared to an adjacency list ($O(V + E)$)."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Balanced Trees & Symbol Tables",
+      "topic": "Balanced vs Imbalanced Trees",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What do you mean by \"balanced\" and \"imbalanced\" trees?",
+      "solutionMarkdown": "| Feature | Balanced Tree | Imbalanced (Skewed) Tree |\n| :--- | :--- | :--- |\n| **Definition** | For every node, left and right subtree heights differ by at most a small bound (e.g., $|h_L - h_R| \\le 1$ in AVL trees) | Left and right subtree heights differ significantly; nodes accumulate on one side |\n| **Height ($n$ nodes)** | $O(\\log_2 n)$ | Can degrade to $O(n)$ (linked-list shape) |\n| **Search/Insert/Delete** | Guaranteed $O(\\log n)$ | Degrades to $O(n)$ in the worst case |\n| **Examples** | AVL Tree, Red-Black Tree, B-Tree | Unbalanced BST built from sorted input `[10, 20, 30, 40]` |\n\n**Final Answer:** A **balanced tree** constrains subtree height differences across every node to maintain $O(\\log n)$ height and operations, whereas an **imbalanced tree** becomes skewed toward one side with height approaching $O(n)$.",
+      "commonMistakes": "Balanced does NOT require an equal number of nodes on left and right—it requires bounded **height** difference."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Bubble Sort Algorithm & Complexity",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write and explain the algorithm and time complexity for Bubble Sort.",
+      "solutionMarkdown": "**Bubble Sort** repeatedly compares adjacent elements $A[j]$ and $A[j+1]$ and swaps them if $A[j] > A[j+1]$. In each pass, the largest remaining element \"bubbles\" into its final position at the end.\n\n### Optimized Algorithm (with Early Exit Flag)\n```c\nvoid bubbleSort(int A[], int n) {\n    for (int i = 0; i < n - 1; i++) {\n        int swapped = 0;\n        for (int j = 0; j < n - 1 - i; j++) {\n            if (A[j] > A[j + 1]) {\n                int temp = A[j];\n                A[j] = A[j + 1];\n                A[j + 1] = temp;\n                swapped = 1;\n            }\n        }\n        if (!swapped) break; // Already sorted\n    }\n}\n```\n\n### Example Trace on $[5, 1, 4, 2]$\n- **Pass 1:** $(5,1)\\rightarrow[1,5,4,2]$, $(5,4)\\rightarrow[1,4,5,2]$, $(5,2)\\rightarrow[1,4,2,\\mathbf{5}]$\n- **Pass 2:** $(1,4)$ ok, $(4,2)\\rightarrow[1,2,\\mathbf{4,5}]$\n- **Pass 3:** No swaps occur -> `swapped == 0`, terminates early.\n\n### Time and Space Complexity\n- **Best Case (already sorted with `swapped` flag):** $O(n)$ ($n-1$ comparisons, $0$ swaps).\n- **Average Case:** $O(n^2)$.\n- **Worst Case (reverse sorted):** $\\frac{n(n-1)}{2}$ comparisons and swaps $\\implies O(n^2)$.\n- **Space Complexity:** $O(1)$ (in-place); **Stable:** Yes (strict `>` leaves equal elements in order).\n\n**Final Answer:** Bubble Sort repeatedly swaps out-of-order adjacent elements, achieving **$O(n)$** best-case time (with early-exit optimization), **$O(n^2)$** average/worst-case time, **$O(1)$** space, and stability.",
+      "commonMistakes": "Include the `swapped` early-exit flag so the best-case time complexity is genuinely $O(n)$ rather than $O(n^2)$."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Singly Linked List Operations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain how to create, insert, and delete nodes in a singly linked list with algorithms.",
+      "solutionMarkdown": "Assume each node has `data` and `next` pointer, with external pointer `head` initially `NULL`.\n\n### 1. Create a Node\n```text\nAlgorithm CREATE_NODE(val):\n1. Allocate memory for newNode\n2. newNode.data = val\n3. newNode.next = NULL\n4. Return newNode\n```\n\n### 2. Insert Nodes\n**(a) Insert at Beginning ($O(1)$):**\n```text\n1. newNode = CREATE_NODE(val)\n2. newNode.next = head\n3. head = newNode\n```\n**(b) Insert at End ($O(n)$):**\n```text\n1. newNode = CREATE_NODE(val)\n2. If head == NULL: head = newNode; return\n3. temp = head\n4. While temp.next != NULL: temp = temp.next\n5. temp.next = newNode\n```\n**(c) Insert After Position $pos$ ($O(n)$):** Traverse `temp` to node $pos$, set `newNode.next = temp.next`, then `temp.next = newNode`.\n\n### 3. Delete Nodes\n**(a) Delete from Beginning ($O(1)$):**\n```text\n1. If head == NULL: print \"Underflow\"; return\n2. temp = head\n3. head = head.next\n4. free(temp)\n```\n**(b) Delete from End ($O(n)$):**\n```text\n1. If head == NULL: return\n2. If head.next == NULL: free(head); head = NULL; return\n3. prev = NULL, curr = head\n4. While curr.next != NULL: prev = curr; curr = curr.next\n5. prev.next = NULL; free(curr)\n```\n\n**Final Answer:** Creating a node allocates `data` and sets `next = NULL`; insertion updates `newNode.next` before linking from `head` or predecessor `temp`; deletion checks empty/single-node cases, relinks `head` or `prev.next`, and frees the removed node.",
+      "commonMistakes": "When deleting the last node of a single-element list (`head->next == NULL`), explicitly set `head = NULL` before exiting."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Binary Trees, Traversals & BST",
+      "topic": "Threaded Binary Tree",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is a threaded binary tree? Discuss its types and advantages. Write an algorithm for traversal of a threaded binary tree.",
+      "solutionMarkdown": "### 1. Definition\nIn a standard linked binary tree with $n$ nodes, out of $2n$ pointer fields, **$n + 1$ pointers are `NULL`**. A **Threaded Binary Tree** replaces these wasted `NULL` child pointers with special pointers called **threads** pointing to the node's **inorder predecessor** or **inorder successor**.\nEach node stores two boolean flags (`lthread`, `rthread`) to distinguish real child links (`0/false`) from threads (`1/true`).\n\n### 2. Types of Threaded Binary Trees\n1. **Single-Threaded Binary Tree:** Only `NULL` right pointers become threads to the **inorder successor** (right-threaded), or only `NULL` left pointers point to the **inorder predecessor** (left-threaded).\n2. **Double-Threaded (Fully Threaded) Binary Tree:** Both `NULL` left pointers (to inorder predecessor) and `NULL` right pointers (to inorder successor) are replaced by threads (often with a dummy header node).\n\n### 3. Advantages\n- **Stack-Free / Recursion-Free Traversal:** Inorder traversal runs in **$O(1)$ extra space** without recursion or an explicit stack.\n- **Faster Successor/Predecessor Lookup:** Moving to the next inorder node does not require parent pointers or backtracking.\n- **Better Memory Utilization:** Reclaims the $n+1$ unused `NULL` pointer fields.\n\n### 4. Inorder Traversal Algorithm (Right-Threaded Binary Tree)\n```text\nFunction LEFTMOST(node):\n    If node == NULL: return NULL\n    While node.lthread == false AND node.left != NULL:\n        node = node.left\n    Return node\n\nAlgorithm THREADED_INORDER(root):\n1. curr = LEFTMOST(root)\n2. While curr != NULL:\n       Print curr.data\n       If curr.rthread == true:         // Follow thread directly to inorder successor\n           curr = curr.right\n       Else:                            // Move to leftmost node in right subtree\n           curr = LEFTMOST(curr.right)\n```\n\n**Final Answer:** A threaded binary tree repurposes $n+1$ `NULL` pointers as predecessor/successor threads (single- or double-threaded), eliminating recursion/stack space during $O(n)$-time, $O(1)$-space inorder traversal.",
+      "commonMistakes": "Without `lthread`/`rthread` flags, a traversal cannot tell whether `curr.right` is a real child subtree or a thread—always include the boolean thread flag check."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Graphs & Minimum Spanning Trees",
+      "topic": "BFS Algorithm & Graph Traversal",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write and explain the Breadth First Search (BFS) algorithm with example. Mention the differences between BFS and DFS.",
+      "solutionMarkdown": "**Breadth-First Search (BFS)** traverses a graph $G = (V, E)$ in expanding concentric **levels** starting from a source vertex $s$, visiting all neighbors at distance $1$, then distance $2$, etc., using a **FIFO Queue**.\n\n### BFS Algorithm\n```text\nAlgorithm BFS(G, s):\n1. Initialize visited[v] = false for all v in V\n2. Create empty Queue Q\n3. visited[s] = true; Enqueue(Q, s)\n4. While Q is not empty:\n       u = Dequeue(Q)\n       Print u\n       For each neighbor v of u in G:\n           If visited[v] == false:\n               visited[v] = true\n               Enqueue(Q, v)\n```\n\n### Worked Example\nGraph edges: `A-B, A-C, B-D, B-E, C-F`. Start at `A`:\n- Init: `Q = [A]`, visited `{A}`\n- Dequeue `A`: enqueue `B, C` $\\rightarrow$ `Q = [B, C]`\n- Dequeue `B`: enqueue `D, E` $\\rightarrow$ `Q = [C, D, E]`\n- Dequeue `C`: enqueue `F` $\\rightarrow$ `Q = [D, E, F]`\n- Dequeue `D, E, F`: **BFS Order = `A, B, C, D, E, F`**.\n\n### Differences Between BFS and DFS\n\n| Feature | BFS | DFS |\n| :--- | :--- | :--- |\n| **Data Structure** | **Queue (FIFO)** | **Stack (LIFO / Recursion)** |\n| **Exploration Strategy** | Level-by-level (breadth first) | Path-by-path (depth first with backtracking) |\n| **Shortest Path (Unweighted)** | **Yes** | **No** |\n| **Use Cases** | Shortest unweighted path, peer discovery | Cycle detection, topological sorting, articulation points |\n\n**Final Answer:** BFS uses a Queue and `visited` array to visit vertices level-by-level in $O(V + E)$ time (e.g., `A, B, C, D, E, F`), differing from stack-based DFS by finding shortest unweighted paths.",
+      "commonMistakes": "Mark `visited[v] = true` **when enqueuing** `v` (not when dequeuing), otherwise the same vertex can be pushed into the queue multiple times."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Balanced Trees & Symbol Tables",
+      "topic": "AVL Tree Construction & Rotations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define AVL tree. Construct an AVL tree with given elements: 50, 40, 60, 30, 45, 20",
+      "solutionMarkdown": "An **AVL Tree** is a self-balancing Binary Search Tree where every node satisfies $\\text{Balance Factor (BF)} = h(\\text{left}) - h(\\text{right}) \\in \\{-1, 0, +1\\}$.\n\n### Step-by-Step Construction for `50, 40, 60, 30, 45, 20`\n1. **Insert 50:** Tree is `[50]` ($\\text{BF}(50) = 0$).\n2. **Insert 40:** `40 < 50` $\\rightarrow$ `50.left = 40`. ($\\text{BF}(50) = +1, \\text{BF}(40) = 0$).\n3. **Insert 60:** `60 > 50` $\\rightarrow$ `50.right = 60`. ($\\text{BF}(50) = 0$).\n4. **Insert 30:** `30 < 50, 30 < 40` $\\rightarrow$ `40.left = 30`. ($\\text{BF}(40) = +1, \\text{BF}(50) = +1$).\n5. **Insert 45:** `45 < 50, 45 > 40` $\\rightarrow$ `40.right = 45`. ($\\text{BF}(40) = 0, \\text{BF}(50) = +1$).\n6. **Insert 20:** `20 < 50, 20 < 40, 20 < 30` $\\rightarrow$ `30.left = 20`.\n   - Balance factors become: $\\text{BF}(20)=0$, $\\text{BF}(30)=+1$, $\\text{BF}(40)=+1$, **$\\text{BF}(50) = 3 - 1 = +2$ (Unbalanced!)**.\n   - Since $20$ was inserted in the **Left subtree of Left child (`40`)**, this is an **LL imbalance** $\\rightarrow$ perform a **Single Right Rotation at `50`**:\n     - `40` becomes the new root.\n     - `50` becomes `40.right`, and `40`'s old right child `45` attaches as `50.left`.\n\n### Final Balanced AVL Tree\n```text\n         40 (BF = 0)\n        /  \\\n  (BF=+1) 30    50 (BF=0)\n      /        /  \\\n    20       45    60\n```\n- **Verification:** Inorder = `20, 30, 40, 45, 50, 60` (valid BST); all BFs $\\in \\{0, +1\\}$ (valid AVL).\n\n**Final Answer:** After inserting `20`, node `50` reaches $\\text{BF}=+2$ (LL case) and is rebalanced via a **Right Rotation at `50`**, producing root **`40`** with left subtree `30 -> 20` and right subtree `50 -> (45, 60)`.",
+      "commonMistakes": "When rotating right at `50`, remember to move `40`'s right child (`45`) over to `50.left`—do not leave `45` attached to `40` or drop it."
+    }
+  ]
+}

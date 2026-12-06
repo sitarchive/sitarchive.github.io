@@ -1,0 +1,97 @@
+{
+  "driveId": "1F8CN5QrW5DFqaMRm0aELaJag5qVd9zGw",
+  "clusterId": "natural-language-processing_c1",
+  "subjectSlug": "natural-language-processing",
+  "subjectTitle": "Natural Language Processing",
+  "courseTitle": "Natural Language Processing",
+  "courseCode": "0707220505",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-23",
+  "batch": "2024-28",
+  "semester": "Sem 5",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 12,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. The use of non-programmable calculators is allowed.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: NLP Foundations & POS Tagging",
+      "topic": "Natural vs. Formal Language & NLP Applications",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between natural language and formal language. Mention any two applications of NLP in real-world domains.",
+      "solutionMarkdown": "### 1. Natural Language vs. Formal Language\n\n| Basis | Natural Language | Formal Language |\n| :--- | :--- | :--- |\n| **Origin & Evolution** | Evolved organically through human culture and usage (English, Hindi, Telugu). | Explicitly engineered by humans for precise specification (Python, SQL, First-Order Logic). |\n| **Ambiguity** | Highly ambiguous (lexical, syntactic, and pragmatic ambiguity). | Strictly unambiguous; every valid string has a unique parse and semantics. |\n| **Grammar Rules** | Flexible, context-dependent, and full of exceptions/idioms. | Rigid, mathematically defined formal grammar (e.g., BNF / CFG). |\n| **Interpretation** | Relies heavily on world knowledge, tone, and discourse context. | Context-free or deterministic formal evaluation. |\n\n### 2. Two Real-World Applications of NLP\n1. **Machine Translation & Multilingual Assistants:** Translating documents or live speech across languages (e.g., Google Translate, DeepL).\n2. **Healthcare Clinical Documentation & NER:** Extracting diagnoses, medications, and adverse drug events from unstructured doctor notes.\n*(Other valid examples: Spam filtering, Sentiment Analysis, Conversational AI / Chatbots, Search & Question Answering.)*\n\n**Final Answer:** **Natural languages** evolve organically with ambiguity and context-dependent grammar, whereas **formal languages** (like Python/SQL) use rigid, unambiguous grammars; key NLP applications include **Machine Translation** and **Clinical Information Extraction (or Sentiment Analysis/Chatbots)**.",
+      "commonMistakes": "State clear structural differences (origin, ambiguity, grammar rigidity) and name specific domain applications."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: NLP Foundations & POS Tagging",
+      "topic": "NLTK POS Tagging",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Consider the sentence \"The students are learning NLP concepts.\" Perform POS tagging for the given sentence using NLTK. Write the Python code to perform POS tagging and identify the noun, verb, adjective, and determiner present in the sentence.",
+      "solutionMarkdown": "### 1. Python Code Using NLTK\n```python\nimport nltk\n# Ensure resources are downloaded once:\n# nltk.download('punkt_tab')\n# nltk.download('averaged_perceptron_tagger_eng')\n\nsentence = \"The students are learning NLP concepts.\"\ntokens = nltk.word_tokenize(sentence)\npos_tags = nltk.pos_tag(tokens)\nprint(pos_tags)\n```\n\n### 2. Expected NLTK Penn Treebank POS Tags\n`[('The', 'DT'), ('students', 'NNS'), ('are', 'VBP'), ('learning', 'VBG'), ('NLP', 'NNP'), ('concepts', 'NNS'), ('.', '.')]`\n\n### 3. Identified Word Classes\n- **Determiner (`DT`):** `The`\n- **Nouns (`NNS` / `NNP`):** `students` (`NNS` — plural noun), `NLP` (`NNP` — proper noun), `concepts` (`NNS` — plural noun)\n- **Verbs (`VBP` / `VBG`):** `are` (`VBP` — non-3rd person singular present), `learning` (`VBG` — gerund/present participle)\n- **Adjective (`JJ`):** **None strictly tagged as `JJ`** in Penn Treebank tagging *(note: `NLP` acts functionally as a noun adjunct modifying `concepts`, though NLTK tags `NLP` as `NNP`)*.\n\n**Final Answer:** Tokenize with `nltk.word_tokenize()` and tag with `nltk.pos_tag()`; **Determiner:** `The`; **Nouns:** `students`, `NLP`, `concepts`; **Verbs:** `are`, `learning`; **Adjective:** None (`NLP` acts as a noun modifier tagged `NNP`).",
+      "commonMistakes": "Do not mistakenly label `NLP` as a `JJ` (Adjective) in Penn Treebank tags—`NLP` is tagged as a proper noun (`NNP`) acting attributively before `concepts`."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Text Representation (Bag-of-Words & TF-IDF)",
+      "topic": "Bag-of-Words (BoW) Model",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the Bag-of-Words (BoW) model with a suitable example. Mention any two limitations of the model.",
+      "solutionMarkdown": "### 1. Bag-of-Words (BoW) Model\nThe **Bag-of-Words (BoW)** model converts variable-length text documents into fixed-length numerical vectors by building a corpus **vocabulary** of unique words and counting how often each vocabulary word appears in each document—discarding grammar and word order.\n\n### 2. Example\n- $D_1$: *\"NLP is fun\"*\n- $D_2$: *\"NLP is useful and fun\"*\n- **Vocabulary:** `[and, fun, is, NLP, useful]`\n\n| Document | `and` | `fun` | `is` | `NLP` | `useful` |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| $D_1$ Vector | $0$ | $1$ | $1$ | $1$ | $0$ |\n| $D_2$ Vector | $1$ | $1$ | $1$ | $1$ | $1$ |\n\n### 3. Two Limitations of BoW\n1. **Ignores Word Order & Syntax:** *\"Dog bites man\"* and *\"Man bites dog\"* produce identical BoW vectors despite opposite meanings (also blind to negation scope).\n2. **High Dimensionality & Sparsity (plus No Semantic Similarity):** Large vocabularies yield huge sparse vectors with zero similarity between synonyms like *\"car\"* and *\"automobile\"*.\n\n**Final Answer:** **BoW** represents documents as frequency counts over a shared vocabulary; its major limitations are **ignoring word order/semantics** and **high-dimensional sparse vectors**.",
+      "commonMistakes": "Include a concrete vocabulary vector table for your example and state two distinct limitations (order blindness + sparsity/no semantics)."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Text Representation (Bag-of-Words & TF-IDF)",
+      "topic": "TF-IDF Score Calculation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Consider the following three documents:\n- $D_1$: \"NLP is useful for language processing\"\n- $D_2$: \"NLP techniques are used for text processing\"\n- $D_3$: \"Machine learning is useful for NLP applications\"\n\nCalculate the TF-IDF score for each unique word in all three documents.",
+      "solutionMarkdown": "Total documents $N = 3$. Normalizing case (all words lowercase), document lengths are $|D_1| = 6$, $|D_2| = 7$, and $|D_3| = 7$, with $13$ unique words.\n\n### Formulas Used\n$$\\text{TF}(t, d) = \\frac{\\text{count}(t, d)}{|d|}, \\qquad \\text{IDF}(t) = \\log_{10}\\!\\left(\\frac{N}{\\text{df}(t)}\\right) = \\log_{10}\\!\\left(\\frac{3}{\\text{df}(t)}\\right), \\qquad \\text{TF-IDF}(t,d) = \\text{TF}(t,d) \\times \\text{IDF}(t)$$\n- $\\text{df} = 3 \\implies \\text{IDF} = \\log_{10}(3/3) = 0.0000$\n- $\\text{df} = 2 \\implies \\text{IDF} = \\log_{10}(3/2) \\approx 0.1761$\n- $\\text{df} = 1 \\implies \\text{IDF} = \\log_{10}(3/1) \\approx 0.4771$\n\n### TF-IDF Scores for All $13$ Unique Terms\n*(Note: Each word appears at most once in any document, so normalized $\\text{TF} = \\frac{1}{6} \\approx 0.1667$ in $D_1$ and $\\frac{1}{7} \\approx 0.1429$ in $D_2, D_3$ when present.)*\n\n| Word | $\\text{df}$ | $\\text{IDF}$ | TF-IDF ($D_1$) | TF-IDF ($D_2$) | TF-IDF ($D_3$) |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| `applications` | $1$ | $0.4771$ | $0$ | $0$ | $0.0682$ |\n| `are` | $1$ | $0.4771$ | $0$ | $0.0682$ | $0$ |\n| `for` | $3$ | $0.0000$ | $0$ | $0$ | $0$ |\n| `is` | $2$ | $0.1761$ | $0.0293$ | $0$ | $0.0252$ |\n| `language` | $1$ | $0.4771$ | $0.0795$ | $0$ | $0$ |\n| `learning` | $1$ | $0.4771$ | $0$ | $0$ | $0.0682$ |\n| `machine` | $1$ | $0.4771$ | $0$ | $0$ | $0.0682$ |\n| `nlp` | $3$ | $0.0000$ | $0$ | $0$ | $0$ |\n| `processing` | $2$ | $0.1761$ | $0.0293$ | $0.0252$ | $0$ |\n| `techniques` | $1$ | $0.4771$ | $0$ | $0.0682$ | $0$ |\n| `text` | $1$ | $0.4771$ | $0$ | $0.0682$ | $0$ |\n| `used` | $1$ | $0.4771$ | $0$ | $0.0682$ | $0$ |\n| `useful` | $2$ | $0.1761$ | $0.0293$ | $0$ | $0.0252$ |\n\n*(Note: If unnormalized raw counts $\\text{TF} \\in \\{0, 1\\}$ are used instead of $\\text{count}/|d|$, non-zero TF-IDF values simply equal $\\text{IDF}$: $0.4771$ for $\\text{df}=1$ and $0.1761$ for $\\text{df}=2$. Using natural log $\\ln(3/\\text{df})$ gives $\\text{IDF}(1)=1.0986$, $\\text{IDF}(2)=0.4055$.)*\n\n**Final Answer:** Terms present in all 3 docs (`nlp`, `for`) score **$0$**; terms in 2 docs (`is`, `processing`, `useful`) score **$0.0293$** ($D_1$) and **$0.0252$** ($D_2/D_3$); unique terms score **$0.0795$** in $D_1$ (`language`) and **$0.0682$** in $D_2/D_3$.",
+      "commonMistakes": "State your TF normalization (`count / doc_length` vs. raw count) and log base (`log10` vs. `ln`) explicitly so every number is unambiguously reproducible."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Syntactic Parsing (Probabilistic vs. Shallow)",
+      "topic": "Probabilistic Parsing vs. Shallow Parsing",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between Probabilistic Parsing and Shallow Parsing in NLP.",
+      "solutionMarkdown": "| Dimension | Probabilistic Parsing | Shallow Parsing (Chunking) |\n| :--- | :--- | :--- |\n| **Output Structure** | Produces a **complete, deep hierarchical parse tree** spanning the entire sentence down to root `S`. | Extracts **flat, non-overlapping syntactic phrases/chunks** (e.g., `NP`, `VP`, `PP`) without full nesting. |\n| **Methodology** | Statistical grammars such as **PCFGs**, probabilistic dependency parsers, and CKY/Viterbi algorithms. | Sequence-labeling models (HMMs, CRFs) or regex rules over **POS tags** (`IOB` tagging). |\n| **Ambiguity Handling** | Ranks all candidate parse trees by probability to disambiguate attachments (e.g., PP attachment). | Leaves inter-phrase attachment and deep recursion unresolved. |\n| **Speed & Complexity** | Computationally heavier ($O(n^3 |G|)$ for CKY). | Very fast ($O(n)$ linear time), scalable to large corpora. |\n| **Use Cases** | Machine translation, semantic role labeling, deep question answering. | Named Entity Recognition (NER), Information Extraction, fast keyword/phrase indexing. |\n\n**Final Answer:** **Probabilistic Parsing** builds full, scored hierarchical parse trees to resolve structural ambiguity ($O(n^3)$), whereas **Shallow Parsing (Chunking)** rapidly identifies flat, non-recursive phrases (`NP`, `VP`) over POS tags ($O(n)$) without full sentence trees.",
+      "commonMistakes": "Highlight both structural depth (deep hierarchical tree vs. flat non-overlapping chunks) and computational trade-off ($O(n^3)$ disambiguation vs. $O(n)$ speed)."
+    }
+  ]
+}

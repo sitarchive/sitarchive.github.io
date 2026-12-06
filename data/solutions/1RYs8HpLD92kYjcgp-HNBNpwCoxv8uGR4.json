@@ -1,0 +1,97 @@
+{
+  "driveId": "1RYs8HpLD92kYjcgp-HNBNpwCoxv8uGR4",
+  "clusterId": "database-concepts-for-data-science_c1",
+  "subjectSlug": "database-concepts-for-data-science",
+  "subjectTitle": "Database Concepts for Data Science",
+  "courseTitle": "Database Concepts for Data Science",
+  "courseCode": "0707220305",
+  "examType": "End-Sem",
+  "examDate": "2025-11-26",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "1. Answer all questions\n2. All questions carry equal marks",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DBMS Fundamentals & Architecture",
+      "topic": "DBMS Architecture",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss the architecture of DBMS.",
+      "solutionMarkdown": "A **Database Management System (DBMS)** architecture can be understood from two complementary perspectives: the **ANSI-SPARC Three-Schema Architecture** (abstraction levels) and the **Internal System Components** (runtime engine).\n\n### 1. ANSI-SPARC Three-Schema Architecture\n```text\n  [ User View 1 ]   [ User View 2 ]   (External Level)\n         \\                 /\n          v               v\n    +---------------------------+\n    |     Conceptual Schema     |     (Logical Level)\n    +-------------+-------------+\n                  |\n                  v\n    +---------------------------+\n    |      Internal Schema      |     (Physical Level)\n    +-------------+-------------+\n                  v\n        [ Physical Database ]\n```\n- **External Level (View Level):** Closest to end users; exposes customized views while hiding sensitive columns.\n- **Conceptual Level (Logical Level):** Describes all database entities, relationships, data types, and integrity constraints.\n- **Internal Level (Physical Level):** Defines low-level file layouts, indexes (B+ trees), and block storage on disk.\n- **Data Independence:** External–conceptual mapping ensures *logical data independence*, while conceptual–internal mapping ensures *physical data independence*.\n\n### 2. Core Functional Components of DBMS\n1. **Query Processor:**\n   - *DDL Interpreter & DML Compiler:* Translates schema definitions and SQL queries into low-level evaluation instructions.\n   - *Query Optimizer & Evaluation Engine:* Selects the lowest-cost execution plan and executes relational operators.\n2. **Storage Manager:**\n   - *Authorization & Integrity Manager:* Enforces user privileges and constraints.\n   - *Transaction & Recovery Manager:* Ensures ACID properties, concurrency control (locks), and crash recovery via logs.\n   - *Buffer & File Manager:* Manages memory buffer pages and disk block allocation.\n3. **Disk Storage Structures:** Stores Data Files, Data Dictionary (metadata), Indices, and Statistical Data.\n\n**Final Answer:** DBMS architecture combines the **Three-Schema Abstraction** (External, Conceptual, and Internal levels providing logical/physical data independence) with the **Query Processor**, **Storage Manager** (transaction, buffer, file, integrity), and **Disk Storage** components.",
+      "commonMistakes": "Cover both the 3-level ANSI-SPARC abstraction (with data independence) and the internal Query Processor + Storage Manager engine blocks for full 6-mark credit."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Entity-Relationship (E-R) Modeling",
+      "topic": "E-R Diagram Design",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "A startup is developing an Online Food Delivery System. Each customer can place many orders, but each order is placed by one customer. A restaurant can serve many orders, but each order belongs to one restaurant. Each order is assigned to one delivery person, while a delivery person can deliver multiple orders.\nAnalyze this scenario and design a complete E-R diagram showing entities, attributes, relationships, and cardinality ratios.",
+      "solutionMarkdown": "### 1. Scenario Analysis: Entities & Attributes\n1. **`CUSTOMER`**: `<u>Customer_ID</u>` (PK), `Name`, `Phone`, `Email`, `Address`\n2. **`RESTAURANT`**: `<u>Restaurant_ID</u>` (PK), `Rest_Name`, `Location`, `Rating`, `Phone`\n3. **`ORDER`**: `<u>Order_ID</u>` (PK), `Order_Date`, `Total_Amount`, `Delivery_Address`, `Order_Status`\n4. **`DELIVERY_PERSON`**: `<u>Delivery_ID</u>` (PK), `Name`, `Phone`, `Vehicle_No`, `Availability`\n\n### 2. Relationships & Cardinality Ratios\n\n| Relationship | Participating Entities | Cardinality Ratio | Participation Constraint |\n| :--- | :--- | :---: | :--- |\n| **`PLACES`** | `CUSTOMER` — `ORDER` | **$1 : N$** | Partial on `CUSTOMER`, Total on `ORDER` (every order has 1 customer) |\n| **`SERVES`** | `RESTAURANT` — `ORDER` | **$1 : N$** | Partial on `RESTAURANT`, Total on `ORDER` (every order belongs to 1 restaurant) |\n| **`DELIVERS`** | `DELIVERY_PERSON` — `ORDER` | **$1 : N$** | Partial on `DELIVERY_PERSON`, Total on `ORDER` (every order assigned to 1 driver) |\n\n### 3. Complete E-R Diagram\n```text\n (Customer_ID*) (Name) (Phone) (Address)\n        \\          |       |       /\n      +----------------------------------+\n      |             CUSTOMER             |\n      +----------------------------------+\n                       | 1\n                       |\n                   < PLACES >\n                       ||\n                       || N (Total)\n                       v\n +----------------+  1          N (Total)  +-------------------+  N (Total)    1  +-----------------+\n |   RESTAURANT   |----< SERVES >==========|       ORDER       |====< DELIVERS >--| DELIVERY_PERSON |\n +----------------+                        +-------------------+                  +-----------------+\n  /      |       \\                          /     |      |     \\                   /       |       \\\n(Rest_ID*)(Name)(Location)        (Order_ID*)(Date)(Amount)(Status)      (Delivery_ID*)(Name)(Vehicle_No)\n```\n\n**Final Answer:** The Online Food Delivery E-R design models four entities (`CUSTOMER`, `RESTAURANT`, `ORDER`, `DELIVERY_PERSON`) linked through three $1:N$ relationships (`PLACES`, `SERVES`, and `DELIVERS`), with `ORDER` on the $N$-side of all three.",
+      "commonMistakes": "Do not make `PLACES` or `SERVES` M:N—the problem explicitly states each order is placed by ONE customer, belongs to ONE restaurant, and is assigned to ONE delivery person (all three are 1:N centered on ORDER)."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Relational Algebra & SQL Queries",
+      "topic": "SQL & Relational Algebra",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write SQL queries and their equivalent relational-algebra expressions to:\n(a) Display employee names who earn more than the average salary of their department.\n(b) List departments and their total salary expenditure using GROUP BY and HAVING.",
+      "solutionMarkdown": "*Assumed Schema:* `EMPLOYEE(Emp_ID, Emp_Name, Dept_ID, Salary)` and `DEPARTMENT(Dept_ID, Dept_Name)`.\n\n### (a) Employees Earning More Than Their Department's Average Salary\n\n**SQL Query (Correlated Subquery):**\n```sql\nSELECT E.Emp_Name\nFROM EMPLOYEE E\nWHERE E.Salary > (\n    SELECT AVG(E2.Salary)\n    FROM EMPLOYEE E2\n    WHERE E2.Dept_ID = E.Dept_ID\n);\n```\n*(Equivalently via derived-table join: `JOIN (SELECT Dept_ID, AVG(Salary) AS Avg_Sal FROM EMPLOYEE GROUP BY Dept_ID) D ON E.Dept_ID = D.Dept_ID WHERE E.Salary > D.Avg_Sal`.)*\n\n**Equivalent Relational Algebra:**\n1. Compute per-department average salary using aggregation $\\mathcal{G}$:\n   $$\\text{DeptAvg}(\\text{Dept\\_ID}, \\text{Avg\\_Sal}) \\leftarrow {}_{\\text{Dept\\_ID}}\\mathcal{G}_{\\text{AVG}(\\text{Salary}) \\text{ as Avg\\_Sal}}(\\text{EMPLOYEE})$$\n2. Join with `EMPLOYEE`, filter `Salary > Avg_Sal`, and project `Emp_Name`:\n   $$\\pi_{\\text{Emp\\_Name}}\\Big(\\sigma_{\\text{EMPLOYEE.Salary} > \\text{DeptAvg.Avg\\_Sal}}\\bigl(\\text{EMPLOYEE} \\bowtie_{\\text{EMPLOYEE.Dept\\_ID} = \\text{DeptAvg.Dept\\_ID}} \\text{DeptAvg}\\bigr)\\Big)$$\n\n### (b) Departments and Total Salary Expenditure Using `GROUP BY` and `HAVING`\n\n**SQL Query** *(filtering departments with expenditure above a sample threshold, e.g., `100000`, to demonstrate `HAVING`; use `HAVING SUM(E.Salary) > 0` to retain all non-zero departments)*:\n```sql\nSELECT D.Dept_ID, D.Dept_Name, SUM(E.Salary) AS Total_Salary\nFROM DEPARTMENT D\nJOIN EMPLOYEE E ON D.Dept_ID = E.Dept_ID\nGROUP BY D.Dept_ID, D.Dept_Name\nHAVING SUM(E.Salary) > 100000;\n```\n\n**Equivalent Relational Algebra:**\n$$G \\leftarrow {}_{\\text{D.Dept\\_ID}, \\text{D.Dept\\_Name}}\\mathcal{G}_{\\text{SUM}(\\text{E.Salary}) \\text{ as Total\\_Salary}}\\bigl(\\text{DEPARTMENT } D \\bowtie_{\\text{D.Dept\\_ID} = \\text{E.Dept\\_ID}} \\text{EMPLOYEE } E\\bigr)$$\n$$\\sigma_{\\text{Total\\_Salary} > 100000}(G)$$\n\n**Final Answer:** Part (a) uses a correlated `AVG()` subquery (or `DeptAvg` join in relational algebra), and Part (b) groups joined department-employee rows by department with `SUM(Salary)` filtered by `HAVING` (and selection $\\sigma$ after $\\mathcal{G}$ in relational algebra).",
+      "commonMistakes": "In (a), make sure the inner AVG subquery is correlated by `E2.Dept_ID = E.Dept_ID` (comparing against the *department* average, not the global company average)."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Normalization & Functional Dependencies",
+      "topic": "Normalization & 3NF Checking",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Consider the relation $\\text{EMP}(\\text{EMP\\_ID}, \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{DEPT\\_NAME}, \\text{LOCATION}, \\text{PROJECT\\_ID}, \\text{PROJECT\\_NAME})$ with functional dependencies:\n- $\\text{EMP\\_ID} \\rightarrow \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{PROJECT\\_ID}$\n- $\\text{DEPT\\_ID} \\rightarrow \\text{DEPT\\_NAME}, \\text{LOCATION}$\n- $\\text{PROJECT\\_ID} \\rightarrow \\text{PROJECT\\_NAME}$\n\nCheck if the relation is in Third Normal Form (3NF)",
+      "solutionMarkdown": "### 1. Identify Candidate Key\nCompute attribute closure of `EMP_ID`:\n- From $\\text{EMP\\_ID} \\to \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{PROJECT\\_ID}$, we have $\\{\\text{EMP\\_ID}, \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{PROJECT\\_ID}\\}$.\n- From $\\text{DEPT\\_ID} \\to \\text{DEPT\\_NAME}, \\text{LOCATION}$, add $\\{\\text{DEPT\\_NAME}, \\text{LOCATION}\\}$.\n- From $\\text{PROJECT\\_ID} \\to \\text{PROJECT\\_NAME}$, add $\\{\\text{PROJECT\\_NAME}\\}$.\n\n$$(\\text{EMP\\_ID})^+ = \\{\\text{EMP\\_ID}, \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{DEPT\\_NAME}, \\text{LOCATION}, \\text{PROJECT\\_ID}, \\text{PROJECT\\_NAME}\\}$$\nSince `EMP_ID` does not appear on the RHS of any FD, **`EMP_ID` is the only Candidate Key**.\n- **Prime Attribute:** `EMP_ID`\n- **Non-Prime Attributes:** `EMP_NAME`, `DEPT_ID`, `DEPT_NAME`, `LOCATION`, `PROJECT_ID`, `PROJECT_NAME`\n\n### 2. Normal Form Evaluation (1NF, 2NF, 3NF)\n- **1NF & 2NF:** Assuming atomic attribute values, `EMP` is in 1NF. Since the sole candidate key `EMP_ID` is a single attribute, no partial dependency can exist; hence `EMP` is in **2NF**.\n- **3NF Rule:** For every non-trivial FD $X \\to Y$, either $X$ is a **superkey** OR every attribute in $Y \\setminus X$ is **prime**.\n\n| Functional Dependency | Is LHS a Superkey? | Are RHS Attributes Prime? | 3NF Status |\n| :--- | :---: | :---: | :--- |\n| $\\text{EMP\\_ID} \\to \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{PROJECT\\_ID}$ | **Yes** (`EMP_ID` is CK) | No | **Satisfies 3NF** |\n| $\\text{DEPT\\_ID} \\to \\text{DEPT\\_NAME}, \\text{LOCATION}$ | **No** | **No** (`DEPT_NAME`, `LOCATION` non-prime) | **Violates 3NF** (Transitive FD) |\n| $\\text{PROJECT\\_ID} \\to \\text{PROJECT\\_NAME}$ | **No** | **No** (`PROJECT_NAME` non-prime) | **Violates 3NF** (Transitive FD) |\n\n### 3. Recommended 3NF Decomposition (for completeness)\n- `EMP_DETAILS(EMP_ID, EMP_NAME, DEPT_ID, PROJECT_ID)`\n- `DEPARTMENT(DEPT_ID, DEPT_NAME, LOCATION)`\n- `PROJECT(PROJECT_ID, PROJECT_NAME)`\n\n**Final Answer:** **No, the relation `EMP` is NOT in 3NF** (it is in 2NF) because of two transitive dependencies on non-superkeys: $\\text{EMP\\_ID} \\to \\text{DEPT\\_ID} \\to \\{\\text{DEPT\\_NAME}, \\text{LOCATION}\\}$ and $\\text{EMP\\_ID} \\to \\text{PROJECT\\_ID} \\to \\text{PROJECT\\_NAME}$.",
+      "commonMistakes": "Explicitly prove that `EMP_ID` is the candidate key and show both conditions of the 3NF definition (superkey LHS OR prime RHS) failing on the two transitive FDs."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: NoSQL Databases & MongoDB",
+      "topic": "MongoDB CRUD & Queries",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Create a simple database in MongoDB for a student record system that stores information such as student name, department, and marks.\nWrite two MongoDB queries on this database:\n(a) To display all students belonging to a specific department.\n(b) To find students scoring marks above 80.",
+      "solutionMarkdown": "### 1. Creating the MongoDB Database, Collection & Sample Documents\n```javascript\n// Create or switch to the student record database\nuse student_records_db;\n\n// Insert sample student documents into the 'students' collection\ndb.students.insertMany([\n  { student_name: \"Aarav\",  department: \"AIML\", marks: 88 },\n  { student_name: \"Diya\",   department: \"CSE\",  marks: 92 },\n  { student_name: \"Rohan\",  department: \"AIML\", marks: 74 },\n  { student_name: \"Sneha\",  department: \"ECE\",  marks: 85 }\n]);\n```\n\n### 2. Required MongoDB Queries\n\n**(a) Display all students belonging to a specific department (e.g., `\"AIML\"`):**\n```javascript\ndb.students.find({ department: \"AIML\" });\n```\n*Output:* Returns documents for Aarav (`88`) and Rohan (`74`).\n\n**(b) Find students scoring marks above `80`:**\n```javascript\ndb.students.find({ marks: { $gt: 80 } });\n```\n*Output:* Returns documents for Aarav (`88`), Diya (`92`), and Sneha (`85`).\n\n**Final Answer:** Create `student_records_db` with `use student_records_db` and `db.students.insertMany([...])`, then query by department with `db.students.find({ department: \"AIML\" })` and marks above 80 with `db.students.find({ marks: { $gt: 80 } })`.",
+      "commonMistakes": "Use `$gt` (strictly greater than) rather than `$gte` for 'marks above 80', and remember to include database creation (`use ...`) and document insertion before the two queries."
+    }
+  ]
+}

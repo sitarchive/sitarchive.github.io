@@ -1,0 +1,301 @@
+{
+  "slug": "computer-architecture-and-organisation",
+  "title": "Computer Architecture & Organisation",
+  "branches": [
+    "CSE"
+  ],
+  "codes": [
+    "0707210205"
+  ],
+  "distinctPaperCount": 1,
+  "totalFileRefs": 1,
+  "observedFormats": [
+    30
+  ],
+  "defaultTargetMarks": 30,
+  "overview": "Computer Architecture & Organisation (CSE Sem 2 End-Sem, 30M) assesses foundational computer system structure, architectural design trade-offs (performance, efficiency, cost, reliability), system bus lines, Control Unit architecture and block diagrams, multi-level memory hierarchy (ROM/RAM/Cache plus PROM/EPROM/EEPROM and SRAM/DRAM/SDRAM/RDRAM), and I/O devices with synchronous vs. asynchronous data transfer timing diagrams.",
+  "units": [
+    {
+      "unit": "Unit 1: Computer System Overview & Design Trade-offs",
+      "summary": "Covers functional organization of a computer system (CPU, Memory, I/O, Buses) and architectural design trade-offs balancing performance, power/energy efficiency, cost, and reliability.",
+      "keyFormulas": [
+        "\\text{CPU Execution Time} = \\text{Instruction Count (IC)} \\times \\text{CPI} \\times T_{\\text{clk}} = \\frac{\\text{IC} \\times \\text{CPI}}{f_{\\text{clk}}}"
+      ]
+    },
+    {
+      "unit": "Unit 2: System Buses & Memory Overview",
+      "summary": "Covers the three functional groups of system bus lines (Data Bus, Address Bus, Control Bus) and core characteristics of ROM, RAM, and Cache memory.",
+      "keyFormulas": [
+        "\\text{Addressable Memory Locations} = 2^{k} \\text{ for a } k\\text{-bit Address Bus}",
+        "\\text{Bus Bandwidth} = \\text{Bus Width (bytes)} \\times \\text{Transfer Frequency}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Control Unit Architecture & Operation",
+      "summary": "Covers the role of the Control Unit in instruction fetch-decode-execute sequencing, block diagram (IR, Flags, Clock, Control Signal Matrix), and hardwired vs. microprogrammed control.",
+      "keyFormulas": [
+        "\\text{Instruction Cycle: Fetch} \\to \\text{Decode} \\to \\text{Execute} \\to \\text{Interrupt Check}"
+      ]
+    },
+    {
+      "unit": "Unit 4: Memory Hierarchy & Semiconductor Memories",
+      "summary": "Covers the memory hierarchy pyramid (Registers, Cache, Main Memory, Secondary Storage) balancing speed, capacity, and cost, alongside ROM variants (PROM, EPROM, EEPROM) and RAM variants (SRAM, DRAM, SDRAM, RDRAM).",
+      "keyFormulas": [
+        "\\text{Average Memory Access Time (AMAT)} = T_{\\text{hit}} + \\text{Miss Rate} \\times \\text{Miss Penalty}"
+      ]
+    },
+    {
+      "unit": "Unit 5: Input/Output Organization & Data Transfer",
+      "summary": "Covers peripheral output display via Video Display Units (VDU) and timing protocols for Synchronous vs. Asynchronous (strobe and handshaking) data transfer.",
+      "keyFormulas": [
+        "\\text{Synchronous Transfer: Shared common clock};\\quad \\text{Asynchronous Transfer: Strobe / Req-Ack handshaking}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Memory Hierarchy & Semiconductor Memory Variants (ROM/RAM/Cache)",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Most heavily weighted topic in the paper, appearing across Q.4 (2M), Q.7 (4M), and Q.9 (4M) — 10/30 marks (33% of paper).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Control Unit Architecture & Functions",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in both short (Q.3, 2M) and block-diagram detail (Q.8, 4M) — 6/30 marks total.",
+      "tier": "medium"
+    },
+    {
+      "concept": "I/O Organization & Synchronous vs Asynchronous Transfer",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.5 (2M VDU) and Q.10 (4M timing diagrams for synchronous/asynchronous transfer) — 6/30 marks total.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Computer System Fundamentals, Buses & Design Trade-offs",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested across Q.1 (2M), Q.2 (2M bus lines), and Q.6 (4M performance/efficiency/cost/reliability balance) — 8/30 marks total.",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "computer-architecture-and-organisation_c1",
+      "representativeDriveId": "1PAS7rrmyHQZaCINP4TVvAqZfovsdcGY5",
+      "driveIds": [
+        "1PAS7rrmyHQZaCINP4TVvAqZfovsdcGY5"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Computer Architecture and Organisation",
+      "courseCode": "0707210205",
+      "examDate": "2026-06-10",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are necessary.",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer System Overview & Design Trade-offs",
+          "topic": "Computer System Definition",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define a computer system.",
+          "solutionMarkdown": "A **computer system** is an integrated combination of hardware and software components designed to accept raw data and instructions as input, store them, process them according to stored programs, and produce meaningful output.\n\nIt comprises four primary hardware subsystems interconnected via system buses:\n1. **Central Processing Unit (CPU):** Control Unit + ALU + Registers.\n2. **Memory Unit:** Primary (RAM/ROM/Cache) and Secondary storage.\n3. **Input/Output (I/O) Subsystem:** Peripherals and interfaces.\n4. **System Interconnections (Buses):** Data, Address, and Control lines.\n\n**Final Answer:** A computer system is an integrated hardware–software system (CPU, Memory, I/O, and System Buses) that inputs, stores, processes data under program control, and generates output.",
+          "commonMistakes": "Mention both the functional cycle (input -> storage -> processing -> output) and the core interacting subsystems (CPU, memory, I/O, buses)."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: System Buses & Memory Overview",
+          "topic": "Groups of System Bus Lines",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are the main groups of bus lines?",
+          "solutionMarkdown": "The system bus is divided into **three** main functional groups of lines:\n1. **Data Bus (Bidirectional):** Transfers actual data and instruction words between the CPU, main memory, and I/O modules (width determines word transfer size, e.g., 32 or 64 bits).\n2. **Address Bus (Unidirectional):** Carries memory or I/O port addresses from the CPU to identify the exact source or destination location ($n$ lines address $2^n$ locations).\n3. **Control Bus (Bidirectional / Mixed):** Carries timing, synchronization, and command signals (e.g., `Memory Read`, `Memory Write`, `I/O Read/Write`, `Clock`, `Interrupt Request`, `Bus Grant`, `Reset`).\n\n**Final Answer:** The three main groups of system bus lines are the **Data Bus** (data/instructions), **Address Bus** (location addressing), and **Control Bus** (command/timing signals).",
+          "commonMistakes": "Mention all three groups along with their signal directionality (Data = bidirectional, Address = unidirectional from master/CPU, Control = mixed)."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Control Unit Architecture & Operation",
+          "topic": "Function of Control Unit",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the function of a Control Unit (CU) in a computer system?",
+          "solutionMarkdown": "The **Control Unit (CU)** acts as the coordinator/supervisor of the CPU. It does not perform arithmetic or logic computations itself; instead, it directs all processor operations by:\n1. **Fetching and Decoding Instructions:** Retrieving the next instruction from memory via the Program Counter (PC) and Instruction Register (IR) and interpreting its opcode.\n2. **Generating Control & Timing Signals:** Issuing synchronized micro-operation control signals to the ALU, registers, system buses, memory, and I/O devices to execute each instruction step cleanly.\n3. **Handling Exceptions & Interrupts:** Sequencing execution flow for branches, resets, and external hardware interrupts.\n\n**Final Answer:** The Control Unit fetches and decodes instructions and generates synchronized control/timing signals that coordinate data movement and execution across the ALU, registers, memory, and I/O.",
+          "commonMistakes": "Clarify that the CU *orchestrates* operations via control signals rather than computing arithmetic results (which is the ALU's job)."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Memory Hierarchy & Semiconductor Memories",
+          "topic": "Memory Hierarchy & Need",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is memory hierarchy? What is the need for it in computer systems?",
+          "solutionMarkdown": "### 1. Definition of Memory Hierarchy\n**Memory hierarchy** is the multi-level pyramidal organization of storage technologies ordered by access speed, capacity, and cost per bit—from fastest/smallest at the top to largest/cheapest at the bottom:\n**CPU Registers $\\to$ Cache (L1/L2/L3) $\\to$ Main Memory (RAM) $\\to$ Secondary Storage (SSD/HDD) $\\to$ Tertiary/Archival Storage**.\n\n### 2. Need for Memory Hierarchy\nNo single memory technology is simultaneously **ultra-fast**, **massive in capacity**, and **inexpensive**. By exploiting **temporal and spatial locality of reference**, memory hierarchy delivers average access speeds close to fast SRAM cache while offering large capacity at the low cost-per-bit of DRAM and SSD/HDD.\n\n**Final Answer:** Memory hierarchy is a multi-tier storage organization (Registers $\\to$ Cache $\\to$ RAM $\\to$ Secondary storage) needed to overcome the speed–capacity–cost trade-off so systems achieve fast average access time alongside large, affordable capacity.",
+          "commonMistakes": "Mention the fundamental speed vs. capacity vs. cost-per-bit trade-off and locality of reference as *why* the hierarchy works."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Input/Output Organization & Data Transfer",
+          "topic": "Video Display Unit Function",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the function of a video display unit (VDU).",
+          "solutionMarkdown": "A **Video Display Unit (VDU)** (computer monitor / display terminal) is the primary **visual output peripheral** of a computer system. Its core functions are:\n1. **Visual Presentation of Output:** Converts digital pixel/character data generated by the CPU/GPU frame buffer (video RAM) into human-readable text, graphics, images, and interactive GUI windows on screen (via LCD/LED/OLED or CRT display panels).\n2. **Real-Time Interactive Feedback:** Displays immediate visual confirmation of user input (keystrokes, pointer motion, prompts, error messages) via a display controller that continuously refreshes the screen raster.\n\n**Final Answer:** A Video Display Unit (VDU) serves as the primary visual output device, converting digital character and pixel data from the display controller/frame buffer into readable text, graphics, and real-time interactive feedback.",
+          "commonMistakes": "Explain how the VDU interfaces with the video/display controller and frame buffer to render text and graphics, rather than simply writing 'it is a monitor'."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer System Overview & Design Trade-offs",
+          "topic": "Architectural Design Trade-offs",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss the role of computer architecture in balancing performance, efficiency, cost, and reliability.",
+          "solutionMarkdown": "Computer architecture defines the Instruction Set Architecture (ISA), microarchitecture, and system organization to achieve an optimal engineering balance across four competing constraints:\n\n1. **Performance:** Maximizing throughput and minimizing execution time ($\\text{Time} = \\text{IC} \\times \\text{CPI} / f_{\\text{clk}}$) through pipelining, superscalar issue, branch prediction, SIMD/vector units, and multi-level caching.\n2. **Energy & Power Efficiency:** Higher clock frequencies and large caches boost performance but increase dynamic power ($P \\propto C V^2 f$) and thermal dissipation. Architectures balance this via DVFS (Dynamic Voltage/Frequency Scaling), heterogeneous big.LITTLE cores, clock gating, and RISC simplicity.\n3. **Cost:** Silicon die area, multi-layer cache capacity, and wide high-pin-count buses raise manufacturing cost and reduce yield. Architects optimize cache/core budgets and memory hierarchy so performance per dollar is maximized.\n4. **Reliability & Fault Tolerance:** High transistor density and aggressive voltage scaling increase transient bit-flips and wear-out faults. Architectures integrate ECC (Error-Correcting Code) memory, parity checks, redundant paths, and hardware privilege rings to guarantee data integrity and safe uptime.\n\n**Final Answer:** Computer architecture balances **performance** (pipelining, caching), **efficiency** (DVFS, power budgets), **cost** (die area, memory hierarchy), and **reliability** (ECC, redundancy) because optimizing any single metric aggressively degrades the others.",
+          "commonMistakes": "Explicitly address all four criteria (performance, efficiency, cost, reliability) and highlight the trade-offs between them (e.g., wider/faster hardware increases power and cost)."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: System Buses & Memory Overview",
+          "topic": "ROM, RAM and Cache Overview",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe the different types of memory: ROM, RAM, Cache, and their characteristics.",
+          "solutionMarkdown": "### Comparison of ROM, RAM, and Cache Memory\n\n| Characteristic | ROM (Read-Only Memory) | RAM (Main Memory) | Cache Memory |\n| :--- | :--- | :--- | :--- |\n| **Volatility** | **Non-volatile** (retains data without power) | **Volatile** (loses data when powered off) | **Volatile** |\n| **Read/Write Access** | Primarily read-only during normal runtime | Fast random read and write | Ultra-fast random read and write |\n| **Technology** | Mask ROM, PROM, EPROM, EEPROM / Flash | DRAM (1T1C capacitor cell) | SRAM (6-transistor latch) |\n| **Access Speed** | Slowest among the three (for writes) | Moderate ($\\sim 30\\text{--}60\\text{ ns}$) | Fastest ($\\sim 1\\text{--}10\\text{ ns}$, near CPU speed) |\n| **Capacity & Cost/Bit** | Moderate capacity, low cost/bit | Large capacity ($8\\text{--}64+\\text{ GB}$), low cost/bit | Small capacity (KB to tens of MB), highest cost/bit |\n| **Primary Role** | Stores BIOS/UEFI firmware, bootloaders, embedded tables | Stores active OS kernel, running programs, runtime data | Buffers frequently/recently used RAM blocks (L1/L2/L3) near CPU |\n\n**Final Answer:** **ROM** is non-volatile memory storing permanent boot firmware, **RAM** is large volatile working memory holding running programs and data, and **Cache** is tiny, ultra-fast SRAM close to the CPU bridging the CPU–RAM speed gap.",
+          "commonMistakes": "Clearly distinguish volatile working memory (RAM/Cache) from non-volatile firmware memory (ROM), and note why Cache is small yet essential."
+        },
+        {
+          "qNo": "8",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Control Unit Architecture & Operation",
+          "topic": "Control Unit Architecture & Block Diagram",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Explain the architecture and functions of a Control Unit with a neat block diagram.",
+          "solutionMarkdown": "### 1. Block Diagram of a Control Unit\n```text\n   Instruction Register (IR) ---> [ Opcode / Decoding ]\n                                           |\n   CPU Flags / Status ----------> [ Control Unit Logic ] <----- System Clock\n                                  (Hardwired / Microprog)\n   External Control Signals ----> [  & Timing Generator  ]\n                                     |               |\n                                     v               v\n                     Internal Control Signals    External Control Signals\n                    (to Registers, ALU, Mux)    (to System Control Bus: Rd/Wr)\n```\n\n### 2. Architectural Inputs and Outputs\n- **Inputs to CU:**\n  - **Clock:** Synchronizes every micro-step / T-state.\n  - **Instruction Register (IR):** Supplies the current instruction's opcode to determine which micro-operations are required.\n  - **Flags / Status Register:** Supplies condition bits (Zero, Carry, Sign, Overflow) for conditional branching.\n  - **Control Bus Signals:** External inputs like `Interrupt Request (IRQ)` and `Bus Ack`.\n- **Outputs from CU:**\n  - **Internal CPU Control Signals:** Move data between registers (`MAR`, `MDR`, `PC`, `AC`) and select ALU operations.\n  - **External Control Signals:** Memory/IO read/write commands (`MemRd`, `MemWr`, `IORd`, `IOWr`) onto the control bus.\n\n### 3. Core Functions & Implementation Approaches\n- Orchestrates the **Fetch $\\to$ Decode $\\to$ Execute $\\to$ Interrupt** cycle step by step.\n- Implemented either as a **Hardwired CU** (combinational logic + state counter, fastest for RISC) or a **Microprogrammed CU** (control memory storing microprograms, flexible for CISC).\n\n**Final Answer:** A Control Unit takes Clock, IR opcode, Status Flags, and external bus signals as inputs to generate internal (ALU/register) and external (memory/I/O) control signals, implemented via either hardwired logic or microprogrammed control memory.",
+          "commonMistakes": "Include all four input categories (Clock, IR, Flags, external signals) and both output paths (internal CPU vs. external bus) in the block diagram."
+        },
+        {
+          "qNo": "9",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Memory Hierarchy & Semiconductor Memories",
+          "topic": "ROM & RAM Variants",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss different types of memories – ROM (PROM, EPROM, EEPROM) and RAM (SRAM, DRAM, SDRAM, RDRAM) with their characteristics and applications.",
+          "solutionMarkdown": "### 1. Types of ROM (Non-Volatile Memory)\n\n| Type | Programming / Erasing Mechanism | Characteristics | Applications |\n| :--- | :--- | :--- | :--- |\n| **PROM** (Programmable ROM) | One-time programmable via fusible links (cannot be erased) | Low volume flexibility; permanent once burned | Embedded lookup tables, prototype firmware |\n| **EPROM** (Erasable PROM) | Programmed electrically; erased globally using **UV light** through a quartz window | Reusable, but must be removed from circuit for full UV erase | Legacy BIOS chips, microcontroller development |\n| **EEPROM** (Electrically Erasable PROM) | Programmed and erased **electrically byte-by-byte** in-circuit | Slower writes, limited write endurance; foundation of Flash memory | BIOS/UEFI settings, smartcards, calibration configs |\n\n### 2. Types of RAM (Volatile Memory)\n\n| Type | Cell / Interface Architecture | Characteristics | Applications |\n| :--- | :--- | :--- | :--- |\n| **SRAM** (Static RAM) | 6-transistor (6T) bistable latch | Very fast, **no refresh** needed, low density, high power/cost | CPU L1/L2/L3 cache, high-speed router buffers |\n| **DRAM** (Dynamic RAM) | 1 transistor + 1 capacitor (1T1C) | High density, cheap/bit, needs **periodic refresh** (capacitor leaks) | Main system memory |\n| **SDRAM** (Synchronous DRAM) | DRAM synchronized to the system memory clock | Pipelined burst transfers eliminating wait states (basis of DDRx) | Desktop/laptop/server main memory |\n| **RDRAM** (Rambus DRAM) | High-speed narrow serial packetized channel | Very high clock frequencies and bandwidth, higher latency/cost | Legacy PlayStation 2/3, high-bandwidth graphics/Pentium 4 systems |\n\n**Final Answer:** ROM evolves from one-time **PROM** to UV-erasable **EPROM** and byte-electrically erasable **EEPROM**, while RAM spans fast latch-based **SRAM** (caches), dense capacitor-based **DRAM** (main memory), clock-synced **SDRAM**, and high-frequency packet-bus **RDRAM**.",
+          "commonMistakes": "Cover *all seven* named memory subtypes (`PROM, EPROM, EEPROM` and `SRAM, DRAM, SDRAM, RDRAM`) with both characteristics and real applications."
+        },
+        {
+          "qNo": "10",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Input/Output Organization & Data Transfer",
+          "topic": "Synchronous vs Asynchronous Transfer",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Describe synchronous and asynchronous data transfer with suitable timing diagrams.",
+          "solutionMarkdown": "### 1. Synchronous Data Transfer\n- **Mechanism:** Both the transmitter (CPU) and receiver (memory/I/O) share a **common master clock**. Data placement and latching occur at predefined clock edges, requiring both units to operate at matching or fixed-ratio speeds.\n- **Characteristics:** Fast, low control-line overhead, ideal for closely coupled internal CPU/memory buses.\n- **Timing Diagram (1 Clock Cycle Transfer):**\n```text\nClock    : ___/---\\___/---\\___/---\\___\nAddress  : ---<====== Valid Addr ======>---\nRead/Wr  : ___/------------------------\\___\nData Bus : -----------<=== Valid Data ===>---\n                       (sampled on clock edge)\n```\n\n### 2. Asynchronous Data Transfer\n- **Mechanism:** Source and destination have **independent clocks** (different speeds). Data transfer is coordinated using control signals—either a single **Strobe** pulse or **Two-Wire Handshaking** (`Data Valid` / `Request` and `Data Accepted` / `Acknowledge`).\n- **Characteristics:** Reliable across mismatched-speed peripherals; no shared clock skew constraint.\n- **Timing Diagram (Source-Initiated Two-Wire Handshaking):**\n```text\nData Bus      : ---<========== Valid Data ==========>---\nData Valid    : _______/-------------------\\____________\nData Accepted : _______________/-----------------\\______\n                       ^       ^           ^     ^\n                    1.Valid  2.Latched  3.Drop 4.Reset\n```\n1. Source places data and raises `Data Valid`.\n2. Destination latches data and raises `Data Accepted`.\n3. Source drops `Data Valid` and frees data bus.\n4. Destination drops `Data Accepted`, readying the next transfer.\n\n**Final Answer:** **Synchronous transfer** uses a shared master clock for fixed-cycle data latching (high speed, matched units), whereas **Asynchronous transfer** coordinates independent-clock units via strobe or request/acknowledge handshaking signals.",
+          "commonMistakes": "Show distinct timing waveforms for both Synchronous (with a `Clock` trace) and Asynchronous (`Data Valid` + `Data Accepted` interlocked handshake) transfers."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "cao_var_1",
+      "unit": "Unit 2: System Buses & Memory Overview",
+      "topic": "System Bus Architecture",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Consider a 32-bit microprocessor with a 32-bit address bus and a 64-bit data bus running at 200 MHz (1 transfer per clock cycle). (a) Name the three bus groups and their directionality. (b) Calculate the maximum addressable memory and peak data bus bandwidth.",
+      "solutionMarkdown": "### (a) Three Bus Groups & Directionality\n1. **Data Bus (Bidirectional):** Carries instruction words and data between CPU, memory, and I/O modules.\n2. **Address Bus (Unidirectional — CPU to Memory/I/O):** Specifies the physical memory location or I/O port address.\n3. **Control Bus (Mixed / Bidirectional):** Carries timing and command signals (`MemRead`, `MemWrite`, `Clock`, `IRQ`, `Reset`).\n\n### (b) Addressable Memory & Peak Bandwidth\n- **Maximum Addressable Memory** (byte-addressable, $k = 32$ address bits):\n  $$2^{32}\\text{ bytes} = 4\\text{ GiB} \\text{ (4 GB)}$$\n- **Peak Data Bus Bandwidth** (width $= 64\\text{ bits} = 8\\text{ bytes}$, clock $= 200\\text{ MHz} = 200 \\times 10^6\\text{ Hz}$):\n  $$\\text{Bandwidth} = 8\\text{ bytes} \\times 200 \\times 10^6\\text{ s}^{-1} = 1.6 \\times 10^9\\text{ B/s} = 1.6\\text{ GB/s}$$\n\n**Final Answer:** (a) Data (bidirectional), Address (unidirectional), Control (bidirectional/mixed); (b) Maximum addressable memory is $4\\text{ GiB}$ ($2^{32}$ bytes) and peak bandwidth is $1.6\\text{ GB/s}$.",
+      "commonMistakes": "Remember to convert data bus width from bits to bytes (`64 bits = 8 bytes`) when computing bandwidth in GB/s, and use address-bus width (not data-bus width) for addressable memory capacity."
+    },
+    {
+      "id": "cao_var_2",
+      "unit": "Unit 3: Control Unit Architecture & Operation",
+      "topic": "Hardwired vs Microprogrammed Control",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Compare Hardwired Control Unit and Microprogrammed Control Unit designs across implementation, speed, flexibility, instruction set suitability (RISC vs. CISC), and hardware cost.",
+      "solutionMarkdown": "| Parameter | Hardwired Control Unit | Microprogrammed Control Unit |\n| :--- | :--- | :--- |\n| **Implementation** | Fixed combinational/sequential logic gates, decoders, and flip-flops (FSM) | Control signals stored as microinstructions inside a fast **Control Memory (ROM/PLA)** |\n| **Execution Speed** | **Very fast** (pure gate propagation delay) | **Slower** due to control-store fetch overhead for every microinstruction |\n| **Flexibility / Updatability** | **Rigid** — modifying or fixing control logic requires hardware redesign | **Flexible** — instructions can be altered or patched by updating microcode |\n| **Instruction Set Suitability** | Ideal for **RISC** architectures (small, uniform instruction sets) | Ideal for **CISC** architectures (complex, multi-cycle instructions) |\n| **Design Complexity & Cost** | Complex and costly to design/verify for large ISAs | Systematic, modular, and cheaper for complex ISAs (regular ROM layout) |\n\n**Final Answer:** Hardwired Control uses fixed logic gates for maximum speed (favored in RISC), whereas Microprogrammed Control fetches microinstructions from Control Memory for easier design and flexibility (favored in CISC).",
+      "commonMistakes": "Explicitly connect RISC with Hardwired control and CISC with Microprogrammed control, and explain *why* (gate speed vs. control-memory fetch flexibility)."
+    },
+    {
+      "id": "cao_var_3",
+      "unit": "Unit 4: Memory Hierarchy & Semiconductor Memories",
+      "topic": "Cache AMAT & Memory Hierarchy",
+      "tier": "medium",
+      "baseMarks": 4,
+      "difficulty": "Medium",
+      "questionText": "Explain the principle of locality of reference that justifies memory hierarchy, and compute the Average Memory Access Time (AMAT) of a system with an L1 cache hit time of $2\\text{ ns}$, hit rate of $95\\%$, and main memory miss penalty of $60\\text{ ns}$.",
+      "solutionMarkdown": "### 1. Principle of Locality of Reference\nPrograms do not access memory uniformly; they access a small active working set repeatedly:\n- **Temporal Locality:** Recently accessed instructions/data (e.g., loop counters, variables) are likely to be accessed again soon.\n- **Spatial Locality:** Addresses physically near a recently accessed address (e.g., sequential instructions, array elements) are likely to be accessed soon.\n\nBecause of locality, a small, fast cache backed by large, slower DRAM achieves nearly the speed of SRAM at nearly the cost-per-bit of DRAM.\n\n### 2. Average Memory Access Time (AMAT)\n- Hit time $T_{\\text{hit}} = 2\\text{ ns}$\n- Hit rate $h = 0.95 \\implies$ Miss rate $m = 1 - 0.95 = 0.05$\n- Miss penalty $T_{\\text{miss}} = 60\\text{ ns}$\n\n$$\\text{AMAT} = T_{\\text{hit}} + (\\text{Miss Rate} \\times \\text{Miss Penalty}) = 2 + (0.05 \\times 60) = 2 + 3 = 5\\text{ ns}$$\n\n**Final Answer:** Temporal and spatial locality make memory hierarchy effective; the system's Average Memory Access Time is $\\text{AMAT} = 5\\text{ ns}$.",
+      "commonMistakes": "Use the **miss rate** (`1 - 0.95 = 0.05`), not the hit rate (`0.95`), when multiplying by the miss penalty."
+    },
+    {
+      "id": "cao_var_4",
+      "unit": "Unit 5: Input/Output Organization & Data Transfer",
+      "topic": "Asynchronous Handshaking & DMA",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Explain Asynchronous Data Transfer using (a) Strobe Control (source-initiated and destination-initiated) and (b) Two-Wire Handshaking with neat timing diagrams, highlighting why handshaking overcomes the limitation of strobe control.",
+      "solutionMarkdown": "### 1. Need for Asynchronous Control\nWhen the CPU and a peripheral I/O unit have **independent internal clocks** (different speeds), a shared clock cannot synchronize transfers. Asynchronous transfer uses timing control signals instead of a common clock.\n\n### 2. (a) Strobe Control\nUses a single control pulse (**Strobe**) to indicate when valid data is on the bus:\n- **Source-Initiated:** Source places data on the bus, then asserts `Strobe` so destination latches it.\n```text\nData Bus  : ----<==== Valid Data ====>----\nStrobe    : ________/-----------\\_________\n```\n- **Destination-Initiated:** Destination asserts `Strobe` to request data; source places valid data on the bus before `Strobe` drops.\n- **Limitation:** Pure strobe control is **open-loop**—the source never receives confirmation that the destination latched the data (risk of data loss or overwrite if the destination is slow).\n\n### 3. (b) Two-Wire Handshaking\nAdds a second acknowledgment line (`Data Accepted` / `Ready for Data`) for **closed-loop feedback**:\n1. Source places data on bus and asserts **`Data Valid`**.\n2. Destination reads data and asserts **`Data Accepted`**.\n3. Source disables `Data Valid` and removes data.\n4. Destination disables `Data Accepted`, completing the cycle.\n\n```text\nData Bus      : ----<========= Valid Data =========>----\nData Valid    : ________/------------------\\____________\nData Accepted : _______________/-----------------\\______\n                     (1)       (2)        (3)   (4)\n```\n\n### 4. Why Handshaking Overcomes Strobe Limitations\nHandshaking guarantees reliable transfer regardless of speed mismatch, adapts automatically to the slower device's latency, and allows fault detection via timeouts if `Data Accepted` never arrives.\n\n**Final Answer:** Strobe control uses a single timing pulse without receiver confirmation, whereas Two-Wire Handshaking pairs `Data Valid` and `Data Accepted` signals in a closed-loop four-step handshake to guarantee reliable transfer across mismatched-speed devices.",
+      "commonMistakes": "In the handshaking timing diagram, make sure `Data Valid` drops *only after* `Data Accepted` rises, and `Data Accepted` drops *only after* `Data Valid` falls (4-phase interlocking)."
+    }
+  ]
+}

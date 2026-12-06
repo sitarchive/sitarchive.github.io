@@ -1,0 +1,83 @@
+{
+  "driveId": "1gbP6JYeSdzH0gGWw0_D0DISLzAZDGG5_",
+  "clusterId": "cyber-security_c1",
+  "subjectSlug": "cyber-security",
+  "subjectTitle": "Cyber Security",
+  "courseTitle": "Cyber Security",
+  "courseCode": "0707250307",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-24",
+  "batch": "2025-29",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 20,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. The use of non-programmable calculators is allowed.",
+      "totalMarks": 20
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Security Fundamentals & Threat Landscape",
+      "topic": "CIA Triad & Active vs. Passive Attacks",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the CIA Triad and discuss Confidentiality, Integrity, and Availability with suitable real-world examples. Also explain the difference between active and passive attacks.",
+      "solutionMarkdown": "### 1. The CIA Triad\nThe **CIA Triad** forms the foundational model of information security:\n\n1. **Confidentiality:** Ensuring sensitive information is accessible only to authorized users and protected against unauthorized disclosure.\n   - *Controls:* Encryption (AES, TLS), access control lists, MFA.\n   - *Real-World Example:* A banking portal encrypting cardholder credentials over HTTPS (TLS) so attackers on public Wi-Fi cannot read account numbers.\n2. **Integrity:** Ensuring data remains accurate, complete, and unaltered during storage or transmission, and detecting any unauthorized modification.\n   - *Controls:* Cryptographic hashes (SHA-256), HMAC, digital signatures, version control.\n   - *Real-World Example:* Software publishers providing SHA-256 checksums for OS ISO downloads so users verify the file was not tampered with.\n3. **Availability:** Ensuring authorized users have reliable, timely access to systems and data whenever needed.\n   - *Controls:* Redundant failover clusters, regular backups, DDoS mitigation, load balancers.\n   - *Real-World Example:* Hospital electronic health record (EHR) servers running across multi-zone cloud backups so emergency doctors stay online during outages or ransomware attempts.\n\n### 2. Active vs. Passive Attacks\n\n| Feature | Passive Attack | Active Attack |\n| :--- | :--- | :--- |\n| **Definition** | Monitors or eavesdrops on transmissions without altering system resources or data. | Alters data streams, injects false messages, or disrupts system operation. |\n| **CIA Impact** | Primarily violates **Confidentiality**. | Primarily violates **Integrity** and/or **Availability** (and Authentication). |\n| **Examples** | Packet sniffing, wiretapping, traffic analysis. | Masquerade, replay attack, message modification, Denial-of-Service (DoS/DDoS). |\n| **Detection vs. Prevention** | Very hard to detect (leaves no trace); easiest to **prevent** using encryption. | Easier to detect via IDS/logs/checksums; harder to prevent completely. |\n\n**Final Answer:** The **CIA Triad** protects secrecy (**Confidentiality**), accuracy (**Integrity**), and uptime (**Availability**); **passive attacks** silently observe data (prevented by encryption), whereas **active attacks** modify data or disrupt services (mitigated via authentication, integrity checks, and detection).",
+      "commonMistakes": "Do not confuse Integrity with Confidentiality—encryption alone hides data but does not automatically guarantee tamper detection without MACs or digital signatures."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Cyber Law & IT Act, 2000",
+      "topic": "IT Act 2000 Objectives & Features",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the Information Technology Act, 2000. Discuss its objectives, important features, and role in addressing cybercrime and electronic transactions in India.",
+      "solutionMarkdown": "The **Information Technology Act, 2000 (IT Act, 2000)**—enacted on June 9, 2000 (effective October 17, 2000) and significantly amended in **2008**—is India's primary cyber law, modeled on the **UNCITRAL Model Law on Electronic Commerce**.\n\n### 1. Core Objectives\n1. Provide **legal recognition** for electronic transactions, e-commerce, and digital communication.\n2. Facilitate **electronic filing of documents** with government agencies (e-governance).\n3. Give legal validity to **digital and electronic signatures** for authentication.\n4. Define **cyber contraventions and cybercrimes** with clear penalties and enforcement mechanisms.\n5. Amend legacy laws (IPC, Indian Evidence Act, Bankers' Books Evidence Act, RBI Act) to recognize electronic evidence.\n\n### 2. Important Salient Features\n- **Sections 4 & 5:** Legal recognition of electronic records and electronic/digital signatures.\n- **Certifying Authorities (CAs) & CCA:** Licensing framework under the Controller of Certifying Authorities to issue digital signature certificates.\n- **Extraterritorial Jurisdiction (Sec. 75):** Applies to offences committed outside India if they involve a computer/network located in India.\n- **Data Protection & Intermediary Rules (Sec. 43A & Sec. 79):** Mandates reasonable security practices by corporates and outlines safe-harbor due diligence for intermediaries.\n- **2008 Amendment Additions:** Introduced Sec. 66A–66F (including identity theft, phishing, cyber-terrorism) and Sec. 43A.\n\n### 3. Role in Cybercrime & Electronic Transactions\n- **E-Commerce & E-Governance:** Made online contracts, e-banking, digital tax filings, and Aadhaar/DigiLocker workflows legally enforceable.\n- **Cybercrime Deterrence:** Criminalized unauthorized system access, source code tampering, identity theft, data theft, and cyber-terrorism while establishing **Adjudicating Officers** and **CERT-In (Sec. 70B)** for national incident response.\n\n**Final Answer:** The **IT Act, 2000** establishes legal equivalence between electronic and paper records/signatures, enables e-commerce and e-governance across India, and creates statutory offences, regulatory bodies (CCA, CERT-In), and extraterritorial enforcement against cybercrime.",
+      "commonMistakes": "Mention the **2008 Amendment** and key sections like **Sec. 4, 5, 43A, 70B, 75** rather than writing a purely generic essay."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Cyber Law & IT Act, 2000",
+      "topic": "IT Act Offences, Penalties & Adjudication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the legal provisions related to cybercrime under the IT Act, 2000. Discuss penalties, adjudication, appeals, and the power of arrest without warrant.",
+      "solutionMarkdown": "### 1. Cybercrime Offences & Penalties (Chapter IX & XI)\n- **Civil Penalties & Compensation:**\n  - **Sec. 43:** Unauthorized access, data download/damage, malware introduction, or DoS — liable to pay compensation to affected persons.\n  - **Sec. 43A:** Body corporate failing to maintain reasonable security for sensitive personal data — liable to pay compensation.\n  - **Sec. 44:** Failure to furnish documents/returns to authorities — statutory monetary penalties.\n- **Criminal Cyber Offences & Punishments:**\n  - **Sec. 65:** Tampering with computer source documents (up to $3\\text{ years}$ imprisonment and/or Rs. $2\\text{ lakh}$ fine).\n  - **Sec. 66 / 66B–66E:** Dishonest computer-related offences, stolen computer resources, identity theft (66C), cheating by personation (66D), privacy violation (66E) — typically up to $3\\text{ years}$ imprisonment and/or fine.\n  - **Sec. 66F:** Cyber-terrorism — punishable up to **imprisonment for life**.\n  - **Sec. 67 / 67A / 67B:** Publishing obscene or sexually explicit material (including child sexual exploitation under 67B) — $3$ to $7\\text{ years}$ and heavy fines.\n\n### 2. Adjudication (Section 46)\n- The Central Government appoints **Adjudicating Officers** (not below the rank of Director/State IT Secretary) to inquire into civil contraventions under Chapter IX.\n- They possess powers of a civil court and hold pecuniary jurisdiction for compensation claims up to **Rs. 5 crore** (claims exceeding Rs. 5 crore go to competent civil courts).\n\n### 3. Appeals (Sections 57 & 62)\n- **Sec. 57:** Any person aggrieved by an Adjudicating Officer's order may appeal within **$45\\text{ days}$** to the **Appellate Tribunal** (originally the Cyber Appellate Tribunal; merged into **TDSAT** under the Finance Act, 2017).\n- **Sec. 62:** Further appeal lies to the **High Court** within **$60\\text{ days}$** on any question of fact or law.\n\n### 4. Power of Investigation & Arrest Without Warrant (Sections 77B, 78, 80)\n- **Sec. 78:** A police officer not below the rank of **Inspector** investigates offences under the Act.\n- **Sec. 77B:** Any offence punishable with imprisonment of **$3\\text{ years}$ and above** is **cognizable** (allowing arrest without a warrant in accordance with criminal procedure) and offences with $3\\text{ years}$ imprisonment are **bailable**.\n- **Sec. 80:** Empowers a police officer (not below Inspector) or authorized Central/State officer to **enter any public place, search, and arrest without warrant** any person reasonably suspected of having committed or being about to commit a cyber offence under the Act.\n\n**Final Answer:** The IT Act, 2000 pairs **civil compensation (Sec. 43/43A)** via **Adjudicating Officers (Sec. 46)** and appeals to **TDSAT/High Court (Sec. 57/62)** with **criminal penalties (Sec. 65–67)**, while **Sec. 77B and Sec. 80** authorize Inspectors to investigate and arrest without warrant for cognizable offences.",
+      "commonMistakes": "Explicitly cite **Section 46** (Adjudication), **Sections 57 & 62** (Appeals), and **Sections 77B & 80** (cognizable offences & arrest without warrant in public places)."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Cryptography, Hashing & Digital Signatures",
+      "topic": "Symmetric vs. Asymmetric Cryptography & Hashing",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain encryption and decryption. Differentiate between symmetric-key and asymmetric-key cryptography with suitable examples. Also state the role of digital signatures and hash functions in information security.",
+      "solutionMarkdown": "### 1. Encryption and Decryption\n- **Encryption:** The process of transforming readable **plaintext ($P$)** into unreadable **ciphertext ($C$)** using an algorithm and a cryptographic key: $C = E_K(P)$.\n- **Decryption:** The inverse process of recovering original plaintext $P$ from ciphertext $C$ using the appropriate decryption key: $P = D_{K'}(C)$.\n\n### 2. Symmetric-Key vs. Asymmetric-Key Cryptography\n\n| Feature | Symmetric-Key Cryptography | Asymmetric-Key (Public-Key) Cryptography |\n| :--- | :--- | :--- |\n| **Keys Used** | Single shared **secret key** ($K$) for both encryption and decryption. | **Key pair**: Public key ($KU$) and mathematically linked Private key ($KR$). |\n| **Speed & Overhead** | Very fast; low CPU overhead (ideal for bulk data). | Much slower ($100\\times$–$1000\\times$); heavy modular/elliptic math. |\n| **Key Distribution** | Challenging — requires a secure out-of-band channel to share $K$; scales as $O(n^2)$ keys. | Solves distribution — $KU$ can be shared openly; scales as $O(n)$ key pairs. |\n| **Security Services** | Confidentiality (and Integrity via MAC). | Confidentiality, Authentication, Key Exchange, and Digital Signatures. |\n| **Examples** | **AES (128/256-bit), DES, 3DES, ChaCha20**. | **RSA, Diffie-Hellman, ECC, ElGamal**. |\n\n### 3. Role of Hash Functions and Digital Signatures\n- **Cryptographic Hash Functions (e.g., SHA-256, SHA-3):** Map arbitrary-length input to a fixed-size message digest $h = H(M)$ with one-way (pre-image resistance) and collision-resistance properties. Used for **integrity verification**, tamper detection, and secure **password hashing**.\n- **Digital Signatures:** The sender hashes the message and encrypts/signs the digest using their **private key**: $S = \\text{Sign}_{KR_{\\text{sender}}}(H(M))$. Any recipient verifies using the sender's **public key**, guaranteeing:\n  1. **Authentication** (proves sender identity),\n  2. **Data Integrity** (any alteration invalidates the signature), and\n  3. **Non-Repudiation** (the sender cannot later deny signing the message).\n\n**Final Answer:** **Encryption/Decryption** secures plaintext via reversible key transformations; **symmetric cryptography** (AES) excels at bulk speed with one shared key while **asymmetric cryptography** (RSA/ECC) enables public key distribution; **hash functions** verify data integrity and **digital signatures** provide authentication, integrity, and non-repudiation.",
+      "commonMistakes": "Remember that hash functions are *one-way* (non-reversible, not encryption), and digital signatures sign the *hash digest* with the sender's *private* key."
+    }
+  ]
+}

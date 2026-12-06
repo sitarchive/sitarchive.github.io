@@ -1,0 +1,153 @@
+{
+  "driveId": "1-k0LRLtaXfJOF9Lq5aQMZrFc5NLfVvz0",
+  "clusterId": "programming-in-c_c2",
+  "subjectSlug": "programming-in-c",
+  "subjectTitle": "Programming in C",
+  "courseTitle": "Programming in C",
+  "courseCode": "TE7288",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-19",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory (Q.1-Q.4 have internal OR choices; printed question marks sum to 1+1+2+1+4=9 while header states Maximum Marks: 10)",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": "Q1-OR",
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Operators in C",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define an operator and list the various types of operators in C. Explain relational and logical operators with their syntax, examples, and descriptions. At least four operators from each category must be explained.",
+      "solutionMarkdown": "An **operator** is a special symbol that directs the compiler to perform a specific arithmetic, relational, logical, bitwise, or memory operation on one or more operands.\n\n**Types of Operators in C:** Arithmetic, Relational, Logical, Assignment, Increment/Decrement, Bitwise, Conditional (`?:`), and Special (`sizeof`, `&`, `*`).\n\n### Relational Operators (Return `1` if true, `0` if false)\n| Operator | Syntax (`a=10, b=5`) | Description | Result |\n| :--- | :--- | :--- | :---: |\n| `==` | `a == b` | Checks if `a` equals `b` | `0` |\n| `!=` | `a != b` | Checks if `a` is not equal to `b` | `1` |\n| `>` | `a > b` | Checks if `a` is strictly greater than `b` | `1` |\n| `<` | `a < b` | Checks if `a` is strictly less than `b` | `0` |\n| `>=` | `a >= b` | Checks if `a` is greater than or equal to `b` | `1` |\n| `<=` | `a <= b` | Checks if `a` is less than or equal to `b` | `0` |\n\n### Logical Operators (Combine boolean expressions; short-circuit evaluation)\n| Operator | Syntax (`a=10, b=5`) | Description | Result |\n| :--- | :--- | :--- | :---: |\n| `&&` | `(a > 0) && (b > 0)` | Logical AND: `1` only if both conditions are true | `1` |\n| `\\|\\|` | `(a > 20) \\|\\| (b > 0)` | Logical OR: `1` if at least one condition is true | `1` |\n| `!` | `!(a == b)` | Logical NOT: inverts truth value (`0` $\\leftrightarrow$ `1`) | `1` |\n| Combined | `!(a < b) && (a != 0)` | Compound logical check combining `!`, `<`, `!=`, and `&&` | `1` |\n\n**Final Answer:** Relational operators (`==`, `!=`, `>`, `<`, `>=`, `<=`) compare two values to produce `0` or `1`, while logical operators (`&&`, `||`, `!`) combine or invert boolean conditions.",
+      "commonMistakes": "Do not confuse relational equality == with assignment = inside conditions, and remember C uses 1 and 0 rather than true/false keywords by default."
+    },
+    {
+      "qNo": "Q.1 (OR)",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": "Q1-OR",
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Formatted I/O Operations",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain formatted input and output operations in C. Demonstrate how to input and output integers and strings using appropriate functions.",
+      "solutionMarkdown": "**Formatted I/O** in C (via `<stdio.h>`) uses **`scanf()`** for formatted input and **`printf()`** for formatted output with format specifiers (`%d`, `%f`, `%c`, `%s`) that control how data is parsed and rendered.\n\n- **`printf(\"format\", expr1, ...)`:** Prints formatted output to `stdout` (supports width/precision modifiers like `%5d`, `%.2f`).\n- **`scanf(\"format\", &var1, ...)`:** Reads formatted input from `stdin` into memory addresses (`&` required for scalar variables like `int`, optional for array/string names since array names decay to pointers).\n\n### C Demonstration (Integers and Strings)\n```c\n#include <stdio.h>\n\nint main(void) {\n    int age;\n    char name[40];\n\n    printf(\"Enter your age and first name: \");\n    scanf(\"%d %39s\", &age, name); // &age passes address; name is already char*\n\n    printf(\"Name: %-15s | Age: %03d\\n\", name, age);\n    return 0;\n}\n```\nFor full lines with spaces, use `fgets(name, sizeof(name), stdin);` and print with `printf(\"%s\", name);`.\n\n**Final Answer:** `printf()` and `scanf()` perform formatted output and input using specifiers like `%d` for integers (passing `&var` to `scanf`) and `%s` for strings (passing the buffer name directly).",
+      "commonMistakes": "Never omit the & address-of operator before integer variables in scanf(\"%d\", &x), and avoid adding & before a char array name."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": "Q2-OR",
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Decision-Making Statements",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the syntax of different types of if statements in C and provide an example for each.",
+      "solutionMarkdown": "C supports four forms of `if` decision-making statements:\n\n1. **Simple `if`:**\n   ```c\n   // Syntax: if (condition) { statements; }\n   if (x > 0) { printf(\"Positive\\n\"); }\n   ```\n2. **`if-else`:**\n   ```c\n   // Syntax: if (condition) { ... } else { ... }\n   if (n % 2 == 0) printf(\"Even\\n\");\n   else            printf(\"Odd\\n\");\n   ```\n3. **`else-if` Ladder:**\n   ```c\n   // Syntax: if (c1) { ... } else if (c2) { ... } else { ... }\n   if (marks >= 75)      printf(\"Distinction\\n\");\n   else if (marks >= 40) printf(\"Pass\\n\");\n   else                  printf(\"Fail\\n\");\n   ```\n4. **Nested `if-else`:**\n   ```c\n   // Syntax: if (c1) { if (c2) { ... } else { ... } }\n   if (a > b) {\n       if (a > c) printf(\"a is largest\\n\");\n       else       printf(\"c is largest\\n\");\n   }\n   ```\n\n**Final Answer:** The four `if` forms are simple `if`, `if-else`, `else-if` ladder, and nested `if-else`.",
+      "commonMistakes": "Do not place a semicolon immediately after if (condition); as that creates an empty statement body."
+    },
+    {
+      "qNo": "Q.2 (OR)",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": "Q2-OR",
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Data Types & Preprocessor",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define a data type in C. List and explain any three basic data types with examples.",
+      "solutionMarkdown": "A **data type** in C specifies the **kind of data** a variable can hold, the **size in memory** allocated to it, and the **range/operations** permitted on that variable.\n\n### Three Basic (Primitive) Data Types\n| Data Type | Typical Size | Format Specifier | Range / Purpose | Example |\n| :--- | :---: | :---: | :--- | :--- |\n| `int` | $4$ bytes | `%d` | Whole numbers (signed integers, e.g., $-2^{31}$ to $2^{31}-1$) | `int count = 42;` |\n| `float` | $4$ bytes | `%f` | Single-precision decimal numbers ($\\approx 6$ digits precision) | `float gpa = 8.75f;` |\n| `char` | $1$ byte | `%c` | Single ASCII character (or small integer $-128$ to $127$) | `char grade = 'A';` |\n\n*(C also includes `double` for double-precision floating-point values and `void` for valueless expressions.)*\n\n**Final Answer:** A data type defines a variable's storage size, value representation, and valid operations; three basic types are `int`, `float`, and `char`.",
+      "commonMistakes": "Remember to pair each basic data type with its correct format specifier (%d, %f, %c) and single quotes for char literals ('A')."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": "Q3-OR",
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Looping Constructs",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the syntax of a for loop and a while loop in C. write C Program to generate 1 to 10 tables using any one of the loops.",
+      "solutionMarkdown": "### 1. Syntax of `for` and `while` Loops\n- **`for` loop:**\n  ```c\n  for (initialization; condition; update) {\n      // loop body\n  }\n  ```\n- **`while` loop:**\n  ```c\n  initialization;\n  while (condition) {\n      // loop body\n      update;\n  }\n  ```\n\n### 2. C Program to Print Multiplication Tables from $1$ to $10$\n```c\n#include <stdio.h>\n\nint main(void) {\n    for (int num = 1; num <= 10; num++) {\n        printf(\"\\n--- Table of %d ---\\n\", num);\n        for (int i = 1; i <= 10; i++) {\n            printf(\"%2d x %2d = %3d\\n\", num, i, num * i);\n        }\n    }\n    return 0;\n}\n```\n\n**Final Answer:** Use nested `for` (or `while`) loops where the outer loop steps `num` from $1$ to $10$ and the inner loop prints `num * i` for $i = 1 \\dots 10$.",
+      "commonMistakes": "Notice the prompt asks for tables from 1 to 10 (all 10 tables), so a nested loop is needed rather than a single table."
+    },
+    {
+      "qNo": "Q.3 (OR)",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": "Q3-OR",
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "Array Fundamentals & Initialization",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write syntax of the different ways to initialize arrays in C? Explain with C program.",
+      "solutionMarkdown": "Arrays in C can be initialized at compile time or runtime in several ways:\n\n1. **Full Compile-Time Initialization:** `int a[5] = {10, 20, 30, 40, 50};`\n2. **Partial Initialization (remaining elements become `0`):** `int b[5] = {10, 20};` $\\implies$ `{10, 20, 0, 0, 0}`\n3. **Zero Initialization:** `int z[5] = {0};`\n4. **Unsized (Implicit Size) Initialization:** `int c[] = {1, 2, 3};` (size inferred as $3$)\n5. **Designated Initializers (C99+):** `int d[5] = {[1] = 50, [4] = 99};`\n6. **Runtime Initialization via Loop:** Reading values with `scanf()` in a `for` loop.\n\n### C Program\n```c\n#include <stdio.h>\n\nint main(void) {\n    int a[4] = {1, 2, 3, 4};        // Full\n    int b[4] = {10, 20};            // Partial -> {10, 20, 0, 0}\n    int c[]  = {7, 8, 9};           // Implicit size = 3\n    int d[3];                       // Runtime initialization\n\n    for (int i = 0; i < 3; i++) {\n        d[i] = (i + 1) * 100;\n    }\n\n    printf(\"a[3]=%d, b[2]=%d, sizeof(c)/sizeof(c[0])=%zu, d[2]=%d\\n\",\n           a[3], b[2], sizeof(c) / sizeof(c[0]), d[2]);\n    return 0;\n}\n```\n\n**Final Answer:** C arrays support full `{...}`, partial `{x, y}` (zero-padded), implicit-size `[]`, designated `[idx]=val`, and loop-based runtime initialization.",
+      "commonMistakes": "Remember that partial array initialization sets unspecified trailing elements to 0, whereas an uninitialized local array contains garbage."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": "Q4-OR",
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "Standard String Functions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the different types of string functions available in C? Explain any three string functions and specify the library in which they are defined.",
+      "solutionMarkdown": "C's standard string functions are defined in the **`<string.h>`** header file (character classification functions like `isalpha()`/`tolower()` live in `<ctype.h>`). Common string categories include length (`strlen`), copying (`strcpy`, `strncpy`), concatenation (`strcat`, `strncat`), comparison (`strcmp`, `strncmp`), and searching (`strchr`, `strstr`).\n\n### Three Standard `<string.h>` Functions\n1. **`strlen(const char *s)`:** Returns the number of characters before `'\\0'`.\n   - Example: `strlen(\"C-Lab\")` returns $5$.\n2. **`strcpy(char *dest, const char *src)`:** Copies `src` (including `'\\0'`) into `dest`.\n   - Example: `strcpy(buf, \"SIT\");` sets `buf` to `\"SIT\"`.\n3. **`strcmp(const char *s1, const char *s2)`:** Compares two strings lexicographically by ASCII values; returns `0` if equal, `< 0` if `s1 < s2`, and `> 0` if `s1 > s2`.\n   - Example: `strcmp(\"abc\", \"abc\")` returns `0`.\n\n**Final Answer:** Standard string functions are declared in `<string.h>`, including `strlen()` (length), `strcpy()` (copy), and `strcmp()` (lexicographical comparison).",
+      "commonMistakes": "Always include <string.h> and remember strcmp(a, b) == 0 means equal (not == 1, and never compare C strings with a == b)."
+    },
+    {
+      "qNo": "Q.4 (OR)",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": "Q4-OR",
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions & Recursion",
+      "topic": "Function Declaration, Definition & Call",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the difference between function declaration, function definition, and function call in C? Provide an example.",
+      "solutionMarkdown": "| Aspect | Function Declaration (Prototype) | Function Definition | Function Call |\n| :--- | :--- | :--- | :--- |\n| **Purpose** | Informs compiler of function name, return type, and parameter types | Provides the actual executable body/logic | Transfers control to execute the function |\n| **Syntax** | Ends with a **semicolon `;`**, no body | Has a **`{ ... }` body**, no trailing `;` on header | Invoked with actual arguments inside a caller |\n| **Placement** | Typically above `main()` or in headers | Outside `main()` (above or below `main()`) | Inside `main()` or another function |\n\n### Example\n```c\n#include <stdio.h>\n\nint square(int n);           // 1. Function Declaration (Prototype)\n\nint main(void) {\n    int ans = square(6);     // 3. Function Call\n    printf(\"Square = %d\\n\", ans);\n    return 0;\n}\n\nint square(int n) {          // 2. Function Definition\n    return n * n;\n}\n```\n\n**Final Answer:** A declaration announces a function's signature (with `;`), a definition implements its `{ ... }` body, and a call invokes execution with arguments.",
+      "commonMistakes": "Do not put a semicolon after the function definition header `int square(int n) { ... }`, and ensure prototype types match the definition."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "1D Array Algorithms",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "After significant efforts by the SIT Hyderabad Student President and Vice President, a sponsorship deal was secured with Royal Enfield (RE) for the first edition of the ANVESAN Technical Event at SIT Hyderabad, held on March 8-9, 2025. As part of the RE Expo during the event, the Royal Enfield team showcased four models including Ex-Showroom price tag as given in table.\n\n| Model | Ex-showroom price |\n| :--- | :--- |\n| RE Classic 350 | ₹ 1,93,080.00 |\n| RE Goan classic 350 | ₹ 2,35,000.00 |\n| RE Guerrilla450 | ₹ 2,39,300.00 |\n| RE CGT650 | ₹ 3,18,418.00 |\n\nThe representatives provided additional charges like RTO (13%), Insurance (9%), Standard Accessories (2%), and Other Charges (1%). These prices reflect the total cost required to register the vehicles and be ready for the road.\n\nBoth faculty members and students showed great enthusiasm for the vehicles. Several attendees approached the authorized RE representatives to inquire about the pricing details. Dr. Amulaya Panda plans to purchase an RE Classic 350 next month, while Mr. Subra Neil (Library Teacher) intends to buy the GT 650 in 2026 and has requested a quotation for their models of interest. The representatives provided individual quotations to Dr. Amulaya Panda and Mr. Subra Neil.\n\nDevelop a C program that calculates and displays the on-road price, including the Basic Price, RTO Price, Insurance Price, Standard Accessories, Other Charges, and Total On-Road Price.\n\nThe program runs only once to generate multiple on-road price quotations based on various customers' interests.",
+      "solutionMarkdown": "To handle multiple customer quotations in a **single program run**, store the $4$ Royal Enfield models and their Ex-Showroom prices in arrays, and use a loop (`do-while` or `for`) so the representative can generate quotations for Dr. Amulaya Panda, Mr. Subra Neil, and any other attendees without restarting the program.\n\n### Price Breakdown Formula\nFor a chosen model with Ex-Showroom (Basic) price $P$:\n- $\\text{RTO} = 0.13 \\times P$\n- $\\text{Insurance} = 0.09 \\times P$\n- $\\text{Standard Accessories} = 0.02 \\times P$\n- $\\text{Other Charges} = 0.01 \\times P$\n- $\\text{Total On-Road Price} = P + \\text{RTO} + \\text{Insurance} + \\text{Accessories} + \\text{Other} = 1.25 \\times P$\n\n### C Program\n```c\n#include <stdio.h>\n\nint main(void) {\n    const char *models[4] = {\n        \"RE Classic 350\",\n        \"RE Goan Classic 350\",\n        \"RE Guerrilla 450\",\n        \"RE CGT 650\"\n    };\n    const double prices[4] = {193080.00, 235000.00, 239300.00, 318418.00};\n\n    int numCustomers;\n    printf(\"Enter number of customers requesting quotations: \");\n    if (scanf(\"%d\", &numCustomers) != 1 || numCustomers <= 0) {\n        printf(\"Invalid customer count.\\n\");\n        return 1;\n    }\n\n    for (int i = 1; i <= numCustomers; i++) {\n        char custName[60];\n        int choice;\n\n        printf(\"\\n--- Customer %d ---\\n\", i);\n        printf(\"Enter customer name (single word / underscore): \");\n        scanf(\"%59s\", custName);\n\n        printf(\"Select Model:\\n\");\n        for (int m = 0; m < 4; m++) {\n            printf(\"  %d. %-20s (Rs. %.2f)\\n\", m + 1, models[m], prices[m]);\n        }\n        printf(\"Enter choice (1-4): \");\n        scanf(\"%d\", &choice);\n\n        if (choice < 1 || choice > 4) {\n            printf(\"Invalid model choice! Skipping customer.\\n\");\n            continue;\n        }\n\n        double basic = prices[choice - 1];\n        double rto = basic * 0.13;\n        double insurance = basic * 0.09;\n        double accessories = basic * 0.02;\n        double other = basic * 0.01;\n        double total = basic + rto + insurance + accessories + other;\n\n        printf(\"\\n=== Royal Enfield On-Road Quotation ===\\n\");\n        printf(\"Customer            : %s\\n\", custName);\n        printf(\"Model               : %s\\n\", models[choice - 1]);\n        printf(\"Basic Price         : Rs. %10.2f\\n\", basic);\n        printf(\"RTO (13%%)           : Rs. %10.2f\\n\", rto);\n        printf(\"Insurance (9%%)      : Rs. %10.2f\\n\", insurance);\n        printf(\"Std Accessories (2%%): Rs. %10.2f\\n\", accessories);\n        printf(\"Other Charges (1%%)  : Rs. %10.2f\\n\", other);\n        printf(\"----------------------------------------\\n\");\n        printf(\"Total On-Road Price : Rs. %10.2f\\n\", total);\n    }\n\n    return 0;\n}\n```\n\n### Verified Sample Quotations\n| Customer | Model | Basic Price (₹) | RTO 13% | Insurance 9% | Std Acc 2% | Other 1% | Total On-Road (₹) |\n| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Dr. Amulaya Panda | RE Classic 350 | $1,93,080.00$ | $25,100.40$ | $17,377.20$ | $3,861.60$ | $1,930.80$ | **$2,41,350.00$** |\n| Mr. Subra Neil | RE CGT 650 | $3,18,418.00$ | $41,394.34$ | $28,657.62$ | $6,368.36$ | $3,184.18$ | **$3,98,022.50$** |\n\n**Final Answer:** Store model names and ex-showroom prices in parallel arrays, loop over multiple customers in a single execution, and compute total on-road price as `basic + 0.13*basic + 0.09*basic + 0.02*basic + 0.01*basic` (`₹ 2,41,350.00` for Dr. Amulaya Panda and `₹ 3,98,022.50` for Mr. Subra Neil).",
+      "commonMistakes": "Note the requirement that the program runs only once for multiple customers—use a loop over customer count or continuation prompt rather than handling only one buyer."
+    }
+  ]
+}

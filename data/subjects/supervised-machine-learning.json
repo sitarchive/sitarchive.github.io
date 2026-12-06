@@ -1,0 +1,315 @@
+{
+  "slug": "supervised-machine-learning",
+  "title": "Supervised Machine Learning",
+  "branches": [
+    "AIML"
+  ],
+  "codes": [
+    "0707220404"
+  ],
+  "distinctPaperCount": 1,
+  "totalFileRefs": 1,
+  "observedFormats": [
+    60
+  ],
+  "defaultTargetMarks": 60,
+  "overview": "Supervised Machine Learning (0707220404) covers ML paradigms (Tom Mitchell's T-E-P definition, RL/feedback loops), covariance–correlation theory and regression error metrics (MAE, MSE, RMSE, R^2), bias–variance trade-offs and gradient descent vs. normal equation, binary classification models and confusion-matrix metrics (Logistic Regression, SVM, sensitivity/specificity/F1), and probabilistic/instance-based learners (Naive Bayes, KNN). The 60-mark, 150-minute End-Sem paper balances conceptual proofs in Section A (5 x 4M) with quantitative derivations and metric evaluations in Section B (5 x 8M).",
+  "units": [
+    {
+      "unit": "Unit 1: Machine Learning Foundations & Paradigms",
+      "summary": "Covers Tom Mitchell's formal (T, E, P) ML definition, supervised/unsupervised/reinforcement learning paradigms, decision boundaries, and training data quality.",
+      "keyFormulas": [
+        "Tom Mitchell (1997): Program learns from Experience E w.r.t. Task T and Performance P if P improves with E",
+        "1D Max-Margin Threshold: \\theta = (x_{\\max,-} + x_{\\min,+}) / 2",
+        "RL Loop: State s_t -> Policy \\pi(a_t|s_t) -> Action a_t -> Environment Reward r_t -> Policy Update"
+      ]
+    },
+    {
+      "unit": "Unit 2: Statistical Foundations & Regression Metrics",
+      "summary": "Covers covariance vs. Pearson correlation proofs and continuous regression evaluation metrics (MAE, MSE, RMSE, and R^2 coefficient of determination).",
+      "keyFormulas": [
+        "r_{XY} = \\frac{\\text{Cov}(X,Y)}{\\sigma_X \\sigma_Y},\\quad -1 \\le r_{XY} \\le 1",
+        "\\text{MAE} = \\frac{1}{n}\\sum_{i=1}^n |y_i - \\hat{y}_i|,\\quad \\text{MSE} = \\frac{1}{n}\\sum_{i=1}^n (y_i - \\hat{y}_i)^2,\\quad \\text{RMSE} = \\sqrt{\\text{MSE}}",
+        "R^2 = 1 - \\frac{\\sum_{i=1}^n (y_i - \\hat{y}_i)^2}{\\sum_{i=1}^n (y_i - \\bar{y})^2}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Optimization, Linear Regression & Bias-Variance",
+      "summary": "Covers diagnosing high bias (underfitting) vs. high variance (overfitting), regularization remedies, and optimizing linear regression via Gradient Descent vs. Normal Equation.",
+      "keyFormulas": [
+        "J(\\theta) = \\frac{1}{2m}\\sum_{i=1}^m (h_\\theta(x^{(i)}) - y^{(i)})^2",
+        "\\theta_j := \\theta_j - \\alpha \\frac{1}{m}\\sum_{i=1}^m (h_\\theta(x^{(i)}) - y^{(i)}) x_j^{(i)}",
+        "\\text{Normal Equation: } \\hat{\\theta} = (X^T X)^{-1} X^T y\\quad (O(n^3)\\text{ complexity})"
+      ]
+    },
+    {
+      "unit": "Unit 4: Classification Models & Confusion Matrix Metrics",
+      "summary": "Covers Logistic Regression vs. Support Vector Machines (SVM), confusion matrix decomposition (TP, FP, TN, FN), and healthcare metric selection.",
+      "keyFormulas": [
+        "\\text{Logistic Sigmoid: } \\sigma(z) = \\frac{1}{1 + e^{-z}},\\quad \\text{SVM Objective: } \\min \\frac{1}{2}\\|w\\|^2 + C\\sum \\xi_i",
+        "\\text{Accuracy} = \\frac{TP+TN}{N},\\quad \\text{Precision} = \\frac{TP}{TP+FP},\\quad \\text{Sensitivity (Recall)} = \\frac{TP}{TP+FN}",
+        "\\text{Specificity} = \\frac{TN}{TN+FP},\\quad F_1 = \\frac{2\\cdot\\text{Prec}\\cdot\\text{Rec}}{\\text{Prec}+\\text{Rec}},\\quad \\text{FPR} = \\frac{FP}{FP+TN},\\quad \\text{FNR} = \\frac{FN}{FN+TP}"
+      ]
+    },
+    {
+      "unit": "Unit 5: Naive Bayes & K-Nearest Neighbors (KNN)",
+      "summary": "Covers Bayesian classification under conditional independence assumptions and lazy instance-based KNN classification using Manhattan/Euclidean distances.",
+      "keyFormulas": [
+        "\\text{Naive Bayes: } P(C_k \\mid x) \\propto P(C_k)\\prod_{j=1}^d P(x_j \\mid C_k)",
+        "\\text{Manhattan Distance: } d_1(x, q) = \\sum_{j=1}^d |x_j - q_j|",
+        "\\text{Heuristic } K \\approx \\sqrt{N}\\text{ (odd } K\\text{ preferred for binary ties)}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Covariance vs. Correlation & Regression Evaluation Metrics",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q2 (4M) and Q7 (8M) on CO2—combining the sign-preservation proof with full MAE/MSE/RMSE/R^2 calculation.",
+      "tier": "long"
+    },
+    {
+      "concept": "Bias–Variance Diagnosis & Gradient Descent Optimization",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q3 (4M) and Q8 (8M) on CO3—diagnosing 98% train / 55% test overfitting and comparing Gradient Descent against the Normal Equation.",
+      "tier": "long"
+    },
+    {
+      "concept": "Linear/Margin Classifiers & Confusion Matrix Metrics",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q4 (4M) and Q9 (8M) on CO4—contrasting Logistic Regression vs. SVM and computing 7 healthcare diagnostic metrics from TP/FN/TN/FP.",
+      "tier": "long"
+    },
+    {
+      "concept": "Naive Bayes Assumptions & KNN Distance Classification",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q5 (4M) and Q10 (8M) on CO5—covering conditional independence complexity reduction and Manhattan KNN classification.",
+      "tier": "long"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "supervised-machine-learning_c1",
+      "representativeDriveId": "1fd34CBQ4PUjTtbv3R_nrwCws-8R8DCNr",
+      "driveIds": [
+        "1fd34CBQ4PUjTtbv3R_nrwCws-8R8DCNr"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 4",
+      "examType": "End-Sem",
+      "courseTitle": "Supervised Machine Learning",
+      "courseCode": "0707220404",
+      "examDate": "2026-06-08",
+      "maximumMarks": 60,
+      "durationMinutes": 150,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All questions are necessary. Section-A contains 5 questions of 4 marks each.",
+          "totalMarks": 20
+        },
+        {
+          "name": "Section - B",
+          "rule": "All questions are necessary. Section-B contains 5 questions of 8 marks each.",
+          "totalMarks": 40
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Machine Learning Foundations & Paradigms",
+          "topic": "ML Paradigms & Feedback Loop",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "A bot improves its responses based on user satisfaction scores collected after conversations. With a neat workflow diagram, explain the learning process and answer the following:\na) Which machine learning approach is most suitable?\nb) Explain how feedback influences learning.",
+          "solutionMarkdown": "### 1. Workflow Diagram (Feedback-Driven Learning Loop)\n```text\n+--------------+   User Query (State s_t)   +---------------------------+\n|  User / Env  | -------------------------> |  Conversational Bot       |\n|              | <------------------------- |  (Agent / Policy pi_theta)|\n+--------------+   Bot Response (Action a_t)+---------------------------+\n       |                                                  ^\n       | Post-Chat Satisfaction Score (Reward r_t)        | Policy / Model\n       +-------> [ Reward & Feedback Evaluator ] ---------+ Parameter Update\n```\n\n### 2. Answers\n**a) Most Suitable ML Approach:**\n**Reinforcement Learning (RL)** — specifically **Reinforcement Learning from Human Feedback (RLHF)** — is the most suitable paradigm. Unlike supervised learning (which requires explicit ground-truth ideal text for every turn), the bot acts as an **Agent** interacting with users (**Environment**), choosing response strategies (**Actions**) based on dialogue context (**State**), and receiving scalar **Rewards** (user satisfaction scores) after conversations.\n\n**b) How Feedback Influences Learning:**\n- **Positive Feedback (High Score):** Reinforces the response patterns/policy parameters that produced helpful replies, increasing the probability of selecting similar strategies in future states.\n- **Negative Feedback (Low Score):** Penalizes poor responses via gradient/policy updates, prompting the bot to explore alternative phrasings or clarifying questions.\n- **Continuous Adaptation:** Iteratively aligns dialogue quality with real user preferences over time (or feeds curated high-rated pairs into supervised fine-tuning).\n\n**Final Answer:** (a) **Reinforcement Learning (RL / RLHF)** is most suitable because the bot learns from scalar post-conversation satisfaction rewards rather than labeled ideal responses; (b) feedback acts as a reward signal that reinforces high-scoring response policies and penalizes low-scoring ones.",
+          "commonMistakes": "Identify Reinforcement Learning (RL/RLHF) rather than Supervised Learning, because satisfaction scores are evaluative reward signals rather than exact target labels."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Statistical Foundations & Regression Metrics",
+          "topic": "Covariance vs Correlation Proof",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Prove logically that:\n- If Covariance is positive, Correlation is also positive.\n- If Covariance is negative, Correlation is also negative.\nUse the mathematical relationship between Covariance and Correlation to justify your answer.",
+          "solutionMarkdown": "### 1. Mathematical Relationship\nFor two non-constant random variables $X$ and $Y$, the **Pearson Correlation Coefficient** $r_{XY}$ (or $\\rho_{XY}$) is defined in terms of Covariance and standard deviations as:\n$$r_{XY} = \\frac{\\operatorname{Cov}(X, Y)}{\\sigma_X \\, \\sigma_Y}$$\nwhere $\\sigma_X = \\sqrt{\\operatorname{Var}(X)} > 0$ and $\\sigma_Y = \\sqrt{\\operatorname{Var}(Y)} > 0$ are strictly positive real numbers (since variance is a sum of squared deviations, and its principal square root is always positive for non-constant variables).\n\nConsequently, the product in the denominator satisfies:\n$$\\sigma_X \\, \\sigma_Y > 0$$\n\n### 2. Logical Proof of Sign Preservation\n- **Case 1 ($\\operatorname{Cov}(X, Y) > 0$):** Dividing a strictly positive numerator ($+$) by a strictly positive denominator ($\\sigma_X \\sigma_Y > 0$) always yields a strictly positive quotient:\n  $$\\operatorname{Cov}(X, Y) > 0 \\implies r_{XY} = \\frac{(+)}{(+)} > 0$$\n- **Case 2 ($\\operatorname{Cov}(X, Y) < 0$):** Dividing a strictly negative numerator ($-$) by a strictly positive denominator ($\\sigma_X \\sigma_Y > 0$) always yields a strictly negative quotient:\n  $$\\operatorname{Cov}(X, Y) < 0 \\implies r_{XY} = \\frac{(-)}{(+)} < 0$$\n\n*(Note: Correlation simply normalizes covariance onto $[-1, 1]$ by dividing out units/scale without ever altering its sign.)*\n\n**Final Answer:** Because $r_{XY} = \\operatorname{Cov}(X,Y)/(\\sigma_X \\sigma_Y)$ and $\\sigma_X \\sigma_Y > 0$, correlation strictly shares the sign of covariance: positive covariance implies $r_{XY} > 0$, and negative covariance implies $r_{XY} < 0$.",
+          "commonMistakes": "Explicitly state that standard deviations $\\sigma_X, \\sigma_Y$ are strictly positive (for non-constant variables), which is the key mathematical reason dividing by $\\sigma_X \\sigma_Y$ preserves the sign."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Optimization, Linear Regression & Bias-Variance",
+          "topic": "Bias-Variance Trade-off Diagnosis",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "A machine learning model gives Training Accuracy = $98\\%$, and Testing Accuracy = $55\\%$. Answer the following questions\na) Is the model suffering from high bias or high variance?\nb) Justify your answer logically.\nc) Suggest methods to improve the model.",
+          "solutionMarkdown": "### a) Diagnosis\nThe model is suffering from **High Variance (Overfitting)**.\n\n### b) Logical Justification\n- **Low Bias:** Achieving $98\\%$ accuracy on training data confirms the model has plenty of capacity to fit the training patterns.\n- **High Variance:** The massive $43\\%$ drop from Training ($98\\%$) to Testing ($55\\%$) shows the model memorized noise and sample-specific idiosyncrasies in the training set and fails to generalize to unseen data.\n\n### c) Methods to Improve the Model\n1. **Regularization:** Apply $L_1$ (Lasso) or $L_2$ (Ridge) weight penalties, or Dropout in neural networks.\n2. **Reduce Model Complexity / Prune:** Lower polynomial degree, limit decision-tree `max_depth`/`min_samples_leaf`, or perform feature selection/PCA.\n3. **More Diverse Training Data & Augmentation:** Collect additional labeled samples or apply data augmentation.\n4. **Cross-Validation & Ensembling:** Tune hyperparameters with $k$-fold CV, use early stopping, or apply variance-reducing ensembles like Bagging / Random Forest.\n\n**Final Answer:** (a) **High Variance (Overfitting)**; (b) justified by the $98\\%$ train vs. $55\\%$ test ($43\\%$ generalization gap); (c) mitigate via $L_1/L_2$ regularization, pruning/simplifying complexity, adding training data, and $k$-fold cross-validation or bagging.",
+          "commonMistakes": "Do not diagnose high bias—98% training accuracy proves low bias, while the huge train-vs-test gap indicates high variance."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Classification Models & Confusion Matrix Metrics",
+          "topic": "Logistic Regression vs SVM",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Compare and contrast Logistic Regression and Support Vector Machine (SVM).",
+          "solutionMarkdown": "### Comparison: Logistic Regression vs. Support Vector Machine (SVM)\n| Criterion | Logistic Regression | Support Vector Machine (SVM) |\n| :--- | :--- | :--- |\n| **Core Objective** | Maximizes conditional log-likelihood (minimizes Binary Cross-Entropy / Log-Loss) | Maximizes geometric margin ($2/\\|w\\|$) between classes (minimizes Hinge Loss + $\\frac{1}{2}\\|w\\|^2$) |\n| **Output Type** | Directly produces well-calibrated **probabilities** $P(y=1\\mid x) = \\sigma(w^T x + b)$ | Outputs signed distance from hyperplane; requires Platt scaling for probabilities |\n| **Data Influence** | Every training sample influences the decision boundary smoothly | Determined solely by **Support Vectors** (points on/inside the margin) |\n| **Non-Linearity** | Naturally linear unless explicit polynomial/interaction features are engineered | Handles complex non-linear boundaries seamlessly via the **Kernel Trick** (RBF, Poly) |\n| **Outlier Sensitivity** | Sensitive to far-away confident outliers or separable extremes without regularization | More robust to points far beyond the margin; controlled by slack penalty $C$ |\n| **Scalability** | Fast on very large datasets ($O(Nd)$ per epoch) | Standard kernel SVM scales $O(N^2\\text{--}N^3)$, slower on massive $N$ |\n\n**Final Answer:** Both find linear separating hyperplanes by default, but Logistic Regression minimizes log-loss over all samples to output calibrated probabilities, whereas SVM maximizes the margin using support vectors and naturally models non-linear boundaries via kernels.",
+          "commonMistakes": "Remember to include *both* similarities (linear boundary, binary classification, regularization) and key differences (loss function, probabilities vs. margin, support vectors, kernel trick)."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Naive Bayes & K-Nearest Neighbors (KNN)",
+          "topic": "Naive Bayes Assumptions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the major assumptions of the Naive Bayes algorithm also explain why these assumptions are required for efficient classification.",
+          "solutionMarkdown": "### 1. Major Assumptions of Naive Bayes\n1. **Conditional Independence of Features:** Given the class label $C_k$, all input features $x_1, x_2, \\dots, x_d$ are mutually independent:\n   $$P(x_1, x_2, \\dots, x_d \\mid C_k) = \\prod_{i=1}^{d} P(x_i \\mid C_k)$$\n2. **Equal Feature Contribution (No Explicit Interaction Terms):** Features contribute independently to the posterior log-odds without modeling pairwise correlations.\n3. **Distributional Assumption:** Each marginal likelihood $P(x_i \\mid C_k)$ follows a known family depending on the variant (e.g., Gaussian for continuous attributes, Multinomial/Bernoulli for word counts/flags).\n\n### 2. Why These Assumptions Are Required for Efficiency\n- **Avoids Exponential Parameter Explosion:** Estimating the full joint distribution $P(x_1, \\dots, x_d \\mid C_k)$ directly for $d$ binary features requires $2^d - 1$ parameters per class—intractable in memory, time, and data size (curse of dimensionality).\n- **Reduces Complexity to Linear $O(d)$:** Factoring the joint probability into $d$ 1D marginals drops parameters from $O(2^d)$ to $O(d)$ per class, yielding $O(N \\cdot d)$ training and $O(C \\cdot d)$ inference.\n- **Prevents Data Sparsity:** Enables reliable probability estimates even on small datasets or high-dimensional text vocabularies (especially paired with Laplace smoothing).\n\n**Final Answer:** Naive Bayes assumes conditional feature independence given the class (plus an appropriate marginal distribution); this factorization cuts parameter estimation from exponential $O(k^d)$ to linear $O(k \\cdot d)$, preventing data sparsity and enabling fast, scalable classification.",
+          "commonMistakes": "Clarify that features are assumed *conditionally* independent given the class label—not marginally independent overall."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Machine Learning Foundations & Paradigms",
+          "topic": "Tom Mitchell Definition & Decision Boundary",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Recall the Machine Learning definition proposed by Tom Mitchell (1997) and explain how the given problem satisfies the definition. A company uses a machine learning model to predict employee promotion eligibility based on performance scores using the following training data: $\\{40 \\to \\text{No Promotion},\\ 50 \\to \\text{No Promotion},\\ 58 \\to \\text{No Promotion},\\ 65 \\to \\text{Promotion},\\ 80 \\to \\text{Promotion},\\ 92 \\to \\text{Promotion}\\}$. Further, answer the following:\na) Determine the decision boundary learned by the model.\nb) Predict the promotion status for Employee P with score 55, Employee Q with score 70, and Employee R with score 90.\nc) If the actual results are: $\\{P \\to \\text{No Promotion},\\ Q \\to \\text{Promotion},\\ R \\to \\text{Promotion}\\}$. Calculate the prediction accuracy.\nd) Explain the importance of high-quality labeled training data in supervised learning.",
+          "solutionMarkdown": "### 1. Tom Mitchell (1997) Definition & Problem Mapping\n> *\"A computer program is said to learn from experience $E$ with respect to some class of tasks $T$ and performance measure $P$, if its performance at tasks in $T$, as measured by $P$, improves with experience $E$.\"*\n\nMapping to the employee promotion problem:\n- **Task ($T$):** Classifying employee promotion eligibility (`Promotion` vs. `No Promotion`) from performance score.\n- **Experience ($E$):** The 6 historical labeled pairs $\\{(40, \\text{No}), (50, \\text{No}), (58, \\text{No}), (65, \\text{Yes}), (80, \\text{Yes}), (92, \\text{Yes})\\}$.\n- **Performance Measure ($P$):** Percentage of employees classified accurately.\n\n### a) Decision Boundary Learned\nSorted training scores show perfect separation between the highest `No Promotion` score ($58$) and lowest `Promotion` score ($65$). Taking the maximum-margin midpoint:\n$$\\theta = \\frac{58 + 65}{2} = \\frac{123}{2} = 61.5$$\nDecision rule: Predict **Promotion** if $\\text{Score} \\ge 61.5$, and **No Promotion** if $\\text{Score} < 61.5$.\n\n### b) Predictions for Employees P, Q, and R\n- **Employee P (Score = 55):** $55 < 61.5 \\implies$ **No Promotion**\n- **Employee Q (Score = 70):** $70 \\ge 61.5 \\implies$ **Promotion**\n- **Employee R (Score = 90):** $90 \\ge 61.5 \\implies$ **Promotion**\n\n### c) Prediction Accuracy\nComparing predictions against actual results $\\{P \\to \\text{No Promotion},\\ Q \\to \\text{Promotion},\\ R \\to \\text{Promotion}\\}$:\n- P: Predicted `No Promotion` $=$ Actual `No Promotion` (Correct)\n- Q: Predicted `Promotion` $=$ Actual `Promotion` (Correct)\n- R: Predicted `Promotion` $=$ Actual `Promotion` (Correct)\n$$\\text{Accuracy} = \\frac{3}{3} \\times 100\\% = 100\\%$$\n\n### d) Importance of High-Quality Labeled Training Data\n- **Accurate Decision Boundaries:** Clean, dense samples near the boundary (like narrowing the $58\\text{--}65$ gap) prevent misclassification.\n- **Prevents Garbage-In, Garbage-Out:** Noisy or mislabeled HR records shift the learned threshold and degrade generalization.\n- **Fairness & Unbiased Predictions:** Representative, unbiased labels ensure the model does not encode historical discrimination.\n\n**Final Answer:** Mapped to Mitchell's $(T, E, P)$ framework, the optimal midpoint decision boundary is **$\\theta = 61.5$**, predicting **P: No Promotion, Q: Promotion, R: Promotion** with **$100\\%$ accuracy**, underscoring that reliable, unbiased labeled data directly governs model generalization.",
+          "commonMistakes": "Use the midpoint $(58+65)/2 = 61.5$ rather than picking an endpoint like $58$ or $65$ directly, which leaves zero margin on one side."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Statistical Foundations & Regression Metrics",
+          "topic": "Regression Error Metrics (MAE, MSE, RMSE, R^2)",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "A regression model predicts house prices for 5 houses. Given data in the form: $(y_i, \\hat{y}_i)$, where $y_i = \\text{Actual Price}$, $\\hat{y}_i = \\text{Predicted Price}$.\nDataset: $(100, 110), (120, 115), (130, 128), (150, 140), (170, 175)$.\nUsing the above data, define and calculate Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE), $R^2$ Score with detailed interpretation.",
+          "solutionMarkdown": "### 1. Error & Variance Computation Table\nMean actual house price: $\\bar{y} = \\frac{100 + 120 + 130 + 150 + 170}{5} = \\frac{670}{5} = 134$.\n\n| $i$ | Actual $y_i$ | Predicted $\\hat{y}_i$ | $e_i = y_i - \\hat{y}_i$ | $|e_i|$ | $e_i^2$ | $(y_i - \\bar{y})^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | 100 | 110 | -10 | 10 | 100 | $(-34)^2 = 1156$ |\n| 2 | 120 | 115 | 5 | 5 | 25 | $(-14)^2 = 196$ |\n| 3 | 130 | 128 | 2 | 2 | 4 | $(-4)^2 = 16$ |\n| 4 | 150 | 140 | 10 | 10 | 100 | $(16)^2 = 256$ |\n| 5 | 170 | 175 | -5 | 5 | 25 | $(36)^2 = 1296$ |\n| **Sum** | **670** | **668** | **2** | **32** | **254** | **2920** |\n\n### 2. Definitions & Calculations ($n = 5$)\n1. **Mean Absolute Error (MAE):** Average magnitude of prediction errors.\n   $$\\text{MAE} = \\frac{1}{n}\\sum_{i=1}^{n} |y_i - \\hat{y}_i| = \\frac{32}{5} = 6.4$$\n2. **Mean Squared Error (MSE):** Average of squared prediction errors (penalizes larger deviations heavily).\n   $$\\text{MSE} = \\frac{1}{n}\\sum_{i=1}^{n} (y_i - \\hat{y}_i)^2 = \\frac{254}{5} = 50.8$$\n3. **Root Mean Squared Error (RMSE):** Square root of MSE, restoring original target units.\n   $$\\text{RMSE} = \\sqrt{\\text{MSE}} = \\sqrt{50.8} \\approx 7.1274$$\n4. **$R^2$ Score (Coefficient of Determination):** Proportion of target variance explained by the model.\n   $$R^2 = 1 - \\frac{SS_{\\text{res}}}{SS_{\\text{tot}}} = 1 - \\frac{254}{2920} \\approx 1 - 0.0870 = 0.9130\\ (91.30\\%)$$\n\n### 3. Detailed Interpretation\n- **MAE $= 6.4$:** On average, house price predictions deviate from actual prices by $6.4$ price units.\n- **MSE $= 50.8$ & RMSE $\\approx 7.13$:** Because $\\text{RMSE} > \\text{MAE}$ ($7.13 > 6.4$), there is noticeable variance in error sizes (driven by the two $\\pm 10$ errors).\n- **$R^2 \\approx 0.9130$:** The model explains **$91.30\\%$** of the variance in house prices, indicating a strong regression fit far superior to predicting the constant mean $\\bar{y} = 134$.\n\n**Final Answer:** $\\text{MAE} = 6.4$, $\\text{MSE} = 50.8$, $\\text{RMSE} \\approx 7.13$, and $R^2 \\approx 0.9130$ ($91.30\\%$ variance explained), showing strong predictive accuracy with modest error variance.",
+          "commonMistakes": "Do not confuse $SS_{\\text{tot}} = \\sum (y_i - \\bar{y})^2 = 2920$ with $n \\cdot \\text{MSE}$; always compute $\\bar{y} = 134$ first."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Optimization, Linear Regression & Bias-Variance",
+          "topic": "Gradient Descent vs Normal Equation",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Explain the Gradient Descent method in Linear Regression with a suitable example. Compare it with the Normal Equation method and conclude which method is better for large datasets.",
+          "solutionMarkdown": "### 1. Gradient Descent in Linear Regression\nFor hypothesis $h_\\theta(x) = \\theta_0 + \\theta_1 x$ and Mean Squared Error cost:\n$$J(\\theta_0, \\theta_1) = \\frac{1}{2m} \\sum_{i=1}^{m} (\\theta_0 + \\theta_1 x^{(i)} - y^{(i)})^2$$\n**Gradient Descent** iteratively updates parameters opposite to the gradient of $J$ with learning rate $\\alpha$:\n$$\\theta_0 := \\theta_0 - \\alpha \\frac{1}{m}\\sum_{i=1}^{m}(h_\\theta(x^{(i)}) - y^{(i)}),\\qquad \\theta_1 := \\theta_1 - \\alpha \\frac{1}{m}\\sum_{i=1}^{m}(h_\\theta(x^{(i)}) - y^{(i)})x^{(i)}$$\n\n### 2. Worked Numerical Example\nFit $(1, 2), (2, 4), (3, 6)$ ($m = 3$, true line $y = 2x$) starting at $\\theta_0 = 0,\\ \\theta_1 = 0$ with $\\alpha = 0.1$:\n- **Initial Cost:** $J(0,0) = \\frac{1}{6}((-2)^2 + (-4)^2 + (-6)^2) = \\frac{56}{6} \\approx 9.3333$.\n- **Iteration 1 Gradients:**\n  $$\\frac{\\partial J}{\\partial \\theta_0} = \\frac{-2 - 4 - 6}{3} = -4,\\qquad \\frac{\\partial J}{\\partial \\theta_1} = \\frac{-2(1) - 4(2) - 6(3)}{3} = -\\frac{28}{3} \\approx -9.3333$$\n- **Updated Parameters:**\n  $$\\theta_0^{(1)} = 0 - 0.1(-4) = 0.4,\\qquad \\theta_1^{(1)} = 0 - 0.1(-9.3333) \\approx 0.9333$$\n- **New Cost:** $J^{(1)} \\approx 1.8815$ (dropped sharply from $9.3333$ toward $0$!).\n\n### 3. Gradient Descent vs. Normal Equation ($\\hat{\\theta} = (X^T X)^{-1} X^T y$)\n| Criterion | Gradient Descent | Normal Equation |\n| :--- | :--- | :--- |\n| **Approach** | Iterative first-order optimization | Closed-form analytical matrix solution |\n| **Learning Rate $\\alpha$** | Must choose/tune $\\alpha$ and iterations | No learning rate needed |\n| **Feature Scaling** | Strongly benefits from standardization | Not required |\n| **Time Complexity** | $O(k \\cdot m \\cdot n)$ (linear in $n$ per epoch) | $O(n^3)$ for $(X^T X)^{-1}$ ($n$ = features) |\n| **Singular $X^T X$** | Works smoothly even with collinear features | Requires pseudoinverse or Ridge penalty |\n\n### 4. Conclusion for Large Datasets\n**Gradient Descent** (especially **Mini-Batch / Stochastic Gradient Descent**) is clearly superior for large datasets: when features $n$ are large (e.g., $n > 10^4$), Normal Equation's $O(n^3)$ matrix inversion and $O(n^2)$ memory become prohibitive, and when samples $m$ are millions, Mini-Batch GD streams subsets in memory rather than loading the entire matrix at once.\n\n**Final Answer:** Gradient Descent iteratively steps opposite $\\nabla J(\\theta)$ to reduce MSE (e.g., cutting loss from $9.33$ to $1.88$ in one step on $(1,2),(2,4),(3,6)$), and outperforms the $O(n^3)$ Normal Equation on large high-dimensional datasets.",
+          "commonMistakes": "When writing $(X^T X)^{-1}$ complexity, specify that $O(n^3)$ scales with the number of *features* $n$ (plus $O(mn^2)$ to form $X^T X$), which is why large-$n$ datasets break the Normal Equation."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Classification Models & Confusion Matrix Metrics",
+          "topic": "Confusion Matrix & Healthcare Metrics",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "A smart hospital develops an AI system to detect a rare heart disease. After testing $200$ patients, the following results are obtained: $TP = 70,\\ FN = 20,\\ TN = 90,\\ FP = 20$.\nCalculate Accuracy, Precision, Sensitivity, Specificity, $F_1$ Score, False Positive Rate (FPR), and False Negative Rate (FNR), also interpret each metric, explain which metric is most important in healthcare applications.",
+          "solutionMarkdown": "### 1. Confusion Matrix Summary ($N = 200$)\n| | Predicted Positive | Predicted Negative | Total |\n| :--- | :---: | :---: | :---: |\n| **Actual Positive (Disease)** | $TP = 70$ | $FN = 20$ | $90$ |\n| **Actual Negative (Healthy)** | $FP = 20$ | $TN = 90$ | $110$ |\n\n### 2. Metric Calculations & Interpretations\n1. **Accuracy:**\n   $$\\text{Accuracy} = \\frac{TP + TN}{N} = \\frac{70 + 90}{200} = \\frac{160}{200} = 0.80\\ (80.00\\%)$$\n   *Interpretation:* $80\\%$ of all $200$ patient diagnoses are correct overall.\n2. **Precision (Positive Predictive Value):**\n   $$\\text{Precision} = \\frac{TP}{TP + FP} = \\frac{70}{70 + 20} = \\frac{70}{90} \\approx 0.7778\\ (77.78\\%)$$\n   *Interpretation:* When the AI flags heart disease, $77.78\\%$ of patients truly have it.\n3. **Sensitivity (Recall / True Positive Rate):**\n   $$\\text{Sensitivity} = \\frac{TP}{TP + FN} = \\frac{70}{70 + 20} = \\frac{70}{90} \\approx 0.7778\\ (77.78\\%)$$\n   *Interpretation:* The system detects $77.78\\%$ of all truly diseased patients.\n4. **Specificity (True Negative Rate):**\n   $$\\text{Specificity} = \\frac{TN}{TN + FP} = \\frac{90}{90 + 20} = \\frac{90}{110} \\approx 0.8182\\ (81.82\\%)$$\n   *Interpretation:* $81.82\\%$ of healthy patients are correctly cleared as negative.\n5. **$F_1$ Score:**\n   $$F_1 = \\frac{2 \\cdot \\text{Precision} \\cdot \\text{Sensitivity}}{\\text{Precision} + \\text{Sensitivity}} = \\frac{2 \\times (7/9) \\times (7/9)}{14/9} = \\frac{7}{9} \\approx 0.7778\\ (77.78\\%)$$\n   *Interpretation:* Harmonic balance between Precision and Sensitivity is $0.7778$.\n6. **False Positive Rate (FPR):**\n   $$\\text{FPR} = \\frac{FP}{FP + TN} = \\frac{20}{110} \\approx 0.1818\\ (18.18\\%)$$\n   *Interpretation:* $18.18\\%$ of healthy patients receive a false alarm.\n7. **False Negative Rate (FNR):**\n   $$\\text{FNR} = \\frac{FN}{FN + TP} = \\frac{20}{90} \\approx 0.2222\\ (22.22\\%)$$\n   *Interpretation:* $22.22\\%$ of sick patients are mistakenly sent home as healthy.\n\n### 3. Most Important Metric in Healthcare\n**Sensitivity (Recall)** (equivalently minimizing **FNR**) is the single most critical metric for rare/serious disease screening. A False Negative ($22.22\\%$ missed here) leaves a heart-disease patient untreated and can be fatal, whereas a False Positive merely triggers a secondary diagnostic test.\n\n**Final Answer:** Accuracy $= 80\\%$, Precision $= 77.78\\%$, Sensitivity $= 77.78\\%$, Specificity $= 81.82\\%$, $F_1 = 77.78\\%$, $\\text{FPR} = 18.18\\%$, $\\text{FNR} = 22.22\\%$; **Sensitivity (Recall)** is most vital in healthcare to minimize life-threatening missed diagnoses.",
+          "commonMistakes": "Keep the denominators distinct: Sensitivity/FNR divide by actual positives ($TP+FN=90$), whereas Specificity/FPR divide by actual negatives ($TN+FP=110$)."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Naive Bayes & K-Nearest Neighbors (KNN)",
+          "topic": "KNN with Manhattan Distance",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Consider the following dataset represented as: $(\\text{Age},\\ \\text{Gender},\\ \\text{Game})$, where $\\text{Male} = 0$, $\\text{Female} = 1$.\nDataset: $(18, 0, \\text{Cricket}),\\ (22, 1, \\text{Basketball}),\\ (20, 0, \\text{Cricket}),\\ (25, 1, \\text{Basketball}),\\ (19, 0, \\text{Cricket}),\\ (24, 1, \\text{Basketball}),\\ (30, 0, \\text{Football}),\\ (28, 1, \\text{Basketball}),\\ (16, 0, \\text{Cricket}),\\ (35, 0, \\text{Football})$.\nA new person Anjali has $(21, 1)$. Select the best value of $K$ based on given samples and implement KNN using Manhattan Distance, classify Anjali's preferred game.",
+          "solutionMarkdown": "### 1. Selecting the Best Value of $K$\nWith $N = 10$ samples, the standard heuristic is $K \\approx \\sqrt{N} = \\sqrt{10} \\approx 3.16$. Choosing an odd integer near $\\sqrt{N}$ gives **$K = 3$** (small enough not to wash out the 2-sample Football minority class while avoiding $K=1$ overfitting).\n\n### 2. Manhattan Distances from Anjali $q = (21, 1)$\nUsing $d_1((x_1, x_2), (21, 1)) = |x_1 - 21| + |x_2 - 1|$:\n\n| # | Sample $(\\text{Age},\\text{Gender})$ | Game | Manhattan Distance $d_1$ | Rank |\n| :---: | :---: | :--- | :---: | :---: |\n| 2 | $(22, 1)$ | **Basketball** | $|22-21| + |1-1| = 1 + 0 = \\mathbf{1}$ | **1** |\n| 3 | $(20, 0)$ | **Cricket** | $|20-21| + |0-1| = 1 + 1 = \\mathbf{2}$ | **2** |\n| 5 | $(19, 0)$ | Cricket | $|19-21| + |0-1| = 2 + 1 = \\mathbf{3}$ | **3 (Tie)** |\n| 6 | $(24, 1)$ | Basketball | $|24-21| + |1-1| = 3 + 0 = \\mathbf{3}$ | **3 (Tie)** |\n| 1 | $(18, 0)$ | Cricket | $|18-21| + |0-1| = 3 + 1 = 4$ | 5 (Tie) |\n| 4 | $(25, 1)$ | Basketball | $|25-21| + |1-1| = 4 + 0 = 4$ | 5 (Tie) |\n| 9 | $(16, 0)$ | Cricket | $|16-21| + |0-1| = 5 + 1 = 6$ | 7 |\n| 8 | $(28, 1)$ | Basketball | $|28-21| + |1-1| = 7 + 0 = 7$ | 8 |\n| 7 | $(30, 0)$ | Football | $|30-21| + |0-1| = 9 + 1 = 10$ | 9 |\n| 10 | $(35, 0)$ | Football | $|35-21| + |0-1| = 14 + 1 = 15$ | 10 |\n\n### 3. Classification Decision at $K = 3$\n- The two closest neighbors are $(22, 1, \\text{Basketball})$ ($d=1$) and $(20, 0, \\text{Cricket})$ ($d=2$).\n- At $d = 3$, there is an exact distance tie between $(19, 0, \\text{Cricket})$ and $(24, 1, \\text{Basketball})$.\n- Applying **distance-weighted KNN** ($w_i = 1/d_i$) across the top neighbors (including both tied $d=3$ points):\n  - **Basketball score:** $\\frac{1}{1} + \\frac{1}{3} = 1.333$\n  - **Cricket score:** $\\frac{1}{2} + \\frac{1}{3} = 0.833$\n- Notice also that every Female (`Gender = 1`) sample in the dataset prefers **Basketball** and the single nearest neighbor ($K=1$, $d=1$) is **Basketball**. *(Remark: An unweighted tie-break picking dataset order index 5 `(19,0,Cricket)` before `(24,1,Basketball)` would flip to Cricket, highlighting why feature scaling or distance weighting matters when Age spans $16\\text{--}35$ while Gender is binary $0/1$.)*\n\n**Final Answer:** Using $K = 3$ ($\\approx \\sqrt{10}$) with Manhattan distance and inverse-distance weighting to resolve the $d=3$ tie, Anjali $(21, 1)$ is classified as **Basketball** ($1.333$ vs. $0.833$).",
+          "commonMistakes": "Do not overlook the exact tie at distance $d=3$ between `(19,0,Cricket)` and `(24,1,Basketball)`; show both tied points and apply distance-weighted voting explicitly."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "supervised-machine-learning_var_1",
+      "unit": "Unit 3: Optimization, Linear Regression & Bias-Variance",
+      "topic": "Bias-Variance Trade-off Diagnosis",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "A spam classifier achieves $62\\%$ accuracy on training emails and $60\\%$ accuracy on validation emails (where human performance is $98\\%$). Identify whether the model suffers from high bias or high variance and propose two targeted fixes.",
+      "solutionMarkdown": "### Diagnosis: High Bias (Underfitting)\n- Both training ($62\\%$) and validation ($60\\%$) accuracies are far below the $98\\%$ Bayes/human benchmark, with only a $2\\%$ generalization gap.\n- The model lacks capacity or informative features to capture the underlying decision boundary.\n\n### Two Targeted Fixes\n1. **Increase Model Capacity / Switch Architecture:** Move from a shallow linear model or decision stump to a richer nonlinear classifier (e.g., RBF-SVM, Gradient Boosted Trees, or deeper neural network).\n2. **Feature Engineering & Lower Regularization:** Add TF-IDF $n$-gram features, sender metadata, or reduce overly strong $L_1/L_2$ regularization ($\\lambda$).\n\n**Final Answer:** The model suffers from **High Bias (Underfitting)**; resolve it by increasing model capacity/nonlinearity and adding richer features (or reducing excessive regularization).",
+      "commonMistakes": "Do not recommend 'collect more training data' as the primary fix for high bias—adding more data helps high variance (overfitting), whereas high bias needs richer features or greater model capacity."
+    },
+    {
+      "id": "supervised-machine-learning_var_2",
+      "unit": "Unit 5: Naive Bayes & K-Nearest Neighbors (KNN)",
+      "topic": "Naive Bayes with Laplace Smoothing",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Given prior probabilities $P(\\text{Spam}) = 0.4$ and $P(\\text{Ham}) = 0.6$, and conditional word likelihoods $P(\\text{free}\\mid\\text{Spam})=0.6$, $P(\\text{win}\\mid\\text{Spam})=0.5$, $P(\\text{free}\\mid\\text{Ham})=0.1$, $P(\\text{win}\\mid\\text{Ham})=0.05$, classify an email containing both `'free'` and `'win'` using Naive Bayes, and explain why Laplace smoothing is necessary if an unseen word appears.",
+      "solutionMarkdown": "### 1. Unnormalized Posterior Scores\n- **Spam:**\n  $$P(\\text{Spam}) \\cdot P(\\text{free}\\mid\\text{Spam}) \\cdot P(\\text{win}\\mid\\text{Spam}) = 0.4 \\times 0.6 \\times 0.5 = 0.12$$\n- **Ham:**\n  $$P(\\text{Ham}) \\cdot P(\\text{free}\\mid\\text{Ham}) \\cdot P(\\text{win}\\mid\\text{Ham}) = 0.6 \\times 0.1 \\times 0.05 = 0.003$$\n\n### 2. Normalized Posterior Probabilities\n$$P(\\text{Spam} \\mid x) = \\frac{0.12}{0.12 + 0.003} = \\frac{0.12}{0.123} \\approx 0.9756\\ (97.56\\%)$$\n$$P(\\text{Ham} \\mid x) = 1 - 0.9756 = 0.0244\\ (2.44\\%)$$\n\n### 3. Why Laplace Smoothing Is Required\nBecause Naive Bayes multiplies feature likelihoods, a single unseen word with $P(w_j \\mid C_k) = 0$ collapses the entire product to $0$, overriding all other strong evidence. Laplace (add-$1$) smoothing replaces zero counts via $\\frac{\\text{count}(w_j, C_k) + 1}{N_k + |V|}$.\n\n**Final Answer:** The email is classified as **Spam** ($P(\\text{Spam}\\mid x) \\approx 97.56\\%$ vs. $2.44\\%$); Laplace smoothing prevents zero likelihoods from annihilating the product.",
+      "commonMistakes": "Normalize by dividing by the total evidence $0.12 + 0.003 = 0.123$ if exact posterior probabilities are requested, rather than reporting $0.12$ as a probability."
+    },
+    {
+      "id": "supervised-machine-learning_var_3",
+      "unit": "Unit 4: Classification Models & Confusion Matrix Metrics",
+      "topic": "Confusion Matrix & Class Imbalance",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "A fraud detector evaluated on $1000$ transactions reports $TP=40$, $FN=10$, $FP=50$, $TN=900$. Compute Accuracy, Precision, Recall, Specificity, and $F_1$ score. Explain why a trivial classifier predicting `'Not Fraud'` for every transaction achieves $95\\%$ accuracy yet is useless.",
+      "solutionMarkdown": "### 1. Metric Calculations ($N = 1000$)\n- **Accuracy** $= \\frac{40 + 900}{1000} = 0.94\\ (94\\%)$\n- **Precision** $= \\frac{40}{40 + 50} = \\frac{40}{90} \\approx 0.4444\\ (44.44\\%)$\n- **Recall (Sensitivity)** $= \\frac{40}{40 + 10} = \\frac{40}{50} = 0.80\\ (80\\%)$\n- **Specificity** $= \\frac{900}{900 + 50} = \\frac{900}{950} \\approx 0.9474\\ (94.74\\%)$\n- **$F_1$ Score** $= \\frac{2 \\times (4/9) \\times 0.8}{4/9 + 0.8} = \\frac{2 \\times 40}{2(40) + 50 + 10} = \\frac{80}{140} = \\frac{4}{7} \\approx 0.5714\\ (57.14\\%)$\n\n### 2. Accuracy Paradox on Imbalanced Data\nOnly $TP+FN = 50$ out of $1000$ ($5\\%$) transactions are fraudulent. A trivial all-negative classifier achieves $\\frac{950}{1000} = 95\\%$ accuracy—higher than the trained model's $94\\%$—while having **Recall $= 0\\%$** and failing to stop a single fraud!\n\n**Final Answer:** Accuracy $= 94\\%$, Precision $= 44.44\\%$, Recall $= 80\\%$, Specificity $= 94.74\\%$, $F_1 = 57.14\\%$; under severe class imbalance ($5\\%$ fraud), raw accuracy masks $0\\%$ fraud detection, making Recall, Precision, and $F_1$/PR-AUC essential.",
+      "commonMistakes": "Use `2*TP / (2*TP + FP + FN)` to verify F1 algebraically without rounding errors from intermediate Precision."
+    },
+    {
+      "id": "supervised-machine-learning_var_4",
+      "unit": "Unit 2: Statistical Foundations & Regression Metrics",
+      "topic": "Regression Error Metrics (MAE, MSE, RMSE, R^2)",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "A regression model produces $(y_i, \\hat{y}_i)$ pairs for 4 test samples: $(10, 12), (20, 18), (30, 33), (40, 37)$. Compute MAE, MSE, RMSE, and $R^2$ score, and explain why MSE/RMSE react more strongly to a single large outlier residual $(40, 60)$ than MAE.",
+      "solutionMarkdown": "### 1. Residuals Table\n| $y_i$ | $\\hat{y}_i$ | $e_i = y_i - \\hat{y}_i$ | $|e_i|$ | $e_i^2$ | $(y_i - \\bar{y})^2$ ($\\bar{y}=25$) |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 10 | 12 | -2 | 2 | 4 | $(-15)^2 = 225$ |\n| 20 | 18 | 2 | 2 | 4 | $(-5)^2 = 25$ |\n| 30 | 33 | -3 | 3 | 9 | $(5)^2 = 25$ |\n| 40 | 37 | 3 | 3 | 9 | $(15)^2 = 225$ |\n| **Sum** | — | **0** | **10** | **26** | **500** |\n\n### 2. Metric Computations ($n = 4$)\n- **MAE** $= \\frac{10}{4} = 2.5$\n- **MSE** $= \\frac{26}{4} = 6.5$\n- **RMSE** $= \\sqrt{6.5} \\approx 2.5495$\n- **$R^2$ Score** $= 1 - \\frac{SS_{\\text{res}}}{SS_{\\text{tot}}} = 1 - \\frac{26}{500} = 1 - 0.052 = 0.948$ ($94.8\\%$ variance explained)\n\n### 3. Outlier Sensitivity\nIf $(40, 37)$ changed to $(40, 60)$ ($|e_4| = 20$), MAE increases linearly ($\\sum |e_i|$ adds $17$), whereas MSE squares the error ($e_4^2$ jumps from $9$ to $400$), inflating RMSE dramatically from $2.55$ to $\\sqrt{417/4} \\approx 10.21$.\n\n**Final Answer:** MAE $= 2.5$, MSE $= 6.5$, RMSE $\\approx 2.55$, and $R^2 = 0.948$; squaring errors makes MSE/RMSE quadratically sensitive to large outliers compared to linear MAE.",
+      "commonMistakes": "Compute $SS_{\\text{tot}} = \\sum(y_i - \\bar{y})^2$ using the *actual* values $y_i$, never the predicted values $\\hat{y}_i$."
+    }
+  ]
+}

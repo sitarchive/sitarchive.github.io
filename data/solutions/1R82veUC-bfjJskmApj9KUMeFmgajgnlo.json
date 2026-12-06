@@ -1,0 +1,153 @@
+{
+  "driveId": "1R82veUC-bfjJskmApj9KUMeFmgajgnlo",
+  "clusterId": "linear-algebra_c5",
+  "subjectSlug": "linear-algebra",
+  "subjectTitle": "Linear Algebra",
+  "courseTitle": "Linear Algebra",
+  "courseCode": "TE7697",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2024-10-14",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Use of non-programmable calculators is allowed.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1a",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Matrix Rank & Echelon Form",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "For what value of $k$ the rank of the matrix $A = \\begin{bmatrix} k & -1 & 0 \\\\ 0 & k & -1 \\\\ -1 & 0 & k \\end{bmatrix}$ is $2$.\n\nA. $1$\nB. $2$\nC. $3$\nD. any real number\nE. None of these",
+      "solutionMarkdown": "Compute the determinant of $A$:\n$$\\det(A) = k(k^2 - 0) - (-1)(0 - 1) = k^3 - 1 = (k - 1)(k^2 + k + 1)$$\nOver $\\mathbb{R}$, $k^2 + k + 1 > 0$ always, so $\\det(A) = 0 \\iff k = 1$.\nAt $k = 1$, the $2 \\times 2$ minor $\\begin{vmatrix} 1 & -1 \\\\ 0 & 1 \\end{vmatrix} = 1 \\neq 0$, so $\\operatorname{rank}(A) = 2$.\n\n**Final Answer:** **A. $1$**.",
+      "commonMistakes": "Watch the sign on the $(-1)(-1)(-1) = -1$ term when expanding $\\det(A)$; $k = 0$ gives $\\det(A) = -1 \\neq 0$ (rank 3)."
+    },
+    {
+      "qNo": "Q.1b",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Consistency & Gauss Elimination",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "A homogeneous linear system in $n$ unknowns whose corresponding augmented matrix has a reduced row echelon form with $r$ leading $1$'s has\n\nA. $n$ free variables\nB. $(n - r)$ free variables\nC. $r$ free variables\nD. cannot be determined",
+      "solutionMarkdown": "Each leading $1$ corresponds to a pivot (basic) variable, so there are $r$ leading variables and the remaining $n - r$ variables are free parameters.\n\n**Final Answer:** **B. $(n - r)$ free variables**.",
+      "commonMistakes": "Remember leading variables = rank $r$, and free variables = total unknowns minus rank = $n - r$."
+    },
+    {
+      "qNo": "Q.1c",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Consistency & Gauss Elimination",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "A consistent linear system of two equations in two unknowns has\n\nA. exactly one solution\nB. infinitely many solutions\nC. exactly two solutions\nD. either A or B\nE. None of these",
+      "solutionMarkdown": "Every consistent linear system over $\\mathbb{R}$ has either a unique solution ($\\operatorname{rank} = 2$, intersecting lines) or infinitely many solutions ($\\operatorname{rank} < 2$, coincident lines); it can never have exactly two solutions.\n\n**Final Answer:** **D. either A or B**.",
+      "commonMistakes": "Do not pick A alone: 'consistent' includes both unique solution and infinitely many solutions."
+    },
+    {
+      "qNo": "Q.1d",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Consistency & Gauss Elimination",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "A homogeneous linear system is called trivial if it has\n\nA. infinitely many solutions\nB. no solution\nC. at least one solution\nD. none of these",
+      "solutionMarkdown": "A homogeneous linear system $AX = 0$ *always* has at least one solution ($X = 0$). It is said to be trivial (or have only the trivial solution) when it has **only the zero solution** (a unique solution, $X = 0$). Neither A, B, nor C states 'only the zero solution' or 'unique solution'.\n\n**Final Answer:** **D. none of these**.",
+      "commonMistakes": "Option C ('at least one solution') holds for *every* homogeneous system (even those with infinitely many non-trivial solutions), so the correct choice is D."
+    },
+    {
+      "qNo": "Q.1e",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Linear Independence",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following sets of vectors in $\\mathbb{R}^3$ are linearly independent?\n\nA. $\\{(2, 1, 2), (8, 4, 8)\\}$\nB. $\\{(1, 1, 0), (1, 1, 1), (0, 1, -1)\\}$\nC. $\\{(1, 3, 2), (1, -7, -8), (2, 1, -1)\\}$\nD. $\\{(-2, 0, 1), (3, 2, 5), (6, -1, 1), (7, 0, -2)\\}$",
+      "solutionMarkdown": "Check each set:\n- **A:** $(8,4,8) = 4(2,1,2) \\implies$ linearly dependent.\n- **B:** $\\det \\begin{bmatrix} 1 & 1 & 0 \\\\ 1 & 1 & 1 \\\\ 0 & 1 & -1 \\end{bmatrix} = 1(-1-1) - 1(-1-0) = -2 + 1 = -1 \\neq 0 \\implies$ **linearly independent**.\n- **C:** $\\det \\begin{bmatrix} 1 & 1 & 2 \\\\ 3 & -7 & 1 \\\\ 2 & -8 & -1 \\end{bmatrix} = 1(7+8) - 1(-3-2) + 2(-24+14) = 15 + 5 - 20 = 0 \\implies$ linearly dependent.\n- **D:** $4$ vectors in $\\mathbb{R}^3$ ($4 > 3$) are always linearly dependent.\n\n**Final Answer:** **B. $\\{(1, 1, 0), (1, 1, 1), (0, 1, -1)\\}$**.",
+      "commonMistakes": "Immediately eliminate D (more vectors than dimension 3) and A (obvious scalar multiple), then check the $3 \\times 3$ determinant of B."
+    },
+    {
+      "qNo": "Q.1f",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Consistency & Gauss Elimination",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "If $A$ is an $n \\times n$ matrix that is not invertible, then the linear system $AX = 0$ has\n\nA. infinitely many solutions\nB. exactly one solution\nC. not possible to find solution\nD. finitely many solutions\nE. None of these",
+      "solutionMarkdown": "If $A$ ($n \\times n$) is not invertible, then $\\det(A) = 0$ and $\\operatorname{rank}(A) = r < n$. Thus $AX = 0$ has $n - r \\ge 1$ free variables, giving **infinitely many solutions** (all non-zero multiples of a non-trivial solution).\n\n**Final Answer:** **A. infinitely many solutions**.",
+      "commonMistakes": "Do not confuse $AX = 0$ (which always has $X = 0$ and therefore gains infinite solutions when $A$ is singular) with $AX = B$ ($B \\neq 0$, which can have no solution)."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Matrix Rank & Echelon Form",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Find the rank of $\\begin{bmatrix} 1 & 2 & 3 & 2 \\\\ 2 & 3 & 5 & 1 \\\\ 1 & 3 & 4 & 5 \\end{bmatrix}$ by elementary row transformations.",
+      "solutionMarkdown": "### Step 1: Eliminate below $(1, 1)$\nApply $R_2 \\leftarrow R_2 - 2R_1$ and $R_3 \\leftarrow R_3 - R_1$:\n$$A \\sim \\begin{bmatrix} 1 & 2 & 3 & 2 \\\\ 0 & -1 & -1 & -3 \\\\ 0 & 1 & 1 & 3 \\end{bmatrix}$$\n\n### Step 2: Eliminate below $(2, 2)$\nApply $R_3 \\leftarrow R_3 + R_2$:\n$$A \\sim \\begin{bmatrix} 1 & 2 & 3 & 2 \\\\ 0 & -1 & -1 & -3 \\\\ 0 & 0 & 0 & 0 \\end{bmatrix}$$\nThe row-echelon form has **2 non-zero rows**.\n\n**Final Answer:** $\\operatorname{rank}(A) = 2$.",
+      "commonMistakes": "Spot $R_3 = -R_2$ after eliminating column 1 rather than dividing early."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Parametric Linear Systems",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Use the rank method to determine the value/s of the parameter $\\lambda$, for which the following system of linear equations fail to have unique solution: $$3x - y + \\lambda z = 1,\\quad 2x + y + z = 2,\\quad x + 2y - \\lambda z = -1$$",
+      "solutionMarkdown": "### Step 1: Reduce the augmented matrix $[A \\mid B]$\n$$[A \\mid B] = \\begin{bmatrix} 3 & -1 & \\lambda & \\big| & 1 \\\\ 2 & 1 & 1 & \\big| & 2 \\\\ 1 & 2 & -\\lambda & \\big| & -1 \\end{bmatrix} \\xrightarrow{R_1 \\leftrightarrow R_3} \\begin{bmatrix} 1 & 2 & -\\lambda & \\big| & -1 \\\\ 2 & 1 & 1 & \\big| & 2 \\\\ 3 & -1 & \\lambda & \\big| & 1 \\end{bmatrix}$$\nApply $R_2 \\leftarrow R_2 - 2R_1$ and $R_3 \\leftarrow R_3 - 3R_1$:\n$$\\sim \\begin{bmatrix} 1 & 2 & -\\lambda & \\big| & -1 \\\\ 0 & -3 & 1 + 2\\lambda & \\big| & 4 \\\\ 0 & -7 & 4\\lambda & \\big| & 4 \\end{bmatrix}$$\nApply $R_3 \\leftarrow 3R_3 - 7R_2$:\n$$\\sim \\begin{bmatrix} 1 & 2 & -\\lambda & \\big| & -1 \\\\ 0 & -3 & 1 + 2\\lambda & \\big| & 4 \\\\ 0 & 0 & -2\\lambda - 7 & \\big| & -16 \\end{bmatrix}$$\n\n### Step 2: Condition to fail unique solution\nThe $3 \\times 3$ system fails to have a unique solution iff $\\operatorname{rank}(A) < 3$, i.e., the $(3,3)$ pivot vanishes:\n$$-2\\lambda - 7 = 0 \\implies \\lambda = -\\frac{7}{2}$$\n(At $\\lambda = -7/2$, $\\operatorname{rank}(A) = 2 < 3 = \\operatorname{rank}([A \\mid B])$, so the system has no solution.)\n\n**Final Answer:** $\\lambda = -\\frac{7}{2}$.",
+      "commonMistakes": "To check when a square system fails to have a unique solution via rank, set $\\operatorname{rank}(A) < 3$ (last pivot $= 0$ or $\\det(A) = 0$)."
+    },
+    {
+      "qNo": "Q4",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Subspaces of Vector Spaces",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Let $W = \\{(x, y, z) : x + 2y = z\\}$. Then, show that $W$ is a subspace of $\\mathbb{R}^3$ and find $\\dim(W)$.",
+      "solutionMarkdown": "### Step 1: Verify $W$ is a subspace of $\\mathbb{R}^3$\n- **Zero vector:** $0 + 2(0) = 0$, so $(0, 0, 0) \\in W$.\n- **Closure:** Let $u = (x_1, y_1, z_1) \\in W$ and $v = (x_2, y_2, z_2) \\in W$, so $x_1 + 2y_1 = z_1$ and $x_2 + 2y_2 = z_2$. For any $\\alpha, \\beta \\in \\mathbb{R}$:\n  $$\\alpha u + \\beta v = (\\alpha x_1 + \\beta x_2,\\ \\alpha y_1 + \\beta y_2,\\ \\alpha z_1 + \\beta z_2)$$\n  $$(\\alpha x_1 + \\beta x_2) + 2(\\alpha y_1 + \\beta y_2) = \\alpha(x_1 + 2y_1) + \\beta(x_2 + 2y_2) = \\alpha z_1 + \\beta z_2$$\n  Thus $\\alpha u + \\beta v \\in W$, proving $W$ is a subspace of $\\mathbb{R}^3$.\n\n### Step 2: Find a basis and $\\dim(W)$\nEvery $(x, y, z) \\in W$ satisfies $z = x + 2y$:\n$$(x, y, z) = (x, y, x + 2y) = x(1, 0, 1) + y(0, 1, 2)$$\nSince $(1, 0, 1)$ and $(0, 1, 2)$ are linearly independent (not scalar multiples) and span $W$, they form a basis of $W$.\n\n**Final Answer:** $W$ is a subspace of $\\mathbb{R}^3$ with basis $\\{(1, 0, 1),\\ (0, 1, 2)\\}$ and $\\dim(W) = 2$.",
+      "commonMistakes": "Because there is 1 linear homogeneous constraint ($x + 2y - z = 0$) in $\\mathbb{R}^3$, expect $\\dim(W) = 3 - 1 = 2$."
+    }
+  ]
+}

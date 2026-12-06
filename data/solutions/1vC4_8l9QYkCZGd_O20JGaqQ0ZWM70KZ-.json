@@ -1,0 +1,172 @@
+{
+  "driveId": "1vC4_8l9QYkCZGd_O20JGaqQ0ZWM70KZ-",
+  "clusterId": "programming-in-c_c4",
+  "subjectSlug": "programming-in-c",
+  "subjectTitle": "Programming in C",
+  "courseTitle": "Programming in C (June 2026)",
+  "courseCode": "0707210206",
+  "examType": "Backlog",
+  "examDate": "2026-06-13",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Answer All Questions (5 questions x 3 marks)",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section - B",
+      "rule": "Answer All Questions (5 questions x 6 marks)",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "C Basics & Keywords",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are keywords in C? List 10 keywords.",
+      "solutionMarkdown": "**Keywords** in C are predefined reserved identifiers whose syntax and semantics are fixed by the C standard. They cannot be used as variable, array, or function names, and all standard C89/C90 keywords ($32$ total) are written in lowercase.\n\n**Ten Standard C Keywords (with Roles):**\n1. `int` — declares an integer variable.\n2. `float` — declares a single-precision floating-point variable.\n3. `char` — declares a character variable ($1$ byte).\n4. `if` — executes a block when a condition is true (non-zero).\n5. `else` — specifies the alternative branch when an `if` condition is false ($0$).\n6. `for` — creates a counter-controlled loop.\n7. `while` — creates an entry-controlled loop.\n8. `return` — terminates a function and optionally returns a value to the caller.\n9. `struct` — groups variables of different data types under one composite type.\n10. `void` — indicates an empty return type, empty parameter list, or generic pointer (`void *`).\n\n**Quick Usage Example:**\n```c\n#include <stdio.h>\nint main(void) {\n    int n = 5;\n    if (n > 0)\n        return 0;\n    else\n        return 1;\n}\n```\n\n**Final Answer:** Keywords are reserved compiler words that cannot serve as identifiers; 10 examples are `int`, `float`, `char`, `if`, `else`, `for`, `while`, `return`, `struct`, and `void`.",
+      "commonMistakes": "List exactly 10 valid lowercase C keywords (do not accidentally list library functions like printf or preprocessor directives like #include)."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "Array Fundamentals & Initialization",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define Array? What are the advantages of using arrays?",
+      "solutionMarkdown": "An **array** in C is a derived data structure consisting of a **fixed-size, contiguous collection of homogeneous elements** (all having the same data type) accessed under a single identifier using zero-based indices `0` to $N-1$.\n\n**Memory Layout (`int a[4]`):**\n```text\nIndex:     0        1        2        3\n        +--------+--------+--------+--------+\nValue:  |   10   |   20   |   30   |   40   |\n        +--------+--------+--------+--------+\nAddr:    0x100    0x104    0x108    0x10C   (contiguous: +4 bytes each)\n```\n\n**Advantages of Using Arrays:**\n1. **Random Access in $O(1)$ Time:** Any element `a[i]` is reached directly via $\\text{base} + i \\times \\text{sizeof}(\\text{type})$.\n2. **Compact Code & Loop Traversal:** A single array replaces dozens of separate variables (`s1, s2, ..., s50`) and processes easily with `for` loops.\n3. **Cache Locality & Foundation for Data Structures:** Contiguous storage improves CPU cache efficiency and underlies strings, matrices, stacks, and queues.\n\n**Final Answer:** An array is a fixed-size, contiguous sequence of homogeneous elements providing $O(1)$ indexed access, clean loop processing, and high cache locality.",
+      "commonMistakes": "Include 'homogeneous' and 'contiguous memory' in the definition so the $O(1)$ random-access advantage makes sense."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions & Recursion",
+      "topic": "Actual vs Formal Parameters",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the differences between actual and formal parameters?",
+      "solutionMarkdown": "In C functions, **actual parameters** (arguments) are the values or expressions passed at the call site, whereas **formal parameters** are the local receiving variables declared in the function header/definition.\n\n| Criterion | Actual Parameters (Arguments) | Formal Parameters (Parameters) |\n| :--- | :--- | :--- |\n| **Where Written** | Inside the **function call** (e.g., `sum(x, 10)`) | Inside the **function header/definition** (e.g., `int sum(int a, int b)`) |\n| **Form Allowed** | Can be variables, constants, or expressions (`x + 2`) | Must be **variable declarations** with data types (`int a`) |\n| **Memory Allocation** | Exist in caller's scope before the call | Allocated on the callee's stack frame only during the call |\n| **Call-by-Value Effect** | Unchanged if callee modifies formal parameter | Local copies modified inside function do not affect caller |\n\n**Example:**\n```c\n#include <stdio.h>\nint multiply(int a, int b) { // a, b are FORMAL parameters\n    return a * b;\n}\nint main(void) {\n    int x = 4;\n    int res = multiply(x, 5); // x, 5 are ACTUAL parameters\n    printf(\"%d\\n\", res);\n    return 0;\n}\n```\n\n**Final Answer:** Actual parameters are the variables/constants/expressions passed in a function call, while formal parameters are the typed variables in the function definition that receive those values.",
+      "commonMistakes": "Remember actual parameters can be expressions or literals (e.g., f(x + 1, 5)), whereas formal parameters must be typed variable declarations."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Structures & Unions",
+      "topic": "Nested Structures",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a nested structure in C? Give Example.",
+      "solutionMarkdown": "A **nested structure** in C is a structure that contains another structure variable as one of its members. It allows hierarchical grouping of related attributes, and inner fields are accessed by chaining the dot (`.`) operator.\n\n**Example:**\n```c\nstruct Address {\n    char city[30];\n    int pin;\n};\n\nstruct Student {\n    int roll;\n    struct Address addr; // Nested structure\n};\n\n// Access: s.addr.pin = 501510;\n```\n\n**Final Answer:** A nested structure embeds one `struct` inside another to represent hierarchical data (e.g., `struct Student` containing `struct Address addr`), accessed via chained dot operators like `s.addr.pin`.",
+      "commonMistakes": "Declare the inner struct prior to embedding it inside the outer struct and show dot-chaining access."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Pointers & Dynamic Memory Allocation",
+      "topic": "Pointer Arithmetic & Increment",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "How do you increment a pointer? What happens when a pointer is incremented?",
+      "solutionMarkdown": "You increment a pointer in C using the increment operator (`p++` or `++p`) or addition (`p = p + 1`).\n\n**What Happens When a Pointer Is Incremented:**\nIncrementing a pointer **does not simply add $1$ byte**; instead, C performs **scaled pointer arithmetic**, advancing the pointer by $\\text{sizeof}(\\text{pointed-to type})$ bytes so it points to the **very next element** of that type in memory:\n$$\\text{new address} = \\text{current address} + 1 \\times \\text{sizeof}(*p)$$\n\n```text\nint arr[3] = {10, 20, 30};   // sizeof(int) = 4\nint *p = arr;                // p = 0x1000 (*p = 10)\np++;                         // p = 0x1004 (*p = 20), NOT 0x1001!\n```\n\n*(Note: A `void *` cannot be incremented in standard ISO C because `void` has no defined element size.)*\n\n**Final Answer:** Incrementing a pointer (`p++`) increases the stored address by `sizeof(*p)` bytes—moving it to the next element of that data type—rather than by $1$ byte.",
+      "commonMistakes": "Emphasize that p++ adds sizeof(*p) bytes (e.g., +4 bytes for int*) rather than +1 byte."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Decision-Making Statements",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain decision-making statements in C with examples.",
+      "solutionMarkdown": "**Decision-making (branching) statements** evaluate boolean conditions (in C, $0$ is false and any non-zero value is true) to choose which block of code executes.\n\n### 1. `if` Statement\nExecutes a block only if the condition is true.\n```c\nif (marks >= 40) {\n    printf(\"Pass\\n\");\n}\n```\n\n### 2. `if-else` Statement\nSelects between two mutually exclusive paths.\n```c\nif (n % 2 == 0)\n    printf(\"Even\\n\");\nelse\n    printf(\"Odd\\n\");\n```\n\n### 3. `else-if` Ladder\nEvaluates multiple conditions top-to-bottom and executes the first true branch.\n```c\nif (score >= 90)      printf(\"Grade A\\n\");\nelse if (score >= 75) printf(\"Grade B\\n\");\nelse if (score >= 50) printf(\"Grade C\\n\");\nelse                  printf(\"Fail\\n\");\n```\n\n### 4. Nested `if-else`\nPlaces an `if-else` inside another `if` or `else` for hierarchical conditions.\n```c\nif (age >= 18) {\n    if (hasID) printf(\"Eligible to vote\\n\");\n    else       printf(\"Bring ID\\n\");\n}\n```\n\n### 5. `switch` Statement\nMulti-way branch matching an integer or `char` expression against constant `case` labels (requires `break` to avoid fall-through).\n```c\nswitch (day) {\n    case 1: printf(\"Monday\\n\"); break;\n    case 2: printf(\"Tuesday\\n\"); break;\n    default: printf(\"Other day\\n\");\n}\n```\n\n### 6. Conditional (Ternary) Operator (`? :`)\nCompact single-expression `if-else`: `int max = (a > b) ? a : b;`.\n\n**Final Answer:** C supports `if`, `if-else`, `else-if` ladder, nested `if`, `switch-case`, and the ternary `? :` operator to direct execution based on conditions.",
+      "commonMistakes": "Include if, if-else, else-if ladder, nested if, switch (with break), and the ternary operator ?: for full marks."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "String Manipulation Programs",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define a string in C. Write a program in C to count the number of vowels in a string.",
+      "solutionMarkdown": "**Definition of a String in C:**\nIn C, a **string** is a one-dimensional array of characters (`char`) terminated by the special null character **`'\\0'`** (ASCII value $0$). For example, `char word[] = \"C\";` occupies $2$ bytes: `{'C', '\\0'}`.\n\n### C Program to Count Vowels in a String\n```c\n#include <stdio.h>\n#include <ctype.h>\n\nint main(void) {\n    char str[200];\n    int count = 0;\n\n    printf(\"Enter a string: \");\n    if (fgets(str, sizeof(str), stdin) == NULL) {\n        return 1;\n    }\n\n    for (int i = 0; str[i] != '\\0'; i++) {\n        char ch = (char)tolower((unsigned char)str[i]);\n        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {\n            count++;\n        }\n    }\n\n    printf(\"Total vowels = %d\\n\", count);\n    return 0;\n}\n```\n\n**Sample Output:**\n```text\nEnter a string: Programming in C\nTotal vowels = 4\n```\n\n**Final Answer:** A C string is a `'\\0'`-terminated `char` array; scanning until `str[i] == '\\0'` and counting `'a', 'e', 'i', 'o', 'u'` (case-insensitively) yields the vowel count.",
+      "commonMistakes": "Do not skip the first part of the question—define a C string as a '\\0'-terminated char array before writing the program."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions & Recursion",
+      "topic": "Recursion & Applications",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is Recursive function? Write a C program using recursive function to calculate the factorial of a given number.",
+      "solutionMarkdown": "A **recursive function** is a function that invokes itself directly or indirectly on a smaller input until it hits a **base case** that stops the recursion.\n\nFor factorial ($n!$), the mathematical definition is:\n$$n! = \\begin{cases} 1 & \\text{if } n = 0 \\text{ or } n = 1 \\text{ (base case)} \\\\ n \\times (n - 1)! & \\text{if } n > 1 \\text{ (recursive case)} \\end{cases}$$\n\n### C Program Using Recursion\n```c\n#include <stdio.h>\n\nunsigned long long factorial(int n) {\n    if (n <= 1) {\n        return 1ULL;                 // Base case\n    }\n    return (unsigned long long)n * factorial(n - 1); // Recursive step\n}\n\nint main(void) {\n    int n;\n    printf(\"Enter a non-negative integer: \");\n    if (scanf(\"%d\", &n) != 1 || n < 0) {\n        printf(\"Invalid input. Enter n >= 0.\\n\");\n        return 1;\n    }\n\n    printf(\"Factorial of %d = %llu\\n\", n, factorial(n));\n    return 0;\n}\n```\n\n**Call-Stack Trace for `factorial(4)`:**\n```text\nfactorial(4) -> 4 * factorial(3)\n                    -> 3 * factorial(2)\n                           -> 2 * factorial(1) = 1\nUnwinding: 2*1=2 -> 3*2=6 -> 4*6=24\n```\n\n**Final Answer:** A recursive function calls itself toward a base case; `factorial(n)` returns `1` for $n \\le 1$ and `n * factorial(n - 1)` otherwise (e.g., `factorial(4) = 24`).",
+      "commonMistakes": "Guard against negative input (n < 0) and handle the n <= 1 base case returning 1 so factorial(0) returns 1 instead of recursing infinitely."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Structures & Unions",
+      "topic": "Array of Structures",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a C program to read and display employee details using an array of structures.",
+      "solutionMarkdown": "An **array of structures** stores multiple structured records sequentially in memory (e.g., `struct Employee emp[n]`), allowing uniform input and display using a `for` loop.\n\n### C Program to Read and Display Employee Details\n```c\n#include <stdio.h>\n\nstruct Employee {\n    int id;\n    char name[50];\n    char department[30];\n    float salary;\n};\n\nint main(void) {\n    int n;\n    printf(\"Enter number of employees (max 50): \");\n    if (scanf(\"%d\", &n) != 1 || n <= 0 || n > 50) {\n        printf(\"Invalid number of employees.\\n\");\n        return 1;\n    }\n\n    struct Employee emp[50];\n\n    for (int i = 0; i < n; i++) {\n        printf(\"\\nEnter details for Employee %d (ID Name Dept Salary): \", i + 1);\n        scanf(\"%d %49s %29s %f\",\n              &emp[i].id, emp[i].name, emp[i].department, &emp[i].salary);\n    }\n\n    printf(\"\\n%-8s %-15s %-15s %-10s\\n\", \"ID\", \"Name\", \"Department\", \"Salary\");\n    printf(\"----------------------------------------------------\\n\");\n    for (int i = 0; i < n; i++) {\n        printf(\"%-8d %-15s %-15s %-10.2f\\n\",\n               emp[i].id, emp[i].name, emp[i].department, emp[i].salary);\n    }\n\n    return 0;\n}\n```\n\n**Final Answer:** Declaring `struct Employee emp[50]` creates an array of structures where each record's fields are read and displayed via indexed access `emp[i].field`.",
+      "commonMistakes": "Use &emp[i].id and &emp[i].salary in scanf(), but pass char arrays like emp[i].name without &."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Pointers & Dynamic Memory Allocation",
+      "topic": "Dynamic Memory Allocation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe different dynamic memory allocation functions (malloc(), calloc(), realloc(), and free()) with examples.",
+      "solutionMarkdown": "Dynamic Memory Allocation (DMA) allocates and manages heap memory at runtime using four standard functions declared in `<stdlib.h>`: **`malloc()`**, **`calloc()`**, **`realloc()`**, and **`free()`**.\n\n| Function | Prototype | Purpose & Initialization |\n| :--- | :--- | :--- |\n| `malloc()` | `void *malloc(size_t size)` | Allocates `size` bytes; contents are **uninitialized** (garbage) |\n| `calloc()` | `void *calloc(size_t n, size_t size)` | Allocates `n * size` bytes; all bytes **initialized to `0`** |\n| `realloc()` | `void *realloc(void *ptr, size_t new_size)` | Resizes an existing heap block while preserving existing data up to $\\min(\\text{old}, \\text{new})$ |\n| `free()` | `void free(void *ptr)` | Releases heap memory back to the OS to prevent memory leaks |\n\n### Complete C Program Demonstrating All Four Functions\n```c\n#include <stdio.h>\n#include <stdlib.h>\n\nint main(void) {\n    // 1. malloc(): uninitialized block for 2 ints\n    int *a = (int *)malloc(2 * sizeof(int));\n    if (a == NULL) return 1;\n    a[0] = 10; a[1] = 20;\n\n    // 2. calloc(): zero-initialized block for 3 ints\n    int *b = (int *)calloc(3, sizeof(int));\n    if (b == NULL) { free(a); return 1; }\n    printf(\"calloc initial b[0..2]: %d %d %d\\n\", b[0], b[1], b[2]); // 0 0 0\n\n    // 3. realloc(): expand 'a' from 2 ints to 4 ints (use temp pointer for safety)\n    int *temp = (int *)realloc(a, 4 * sizeof(int));\n    if (temp == NULL) {\n        free(a);\n        free(b);\n        return 1;\n    }\n    a = temp;\n    a[2] = 30; a[3] = 40;\n    printf(\"After realloc: %d %d %d %d\\n\", a[0], a[1], a[2], a[3]);\n\n    // 4. free(): release heap blocks and prevent dangling pointers\n    free(a); a = NULL;\n    free(b); b = NULL;\n    return 0;\n}\n```\n\n**Final Answer:** `malloc()` allocates uninitialized bytes, `calloc()` allocates zero-initialized blocks, `realloc()` resizes an existing allocation safely, and `free()` returns heap memory to prevent leaks.",
+      "commonMistakes": "Assign the return value of realloc() to a temporary pointer first so you do not leak the original pointer if realloc() returns NULL."
+    }
+  ]
+}

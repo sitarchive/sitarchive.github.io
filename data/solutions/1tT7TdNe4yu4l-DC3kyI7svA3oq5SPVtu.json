@@ -1,0 +1,140 @@
+{
+  "driveId": "1tT7TdNe4yu4l-DC3kyI7svA3oq5SPVtu",
+  "clusterId": "supervised-machine-learning-and-advances_c1",
+  "subjectSlug": "supervised-machine-learning-and-advances",
+  "subjectTitle": "Supervised Machine Learning and Advances",
+  "courseTitle": "Supervised Machine Learning and Advances",
+  "courseCode": "0707210501",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-21",
+  "batch": "2024-28",
+  "semester": "Sem 5",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. The use of non-programmable calculators is allowed.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Covariance, Correlation & Linear Regression",
+      "topic": "Covariance vs Correlation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the mathematical relationship between Covariance and Correlation?",
+      "solutionMarkdown": "The **Pearson Correlation Coefficient** ($r_{XY}$ or $\\rho_{XY}$) is the standardized (scale-free) version of **Covariance** obtained by dividing $\\operatorname{Cov}(X, Y)$ by the product of the two variables' standard deviations ($\\sigma_X$ and $\\sigma_Y$):\n$$r_{XY} = \\frac{\\operatorname{Cov}(X, Y)}{\\sigma_X \\, \\sigma_Y} = \\frac{\\sum_{i=1}^n (x_i - \\bar{x})(y_i - \\bar{y})}{\\sqrt{\\sum_{i=1}^n (x_i - \\bar{x})^2}\\,\\sqrt{\\sum_{i=1}^n (y_i - \\bar{y})^2}}$$\nBecause $\\sigma_X \\sigma_Y > 0$, correlation preserves the exact sign of covariance while bounding linear association strictly within $[-1, +1]$.\n\n**Final Answer:** $r_{XY} = \\frac{\\operatorname{Cov}(X, Y)}{\\sigma_X \\sigma_Y}$, normalizing unbounded covariance into $[-1, 1]$.",
+      "commonMistakes": "Make sure to divide by $\\sigma_X \\sigma_Y$ (standard deviations), not by variances $\\sigma_X^2 \\sigma_Y^2$."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Machine Learning Paradigms & Data Splitting",
+      "topic": "Train, Validation & Test Datasets",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are training, validation, and test datasets? State the purpose of each dataset in a machine-learning model?",
+      "solutionMarkdown": "A labeled dataset is partitioned into three disjoint subsets:\n1. **Training Dataset (~60–80%):** Used to fit model parameters (weights, split rules) by minimizing the training loss.\n2. **Validation Dataset (~10–20%):** Used during development to tune hyperparameters (e.g., $K$ in KNN, learning rate, regularization) and select the best model without touching the test set.\n3. **Test Dataset (~10–20%):** Held strictly unseen until final evaluation to provide an unbiased measure of real-world generalization.\n\n**Final Answer:** Training data fits model weights, validation data tunes hyperparameters and prevents overfitting during selection, and test data gives a final unbiased generalization estimate.",
+      "commonMistakes": "Never tune hyperparameters directly on the test set—that turns the test set into a validation set and biases reported accuracy upward."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Covariance, Correlation & Linear Regression",
+      "topic": "Dependent vs Independent Variables",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between dependent and independent variables in regression. Give one suitable example?",
+      "solutionMarkdown": "| Aspect | Independent Variable ($X$) | Dependent Variable ($Y$) |\n| :--- | :--- | :--- |\n| **Alias** | Predictor, feature, explanatory variable | Target, response, outcome variable |\n| **Role** | Input quantity observed or controlled to explain/predict $Y$ | Output quantity whose value is predicted as a function $Y = f(X) + \\varepsilon$ |\n\n**Example:** In predicting **House Price** from **Floor Area (sq. ft.)**, Floor Area is the **independent variable ($X$)** and House Price is the **dependent variable ($Y$)**.\n\n**Final Answer:** Independent variables ($X$) are input predictors used to explain or predict the target outcome, while the dependent variable ($Y$) is the output response being predicted (e.g., Floor Area $X \\to$ House Price $Y$).",
+      "commonMistakes": "Remember that in $y = mx + c$, $x$ is the independent input and $y$ is the dependent output."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Covariance, Correlation & Linear Regression",
+      "topic": "Importance of Gradient Descent",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the importance of Gradient Descent in Regression ?",
+      "solutionMarkdown": "**Gradient Descent** is an iterative first-order optimization algorithm that finds optimal regression parameters ($m, c$ or $\\theta$) minimizing the cost function $J(\\theta)$ (e.g., MSE) by stepping opposite to the gradient $\\nabla_\\theta J(\\theta)$.\n\n**Why it is important:**\n- **Scalability:** Avoids the $O(n^3)$ matrix inversion of the Normal Equation $(X^T X)^{-1} X^T y$, scaling linearly with features and supporting Mini-Batch/Stochastic updates on massive datasets.\n- **Generality:** Works even when $X^T X$ is non-invertible (collinear features) and extends directly to Regularized, Logistic, and Neural regressions with no closed-form solution.\n\n**Final Answer:** Gradient Descent is vital because it iteratively minimizes regression loss without $O(n^3)$ matrix inversion, scaling efficiently to high-dimensional/large datasets and generalizing to regularized or non-linear models.",
+      "commonMistakes": "Highlight scalability over the Normal Equation ($O(n^3)$) and generality beyond linear closed-form equations."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Covariance, Correlation & Linear Regression",
+      "topic": "Simple vs Multiple Linear Regression",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the different between Simple linear and Multiple linear Regression",
+      "solutionMarkdown": "| Criterion | Simple Linear Regression | Multiple Linear Regression |\n| :--- | :--- | :--- |\n| **Predictors** | Single independent variable ($X$) | Two or more independent variables ($X_1, X_2, \\dots, X_p$) |\n| **Equation** | $y = \\beta_0 + \\beta_1 x + \\varepsilon$ | $y = \\beta_0 + \\beta_1 x_1 + \\beta_2 x_2 + \\dots + \\beta_p x_p + \\varepsilon$ |\n| **Geometry** | Straight line in 2D space | Hyperplane in $(p+1)$-dimensional space |\n| **Example** | Salary from years of experience | House price from area, bedrooms, and location score |\n\n**Final Answer:** Simple linear regression models $y$ using one predictor ($y = \\beta_0 + \\beta_1 x$, a 2D line), whereas multiple linear regression models $y$ using $p \\ge 2$ predictors ($y = \\beta_0 + \\sum_{j=1}^p \\beta_j x_j$, a hyperplane).",
+      "commonMistakes": "Remember that *both* models remain linear in their regression parameters $\\beta_j$; they differ in the number of input features ($1$ vs. $\\ge 2$)."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Machine Learning Paradigms & Data Splitting",
+      "topic": "Types of Machine Learning",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the different types of Machine Learning—Supervised Learning, Unsupervised Learning, Semi-Supervised Learning, and Reinforcement Learning. Discuss their working principles and suitable real-world applications with examples.",
+      "solutionMarkdown": "### 1. Supervised Learning\n- **Principle:** Learns a mapping $f: X \\to Y$ from **labeled** input–output pairs $(x_i, y_i)$ by minimizing prediction error against known ground truth.\n- **Tasks & Examples:** Classification (spam email filtering, medical diagnosis) and Regression (house price prediction, demand forecasting).\n\n### 2. Unsupervised Learning\n- **Principle:** Discovers hidden patterns, clusters, or low-dimensional manifolds from **unlabeled** inputs $\\{x_i\\}$ without target labels.\n- **Tasks & Examples:** Clustering (customer segmentation via K-Means/DBSCAN), Dimensionality Reduction (PCA), Association Rules (market-basket analysis).\n\n### 3. Semi-Supervised Learning\n- **Principle:** Combines a **small labeled dataset** with a **large unlabeled dataset**, using assumptions like cluster smoothness or pseudo-labeling to improve generalization cheaply.\n- **Examples:** Classifying medical scans or web documents where expert labeling is expensive.\n\n### 4. Reinforcement Learning (RL)\n- **Principle:** An **Agent** observes a **State** $s_t$, takes an **Action** $a_t$, and receives a scalar **Reward** $r_t$ from the **Environment**, updating its policy $\\pi$ via trial-and-error to maximize cumulative long-term return.\n- **Examples:** Robotics motion control, autonomous driving, game-playing agents (AlphaGo), and RLHF chatbot alignment.\n\n**Final Answer:** Supervised learning fits labeled $(X,Y)$ pairs, Unsupervised learning discovers structure in unlabeled $X$, Semi-Supervised learning blends small labeled with large unlabeled pools, and Reinforcement Learning optimizes sequential actions from delayed reward signals.",
+      "commonMistakes": "Provide *both* the underlying working principle (what data/feedback is used) *and* concrete real-world examples for all four types."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 7.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Covariance, Correlation & Linear Regression",
+      "topic": "OLS Regression Line Derivation",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Given Data:\n| $X$ | $Y$ |\n| :---: | :---: |\n| 1 | 30 |\n| 2 | 40 |\n| 3 | 50 |\n| 4 | 60 |\n\nFind the regression line $y = mx + c$.",
+      "solutionMarkdown": "### 1. Compute Means ($n = 4$)\n$$\\bar{x} = \\frac{1 + 2 + 3 + 4}{4} = \\frac{10}{4} = 2.5,\\qquad \\bar{y} = \\frac{30 + 40 + 50 + 60}{4} = \\frac{180}{4} = 45$$\n\n### 2. Ordinary Least Squares (OLS) Computation Table\n| $x_i$ | $y_i$ | $x_i - \\bar{x}$ | $y_i - \\bar{y}$ | $(x_i - \\bar{x})(y_i - \\bar{y})$ | $(x_i - \\bar{x})^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | 30 | -1.5 | -15 | 22.5 | 2.25 |\n| 2 | 40 | -0.5 | -5 | 2.5 | 0.25 |\n| 3 | 50 | 0.5 | 5 | 2.5 | 0.25 |\n| 4 | 60 | 1.5 | 15 | 22.5 | 2.25 |\n| **Sum** | — | **0** | **0** | **50.0** | **5.0** |\n\n### 3. Slope $m$ and Intercept $c$\n$$m = \\frac{\\sum_{i=1}^4 (x_i - \\bar{x})(y_i - \\bar{y})}{\\sum_{i=1}^4 (x_i - \\bar{x})^2} = \\frac{50}{5} = 10$$\n$$c = \\bar{y} - m\\bar{x} = 45 - 10(2.5) = 45 - 25 = 20$$\n\n### 4. Verification\n- $x=1 \\implies 10(1)+20 = 30$\n- $x=2 \\implies 10(2)+20 = 40$\n- $x=3 \\implies 10(3)+20 = 50$\n- $x=4 \\implies 10(4)+20 = 60$ (Exact zero-residual fit!)\n\n**Final Answer:** The regression line is **$y = 10x + 20$** ($m = 10,\\ c = 20$).",
+      "commonMistakes": "Check $c = \\bar{y} - m\\bar{x}$ carefully—swapping $m$ and $c$ or forgetting $\\bar{x}=2.5$ gives an incorrect intercept."
+    },
+    {
+      "qNo": "Q.8",
+      "part": "Main",
+      "marks": 7.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Covariance, Correlation & Linear Regression",
+      "topic": "Gradient Descent Numerical Trace",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Given Data:\n| $X$ | $Y$ |\n| :---: | :---: |\n| 1 | 2 |\n| 2 | 4 |\n| 3 | 6 |\n\nEvaluate Gradient Descent for Linear Regression (Up to 2 iteration).",
+      "solutionMarkdown": "### 1. Problem Setup & Assumptions\nFit $h(x) = mx + c$ to $(1, 2), (2, 4), (3, 6)$ ($n = 3$) minimizing MSE cost:\n$$J(m, c) = \\frac{1}{2n}\\sum_{i=1}^{n} (mx_i + c - y_i)^2$$\nSince initial values and learning rate are not specified, assume standard starting values **$m^{(0)} = 0,\\ c^{(0)} = 0$** and learning rate **$\\alpha = 0.1$**.\nUpdate rules:\n$$m := m - \\alpha\\frac{1}{n}\\sum_{i=1}^{n}(mx_i + c - y_i)x_i,\\qquad c := c - \\alpha\\frac{1}{n}\\sum_{i=1}^{n}(mx_i + c - y_i)$$\n\n### 2. Initial State (Iteration 0)\n- $\\hat{y} = [0, 0, 0]$, errors $(\\hat{y}_i - y_i) = [-2, -4, -6]$.\n- $J^{(0)} = \\frac{1}{6}((-2)^2 + (-4)^2 + (-6)^2) = \\frac{56}{6} \\approx 9.3333$.\n\n### 3. Iteration 1\n- Gradients:\n  $$\\frac{\\partial J}{\\partial m} = \\frac{1}{3}[(-2)(1) + (-4)(2) + (-6)(3)] = \\frac{-28}{3} \\approx -9.3333$$\n  $$\\frac{\\partial J}{\\partial c} = \\frac{1}{3}[-2 - 4 - 6] = -4$$\n- Parameter Updates:\n  $$m^{(1)} = 0 - 0.1\\left(-\\frac{28}{3}\\right) = \\frac{14}{15} \\approx 0.9333$$\n  $$c^{(1)} = 0 - 0.1(-4) = 0.4$$\n- Predictions & Errors at Iteration 1:\n  - $x=1: \\hat{y}_1 = 1.3333,\\ e_1 = -0.6667$\n  - $x=2: \\hat{y}_2 = 2.2667,\\ e_2 = -1.7333$\n  - $x=3: \\hat{y}_3 = 3.2000,\\ e_3 = -2.8000$\n- Cost $J^{(1)} = \\frac{1}{6}((-0.6667)^2 + (-1.7333)^2 + (-2.8)^2) = \\frac{254}{135} \\approx 1.8815$.\n\n### 4. Iteration 2\n- Gradients:\n  $$\\frac{\\partial J}{\\partial m} = \\frac{1}{3}[(-0.6667)(1) + (-1.7333)(2) + (-2.8)(3)] = \\frac{-12.5333}{3} = -\\frac{188}{45} \\approx -4.1778$$\n  $$\\frac{\\partial J}{\\partial c} = \\frac{1}{3}[-0.6667 - 1.7333 - 2.8] = -\\frac{26}{15} \\approx -1.7333$$\n- Parameter Updates:\n  $$m^{(2)} = 0.9333 - 0.1(-4.1778) = \\frac{304}{225} \\approx 1.3511$$\n  $$c^{(2)} = 0.4 - 0.1(-1.7333) = \\frac{43}{75} \\approx 0.5733$$\n- Cost $J^{(2)}$ drops further to $\\approx 0.4028$ as $m$ approaches the true slope $2$ and $c$ later decays toward $0$.\n\n**Final Answer:** Starting at $m^{(0)}=0, c^{(0)}=0$ with $\\alpha=0.1$, Iteration 1 yields $m^{(1)} \\approx 0.9333,\\ c^{(1)} = 0.4$ ($J \\approx 1.8815$), and Iteration 2 yields $m^{(2)} \\approx 1.3511,\\ c^{(2)} \\approx 0.5733$ ($J \\approx 0.4028$).",
+      "commonMistakes": "Always state assumed initial $(m^{(0)}, c^{(0)})$ and learning rate $\\alpha$ explicitly when not given, and keep $\\alpha$ small enough (e.g., $0.1$) so the loss strictly decreases instead of diverging."
+    }
+  ]
+}

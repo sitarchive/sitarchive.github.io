@@ -1,0 +1,144 @@
+{
+  "driveId": "1dkngdQ3bJywGThRD8r9ZokE2qCk0esn-",
+  "clusterId": "mathematics-ii_c6",
+  "subjectSlug": "mathematics-ii",
+  "subjectTitle": "Mathematics II",
+  "courseTitle": "Mathematics II (June 2026)",
+  "courseCode": "0707240201",
+  "examType": "Backlog",
+  "examDate": "2026-06-09",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 60,
+  "durationMinutes": 150,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (4 x 6 = 24 Marks)",
+      "totalMarks": 24
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (4 x 9 = 36 Marks)",
+      "totalMarks": 36
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Vector Calculus",
+      "topic": "Gradient & Unit Normal Vector",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\nabla e^{r^2}$, where $r^2 = x^2 + y^2 + z^2$.",
+      "solutionMarkdown": "Given $r^2 = x^2 + y^2 + z^2$, let $\\phi(x, y, z) = e^{r^2} = e^{x^2 + y^2 + z^2}$.\n\nCompute the gradient $\\nabla e^{r^2}$:\n$$\\nabla e^{r^2} = \\frac{\\partial e^{r^2}}{\\partial x}\\hat{i} + \\frac{\\partial e^{r^2}}{\\partial y}\\hat{j} + \\frac{\\partial e^{r^2}}{\\partial z}\\hat{k}$$\n\nUsing the chain rule $\\frac{\\partial (e^{r^2})}{\\partial x} = e^{r^2} \\frac{\\partial (r^2)}{\\partial x} = 2x e^{r^2}$ (and similarly for $y$ and $z$):\n$$\\nabla e^{r^2} = 2x e^{r^2}\\hat{i} + 2y e^{r^2}\\hat{j} + 2z e^{r^2}\\hat{k} = 2e^{r^2}(x\\hat{i} + y\\hat{j} + z\\hat{k}) = 2e^{r^2}\\vec{r}$$\n\n*(Equivalently, using the radial identity $\\nabla f(r) = f'(r)\\frac{\\vec{r}}{r}$ with $f(r) = e^{r^2}$ gives $2r e^{r^2} \\frac{\\vec{r}}{r} = 2e^{r^2}\\vec{r}$.)*\n\n**Final Answer:** $\\nabla e^{r^2} = 2e^{r^2}(x\\hat{i} + y\\hat{j} + z\\hat{k}) = 2e^{r^2}\\vec{r}$.",
+      "commonMistakes": "Remember $\\nabla e^{r^2}$ is a vector (not a scalar); keep the components $(x\\hat{i} + y\\hat{j} + z\\hat{k}) = \\vec{r}$ when applying the chain rule."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Infinite Series & Fourier Series",
+      "topic": "Ratio Test for Infinite Series",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Test the convergence of the series $\\sum \\left[\\frac{n!(2)^2}{n^n}\\right]$ by using ratio test.",
+      "solutionMarkdown": "Let the $n$-th term ($n \\ge 1$) of the positive-term series be:\n$$u_n = \\frac{n!\\,(2)^2}{n^n} = \\frac{4\\, n!}{n^n}$$\nThen the $(n + 1)$-th term is:\n$$u_{n+1} = \\frac{4\\,(n + 1)!}{(n + 1)^{n+1}}$$\n\n### Apply D'Alembert's Ratio Test\nCompute the ratio $\\frac{u_{n+1}}{u_n}$:\n$$\\frac{u_{n+1}}{u_n} = \\frac{4\\,(n + 1)!}{(n + 1)^{n+1}} \\cdot \\frac{n^n}{4\\, n!} = \\frac{(n + 1)\\, n^n}{(n + 1)^{n+1}} = \\left(\\frac{n}{n + 1}\\right)^n = \\frac{1}{\\left(1 + \\frac{1}{n}\\right)^n}$$\n\nTaking the limit as $n \\to \\infty$, using $\\lim_{n\\to\\infty}\\left(1 + \\frac{1}{n}\\right)^n = e$:\n$$\\lim_{n\\to\\infty} \\frac{u_{n+1}}{u_n} = \\frac{1}{e} \\approx 0.3679 < 1$$\n*(Equivalently, $\\lim_{n\\to\\infty} \\frac{u_n}{u_{n+1}} = e > 1$.)*\n\nBy D'Alembert's Ratio Test, the series **converges**.\n*(Note: The constant $(2)^2 = 4$ cancels in $\\frac{u_{n+1}}{u_n}$; even if $(2)^n$ were intended instead of $(2)^2$, the ratio limit would be $\\frac{2}{e} < 1$, which likewise converges.)*\n\n**Final Answer:** Since $\\lim_{n\\to\\infty} \\frac{u_{n+1}}{u_n} = \\frac{1}{e} < 1$, the series $\\sum \\frac{n!(2)^2}{n^n}$ **converges** by D'Alembert's Ratio Test.",
+      "commonMistakes": "Simplify $\\frac{(n+1)!}{n!} = n + 1$ and cancel it against one factor of $(n+1)$ in $(n+1)^{n+1}$ before recognizing the standard limit $\\lim_{n\\to\\infty}\\left(1 + \\frac{1}{n}\\right)^n = e$."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Higher-Order Linear Differential Equations",
+      "topic": "Homogeneous Constant-Coefficient ODEs",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve $(D^4 + 4)y = 0$, where $D = \\frac{d}{dx}$.",
+      "solutionMarkdown": "The auxiliary equation is:\n$$m^4 + 4 = 0$$\n\nFactor by completing the square (Sophie Germain identity):\n$$m^4 + 4 = (m^2 + 2)^2 - 4m^2 = (m^2 - 2m + 2)(m^2 + 2m + 2) = 0$$\n\nSolve each quadratic factor:\n1. $m^2 - 2m + 2 = 0 \\implies m = \\frac{2 \\pm \\sqrt{4 - 8}}{2} = 1 \\pm i$\n2. $m^2 + 2m + 2 = 0 \\implies m = \\frac{-2 \\pm \\sqrt{4 - 8}}{2} = -1 \\pm i$\n\nSince the four roots are complex conjugate pairs $\\alpha \\pm i\\beta$ with $\\alpha = \\pm 1$ and $\\beta = 1$, the general solution is:\n$$y = e^x(c_1 \\cos x + c_2 \\sin x) + e^{-x}(c_3 \\cos x + c_4 \\sin x)$$\n\n**Final Answer:** $y = e^x(c_1 \\cos x + c_2 \\sin x) + e^{-x}(c_3 \\cos x + c_4 \\sin x)$.",
+      "commonMistakes": "Do not treat $m^4 + 4 = 0$ as having purely imaginary roots $\\pm 2i$; use $m^4 + 4 = (m^2 + 2)^2 - (2m)^2$ (or polar $4e^{i(\\pi + 2k\\pi)}$) to obtain all four roots $\\pm 1 \\pm i$."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Analytic Functions & Complex Integration",
+      "topic": "Contour Integration & Cauchy's Theorem",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int_C (z - a)^n\\, dz$, where $C$ is the circle with center $a$ and radius $r$. Discuss the case when $n = -1$.",
+      "solutionMarkdown": "Assuming $n$ is an integer and $C$ is positively (counter-clockwise) oriented, the circle $|z - a| = r$ can be parametrized as:\n$$z - a = r e^{i\\theta} \\implies z = a + r e^{i\\theta}, \\quad dz = i r e^{i\\theta}\\, d\\theta, \\quad 0 \\le \\theta \\le 2\\pi$$\n\nSubstituting into the contour integral:\n$$\\int_C (z - a)^n\\, dz = \\int_0^{2\\pi} (r e^{i\\theta})^n \\cdot (i r e^{i\\theta})\\, d\\theta = i r^{n+1} \\int_0^{2\\pi} e^{i(n+1)\\theta}\\, d\\theta$$\n\n### Case 1: $n \\neq -1$ ($n \\in \\mathbb{Z}$)\nSince $n + 1 \\neq 0$:\n$$\\int_C (z - a)^n\\, dz = i r^{n+1} \\left[\\frac{e^{i(n+1)\\theta}}{i(n+1)}\\right]_0^{2\\pi} = \\frac{r^{n+1}}{n+1} \\left(e^{i2\\pi(n+1)} - 1\\right)$$\nBecause $n + 1$ is a non-zero integer, $e^{i2\\pi(n+1)} = \\cos(2\\pi(n+1)) + i\\sin(2\\pi(n+1)) = 1$, so:\n$$\\int_C (z - a)^n\\, dz = 0 \\quad (n \\neq -1)$$\n*(Note: For $n \\ge 0$, $(z-a)^n$ is analytic everywhere inside and on $C$, so the zero value also follows directly from Cauchy's Integral Theorem.)*\n\n### Case 2: $n = -1$\nWhen $n = -1$, $e^{i(n+1)\\theta} = e^0 = 1$ and $r^{n+1} = r^0 = 1$:\n$$\\int_C (z - a)^{-1}\\, dz = \\int_C \\frac{dz}{z - a} = i \\int_0^{2\\pi} 1\\, d\\theta = 2\\pi i$$\nNotice that for $n = -1$, the integral equals $2\\pi i$ regardless of the radius $r > 0$ or the center $a$, which aligns with Cauchy's Integral Formula ($2\\pi i \\cdot f(a)$ for $f(z) = 1$).\n\n**Final Answer:** $\\int_C (z - a)^n\\, dz = \\begin{cases} 0, & n \\neq -1 \\text{ (integer)} \\\\ 2\\pi i, & n = -1 \\end{cases}$.",
+      "commonMistakes": "Never plug $n = -1$ into $\\frac{e^{i(n+1)\\theta}}{i(n+1)}$; handle $n = -1$ separately before integrating because division by $n + 1 = 0$ is undefined."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Vector Calculus",
+      "topic": "Surface Integrals & Gauss's Divergence Theorem",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Show that $\\iint_S \\vec{F} \\cdot \\hat{n}\\, ds = \\frac{3}{2}$, where $\\vec{F} = 4xz\\hat{i} - y^2\\hat{j} + yz\\hat{k}$ and $S$ is the surface bounded by the planes $x = 0$, $x = 1$, $y = 0$, $y = 1$, $z = 0$, $z = 1$.",
+      "solutionMarkdown": "Since $S$ is the closed boundary of the unit cube $V = [0, 1] \\times [0, 1] \\times [0, 1]$, we can apply **Gauss's Divergence Theorem**:\n$$\\iint_S \\vec{F} \\cdot \\hat{n}\\, ds = \\iiint_V (\\nabla \\cdot \\vec{F})\\, dV$$\n\n### 1. Compute Divergence $\\nabla \\cdot \\vec{F}$\nGiven $\\vec{F} = F_1\\hat{i} + F_2\\hat{j} + F_3\\hat{k}$ with $F_1 = 4xz$, $F_2 = -y^2$, and $F_3 = yz$:\n$$\\nabla \\cdot \\vec{F} = \\frac{\\partial (4xz)}{\\partial x} + \\frac{\\partial (-y^2)}{\\partial y} + \\frac{\\partial (yz)}{\\partial z} = 4z - 2y + y = 4z - y$$\n\n### 2. Evaluate Triple Integral over $V$\n$$\\iint_S \\vec{F} \\cdot \\hat{n}\\, ds = \\int_0^1 \\int_0^1 \\int_0^1 (4z - y)\\, dx\\, dy\\, dz$$\nIntegrating with respect to $x$ from $0$ to $1$:\n$$= \\int_0^1 \\int_0^1 (4z - y)\\, dy\\, dz$$\nIntegrating with respect to $y$ from $0$ to $1$:\n$$= \\int_0^1 \\left[4zy - \\frac{y^2}{2}\\right]_0^1 dz = \\int_0^1 \\left(4z - \\frac{1}{2}\\right) dz$$\nIntegrating with respect to $z$ from $0$ to $1$:\n$$= \\left[2z^2 - \\frac{1}{2}z\\right]_0^1 = 2 - \\frac{1}{2} = \\frac{3}{2}$$\n\n(Alternatively, summing the direct flux integrals across the six faces $x=0,1$, $y=0,1$, $z=0,1$ yields $2 - 1 + \\frac{1}{2} = \\frac{3}{2}$, confirming the theorem.)\n\n**Final Answer:** $\\iint_S \\vec{F} \\cdot \\hat{n}\\, ds = \\frac{3}{2}$ (hence proved).",
+      "commonMistakes": "Check signs when computing $\\frac{\\partial (-y^2)}{\\partial y} = -2y$, and use Gauss's Divergence Theorem rather than evaluating six separate face integrals unless asked to verify."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Infinite Series & Fourier Series",
+      "topic": "Power Series Convergence & Interval",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Test the convergence of the series: $\\sum \\frac{\\sqrt{n}}{\\sqrt{n^2 + 1}} x^n$.",
+      "solutionMarkdown": "Let $u_n = \\frac{\\sqrt{n}}{\\sqrt{n^2 + 1}} x^n$ ($n \\ge 1$).\n\n### 1. Apply D'Alembert's Ratio Test\nFor $x \\neq 0$:\n$$\\left|\\frac{u_{n+1}}{u_n}\\right| = \\sqrt{\\frac{n + 1}{n}} \\cdot \\sqrt{\\frac{n^2 + 1}{(n + 1)^2 + 1}}\\, |x| = \\sqrt{1 + \\frac{1}{n}} \\cdot \\sqrt{\\frac{1 + \\frac{1}{n^2}}{\\left(1 + \\frac{1}{n}\\right)^2 + \\frac{1}{n^2}}}\\, |x|$$\nTaking the limit as $n \\to \\infty$:\n$$\\lim_{n\\to\\infty} \\left|\\frac{u_{n+1}}{u_n}\\right| = 1 \\cdot 1 \\cdot |x| = |x|$$\n\nBy the Ratio Test:\n- If $|x| < 1$, the series **converges absolutely**.\n- If $|x| > 1$, the series **diverges**.\n- The Ratio Test fails when $|x| = 1$ ($x = 1$ and $x = -1$).\n\n### 2. Endpoint $x = 1$\nAt $x = 1$, $u_n = \\frac{\\sqrt{n}}{\\sqrt{n^2 + 1}}$. Choose the comparison series $\\sum v_n = \\sum \\frac{1}{\\sqrt{n}} = \\sum \\frac{1}{n^{1/2}}$:\n$$\\lim_{n\\to\\infty} \\frac{u_n}{v_n} = \\lim_{n\\to\\infty} \\frac{n}{\\sqrt{n^2 + 1}} = \\lim_{n\\to\\infty} \\frac{1}{\\sqrt{1 + \\frac{1}{n^2}}} = 1 \\neq 0$$\nSince $\\sum \\frac{1}{n^{1/2}}$ is a $p$-series with $p = \\frac{1}{2} \\le 1$, it diverges, so $\\sum u_n$ **diverges** at $x = 1$ by the Limit Comparison Test.\n\n### 3. Endpoint $x = -1$\nAt $x = -1$, $u_n = (-1)^n a_n$, where $a_n = \\frac{\\sqrt{n}}{\\sqrt{n^2 + 1}} > 0$.\n- Consider $g(t) = \\frac{t}{t^2 + 1}$ for $t \\ge 1$: $g'(t) = \\frac{1 - t^2}{(t^2 + 1)^2} \\le 0$ for $t \\ge 1$, so $a_n = \\sqrt{g(n)}$ is strictly decreasing for $n \\ge 1$.\n- $\\lim_{n\\to\\infty} a_n = \\lim_{n\\to\\infty} \\frac{1}{\\sqrt{n + 1/n}} = 0$.\n\nBy **Leibniz's Alternating Series Test**, the series **converges conditionally** at $x = -1$ (and converges trivially at $x = 0$).\n\n**Final Answer:** The series **converges** for $-1 \\le x < 1$ (absolutely for $|x| < 1$, conditionally at $x = -1$; for positive $x$, converges for $0 \\le x < 1$) and **diverges** for $x \\ge 1$ or $x < -1$.",
+      "commonMistakes": "Check both $x = 1$ and $x = -1$ when $|x| = 1$: note $\\frac{\\sqrt{n}}{\\sqrt{n^2+1}} \\sim n^{-1/2}$ (divergent $p$-series at $x = 1$), not $n^{-1}$, while at $x = -1$ Leibniz's test gives conditional convergence."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Higher-Order Linear Differential Equations",
+      "topic": "Cauchy-Euler Differential Equations",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Solve $(x^2 D^2 - 4xD + 6)y = -x^2 \\sin x$.",
+      "solutionMarkdown": "### 1. Complementary Function ($y_c$)\nFor the homogeneous equation $(x^2 D^2 - 4xD + 6)y = 0$, substitute $x = e^z$ ($z = \\log x$) and $\\theta = \\frac{d}{dz}$, using $xD = \\theta$ and $x^2D^2 = \\theta(\\theta - 1)$:\n$$\\left[\\theta(\\theta - 1) - 4\\theta + 6\\right]y = (\\theta^2 - 5\\theta + 6)y = 0$$\nFactor the auxiliary equation:\n$$m^2 - 5m + 6 = (m - 2)(m - 3) = 0 \\implies m = 2, 3$$\nThus $y_1 = x^2$ and $y_2 = x^3$, giving:\n$$y_c = c_1 x^2 + c_2 x^3$$\n\n### 2. Particular Integral ($y_p$) via Variation of Parameters\nDivide the differential equation by $x^2$ ($x > 0$) to put it into standard form:\n$$y'' - \\frac{4}{x} y' + \\frac{6}{x^2} y = -\\sin x, \\quad \\text{so } R(x) = -\\sin x$$\n\nCompute the Wronskian of $y_1 = x^2$ and $y_2 = x^3$:\n$$W = \\begin{vmatrix} x^2 & x^3 \\\\ 2x & 3x^2 \\end{vmatrix} = 3x^4 - 2x^4 = x^4$$\n\nThen $y_p = u_1(x) y_1 + u_2(x) y_2$, where:\n$$u_1(x) = -\\int \\frac{y_2 R(x)}{W}\\, dx = -\\int \\frac{x^3(-\\sin x)}{x^4}\\, dx = \\int \\frac{\\sin x}{x}\\, dx = \\operatorname{Si}(x)$$\n$$u_2(x) = \\int \\frac{y_1 R(x)}{W}\\, dx = \\int \\frac{x^2(-\\sin x)}{x^4}\\, dx = -\\int \\frac{\\sin x}{x^2}\\, dx$$\n\nIntegrate $\\int \\frac{\\sin x}{x^2}\\, dx$ by parts ($u = \\sin x$, $dv = x^{-2} dx$):\n$$\\int \\frac{\\sin x}{x^2}\\, dx = -\\frac{\\sin x}{x} + \\int \\frac{\\cos x}{x}\\, dx = -\\frac{\\sin x}{x} + \\operatorname{Ci}(x)$$\nHence:\n$$u_2(x) = \\frac{\\sin x}{x} - \\int \\frac{\\cos x}{x}\\, dx = \\frac{\\sin x}{x} - \\operatorname{Ci}(x)$$\n\nMultiply and combine:\n$$y_p = x^2 \\int \\frac{\\sin x}{x}\\, dx + x^3 \\left(\\frac{\\sin x}{x} - \\int \\frac{\\cos x}{x}\\, dx\\right)$$\n$$y_p = x^2 \\sin x + x^2 \\int \\frac{\\sin x}{x}\\, dx - x^3 \\int \\frac{\\cos x}{x}\\, dx = x^2 \\sin x + x^2 \\operatorname{Si}(x) - x^3 \\operatorname{Ci}(x)$$\n\n*(Note: Because the printed RHS is $-x^2 \\sin x$ rather than $-x^4 \\sin x$ or $-x^2 \\sin(\\log x)$, the exact particular integral involves the standard non-elementary sine/cosine integrals $\\operatorname{Si}(x) = \\int \\frac{\\sin x}{x}\\,dx$ and $\\operatorname{Ci}(x) = \\int \\frac{\\cos x}{x}\\,dx$.)*\n\n### 3. General Solution\n$$y = c_1 x^2 + c_2 x^3 + x^2 \\sin x + x^2 \\int \\frac{\\sin x}{x}\\, dx - x^3 \\int \\frac{\\cos x}{x}\\, dx$$\n\n**Final Answer:** $y = c_1 x^2 + c_2 x^3 + x^2\\sin x + x^2\\operatorname{Si}(x) - x^3\\operatorname{Ci}(x)$ (where $\\operatorname{Si}(x) = \\int \\frac{\\sin x}{x}\\, dx$ and $\\operatorname{Ci}(x) = \\int \\frac{\\cos x}{x}\\, dx$).",
+      "commonMistakes": "Do NOT apply the constant-coefficient shortcut $D^2 \\to -1$ to $-x^2 \\sin x$ in a Cauchy-Euler equation (and do not forget to divide by $x^2$ so $R(x) = -\\sin x$ before applying Variation of Parameters)."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Conformal Mapping & Bilinear Transformations",
+      "topic": "Bilinear (Möbius) Transformation & Image Mapping",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the bilinear transformation which maps the points $z = 1, i, -1$ into the points $w = i, 0, -i$. Hence find the image of $|z| < 1$.",
+      "solutionMarkdown": "### 1. Determine the Bilinear Transformation\nLet $(z_1, z_2, z_3) = (1, i, -1)$ map to $(w_1, w_2, w_3) = (i, 0, -i)$. By invariance of the cross-ratio:\n$$\\frac{(w - w_1)(w_2 - w_3)}{(w - w_3)(w_2 - w_1)} = \\frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)}$$\n\nSubstitute the given points:\n$$\\frac{(w - i)(0 - (-i))}{(w - (-i))(0 - i)} = \\frac{(z - 1)(i - (-1))}{(z - (-1))(i - 1)}$$\n$$\\frac{(w - i)(i)}{(w + i)(-i)} = \\frac{(z - 1)(i + 1)}{(z + 1)(i - 1)}$$\n\nSimplify the left-hand side ($\\frac{i}{-i} = -1$) and simplify $\\frac{i + 1}{i - 1} = \\frac{(1 + i)(-1 - i)}{(-1)^2 + 1^2} = \\frac{-2i}{2} = -i$:\n$$-\\frac{w - i}{w + i} = -i \\frac{z - 1}{z + 1} \\implies \\frac{w - i}{w + i} = i \\frac{z - 1}{z + 1}$$\n\nAlternatively, applying componendo and dividendo (or cross-multiplying):\n$$(w - i)(z + 1) = i(z - 1)(w + i)$$\n$$wz + w - iz - i = iwz - z - iw + 1$$\n$$w(z + 1 - iz + i) = iz + i - z + 1$$\nNote that $z(1 - i) + (1 + i) = (1 - i)(z + i)$ (since $(1-i)i = i + 1$) and $z(-1 + i) + (1 + i) = (1 - i)(-z + i)$ (since $(1-i)i = 1+i$):\n$$w = \\frac{i - z}{i + z} = \\frac{-z + i}{z + i}$$\n\n**Verification:**\n- $z = 1 \\implies w = \\frac{i - 1}{i + 1} = \\frac{(i-1)(1-i)}{2} = i$\n- $z = i \\implies w = \\frac{i - i}{2i} = 0$\n- $z = -1 \\implies w = \\frac{i + 1}{i - 1} = -i$\n\n### 2. Find the Image of $|z| < 1$\nSolve $w = \\frac{i - z}{i + z}$ for $z$ in terms of $w$:\n$$w(i + z) = i - z \\implies z(w + 1) = i(1 - w) \\implies z = i\\frac{1 - w}{1 + w}$$\n\nImpose $|z| < 1$:\n$$\\left|i\\frac{1 - w}{1 + w}\\right| < 1 \\implies |1 - w| < |1 + w|$$\nLet $w = u + iv$ ($u, v \\in \\mathbb{R}$):\n$$(1 - u)^2 + v^2 < (1 + u)^2 + v^2$$\n$$1 - 2u + u^2 + v^2 < 1 + 2u + u^2 + v^2 \\implies -4u < 0 \\implies u > 0$$\n\nThus, the open unit disk $|z| < 1$ maps to the open right half-plane $\\operatorname{Re}(w) > 0$.\n\n**Final Answer:** The required bilinear transformation is $w = \\frac{i - z}{i + z}$, and the image of $|z| < 1$ is the right half-plane $\\operatorname{Re}(w) > 0$ ($u > 0$).",
+      "commonMistakes": "Always verify all three mapped points $z_1, z_2, z_3$ after solving for $w(z)$, and invert to express $z$ in terms of $w$ before substituting into $|z| < 1$."
+    }
+  ]
+}

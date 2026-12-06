@@ -1,0 +1,125 @@
+{
+  "driveId": "1KtMpGgpXOpayuM_a6z_z9QJRggrOfoFn",
+  "clusterId": "chemistry_c9",
+  "subjectSlug": "chemistry",
+  "subjectTitle": "Chemistry",
+  "courseTitle": "Chemistry",
+  "courseCode": "TE7694",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-18",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Hardness Unit Conversion",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Convert 35 °Cl to °Fr?",
+      "solutionMarkdown": "### Conversion Relation\n$$1\\text{ ppm} = 0.07\\ ^\\circ\\text{Cl} = 0.1\\ ^\\circ\\text{Fr} \\implies 1\\ ^\\circ\\text{Cl} = \\frac{10}{7}\\ ^\\circ\\text{Fr}$$\n\n### Calculation\n1. Convert $^\\circ\\text{Cl}$ to ppm:\n   $$35\\ ^\\circ\\text{Cl} = \\frac{35}{0.07}\\text{ ppm} = 500\\text{ ppm}$$\n2. Convert ppm to $^\\circ\\text{Fr}$:\n   $$500\\text{ ppm} = 500 \\times 0.1\\ ^\\circ\\text{Fr} = 50\\ ^\\circ\\text{Fr}$$\n*(Note: Using $1\\ ^\\circ\\text{Cl} = 1.43\\ ^\\circ\\text{Fr}$ gives $35 \\times 1.43 = 50.05\\ ^\\circ\\text{Fr}$.)*\n\n**Final Answer:** $35\\ ^\\circ\\text{Cl} = 50\\ ^\\circ\\text{Fr}$.",
+      "commonMistakes": "Multiply °Cl by 10/7 (~1.43), not divide by it, because 1 °Cl is larger than 1 °Fr."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Boiler Corrosion by Dissolved Oxygen",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the chemical equations of corrosion of boilers by D.O. and How to prevent it?",
+      "solutionMarkdown": "### Chemical Equations (Dissolved Oxygen — D.O.)\n$$2\\text{Fe} + 2\\text{H}_2\\text{O} + \\text{O}_2 \\rightarrow 2\\text{Fe(OH)}_2$$\n$$4\\text{Fe(OH)}_2 + \\text{O}_2 \\rightarrow 2(\\text{Fe}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O})\\text{ (Rust)}$$\n\n### Prevention\n1. **Chemical Scavengers:** Adding hydrazine ($\\text{N}_2\\text{H}_4 + \\text{O}_2 \\rightarrow \\text{N}_2\\uparrow + 2\\text{H}_2\\text{O}$) or sodium sulphite ($2\\text{Na}_2\\text{SO}_3 + \\text{O}_2 \\rightarrow 2\\text{Na}_2\\text{SO}_4$).\n2. **Mechanical Deaeration:** Pre-heating and spraying feed water through perforated plates under vacuum.\n\n**Final Answer:** D.O. rusts boiler iron via $2\\text{Fe} + 2\\text{H}_2\\text{O} + \\text{O}_2 \\rightarrow 2\\text{Fe(OH)}_2$ and $4\\text{Fe(OH)}_2 + \\text{O}_2 \\rightarrow 2(\\text{Fe}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O})$; prevented by mechanical deaeration and hydrazine/$\\text{Na}_2\\text{SO}_3$ scavenging.",
+      "commonMistakes": "Recognize that 'D.O.' stands for Dissolved Oxygen, and write both the oxidation reactions and a balanced scavenger prevention equation."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Hardness Calculation from Ions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Calculate the total hardness of water sample containing the following ions:\nMgCl2 = 47.5 ppm, Ca(HCO3)2 = 81 ppm, CaSO4 = 68 ppm, CaCO3 = 20 ppm, NaCl = 10 ppm",
+      "solutionMarkdown": "### Step 1: Convert Each Salt to $\\text{CaCO}_3$ Equivalent\n| Salt | Concentration (ppm) | Molar Mass (g/mol) | Factor ($100/M$) | $\\text{CaCO}_3$ Eq. (ppm) |\n| :--- | :---: | :---: | :---: | :---: |\n| $\\text{MgCl}_2$ | $47.5$ | $95$ | $100/95$ | $50$ |\n| $\\text{Ca(HCO}_3)_2$ | $81$ | $162$ | $100/162$ | $50$ |\n| $\\text{CaSO}_4$ | $68$ | $136$ | $100/136$ | $50$ |\n| $\\text{CaCO}_3$ | $20$ | $100$ | $100/100$ | $20$ |\n| $\\text{NaCl}$ | $10$ | — | $0$ (no hardness) | $0$ |\n\n### Step 2: Total Hardness\n$$\\text{Total Hardness} = 50 + 50 + 50 + 20 + 0 = 170\\text{ ppm}$$\n*(Note: If $\\text{CaCO}_3$ is considered insoluble and excluded, Total Hardness $= 150\\text{ ppm}$.)*\n\n**Final Answer:** Total Hardness $= 170\\text{ ppm}$ (excluding $\\text{NaCl}$ which does not cause hardness).",
+      "commonMistakes": "Never include NaCl in hardness calculations—monovalent Na+ salts do not cause water hardness."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "EDTA Hardness Titration",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "100 mg of CaCO3 was dissolved 500 mL with distilled water to prepare the standard hard water. 50 mL of the water sample solution required 25 mL of EDTA solution for titration. 100 mL of hard water sample required 25 mL of EDTA. After boiling and filtering, the same water sample required 15 mL of EDTA solution. Calculate the Temporary hardness of the water sample in ppm (mg/L).",
+      "solutionMarkdown": "**Note on wording:** \"50 mL of the water sample solution\" refers to $50\\text{ mL}$ of Standard Hard Water (SHW), while \"100 mL of hard water sample\" is the unknown test water sample.\n\n### Step 1: Strength of Standard Hard Water (SHW)\n$$\\text{Strength of SHW} = \\frac{100\\text{ mg}}{500\\text{ mL}} = 0.2\\text{ mg/mL of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 2: Standardization of EDTA\n$50\\text{ mL}$ of SHW contains $50 \\times 0.2 = 10\\text{ mg}$ of $\\text{CaCO}_3$ eq. and consumes $25\\text{ mL}$ of EDTA:\n$$1\\text{ mL EDTA} \\equiv \\frac{10}{25} = 0.4\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 3: Total & Permanent Hardness\n- **Total Hardness** ($100\\text{ mL}$ sample $\\to 25\\text{ mL}$ EDTA):\n  $$\\text{Total Hardness} = \\frac{25 \\times 0.4}{100} \\times 1000 = 100\\text{ ppm}$$\n- **Permanent Hardness** ($100\\text{ mL}$ boiled sample $\\to 15\\text{ mL}$ EDTA):\n  $$\\text{Permanent Hardness} = \\frac{15 \\times 0.4}{100} \\times 1000 = 60\\text{ ppm}$$\n\n### Step 4: Temporary Hardness\n$$\\text{Temporary Hardness} = \\text{Total Hardness} - \\text{Permanent Hardness} = 100 - 60 = 40\\text{ ppm (mg/L)}$$\n\n**Final Answer:** Temporary Hardness $= 40\\text{ ppm (mg/L)}$.",
+      "commonMistakes": "Note carefully that this question asks for TEMPORARY hardness (100 - 60 = 40 ppm), not total or permanent hardness."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Free-Radical Polymerization of Polyethylene",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the step-wise synthesis mechanism of polyethylene using free radical mechanism?",
+      "solutionMarkdown": "Free-radical polymerization of ethylene (producing branched **LDPE** at high pressure and $200^\\circ\\text{C}$) uses a peroxide initiator such as benzoyl peroxide ($\\text{R}-\\text{O}-\\text{O}-\\text{R}$):\n\n1. **Chain Initiation:**\n   - Homolytic cleavage of peroxide produces free radicals:\n     $$\\text{R}-\\text{O}-\\text{O}-\\text{R} \\xrightarrow{\\Delta} 2\\text{R}-\\text{O}^\\bullet \\quad (\\text{or } 2\\text{R}^\\bullet)$$\n   - Radical adds to ethylene $\\pi$-bond:\n     $$\\text{R}^\\bullet + \\text{CH}_2=\\text{CH}_2 \\rightarrow \\text{R}-\\text{CH}_2-\\dot{\\text{C}}\\text{H}_2$$\n2. **Chain Propagation:**\n   Successive homolytic additions extend the radical chain:\n   $$\\text{R}-\\text{CH}_2-\\dot{\\text{C}}\\text{H}_2 + n\\,\\text{CH}_2=\\text{CH}_2 \\rightarrow \\text{R}-(\\text{CH}_2-\\text{CH}_2)_n-\\text{CH}_2-\\dot{\\text{C}}\\text{H}_2$$\n3. **Chain Termination:**\n   - **By Coupling (Recombination):** Two growing radicals join:\n     $$\\text{M}_n^\\bullet + \\text{M}_m^\\bullet \\rightarrow \\text{M}_n-\\text{M}_m$$\n   - **By Disproportionation:** H-transfer creates one saturated and one unsaturated chain end:\n     $$\\text{R}-(\\text{CH}_2)_k-\\text{CH}_2-\\dot{\\text{C}}\\text{H}_2 + \\dot{\\text{C}}\\text{H}_2-\\text{CH}_2-(\\text{CH}_2)_m-\\text{R} \\rightarrow \\text{R}-(\\text{CH}_2)_k-\\text{CH}_2-\\text{CH}_3 + \\text{CH}_2=\\text{CH}-(\\text{CH}_2)_m-\\text{R}$$\n\n**Final Answer:** Free-radical PE synthesis proceeds via peroxide homolysis and radical initiation, chain propagation across $\\text{CH}_2=\\text{CH}_2$, and termination by coupling or disproportionation.",
+      "commonMistakes": "Include radical dots (•) on intermediate chain ends and show both termination modes (coupling and disproportionation)."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Classification of Polymers by Structure",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Discuss the classification of polymer on the basis of structure with examples.",
+      "solutionMarkdown": "1. **Linear Polymers:** Long straight chains without branches; high packing density, high tensile strength, high melting point. *Examples:* HDPE, PVC, Nylon-6,6.\n2. **Branched-Chain Polymers:** Main polymer chains carry side branches; irregular packing gives lower density and lower melting point. *Examples:* LDPE, Amylopectin.\n3. **Cross-Linked (Network) Polymers:** Covalent bonds bridge adjacent chains into a rigid 3D network; hard, brittle, and infusible. *Examples:* Bakelite, Melamine, Vulcanized rubber.\n\n**Final Answer:** Based on structure, polymers are **Linear** (HDPE, PVC), **Branched** (LDPE), or **Cross-Linked/Network** (Bakelite, vulcanized rubber).",
+      "commonMistakes": "Briefly explain how chain packing differentiates linear vs branched properties alongside valid examples."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Glass Transition Temperature & Polymer Properties",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following options are correct and why?\na) Tg ∝ Inter molecular forces\nb) Tg ∝ 1/chain mobility\nc) Cellulose acetate is a semi synthetic polymer\nd) Linear polymers have high melting point than branched polymers",
+      "solutionMarkdown": "**All four options (a, b, c, and d) are CORRECT:**\n- **a) Correct ($T_g \\propto \\text{Intermolecular forces}$):** Stronger intermolecular attractions (H-bonding, dipole-dipole forces) restrict polymer chain movement, requiring more thermal energy to enter the rubbery state, thus raising $T_g$.\n- **b) Correct ($T_g \\propto 1/\\text{chain mobility}$):** Greater chain flexibility/mobility allows segmental motion at lower temperatures (lower $T_g$), whereas stiff/bulky backbones reduce mobility and raise $T_g$.\n- **c) Correct:** Cellulose acetate is synthesized by chemically acetylating natural cellulose (a natural polymer modified chemically $\\rightarrow$ semi-synthetic).\n- **d) Correct:** Linear polymer chains pack closely and regularly with stronger van der Waals interactions and higher crystallinity than branched chains, giving linear polymers (e.g., HDPE) a higher melting point than branched polymers (e.g., LDPE).\n\n**Final Answer:** **All four statements (a), (b), (c), and (d) are correct** because stronger intermolecular forces and lower chain mobility raise $T_g$, cellulose acetate is chemically modified natural cellulose, and tight packing in linear polymers raises $T_m$.",
+      "commonMistakes": "Do not assume at least one option must be false—verify each statement chemically; all four statements (a–d) are true here."
+    }
+  ]
+}

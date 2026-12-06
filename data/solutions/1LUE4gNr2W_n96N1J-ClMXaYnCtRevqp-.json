@@ -1,0 +1,112 @@
+{
+  "driveId": "1LUE4gNr2W_n96N1J-ClMXaYnCtRevqp-",
+  "clusterId": "programming-paradigms_c2",
+  "subjectSlug": "programming-paradigms",
+  "subjectTitle": "Programming Paradigms",
+  "courseTitle": "Programming Paradigms",
+  "courseCode": "T7512",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-10-10",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "Answer any Five Questions (printed Max Marks: 10; question table lists 5 marks each for Q1, Q2, Q4, Q5, Q6 with Q3 marks cell blank, inferred as 5 — total 25 across any 5 scaled to 10).",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "topic": "Polymorphism and Virtual Functions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define polymorphism. Explain the types of polymorphism in C++ with suitable examples.",
+      "solutionMarkdown": "**Polymorphism** (\"many forms\") is an OOP capability allowing a single interface (function name, operator, or base-class pointer) to behave differently depending on the operand types or the runtime object type.\n\n### Types of Polymorphism in C++\n\n1. **Compile-Time (Static) Polymorphism** — Resolved at compile time (**Early Binding**):\n   - **Function Overloading:** Multiple functions in the same scope share a name with different parameter lists.\n     ```cpp\n     int add(int a, int b) { return a + b; }\n     double add(double a, double b) { return a + b; }\n     ```\n   - **Operator Overloading:** Redefining built-in operators (`+`, `<<`, `++`) for user-defined classes.\n\n2. **Runtime (Dynamic) Polymorphism** — Resolved at runtime (**Late Binding**) via **`virtual` functions** and base-class pointers/references:\n   ```cpp\n   #include <iostream>\n   using namespace std;\n\n   class Shape {\n   public:\n       virtual void draw() const { cout << \"Drawing Shape\\n\"; }\n       virtual ~Shape() = default;\n   };\n   class Circle : public Shape {\n   public:\n       void draw() const override { cout << \"Drawing Circle\\n\"; }\n   };\n\n   int main() {\n       Shape* ptr = new Circle();\n       ptr->draw(); // Runtime dispatch -> prints \"Drawing Circle\"\n       delete ptr;\n   }\n   ```\n\n**Final Answer:** Polymorphism lets one interface take multiple forms, categorized in C++ into **Compile-Time Polymorphism** (function & operator overloading) and **Runtime Polymorphism** (`virtual` function overriding via base pointers/references).",
+      "commonMistakes": "Function overriding **without** the `virtual` keyword performs static early binding on the pointer type, not true runtime polymorphism."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "topic": "Function Overloading Rules",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "State the rules for function overloading in C++. Write an example showing overloading of member functions with different argument lists.",
+      "solutionMarkdown": "**Function overloading** lets multiple functions in the same scope share the same name provided the compiler can unambiguously distinguish each call from its argument list.\n\n### Rules for Function Overloading in C++\n1. **Different Number of Parameters:** e.g., `area(int)` vs. `area(int, int)`.\n2. **Different Parameter Types:** e.g., `print(int)` vs. `print(double)`.\n3. **Different Order of Parameter Types:** e.g., `fun(int, double)` vs. `fun(double, int)`.\n4. **Return Type Alone Cannot Overload:** Two functions differing *only* in return type (e.g., `int f(int)` and `double f(int)`) cause a compile error.\n5. **Default Arguments Must Not Create Ambiguity:** Calling `f(5)` when both `f(int)` and `f(int, int=0)` exist is ambiguous.\n6. **Top-level `const` on Value Parameters Is Ignored:** `void f(int)` and `void f(const int)` are identical signatures, though `const` on pointers/references (`const int&` vs `int&`) and `const` member qualifiers can overload.\n\n### Example: Overloading Member Functions\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Calculator {\npublic:\n    int multiply(int a, int b) {\n        return a * b;\n    }\n    int multiply(int a, int b, int c) {       // Different number of args\n        return a * b * c;\n    }\n    double multiply(double a, double b) {     // Different parameter types\n        return a * b;\n    }\n};\n\nint main() {\n    Calculator calc;\n    cout << calc.multiply(3, 4) << \"\\n\";        // 12\n    cout << calc.multiply(2, 3, 4) << \"\\n\";     // 24\n    cout << calc.multiply(2.5, 4.0) << \"\\n\";    // 10\n    return 0;\n}\n```\n\n**Final Answer:** Overloaded functions must differ in parameter **count, types, or order** (never return type alone), as demonstrated by `Calculator::multiply` overloaded for 2 ints, 3 ints, and 2 doubles.",
+      "commonMistakes": "Do not claim functions can be overloaded by changing only the **return type**—C++ overload resolution ignores return types."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "topic": "Inheritance and Access Specifiers",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Discuss how public, private, and protected inheritance affect the visibility of data members. Use a suitable table or diagram to explain.",
+      "solutionMarkdown": "In C++, the **mode of inheritance** (`public`, `protected`, or `private`) controls the maximum visibility that inherited base class members retain inside the derived class and to outside callers.\n\n### Visibility Rules Table\n\n| Member Access in `Base` | `class Derived : public Base` | `class Derived : protected Base` | `class Derived : private Base` |\n| :--- | :--- | :--- | :--- |\n| **`public`** | **`public`** (accessible everywhere) | **`protected`** (Derived & its subclasses only) | **`private`** (Derived only) |\n| **`protected`** | **`protected`** (Derived & its subclasses only) | **`protected`** (Derived & its subclasses only) | **`private`** (Derived only) |\n| **`private`** | **Inaccessible** directly | **Inaccessible** directly | **Inaccessible** directly |\n\n### Visibility Flow Diagram\n```text\nBase Member        public inheritance       protected inheritance     private inheritance\n-----------        ------------------       ---------------------     -------------------\npublic       --->  public               |   protected             |   private\nprotected    --->  protected            |   protected             |   private\nprivate      --->  [hidden / inaccessible directly inside Derived in all three modes]\n```\n\n### Key Takeaways\n1. **`public` inheritance (\"is-a\"):** Preserves `Base`'s public interface for external code and further derived classes.\n2. **`protected` inheritance:** Caps inherited `public` members at `protected`, hiding them from outside callers while keeping them accessible to grandchildren.\n3. **`private` inheritance (\"implemented-in-terms-of\"):** Turns both `public` and `protected` base members into `private` members of `Derived`, blocking access from both outside code and further subclasses.\n4. **Base `private` members:** Never directly accessible in `Derived` regardless of inheritance mode (must be accessed via `Base`'s `public`/`protected` getters/setters or `friend` declarations).\n\n**Final Answer:** `public` inheritance preserves `public`/`protected` visibility, `protected` inheritance downgrades `public` to `protected`, `private` inheritance downgrades both to `private`, and base `private` members remain hidden in all modes.",
+      "commonMistakes": "Be careful to distinguish **visibility inside Derived** from **visibility in subclasses of Derived**—under `private` inheritance, Derived itself can use Base's `public`/`protected` members, but Derived's subclasses cannot."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "topic": "Operator Overloading in C++",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a C++ program to overload prefix and postfix `'++'` operator for an integer class.",
+      "solutionMarkdown": "In C++, prefix `++obj` takes **no arguments** (`operator++()`) and returns a reference to the incremented object, whereas postfix `obj++` takes a **dummy `int` parameter** (`operator++(int)`) and returns the old value captured before incrementing.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Integer {\nprivate:\n    int value;\npublic:\n    Integer(int v = 0) : value(v) {}\n\n    // Prefix ++ (++obj): increments first, returns updated reference\n    Integer& operator++() {\n        ++value;\n        return *this;\n    }\n\n    // Postfix ++ (obj++): saves old copy, increments, returns old copy\n    Integer operator++(int) {\n        Integer temp = *this;\n        value++;\n        return temp;\n    }\n\n    void display() const {\n        cout << \"Value = \" << value << \"\\n\";\n    }\n};\n\nint main() {\n    Integer a(10), b;\n\n    b = ++a;          // Prefix: a becomes 11, b becomes 11\n    cout << \"After prefix ++a: \";\n    a.display();      // Value = 11\n    b.display();      // Value = 11\n\n    b = a++;          // Postfix: b gets 11, then a becomes 12\n    cout << \"After postfix a++: \";\n    a.display();      // Value = 12\n    b.display();      // Value = 11\n    return 0;\n}\n```\n\n**Final Answer:** Prefix increment is overloaded as `Integer& operator++()` (increment then return `*this`), while postfix increment is distinguished by a dummy `int` parameter `Integer operator++(int)` returning the saved pre-increment copy.",
+      "commonMistakes": "Do not forget the dummy `int` parameter in `operator++(int)`—without it, C++ cannot tell prefix and postfix `++` apart."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "topic": "Polymorphism and Virtual Functions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a program using base class pointer and virtual function to demonstrate late binding for displaying student details.",
+      "solutionMarkdown": "**Late binding (dynamic dispatch)** resolves a function call at runtime using the vtable (`vptr`) of the actual object pointed to by a base-class pointer when the base method is declared `virtual`.\n\n```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Person {\nprotected:\n    string name;\n    int age;\npublic:\n    Person(string n, int a) : name(n), age(a) {}\n\n    virtual void display() const { // Enables late binding\n        cout << \"Person -> Name: \" << name << \", Age: \" << age << \"\\n\";\n    }\n    virtual ~Person() = default;\n};\n\nclass Student : public Person {\nprivate:\n    int rollNo;\n    string branch;\npublic:\n    Student(string n, int a, int r, string b)\n        : Person(n, a), rollNo(r), branch(b) {}\n\n    void display() const override { // Overrides base virtual function\n        cout << \"Student -> Name: \" << name\n             << \", Age: \" << age\n             << \", Roll No: \" << rollNo\n             << \", Branch: \" << branch << \"\\n\";\n    }\n};\n\nint main() {\n    Person p(\"Asha\", 40);\n    Student s(\"Rohan\", 19, 101, \"CSE\");\n\n    Person* ptr = &p;\n    ptr->display(); // Calls Person::display() at runtime\n\n    ptr = &s;       // Base pointer holds address of Derived Student object\n    ptr->display(); // Late binding calls Student::display() at runtime\n\n    return 0;\n}\n```\n**Sample Output:**\n```text\nPerson -> Name: Asha, Age: 40\nStudent -> Name: Rohan, Age: 19, Roll No: 101, Branch: CSE\n```\n\n**Final Answer:** Declaring `virtual void display()` in the base class `Person` and overriding it in `Student` causes `ptr->display()` through a `Person*` pointer to invoke `Student::display()` dynamically at runtime.",
+      "commonMistakes": "Match the exact function signature (`const`, parameters) between Base `virtual` and Derived `override`, otherwise Derived hides instead of overriding the virtual function."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "topic": "Operator Overloading in C++",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a C++ program to overload the insertion (`<<`) and extraction (`>>`) operators for a class `Book` having title and price.",
+      "solutionMarkdown": "Because the left-hand operand of `cout << book` and `cin >> book` is a stream object (`ostream` / `istream`), not `Book`, `operator<<` and `operator>>` **must** be overloaded as non-member **`friend`** functions returning stream references for chaining.\n\n```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Book {\nprivate:\n    string title;\n    double price;\npublic:\n    Book() : title(\"\"), price(0.0) {}\n\n    friend istream& operator>>(istream& in, Book& b);\n    friend ostream& operator<<(ostream& out, const Book& b);\n};\n\n// Overloading extraction operator (>>)\nistream& operator>>(istream& in, Book& b) {\n    cout << \"Enter book title: \";\n    getline(in >> ws, b.title);\n    cout << \"Enter book price: \";\n    in >> b.price;\n    return in; // Enables chaining: cin >> b1 >> b2\n}\n\n// Overloading insertion operator (<<)\nostream& operator<<(ostream& out, const Book& b) {\n    out << \"Book[Title: \\\"\" << b.title << \"\\\", Price: \" << b.price << \"]\";\n    return out; // Enables chaining: cout << b1 << endl\n}\n\nint main() {\n    Book b1;\n    cin >> b1;\n    cout << \"Entered Details: \" << b1 << \"\\n\";\n    return 0;\n}\n```\n\n**Final Answer:** Overload `>>` and `<<` as `friend` functions taking `(istream&, Book&)` and `(ostream&, const Book&)` and returning the stream reference to support `cin >> b1` and `cout << b1` chaining.",
+      "commonMistakes": "Never write `operator<<` or `operator>>` as a member function of `Book`—that would invert the call syntax to `book << cout` instead of `cout << book`."
+    }
+  ]
+}

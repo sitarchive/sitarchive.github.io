@@ -1,0 +1,173 @@
+{
+  "driveId": "1f71UsMnH31Gwm1OY0gbuIeXAlNNRA40p",
+  "clusterId": "sensors-and-microcontrollers_c3",
+  "subjectSlug": "sensors-and-microcontrollers",
+  "subjectTitle": "Sensors and Microcontrollers",
+  "courseTitle": "Sensors and Microcontrollers",
+  "courseCode": "0707210307",
+  "examType": "Backlog",
+  "examDate": "2026-06-12",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section A",
+      "rule": "Answer all the questions (Each question carries equal marks).",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section B",
+      "rule": "Answer all the questions (Each question carries equal marks).",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "A1",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+      "topic": "LEDs and Types",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is LED and list types of LED?",
+      "solutionMarkdown": "### 1. Definition of LED\nAn **LED (Light Emitting Diode)** is a two-lead semiconductor PN-junction diode that emits light through **electroluminescence** when forward-biased—electrons recombine with holes across the bandgap and release energy as photons.\n\n### 2. Types of LEDs\n1. **Standard Through-Hole (DIP) LED:** Classic $3\\text{ mm}$/$5\\text{ mm}$ indicator LEDs.\n2. **SMD (Surface-Mount Device) LED:** Compact flat LEDs soldered directly onto PCBs (e.g., strips, displays).\n3. **RGB / Bi-Color & Tri-Color LED:** Integrates Red, Green, and Blue emitters in one package to produce millions of colors.\n4. **High-Power & COB (Chip-on-Board) LED:** High-lumen arrays used in flashlights, streetlights, and automotive headlights.\n5. **Infrared (IR) & Ultraviolet (UV) LED:** Non-visible emitters used in TV remotes, optocouplers, and sterilization/curing.\n6. **OLED (Organic LED):** Flexible organic emissive layers used in modern smartphone and TV displays.\n\n**Final Answer:** An LED is a forward-biased PN-junction semiconductor diode emitting photons via electroluminescence; major types include DIP, SMD, RGB, High-Power/COB, IR/UV, and OLED.",
+      "commonMistakes": "Remember that an LED requires forward bias (anode positive, cathode negative) and an external series current-limiting resistor to avoid burnout."
+    },
+    {
+      "qNo": "A2",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+      "topic": "Computer Networks & IoT",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define computer network. How does a computer network work?",
+      "solutionMarkdown": "### 1. Definition\nA **computer network** is a collection of interconnected computing devices (hosts, sensors, servers, routers, switches) linked via wired or wireless communication media to exchange data and share hardware/software resources.\n\n### 2. How a Computer Network Works\n1. **Packetization & Addressing:** Data is broken into small packets tagged with source and destination addresses (IP and MAC addresses) following standardized **protocols** (TCP/IP).\n2. **Transmission over Media:** Bits are encoded as electrical pulses (Ethernet), light pulses (fiber), or RF waves (Wi-Fi/BLE).\n3. **Switching & Routing:** Local **switches** forward frames within a LAN using MAC addresses, while **routers** inspect IP headers to forward packets hop-by-hop across networks.\n4. **Reassembly & Verification:** The destination checks integrity (checksums/CRC), reassembles packets in sequence, and delivers data to the target application.\n\n**Final Answer:** A computer network interconnects devices to share data and resources by splitting messages into addressed packets, transmitting them over physical media, switching/routing via protocols like TCP/IP, and reassembling them at the receiver.",
+      "commonMistakes": "Explain the end-to-end packet switching workflow (addressing, transmission media, routing/switching, reassembly) rather than giving only a one-line definition."
+    },
+    {
+      "qNo": "A3",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "CO2 Gas Sensors",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a $\\text{CO}_2$ sensor? Give one industrial application.",
+      "solutionMarkdown": "### 1. Definition\nA **$\\text{CO}_2$ (carbon dioxide) sensor** is a gas transducer that measures the concentration of $\\text{CO}_2$ gas (typically in parts per million, $\\text{ppm}$, or volume percentage) using optical **NDIR** ($4.26\\ \\mu\\text{m}$ infrared absorption), **metal-oxide semiconductor** resistance changes, or **electrochemical** reactions.\n\n### 2. Industrial Application\n- **Smart HVAC & Building Automation (Demand-Controlled Ventilation):** Factories, cleanrooms, and commercial warehouses monitor indoor $\\text{CO}_2$ levels continuously; when levels rise above safe thresholds (e.g., $>1000\\text{ ppm}$), microcontrollers automatically modulate fresh-air intake dampers and exhaust fans to safeguard worker health while saving HVAC energy.\n- *(Other valid examples: Controlled-atmosphere greenhouses, food-packaging MAP quality control, and brewery fermentation monitoring.)*\n\n**Final Answer:** A $\\text{CO}_2$ sensor quantifies carbon dioxide concentration (in ppm) via NDIR, semiconductor, or electrochemical sensing; a key industrial application is **demand-controlled HVAC ventilation** in factories and warehouses (or greenhouse/fermentation monitoring).",
+      "commonMistakes": "Name the sensing technology (NDIR/semiconductor) and output unit (ppm) along with a concrete industrial application."
+    },
+    {
+      "qNo": "A4",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+      "topic": "Microcontroller Ports & PWM",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define and list three types of ports.",
+      "solutionMarkdown": "### 1. Definition of a Port\nIn microcontrollers and computing systems, a **port** is a hardware interface (a group of physical pins or connector terminals mapped to internal I/O registers) through which the processor communicates with external sensors, actuators, peripherals, or other systems.\n\n### 2. Three Types of Ports\n1. **Digital I/O (GPIO) Ports:** General-purpose bidirectional pins reading or outputting binary logic levels (`HIGH`/`LOW`), used for LEDs, relays, and push buttons.\n2. **Analog Input Ports (ADC Pins):** Pins routed to an Analog-to-Digital Converter (e.g., `A0`–`A5` on Arduino) to sample continuous sensor voltages (e.g., temperature potentiometers).\n3. **Serial Communication Ports (UART / $\\text{I}^2\\text{C}$ / SPI / USB):** Interfaces that transmit bits sequentially over dedicated data/clock lines to communicate with modules, displays, or host PCs.\n\n**Final Answer:** A port is a physical/register-mapped hardware interface connecting a microcontroller to external peripherals; three primary types are **Digital I/O (GPIO) ports**, **Analog (ADC) input ports**, and **Serial communication ports (UART/$\\text{I}^2\\text{C}$/SPI/USB)**.",
+      "commonMistakes": "Focus on microcontroller/system hardware I/O ports (GPIO, Analog/ADC, Serial/USB) rather than confusing them solely with TCP/UDP network port numbers."
+    },
+    {
+      "qNo": "A5",
+      "part": "Section A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: IoT Applications & Smart Systems",
+      "topic": "Smart Connected Cars",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "List any two modern IoT applications in cars 2.0.",
+      "solutionMarkdown": "Two modern IoT applications in **Cars 2.0** (connected, software-defined, and intelligent vehicles) are:\n\n1. **V2X (Vehicle-to-Everything) & ADAS Collision Avoidance:**\n   - Combines onboard LiDAR, radar, and camera sensors with V2V/V2I wireless alerts to warn drivers (or trigger automatic braking) for blind-spot vehicles, forward collisions, and smart traffic-signal timing.\n\n2. **Predictive Maintenance, Telematics & OTA Updates:**\n   - CAN-bus sensors stream engine temperature, battery health, and tire pressure to cloud analytics platforms to flag faults early, enable stolen-vehicle GPS tracking, and deliver Over-the-Air (OTA) firmware upgrades.\n\n**Final Answer:** Two modern IoT applications in Cars 2.0 are **V2X-assisted ADAS safety** (collision alerts and smart traffic integration) and **real-time vehicle telematics with predictive maintenance / OTA updates**.",
+      "commonMistakes": "Connect each automotive application explicitly to sensors/wireless connectivity (V2X, CAN-bus telemetry, GPS) rather than listing generic infotainment features."
+    },
+    {
+      "qNo": "B1",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+      "topic": "Electrical Circuit Types",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Explain the different types of circuits with suitable diagrams.",
+      "solutionMarkdown": "Electrical circuits are classified both by **continuity/path state** and **component topology**:\n\n### 1. Closed, Open, and Short Circuits\n- **Closed Circuit:** A complete, unbroken conductive loop allowing continuous current flow from source through load.\n- **Open Circuit:** A broken loop (open switch or disconnected wire) where current is zero ($I = 0$).\n- **Short Circuit:** An unintended low-resistance bypass across the supply, causing dangerously high surge current.\n\n```text\nClosed Circuit:        Open Circuit:           Short Circuit:\n+---[ Switch(ON) ]--+  +---/ Switch(OFF) --+   +-------+----------+\n|                   |  |                   |   |       | (Bypass) |\n(+) V            [Load](+) V            [Load] (+) V   |       [Load]\n(-)                 |  (-)                 |   (-)     |          |\n+-------------------+  +-------------------+   +-------+----------+\n```\n\n### 2. Series, Parallel, and Series–Parallel Circuits\n- **Series Circuit:** Components connected end-to-end along a single path; current $I$ is identical everywhere, voltages divide, and $R_{\\text{eq}} = R_1 + R_2$.\n- **Parallel Circuit:** Components connected across the same two nodes; voltage $V$ is identical across branches, currents divide, and $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$.\n- **Series–Parallel (Combination) Circuit:** Combines both series and parallel branches in one network.\n\n```text\nSeries Circuit:            Parallel Circuit:\n+---[ R1 ]---[ R2 ]---+    +----+---[ R1 ]---+----+\n|                     |    |    |            |    |\n(V)                   |   (V)   +---[ R2 ]---+    |\n+---------------------+    +----------------------+\n```\n\n**Final Answer:** Electrical circuits include **Closed**, **Open**, and **Short** circuits (by path continuity) and **Series**, **Parallel**, and **Series–Parallel** circuits (by connection topology), each governing how voltage and current distribute across loads.",
+      "commonMistakes": "Draw clean labeled diagrams for BOTH continuity types (closed/open/short) and topology types (series/parallel) for full 6-mark coverage."
+    },
+    {
+      "qNo": "B2",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+      "topic": "IoT Conceptual Framework & M2M",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss the IoT conceptual framework, technology behind IoT, and explain the role of M2M communication.",
+      "solutionMarkdown": "### 1. IoT Conceptual Framework\nThe standard IoT conceptual framework links physical things to actionable intelligence:\n$$\\text{Physical Object + Controller + Sensor/Actuator} \\longrightarrow \\text{Connectivity/Gateway} \\longrightarrow \\text{Cloud/Data Analytics} \\longrightarrow \\text{Applications/Services}$$\n1. **Perception / Sensing Layer:** Sensors gather physical parameters; actuators execute physical actions.\n2. **Network / Gateway Layer:** Aggregates local sensor links and routes telemetry securely to servers.\n3. **Processing / Cloud Layer:** Stores, cleans, and runs analytics/ML rules on incoming streams.\n4. **Application Layer:** Delivers dashboards, mobile alerts, and automated control commands.\n\n### 2. Core Enabling Technologies Behind IoT\n- **Sensors & Low-Power MCUs:** MEMS sensors, RFID/NFC tags, ESP8266/ESP32, ARM Cortex-M.\n- **Communication Protocols:** Short-range (BLE, Zigbee, Wi-Fi), LPWAN (LoRaWAN, NB-IoT), and lightweight messaging (MQTT, CoAP, IPv6/6LoWPAN).\n- **Cloud, Edge Computing & AI Analytics:** Scalable time-series storage and anomaly detection.\n\n### 3. Role of M2M (Machine-to-Machine) Communication\n**M2M communication** enables direct automated data exchange between two or more embedded machines (wired or cellular/wireless) **without human intervention** (e.g., a smart meter reporting usage to a utility server, or a factory PLC halting a conveyor on sensor fault). M2M forms the foundational device-to-device connectivity layer that IoT expands with IP networking, cloud APIs, and multi-application analytics.\n\n**Final Answer:** The IoT framework integrates Perception, Network, Processing, and Application layers powered by MEMS sensors, wireless protocols (MQTT/BLE/LoRa/IPv6), and cloud analytics, while **M2M communication** automates direct machine-to-machine telemetry without human intervention.",
+      "commonMistakes": "Explicitly address all three parts of the prompt—conceptual framework, enabling technologies, and M2M communication's distinct role."
+    },
+    {
+      "qNo": "B3",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "Accelerometer & Piezoelectric Sensors",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the working principle of a piezoelectric sensor and capacitive accelerometer sensor.",
+      "solutionMarkdown": "### 1. Piezoelectric Sensor\n- **Principle (Direct Piezoelectric Effect):** When mechanical force, pressure, strain, or vibration is applied to an asymmetric crystalline material (such as Quartz, PZT ceramic, or Rochelle salt), the crystal lattice deforms and displaces internal positive and negative charge centers, producing an electric charge $q = d \\cdot F$ and voltage $V = q / C$ proportional to the applied dynamic force.\n- **Key Characteristics:** Active (self-generating) sensor; excels at high-frequency dynamic vibration, shock, and acoustic sensing (cannot sustain purely static DC force due to charge leakage).\n- **Applications:** Engine knock sensors, ultrasonic transducers, piezoelectric buzzers, industrial vibration monitoring.\n\n### 2. Capacitive Accelerometer Sensor\n- **Principle (Differential Capacitance under Inertia):** A micro-machined silicon proof mass $m$ suspended on spring flexures sits between fixed stator plates forming differential capacitors $C_1$ and $C_2$ ($C = \\varepsilon A / d$).\n- When accelerated ($F = ma$), the proof mass shifts by $\\Delta x$, shrinking one dielectric gap ($d - \\Delta x$) and widening the other ($d + \\Delta x$). The resulting capacitance difference $\\Delta C = C_1 - C_2 \\propto a$ is converted into an output voltage or digital reading.\n- **Key Characteristics:** Measures both **static tilt (DC gravity)** and **dynamic acceleration** with low power and high thermal stability.\n- **Applications:** Smartphone screen auto-rotation, airbag crash detection, step counters, drone stabilization.\n\n**Final Answer:** A **piezoelectric sensor** generates charge/voltage ($q = dF$) from crystal deformation under dynamic force, whereas a **capacitive accelerometer** converts inertial displacement of a spring-suspended proof mass into a differential capacitance change $\\Delta C \\propto a$.",
+      "commonMistakes": "Highlight that piezoelectric sensors naturally detect dynamic/changing forces (due to charge leakage under static loads), whereas capacitive accelerometers measure both static gravity tilt and dynamic motion."
+    },
+    {
+      "qNo": "B4",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+      "topic": "Arduino Architecture & PWM",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the architecture of Arduino board and give brief information about PWM, frequency, and duty cycle.",
+      "solutionMarkdown": "### 1. Architecture of Arduino (Uno / ATmega328P)\n- **ATmega328P Microcontroller:** 8-bit Harvard-architecture AVR MCU with $32\\text{ KB}$ Flash (code), $2\\text{ KB}$ SRAM (variables), and $1\\text{ KB}$ EEPROM (non-volatile data).\n- **Clock & Power Stage:** $16\\text{ MHz}$ crystal oscillator; $7\\text{--}12\\text{ V}$ barrel jack or $5\\text{ V}$ USB supply regulated to stable $5\\text{ V}$ and $3.3\\text{ V}$ rails.\n- **I/O & Communication Peripherals:** 14 Digital I/O pins (`D0`–`D13`, with 6 hardware PWM pins `~3, ~5, ~6, ~9, ~10, ~11`), 6 Analog input pins (`A0`–`A5`, 10-bit ADC), UART (`0, 1`), SPI (`10–13`), and $\\text{I}^2\\text{C}$ (`A4/A5`).\n- **USB-Serial Bridge & Reset:** ATmega16U2/CH340 chip handles USB programming and serial debugging.\n\n### 2. PWM, Frequency, and Duty Cycle\n- **Pulse Width Modulation (PWM):** A technique for simulating variable analog voltage levels using a fast digital square wave that switches rapidly between $0\\text{ V}$ (`LOW`) and $5\\text{ V}$ (`HIGH`) (via `analogWrite(pin, 0..255)` on Arduino).\n- **Frequency ($f$):** Number of complete ON–OFF cycles per second, $f = \\frac{1}{T}$ (Arduino Uno hardware PWM runs at $\\sim 490\\text{ Hz}$ on pins 3,9,10,11 and $\\sim 980\\text{ Hz}$ on pins 5,6).\n- **Duty Cycle ($D$):** Percentage of one period $T$ during which the signal stays `HIGH`:\n  $$\\text{Duty Cycle (\\%)} = \\frac{T_{\\text{ON}}}{T_{\\text{ON}} + T_{\\text{OFF}}} \\times 100\\%, \\qquad V_{\\text{avg}} = V_{\\text{HIGH}} \\times \\frac{T_{\\text{ON}}}{T}$$\n  For example, `analogWrite(9, 128)` outputs a $\\approx 50\\%$ duty cycle ($V_{\\text{avg}} \\approx 2.5\\text{ V}$) for LED dimming or DC motor speed control.\n\n**Final Answer:** Arduino architecture centers on the ATmega328P ($16\\text{ MHz}$, Flash/SRAM/EEPROM, 14 digital & 6 analog pins); **PWM** modulates average power using square-wave **frequency** ($f = 1/T$) and **duty cycle** ($T_{\\text{ON}}/T \\times 100\\%$).",
+      "commonMistakes": "Include the duty cycle formula and note which Arduino Uno digital pins (~3, ~5, ~6, ~9, ~10, ~11) actually support hardware PWM."
+    },
+    {
+      "qNo": "B5",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: IoT Applications & Smart Systems",
+      "topic": "IoT in Healthcare",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Analyze how IoT is contributing to glucose monitoring and depression/mood monitoring.",
+      "solutionMarkdown": "### 1. IoT in Continuous Glucose Monitoring (CGM)\n- **Sensing & Acquisition:** A wearable subcutaneous enzymatic/electrochemical sensor samples interstitial fluid glucose every 1–5 minutes, replacing painful manual finger-pricks.\n- **Connectivity & Cloud Analytics:** A compact BLE transmitter relays readings to a smartphone app and HIPAA-compliant cloud platform.\n- **Clinical Impact:** Predicts rapid glycemic spikes or nocturnal hypoglycemia trends in real time, notifies caregivers, and integrates directly into closed-loop **automated insulin pumps** (artificial pancreas systems).\n\n### 2. IoT in Depression & Mood Monitoring\n- **Multimodal Passive Sensing:** Smartwatches, fitness bands, smart rings, and smartphone sensors passively track physiological and behavioral biomarkers—**heart rate variability (HRV)**, **electrodermal activity (EDA)**, **sleep architecture/circadian disruption**, **physical activity levels**, and **speech/interaction cadence**.\n- **Connectivity & ML Inference:** Encrypted telemetry streams via BLE/Wi-Fi to cloud AI models that detect longitudinal mood decline, social withdrawal, or severe stress patterns.\n- **Clinical Impact:** Enables early intervention alerts for psychiatrists, personalized cognitive-behavioral nudges, and objective mood tracking between therapy visits.\n\n**Final Answer:** IoT transforms **glucose monitoring** via BLE-connected subcutaneous CGM sensors feeding predictive alerts and automated insulin pumps, and aids **depression/mood monitoring** via wearable HRV, sleep, and activity sensors analyzed continuously by cloud ML for early clinical intervention.",
+      "commonMistakes": "Detail specific physiological sensors and closed-loop clinical benefits for both conditions (interstitial electrochemical sensors for CGM; HRV/sleep/EDA/activity biometrics for mood)."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "driveId": "1YXFKdadqoGPDuTQidmvoqh6d_XlQL6kE",
+  "clusterId": "calculus_c2",
+  "subjectSlug": "calculus",
+  "subjectTitle": "Calculus",
+  "courseTitle": "Calculus",
+  "courseCode": "0707210101",
+  "examType": "Backlog",
+  "examDate": "2026-06-08",
+  "batch": "2025-29",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 60,
+  "durationMinutes": 150,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Short answer type questions. All questions are compulsory. (5 x 4 = 20 Marks)",
+      "totalMarks": 20
+    },
+    {
+      "name": "Section - B",
+      "rule": "Long answer type questions. All questions are compulsory. (5 x 8 = 40 Marks)",
+      "totalMarks": 40
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Single-Variable Differential Calculus",
+      "topic": "Successive Differentiation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the value of $y_n$, if $y = \\frac{x}{(x+1)^4}$, where $y_n$ represents the $n$th derivative of $y$.",
+      "solutionMarkdown": "**Step 1: Decompose $y$ into powers of $(x + 1)$**\nWrite $x = (x + 1) - 1$:\n$$y = \\frac{(x + 1) - 1}{(x + 1)^4} = (x + 1)^{-3} - (x + 1)^{-4}$$\n\n**Step 2: Apply the $n$th derivative formula for $(x + a)^{-m}$**\nRecall that for a positive integer $m$:\n$$\\frac{d^n}{dx^n}(x + a)^{-m} = (-1)^n \\frac{(m + n - 1)!}{(m - 1)!}(x + a)^{-(m + n)}$$\n- For $m = 3$: $\\frac{d^n}{dx^n}(x + 1)^{-3} = (-1)^n \\frac{(n + 2)!}{2!}(x + 1)^{-(n + 3)}$\n- For $m = 4$: $\\frac{d^n}{dx^n}(x + 1)^{-4} = (-1)^n \\frac{(n + 3)!}{3!}(x + 1)^{-(n + 4)}$\n\n**Step 3: Combine and simplify**\n$$y_n = (-1)^n \\left[\\frac{(n + 2)!}{2(x + 1)^{n + 3}} - \\frac{(n + 3)!}{6(x + 1)^{n + 4}}\\right]$$\nFactoring out $\\frac{(-1)^n (n+2)!}{6(x + 1)^{n + 4}}$:\n$$y_n = \\frac{(-1)^n (n + 2)!}{6(x + 1)^{n + 4}}\\left[3(x + 1) - (n + 3)\\right] = \\frac{(-1)^n (n + 2)! (3x - n)}{6(x + 1)^{n + 4}}$$\n\n**Final Answer:** $y_n = \\frac{(-1)^n (n + 2)! (3x - n)}{6(x + 1)^{n + 4}}$.",
+      "commonMistakes": "Use $x = (x + 1) - 1$ to split the fraction directly instead of attempting repeated quotient-rule differentiation or Leibnitz's theorem."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Euler's Theorem & Partial Derivatives",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "If $u = e^{\\frac{x}{y}} \\sin\\left(\\frac{x}{y}\\right) + e^{\\frac{y}{x}} \\cos\\left(\\frac{x}{y}\\right)$, then prove that $x \\frac{\\partial u}{\\partial x} + y \\frac{\\partial u}{\\partial y} = 0$.",
+      "solutionMarkdown": "**Method 1: Euler's Theorem on Homogeneous Functions**\nReplace $(x, y)$ by $(kx, ky)$ for $k > 0$:\n$$u(kx, ky) = e^{\\frac{kx}{ky}} \\sin\\left(\\frac{kx}{ky}\\right) + e^{\\frac{ky}{kx}} \\cos\\left(\\frac{kx}{ky}\\right) = k^0 u(x, y)$$\nThus $u(x, y)$ is a homogeneous function of degree $n = 0$. By Euler's Theorem:\n$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = n u = 0 \\cdot u = 0$$\n\n**Method 2: Direct Verification by Partial Differentiation**\n$$\\frac{\\partial u}{\\partial x} = \\frac{1}{y} e^{x/y}\\left(\\sin\\frac{x}{y} + \\cos\\frac{x}{y}\\right) - \\frac{y}{x^2}e^{y/x}\\cos\\frac{x}{y} - \\frac{1}{y}e^{y/x}\\sin\\frac{x}{y}$$\n$$\\frac{\\partial u}{\\partial y} = -\\frac{x}{y^2} e^{x/y}\\left(\\sin\\frac{x}{y} + \\cos\\frac{x}{y}\\right) + \\frac{1}{x}e^{y/x}\\cos\\frac{x}{y} + \\frac{x}{y^2}e^{y/x}\\sin\\frac{x}{y}$$\nMultiplying the first by $x$, the second by $y$, and adding causes every pair of terms to cancel:\n$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 0$$\n\n**Final Answer:** $x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 0$ (hence proved).",
+      "commonMistakes": "Check the arguments carefully: the second term has $e^{y/x}$ multiplied by $\\cos(x/y)$, both of which are still invariant under $(x, y) \\mapsto (kx, ky)$ (degree $0$)."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Beta and Gamma Functions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int_0^1 \\frac{x^2}{\\sqrt{1 - x^4}}\\,dx \\times \\int_0^1 \\frac{1}{\\sqrt{1 - x^4}}\\,dx$.",
+      "solutionMarkdown": "**Step 1: Substitute $x^4 = t$ in both integrals**\nLet $x^4 = t$, so $x = t^{1/4}$ and $dx = \\frac{1}{4}t^{-3/4}\\,dt$. Limits remain $0$ to $1$.\n\n**Step 2: Express each integral as a Beta function**\n$$I_1 = \\int_0^1 \\frac{x^2}{\\sqrt{1 - x^4}}\\,dx = \\frac{1}{4}\\int_0^1 t^{1/2}(1 - t)^{-1/2} t^{-3/4}\\,dt = \\frac{1}{4}\\int_0^1 t^{-1/4}(1 - t)^{-1/2}\\,dt = \\frac{1}{4}B\\left(\\frac{3}{4}, \\frac{1}{2}\\right)$$\n$$I_2 = \\int_0^1 \\frac{1}{\\sqrt{1 - x^4}}\\,dx = \\frac{1}{4}\\int_0^1 t^{-3/4}(1 - t)^{-1/2}\\,dt = \\frac{1}{4}B\\left(\\frac{1}{4}, \\frac{1}{2}\\right)$$\n\n**Step 3: Convert to Gamma functions and multiply**\nUsing $B(m, n) = \\frac{\\Gamma(m)\\Gamma(n)}{\\Gamma(m+n)}$:\n$$I_1 \\times I_2 = \\frac{1}{16} \\cdot \\frac{\\Gamma\\left(\\frac{3}{4}\\right)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma\\left(\\frac{5}{4}\\right)} \\cdot \\frac{\\Gamma\\left(\\frac{1}{4}\\right)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma\\left(\\frac{3}{4}\\right)}$$\nSince $\\Gamma\\left(\\frac{5}{4}\\right) = \\frac{1}{4}\\Gamma\\left(\\frac{1}{4}\\right)$ and $\\Gamma\\left(\\frac{1}{2}\\right) = \\sqrt{\\pi}$:\n$$I_1 \\times I_2 = \\frac{1}{16} \\cdot \\frac{\\Gamma\\left(\\frac{3}{4}\\right)\\sqrt{\\pi}}{\\frac{1}{4}\\Gamma\\left(\\frac{1}{4}\\right)} \\cdot \\frac{\\Gamma\\left(\\frac{1}{4}\\right)\\sqrt{\\pi}}{\\Gamma\\left(\\frac{3}{4}\\right)} = \\frac{1}{4}(\\sqrt{\\pi})^2 = \\frac{\\pi}{4}$$\n\n**Final Answer:** $\\frac{\\pi}{4}$.",
+      "commonMistakes": "Remember $B(m, n) = \\int_0^1 t^{m-1}(1-t)^{n-1}\\,dt$, so an exponent $t^{-1/4}$ gives $m = \\frac{3}{4}$ (not $-\\frac{1}{4}$), and use $\\Gamma\\left(\\frac{5}{4}\\right) = \\frac{1}{4}\\Gamma\\left(\\frac{1}{4}\\right)$ to cancel $\\Gamma\\left(\\frac{1}{4}\\right)$."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Higher-Order Linear ODEs",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve $(D - 1)^2 (D^2 + 1)y = e^x + \\sin^2\\frac{x}{2}$",
+      "solutionMarkdown": "**Step 1: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $(m - 1)^2 (m^2 + 1) = 0 \\implies m = 1, 1, \\pm i$.\n$$y_c = (C_1 + C_2 x)e^x + C_3 \\cos x + C_4 \\sin x$$\n\n**Step 2: Simplify the RHS**\nUsing $\\sin^2\\frac{x}{2} = \\frac{1 - \\cos x}{2}$:\n$$\\text{RHS} = e^x + \\frac{1}{2} - \\frac{1}{2}\\cos x$$\n\n**Step 3: Find the Particular Integral term by term**\n- For $e^x$ (root $m = 1$ of multiplicity $2$):\n$$\\text{PI}_1 = \\frac{1}{(D-1)^2 (D^2+1)}e^x = \\frac{1}{1^2+1}\\frac{1}{(D-1)^2}e^x = \\frac{1}{2}\\cdot\\frac{x^2}{2!}e^x = \\frac{x^2 e^x}{4}$$\n- For $\\frac{1}{2}e^{0x}$:\n$$\\text{PI}_2 = \\frac{1}{(0-1)^2 (0^2+1)}\\left(\\frac{1}{2}\\right) = \\frac{1}{2}$$\n- For $-\\frac{1}{2}\\cos x$ (note $D^2 = -1$ makes $D^2 + 1 = 0$, so first apply $\\frac{1}{(D-1)^2}$ while the operand is purely $\\cos x$):\n$$\\frac{1}{(D - 1)^2}\\left(-\\frac{1}{2}\\cos x\\right) = \\frac{1}{D^2 - 2D + 1}\\left(-\\frac{1}{2}\\cos x\\right) = \\frac{1}{-1 - 2D + 1}\\left(-\\frac{1}{2}\\cos x\\right) = \\frac{1}{4D}\\cos x = \\frac{1}{4}\\sin x$$\nNow apply $\\frac{1}{D^2 + 1}$ (using $\\frac{1}{D^2 + a^2}\\sin ax = -\\frac{x}{2a}\\cos ax$):\n$$\\text{PI}_3 = \\frac{1}{D^2 + 1}\\left(\\frac{1}{4}\\sin x\\right) = -\\frac{x}{8}\\cos x$$\n\n**Step 4: Write the General Solution**\n$$y = (C_1 + C_2 x)e^x + C_3\\cos x + C_4\\sin x + \\frac{x^2 e^x}{4} + \\frac{1}{2} - \\frac{x}{8}\\cos x$$\n\n**Final Answer:** $y = (C_1 + C_2 x)e^x + C_3\\cos x + C_4\\sin x + \\frac{x^2 e^x}{4} + \\frac{1}{2} - \\frac{x}{8}\\cos x$.",
+      "commonMistakes": "Do not apply $\\frac{1}{D^2+1}$ before $\\frac{1}{(D-1)^2}$ and then substitute $D^2 = -1$ onto $x\\sin x$, because $D^2(x\\sin x) \\neq -x\\sin x$."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Complex Differentiation & Contour Integration",
+      "topic": "Cauchy-Riemann Equations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Show that the real and imaginary parts of the function $w = \\log z$ satisfy the Cauchy-Riemann equations when $z$ is not zero. Also find its derivative.",
+      "solutionMarkdown": "**Step 1: Express $w = \\log z$ in polar and Cartesian components**\nFor $z = r e^{i\\theta} = x + iy \\neq 0$ ($r = \\sqrt{x^2 + y^2} > 0$, $\\theta = \\arg z$):\n$$w = \\log z = \\ln r + i\\theta = u(r, \\theta) + i v(r, \\theta)$$\nwhere $u = \\ln r = \\frac{1}{2}\\ln(x^2 + y^2)$ and $v = \\theta = \\tan^{-1}\\left(\\frac{y}{x}\\right)$ (locally on any branch cut away from $z = 0$).\n\n**Step 2: Verify the Polar Cauchy-Riemann Equations**\n$$\\frac{\\partial u}{\\partial r} = \\frac{1}{r}, \\quad \\frac{\\partial u}{\\partial \\theta} = 0, \\quad \\frac{\\partial v}{\\partial r} = 0, \\quad \\frac{\\partial v}{\\partial \\theta} = 1$$\nChecking polar CR conditions for $r > 0$:\n- $\\frac{\\partial u}{\\partial r} = \\frac{1}{r} = \\frac{1}{r}\\frac{\\partial v}{\\partial \\theta}$ (satisfied)\n- $\\frac{\\partial v}{\\partial r} = 0 = -\\frac{1}{r}\\frac{\\partial u}{\\partial \\theta}$ (satisfied)\n\n*(Cartesian check: $u_x = \\frac{x}{x^2+y^2} = v_y$ and $u_y = \\frac{y}{x^2+y^2} = -v_x$ for $(x, y) \\neq (0, 0)$.)*\n\n**Step 3: Find the derivative $\\frac{dw}{dz}$**\nUsing the Cartesian (or polar) formula for $f'(z)$:\n$$\\frac{dw}{dz} = \\frac{\\partial u}{\\partial x} + i\\frac{\\partial v}{\\partial x} = \\frac{x - iy}{x^2 + y^2} = \\frac{\\bar{z}}{z\\bar{z}} = \\frac{1}{z}$$\n(Equivalently in polar form: $e^{-i\\theta}(u_r + i v_r) = e^{-i\\theta}\\left(\\frac{1}{r} + 0\\right) = \\frac{1}{r e^{i\\theta}} = \\frac{1}{z}$.)\n\n**Final Answer:** The real and imaginary parts of $w = \\log z$ satisfy the CR equations for all $z \\neq 0$ (away from the branch cut), and $\\frac{dw}{dz} = \\frac{1}{z}$.",
+      "commonMistakes": "Remember the factor $\\frac{1}{r}$ in the polar CR equations ($u_r = \\frac{1}{r}v_\\theta$, $v_r = -\\frac{1}{r}u_\\theta$) and $e^{-i\\theta}$ in $\\frac{dw}{dz} = e^{-i\\theta}(u_r + i v_r)$."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Single-Variable Differential Calculus",
+      "topic": "Lagrange's Mean Value Theorem",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Using Lagrange's Mean Value theorem, prove that: $\\frac{b - a}{1 + b^2} < \\tan^{-1} b - \\tan^{-1} a < \\frac{b - a}{1 + a^2}$ and hence deduce that $\\frac{\\pi}{4} + \\frac{3}{25} < \\tan^{-1}\\frac{4}{3} < \\frac{\\pi}{4} + \\frac{1}{6}$.",
+      "solutionMarkdown": "**Step 1: Apply Lagrange's Mean Value Theorem (LMVT) to $f(x) = \\tan^{-1} x$**\nAssume $0 \\le a < b$. The function $f(x) = \\tan^{-1} x$ is continuous on $[a, b]$ and differentiable on $(a, b)$ with $f'(x) = \\frac{1}{1 + x^2}$. By LMVT, there exists $c \\in (a, b)$ such that:\n$$\\frac{\\tan^{-1} b - \\tan^{-1} a}{b - a} = f'(c) = \\frac{1}{1 + c^2}$$\n\n**Step 2: Establish the double inequality**\nSince $0 \\le a < c < b$, squaring and adding $1$ preserves order:\n$$1 + a^2 < 1 + c^2 < 1 + b^2$$\nTaking reciprocals reverses the inequalities:\n$$\\frac{1}{1 + b^2} < \\frac{1}{1 + c^2} < \\frac{1}{1 + a^2}$$\nSubstituting $\\frac{1}{1 + c^2} = \\frac{\\tan^{-1} b - \\tan^{-1} a}{b - a}$ and multiplying through by $(b - a) > 0$:\n$$\\frac{b - a}{1 + b^2} < \\tan^{-1} b - \\tan^{-1} a < \\frac{b - a}{1 + a^2}$$\n\n**Step 3: Deduce the numerical bounds**\nPut $a = 1$ and $b = \\frac{4}{3}$ (so $b - a = \\frac{1}{3}$, $1 + a^2 = 2$, $1 + b^2 = 1 + \\frac{16}{9} = \\frac{25}{9}$, and $\\tan^{-1}(1) = \\frac{\\pi}{4}$):\n$$\\frac{1/3}{25/9} < \\tan^{-1}\\frac{4}{3} - \\frac{\\pi}{4} < \\frac{1/3}{2}$$\n$$\\frac{3}{25} < \\tan^{-1}\\frac{4}{3} - \\frac{\\pi}{4} < \\frac{1}{6}$$\nAdding $\\frac{\\pi}{4}$ across all three parts:\n$$\\frac{\\pi}{4} + \\frac{3}{25} < \\tan^{-1}\\frac{4}{3} < \\frac{\\pi}{4} + \\frac{1}{6}$$\n\n**Final Answer:** Both the general LMVT inequality and $\\frac{\\pi}{4} + \\frac{3}{25} < \\tan^{-1}\\frac{4}{3} < \\frac{\\pi}{4} + \\frac{1}{6}$ are proved.",
+      "commonMistakes": "State explicitly that $0 \\le a < b$ so squaring $a < c < b$ keeps $a^2 < c^2 < b^2$, and reverse inequality direction when taking reciprocals."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Lagrange's Method of Multipliers",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the maximum value of the $f = x^2 y^3 z^4$ subject to the condition $x + y + z = 5$.",
+      "solutionMarkdown": "**Step 1: Set up the Lagrangian**\nAssuming $x, y, z > 0$ (since otherwise $f$ is unbounded if negative variables are permitted), define:\n$$F(x, y, z, \\lambda) = x^2 y^3 z^4 + \\lambda(x + y + z - 5)$$\n\n**Step 2: Set partial derivatives to zero**\n$$\\frac{\\partial F}{\\partial x} = 2x y^3 z^4 + \\lambda = 0 \\implies \\lambda = -2x y^3 z^4$$\n$$\\frac{\\partial F}{\\partial y} = 3x^2 y^2 z^4 + \\lambda = 0 \\implies \\lambda = -3x^2 y^2 z^4$$\n$$\\frac{\\partial F}{\\partial z} = 4x^2 y^3 z^3 + \\lambda = 0 \\implies \\lambda = -4x^2 y^3 z^3$$\n\n**Step 3: Solve for $x, y, z$**\nMultiplying the three relations by $x, y, z$ respectively gives:\n$$2f = -\\lambda x, \\qquad 3f = -\\lambda y, \\qquad 4f = -\\lambda z$$\nHence:\n$$\\frac{x}{2} = \\frac{y}{3} = \\frac{z}{4} = \\frac{x + y + z}{2 + 3 + 4} = \\frac{5}{9}$$\nTherefore:\n$$x = \\frac{10}{9}, \\qquad y = \\frac{15}{9} = \\frac{5}{3}, \\qquad z = \\frac{20}{9}$$\n\n**Step 4: Compute the maximum value of $f$**\n$$f_{\\max} = \\left(\\frac{10}{9}\\right)^2 \\left(\\frac{15}{9}\\right)^3 \\left(\\frac{20}{9}\\right)^4 = \\frac{10^2 \\cdot 15^3 \\cdot 20^4}{9^9} = \\frac{2^{10} \\cdot 5^9}{3^{15}} = \\frac{2{,}000{,}000{,}000}{14{,}348{,}907} \\approx 139.3834$$\n*(By AM-GM on $\\frac{x}{2}, \\frac{x}{2}, \\frac{y}{3}, \\frac{y}{3}, \\frac{y}{3}, \\frac{z}{4}, \\frac{z}{4}, \\frac{z}{4}, \\frac{z}{4}$, this stationary point is confirmed to be the global maximum for $x, y, z > 0$.)*\n\n**Final Answer:** $f_{\\max} = \\left(\\frac{10}{9}\\right)^2\\left(\\frac{5}{3}\\right)^3\\left(\\frac{20}{9}\\right)^4 = \\frac{2^{10} \\cdot 5^9}{3^{15}} \\approx 139.3834$.",
+      "commonMistakes": "Use the proportionality trick $x/2 = y/3 = z/4 = (x+y+z)/9$ after multiplying the Lagrange equations by $x, y, z$, instead of eliminating $\\lambda$ through messy pairwise divisions."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Area Enclosed by Curves",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the area enclosed by the curve $a^2 y^2 = x^2 (2a - x)(x - a)$.",
+      "solutionMarkdown": "**Step 1: Analyze symmetry and domain of the loop ($a > 0$)**\nSince only $y^2$ appears, the curve is symmetric about the $x$-axis. For $y$ to be real:\n$$(2a - x)(x - a) \\ge 0 \\implies a \\le x \\le 2a$$\n(The point $(0, 0)$ is an isolated acnode; the closed loop lies on $x \\in [a, 2a]$.)\n\n**Step 2: Set up the area integral**\n$$A = 2\\int_a^{2a} y\\,dx = \\frac{2}{a}\\int_a^{2a} x\\sqrt{(2a - x)(x - a)}\\,dx$$\n\n**Step 3: Complete the square and substitute**\n$$(2a - x)(x - a) = -x^2 + 3ax - 2a^2 = \\frac{a^2}{4} - \\left(x - \\frac{3a}{2}\\right)^2$$\nLet $x - \\frac{3a}{2} = \\frac{a}{2}\\sin\\theta$, so $dx = \\frac{a}{2}\\cos\\theta\\,d\\theta$ and $\\sqrt{(2a-x)(x-a)} = \\frac{a}{2}\\cos\\theta$.\nLimits: at $x = a$, $\\theta = -\\frac{\\pi}{2}$; at $x = 2a$, $\\theta = \\frac{\\pi}{2}$.\n\n**Step 4: Evaluate the integral**\n$$A = \\frac{2}{a} \\int_{-\\pi/2}^{\\pi/2} \\left(\\frac{3a}{2} + \\frac{a}{2}\\sin\\theta\\right)\\left(\\frac{a}{2}\\cos\\theta\\right)\\left(\\frac{a}{2}\\cos\\theta\\right)d\\theta$$\n$$A = \\frac{a^2}{4} \\int_{-\\pi/2}^{\\pi/2} (3 + \\sin\\theta)\\cos^2\\theta\\,d\\theta$$\nBecause $\\sin\\theta \\cos^2\\theta$ is odd on $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, its integral is $0$, while $\\int_{-\\pi/2}^{\\pi/2}\\cos^2\\theta\\,d\\theta = \\frac{\\pi}{2}$:\n$$A = \\frac{3a^2}{4} \\cdot \\frac{\\pi}{2} = \\frac{3\\pi a^2}{8}$$\n\n**Final Answer:** $A = \\frac{3\\pi a^2}{8}$ square units.",
+      "commonMistakes": "Do not integrate from $x = 0$ to $2a$: for $x \\in (0, a)$, $(2a-x)(x-a) < 0$, so the real loop exists strictly on $[a, 2a]$; also remember the factor of $2$ for symmetry about the $x$-axis."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Legendre Linear Differential Equations",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Solve $(x - 1)^3 \\frac{d^3 y}{dx^3} + 2(x - 1)^2 \\frac{d^2 y}{dx^2} - 4(x - 1) \\frac{dy}{dx} + 4y = 4 \\log(x - 1)$.",
+      "solutionMarkdown": "**Step 1: Apply Legendre's substitution $x - 1 = e^t$**\nFor $x > 1$, let $x - 1 = e^t$ so $t = \\ln(x - 1)$ and $\\theta = \\frac{d}{dt}$. Then:\n$$(x - 1)\\frac{dy}{dx} = \\theta y, \\qquad (x - 1)^2\\frac{d^2 y}{dx^2} = \\theta(\\theta - 1)y, \\qquad (x - 1)^3\\frac{d^3 y}{dx^3} = \\theta(\\theta - 1)(\\theta - 2)y$$\nSubstituting into the ODE:\n$$\\left[\\theta(\\theta - 1)(\\theta - 2) + 2\\theta(\\theta - 1) - 4\\theta + 4\\right]y = 4t$$\nSimplify the operator:\n$$\\theta(\\theta - 1)[(\\theta - 2) + 2] - 4(\\theta - 1) = (\\theta^2 - 4)(\\theta - 1) = (\\theta - 1)(\\theta - 2)(\\theta + 2)$$\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $(m - 1)(m - 2)(m + 2) = 0 \\implies m = 1, 2, -2$.\n$$y_c = C_1 e^t + C_2 e^{2t} + C_3 e^{-2t} = C_1(x - 1) + C_2(x - 1)^2 + \\frac{C_3}{(x - 1)^2}$$\n\n**Step 3: Find the Particular Integral ($y_p$)**\n$$y_p = \\frac{1}{\\theta^3 - \\theta^2 - 4\\theta + 4}(4t) = \\frac{1}{4}\\left[1 - \\left(\\theta + \\frac{\\theta^2}{4} - \\frac{\\theta^3}{4}\\right)\\right]^{-1}(4t)$$\nExpanding up to degree $1$ in $\\theta$ (since $\\theta^2(t) = 0$):\n$$y_p = (1 + \\theta + \\cdots)t = t + 1 = \\ln(x - 1) + 1$$\n\n**Step 4: Write the General Solution**\n$$y = C_1(x - 1) + C_2(x - 1)^2 + \\frac{C_3}{(x - 1)^2} + \\ln(x - 1) + 1$$\n\n**Final Answer:** $y = C_1(x - 1) + C_2(x - 1)^2 + \\frac{C_3}{(x - 1)^2} + \\ln(x - 1) + 1$.",
+      "commonMistakes": "Because the shifted variable is $(x - 1)$, substitute $x - 1 = e^t$ (not $x = e^t$), and remember $\\frac{1}{4 - 4\\theta + \\cdots}(4t) = (1 + \\theta)t = t + 1$, not just $t$."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Complex Differentiation & Contour Integration",
+      "topic": "Cauchy's Integral Formula",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int_C \\frac{4 - 3z}{z(z - 1)(z - 2)}\\,dz$ over the curve $C$ by using Cauchy integral formula. Where $C$ is the circle: $|z| = \\frac{3}{2}$.",
+      "solutionMarkdown": "**Step 1: Classify the singularities relative to $C: |z| = \\frac{3}{2}$**\nThe integrand has simple poles at $z = 0, 1, 2$:\n- $|0| = 0 < \\frac{3}{2}$ $\\implies$ **inside** $C$\n- $|1| = 1 < \\frac{3}{2}$ $\\implies$ **inside** $C$\n- $|2| = 2 > \\frac{3}{2}$ $\\implies$ **outside** $C$\n\n**Step 2: Decompose into partial fractions**\n$$\\frac{4 - 3z}{z(z - 1)(z - 2)} = \\frac{A}{z} + \\frac{B}{z - 1} + \\frac{C_0}{z - 2}$$\n- $A = \\left.\\frac{4 - 3z}{(z-1)(z-2)}\\right|_{z=0} = \\frac{4}{(-1)(-2)} = 2$\n- $B = \\left.\\frac{4 - 3z}{z(z-2)}\\right|_{z=1} = \\frac{1}{(1)(-1)} = -1$\n- $C_0 = \\left.\\frac{4 - 3z}{z(z-1)}\\right|_{z=2} = \\frac{-2}{2(1)} = -1$\nThus:\n$$\\oint_C \\frac{4 - 3z}{z(z - 1)(z - 2)}\\,dz = 2\\oint_C \\frac{dz}{z} - \\oint_C \\frac{dz}{z - 1} - \\oint_C \\frac{dz}{z - 2}$$\n\n**Step 3: Apply Cauchy's Integral Formula and Cauchy's Theorem**\nBy Cauchy's Integral Formula $\\oint_C \\frac{f(z)}{z - z_0}\\,dz = 2\\pi i\\, f(z_0)$ (with $f(z) = 1$ for the first two integrals) and Cauchy's Theorem for the third (since $\\frac{1}{z - 2}$ is analytic on and inside $|z| = \\frac{3}{2}$):\n- $2\\oint_C \\frac{1}{z - 0}\\,dz = 2(2\\pi i) = 4\\pi i$\n- $-\\oint_C \\frac{1}{z - 1}\\,dz = -2\\pi i$\n- $-\\oint_C \\frac{1}{z - 2}\\,dz = 0$\n\nSumming:\n$$\\oint_C \\frac{4 - 3z}{z(z - 1)(z - 2)}\\,dz = 4\\pi i - 2\\pi i + 0 = 2\\pi i$$\n\n**Final Answer:** $2\\pi i$.",
+      "commonMistakes": "Always check which poles lie inside $|z| = \\frac{3}{2}$ before applying Cauchy's Integral Formula; including the outside pole $z = 2$ wrongly turns the integral into $0$."
+    }
+  ]
+}

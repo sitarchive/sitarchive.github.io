@@ -1,0 +1,158 @@
+{
+  "driveId": "1kl0NM36GCEEG5IDm6TXk0EMPeTupdhKw",
+  "clusterId": "chemistry_c7",
+  "subjectSlug": "chemistry",
+  "subjectTitle": "Chemistry",
+  "courseTitle": "Chemistry",
+  "courseCode": "0707220102",
+  "examType": "Backlog",
+  "examDate": "2025-11-29",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. Q.1 has an internal choice (OR).",
+      "totalMarks": 18
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": "Q1",
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Zeolite Water Softening",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Explain the water softening process by Zeolite process with drawing and mechanism. Also discuss about the regeneration process.",
+      "solutionMarkdown": "### Principle & Mechanism\n**Zeolites** (Permutit) are microporous hydrated sodium alumino-silicates ($\\text{Na}_2\\text{O}\\cdot\\text{Al}_2\\text{O}_3\\cdot x\\text{SiO}_2\\cdot y\\text{H}_2\\text{O}$, written as $\\text{Na}_2\\text{Ze}$) containing loosely bound $\\text{Na}^+$ ions. When hard water percolates downward through a zeolite bed, $\\text{Na}^+$ ions exchange reversibly with hardness-causing $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions:\n\n- $\\text{Ca(HCO}_3)_2 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{CaZe} + 2\\text{NaHCO}_3$\n- $\\text{Mg(HCO}_3)_2 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{MgZe} + 2\\text{NaHCO}_3$\n- $\\text{CaCl}_2 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{CaZe} + 2\\text{NaCl}$\n- $\\text{MgSO}_4 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{MgZe} + \\text{Na}_2\\text{SO}_4$\n\n### Diagram of Zeolite Softener\n```text\n         Hard Water IN\n               |\n               v      <-- 10% Brine (NaCl) Inlet\n      +-----------------+\n      |  Distribution   |\n      |=================|\n      |   Zeolite Bed   |\n      |    (Na2Ze)      |\n      |=================|\n      | Gravel Support  |\n      +--------+--------+\n               |\n               +---> Soft Water OUT (or CaCl2/MgCl2 Washings during Regen)\n```\n\n### Regeneration Process\nOnce all $\\text{Na}_2\\text{Ze}$ is converted to $\\text{CaZe}/\\text{MgZe}$ (exhausted), raw water supply is stopped and **$10\\%$ aqueous $\\text{NaCl}$ (brine)** solution is passed through the bed:\n$$\\text{CaZe} + 2\\text{NaCl} \\rightarrow \\text{Na}_2\\text{Ze} + \\text{CaCl}_2\\text{ (drained)}$$\n$$\\text{MgZe} + 2\\text{NaCl} \\rightarrow \\text{Na}_2\\text{Ze} + \\text{MgCl}_2\\text{ (drained)}$$\n\n**Final Answer:** Zeolite ($\\text{Na}_2\\text{Ze}$) softens water to $\\sim 10\\text{ ppm}$ by exchanging $\\text{Na}^+$ for $\\text{Ca}^{2+}/\\text{Mg}^{2+}$, and exhausted $\\text{CaZe}/\\text{MgZe}$ is regenerated using $10\\%$ brine ($\\text{NaCl}$).",
+      "commonMistakes": "Include both the gravel support layer and 10% NaCl brine inlet in the diagram, plus balanced regeneration equations."
+    },
+    {
+      "qNo": "1 (OR)",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": "Q1",
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "EDTA Hardness Titration",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "100 mL of hard water required 50 mL of EDTA. 100 mL of the water sample solution required 50 mL of EDTA solution for titration. After boiling and filtering, the same water sample required 25 mL of EDTA solution. Calculate the total hardness of the water sample in ppm (mg/L). (Given: Strength of hard water = 100 mg of CaCO3 dissolved in 500 mL distilled water).",
+      "solutionMarkdown": "**Note on wording:** \"100 mL of hard water\" (with given strength $100\\text{ mg}/500\\text{ mL}$) is the **Standard Hard Water (SHW)**, and \"100 mL of the water sample solution\" is the unknown test sample.\n\n### Step 1: Strength of Standard Hard Water (SHW)\n$$\\text{Strength of SHW} = \\frac{100\\text{ mg}}{500\\text{ mL}} = 0.2\\text{ mg/mL of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 2: Standardization of EDTA\n$100\\text{ mL}$ of SHW contains $100 \\times 0.2 = 20\\text{ mg}$ of $\\text{CaCO}_3$ eq. and consumes $50\\text{ mL}$ of EDTA:\n$$1\\text{ mL EDTA} \\equiv \\frac{20}{50} = 0.4\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 3: Total Hardness of Water Sample\n$100\\text{ mL}$ of unboiled sample requires $50\\text{ mL}$ of EDTA:\n$$\\text{CaCO}_3\\text{ eq. in }100\\text{ mL} = 50 \\times 0.4 = 20\\text{ mg}$$\n$$\\text{Total Hardness} = \\frac{20\\text{ mg}}{100\\text{ mL}} \\times 1000\\text{ mL/L} = 200\\text{ mg/L} = 200\\text{ ppm}$$\n*(For completeness, Permanent Hardness from $25\\text{ mL}$ EDTA $= \\frac{25 \\times 0.4}{100} \\times 1000 = 100\\text{ ppm}$.)*\n\n**Final Answer:** Total Hardness $= 200\\text{ ppm (mg/L)}$.",
+      "commonMistakes": "Note that the question specifically asks only for Total Hardness (200 ppm); use the unboiled 50 mL EDTA reading, not the boiled 25 mL reading."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Nylon-6,6 Synthesis & Applications",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "a. Write the synthesis of Nylon - 6,6? (3 Marks)\nb. Discuss the properties and application of Nylon -6,6. (3 Marks)",
+      "solutionMarkdown": "### a) Synthesis of Nylon-6,6 (3 Marks)\nNylon-6,6 is produced by step-growth **condensation polymerization** of equimolar amounts of **hexamethylenediamine** and **adipic acid**. Initially they react to form nylon salt, which on heating to **$\\sim 525\\text{ K}$** under $\\text{N}_2$ eliminates water to yield polyamide chains:\n\n$$n\\,\\text{H}_2\\text{N}-(\\text{CH}_2)_6-\\text{NH}_2 + n\\,\\text{HOOC}-(\\text{CH}_2)_4-\\text{COOH} \\xrightarrow{525\\text{ K}} -\\big[\\text{NH}-(\\text{CH}_2)_6-\\text{NH}-\\text{CO}-(\\text{CH}_2)_4-\\text{CO}\\big]_n- + 2n\\text{H}_2\\text{O}$$\n\n### b) Properties & Applications of Nylon-6,6 (3 Marks)\n**Properties:**\n- High tensile strength, toughness, and elasticity due to strong intermolecular **hydrogen bonding** between amide ($-\\text{CONH}-$) groups.\n- High melting point ($\\sim 265^\\circ\\text{C}$), excellent abrasion/wear resistance, and chemical resistance to oils and solvents.\n\n**Applications:**\n- **Industrial & Automotive:** Tire cords, conveyor belts, gears, bearings, and mechanical bushings.\n- **Textiles & Defense:** Ropes, parachute fabrics, carpets, stockings, and hosiery.\n- **Consumer & Medical:** Toothbrush bristles, fishing lines, and surgical sutures.\n\n**Final Answer:** Nylon-6,6 is synthesized by condensing hexamethylenediamine with adipic acid ($-2n\\text{H}_2\\text{O}$); due to strong H-bonding, high tensile strength, and abrasion resistance, it is used in tire cords, ropes, textiles, and gears.",
+      "commonMistakes": "Highlight intermolecular H-bonding between amide groups as the chemical reason behind Nylon-6,6's high strength and melting point."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Spectroscopy & X-Ray Techniques",
+      "topic": "IR Vibrations & Applications",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss the type of vibrations possible on interaction of IR with matter. Write any 3 applications of IR spectroscopy?",
+      "solutionMarkdown": "### Types of Molecular Vibrations in IR Spectroscopy\nAbsorption of infrared radiation ($4000\\text{--}400\\text{ cm}^{-1}$) excites two fundamental vibration categories (provided dipole moment changes during vibration):\n\n1. **Stretching Vibrations (change in bond length along the bond axis):**\n   - **Symmetric Stretching:** Bonds lengthen and shorten in phase simultaneously.\n   - **Asymmetric Stretching:** One bond lengthens while the other shortens out of phase.\n2. **Bending Vibrations (change in bond angle; require lower energy):**\n   - *In-plane:* **Scissoring** (atoms move toward/away from each other like scissors) and **Rocking** (atoms swing together in the same direction).\n   - *Out-of-plane:* **Wagging** (both atoms move simultaneously above/below the molecular plane) and **Twisting** (one moves above while the other moves below the plane).\n\n### Any 3 Applications of IR Spectroscopy\n1. **Identification of Functional Groups:** Diagnostic group-frequency bands ($4000\\text{--}1400\\text{ cm}^{-1}$) identify $-\\text{OH}$, $-\\text{NH}_2$, $>\\text{C=O}$, $-\\text{C}\\equiv\\text{N}$, etc.\n2. **Compound Identification via Fingerprint Region:** The unique absorption pattern in $1400\\text{--}600\\text{ cm}^{-1}$ confirms molecular identity against reference spectra.\n3. **Monitoring Reaction Progress & Purity:** Disappearance of reactant bands (e.g., $>\\text{C=O}$) or appearance of product bands verifies reaction completion and detects impurities.\n\n**Final Answer:** IR radiation induces Stretching (symmetric, asymmetric) and Bending (scissoring, rocking, wagging, twisting) vibrations; its main applications are functional-group identification, fingerprint matching, and reaction/purity monitoring.",
+      "commonMistakes": "Cover both stretching sub-types (2) and all four bending sub-types (scissoring, rocking, wagging, twisting)."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Hardness Unit Conversion",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Convert 50 ppm in to °F?",
+      "solutionMarkdown": "Here, $^\\circ\\text{F}$ denotes **degree French ($^\\circ\\text{Fr}$)** in water hardness units:\n$$1\\text{ ppm} = 0.1\\ ^\\circ\\text{Fr} \\quad (\\text{since } 1\\ ^\\circ\\text{Fr} = 10\\text{ ppm})$$\n\n### Calculation\n$$50\\text{ ppm} = 50 \\times 0.1\\ ^\\circ\\text{Fr} = 5\\ ^\\circ\\text{Fr}$$\n\n**Final Answer:** $50\\text{ ppm} = 5\\ ^\\circ\\text{Fr}$ ($5\\ ^\\circ\\text{F}$).",
+      "commonMistakes": "Do not treat °F here as Fahrenheit temperature; in water hardness problems °F stands for degree French (°Fr), where 1 °Fr = 10 ppm."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Disadvantages of Hard Water",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the disadvantages of hardwater in household and industrial application.",
+      "solutionMarkdown": "### 1. Household / Domestic Disadvantages\n- **Washing & Bathing:** Consumes excessive soap by forming sticky insoluble scum ($(\\text{C}_{17}\\text{H}_{35}\\text{COO})_2\\text{Ca}$), dulling fabrics and irritating skin.\n- **Cooking & Drinking:** Raises boiling point, toughens pulses/vegetables, alters taste of tea/coffee, and can cause digestive discomfort.\n- **Appliances:** Deposits white lime scale inside kettles, geysers, and pipes.\n\n### 2. Industrial Disadvantages\n- **Boilers (Steam Generation):** Causes **scale & sludge formation** (wasting fuel and risking boiler overheating/explosion), **priming & foaming**, **boiler corrosion**, and **caustic embrittlement**.\n- **Textile & Dyeing Industry:** Precipitates dyes and causes uneven blotches on fabric.\n- **Paper & Sugar Industry:** Spoils brightness/smoothness of paper and interferes with sugar crystallization.\n\n**Final Answer:** Hard water wastes soap and scales appliances in households, while in industry it causes boiler scale, corrosion, caustic embrittlement, uneven dyeing, and degraded paper/sugar quality.",
+      "commonMistakes": "Separate domestic impacts from industrial impacts clearly and name specific boiler troubles (scale, corrosion, caustic embrittlement)."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Polymer Classification by Intermolecular Forces",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Discuss the classification of polymer on the basis of intermolecular interaction?",
+      "solutionMarkdown": "Based on the strength of intermolecular forces between polymer chains, polymers are classified into four groups:\n1. **Elastomers:** Very weak van der Waals forces with few cross-links, allowing reversible stretching. *Example:* Vulcanized rubber, Buna-S.\n2. **Fibers:** Very strong intermolecular **hydrogen bonding** or dipole-dipole forces; high tensile strength and crystallinity. *Example:* Nylon-6,6, Terylene.\n3. **Thermoplastics:** Intermediate intermolecular forces (stronger than elastomers, weaker than fibers); soften reversibly on heating. *Example:* Polyethylene, PVC.\n4. **Thermosetting Polymers:** Strong **3D covalent cross-links** between chains; rigid, infusible, and non-remoldable. *Example:* Bakelite, Melamine.\n\n**Final Answer:** Based on intermolecular forces, polymers are classified into Elastomers (weakest, e.g., vulcanized rubber), Thermoplastics (intermediate, e.g., PE), Fibers (strong H-bonding, e.g., Nylon-6,6), and Thermosetting polymers (covalent 3D cross-links, e.g., Bakelite).",
+      "commonMistakes": "Do not omit any of the 4 classes (Elastomers, Fibers, Thermoplastics, Thermosettings) and include one example for each."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Spectroscopy & X-Ray Techniques",
+      "topic": "IR & UV Selection Rules",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the selection rule for IR and UV spectroscopy?",
+      "solutionMarkdown": "### 1. Selection Rules for IR Spectroscopy\n- **Gross Selection Rule:** A molecular vibration is IR-active **only if it produces a net change in the electric dipole moment** ($\\frac{d\\mu}{dq} \\neq 0$). (E.g., $\\text{HCl}$, $\\text{H}_2\\text{O}$, and asymmetric stretch of $\\text{CO}_2$ are IR-active; homonuclear diatomics $\\text{N}_2, \\text{O}_2$ are IR-inactive).\n- **Specific Selection Rule (Harmonic Oscillator):** Vibrational quantum number changes by $\\Delta v = \\pm 1$ (with weak overtones $\\Delta v = \\pm 2, \\pm 3$ due to anharmonicity).\n\n### 2. Selection Rules for UV-Visible Spectroscopy\n- **Spin Selection Rule:** $\\Delta S = 0$ — electronic transitions must conserve total electron spin (singlet $\\rightarrow$ singlet allowed; singlet $\\rightarrow$ triplet forbidden).\n- **Laporte (Orbital) Selection Rule:** $\\Delta l = \\pm 1$ ($g \\leftrightarrow u$ allowed, $g \\leftrightarrow g$ or $u \\leftrightarrow u$ forbidden; hence $\\pi \\rightarrow \\pi^*$ is strongly allowed while $d \\rightarrow d$ and $n \\rightarrow \\pi^*$ are symmetry-forbidden/weak).\n\n**Final Answer:** IR requires a change in dipole moment ($d\\mu/dq \\neq 0$, $\\Delta v = \\pm 1$), whereas UV-Vis requires spin conservation ($\\Delta S = 0$) and parity change (Laporte rule $\\Delta l = \\pm 1$).",
+      "commonMistakes": "Always distinguish the IR dipole-moment criterion from the UV spin and Laporte parity selection rules."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Nanomaterials & Energy Resources",
+      "topic": "Nanomaterials Classification by Dimension",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Compare between different type of nanomaterials (0D, 1D, 2D and 3D nanomaterials).",
+      "solutionMarkdown": "| Type | Confined Dimensions ($< 100\\text{ nm}$) | Unconfined Axes | Morphology | Examples |\n| :--- | :---: | :---: | :--- | :--- |\n| **0D** | All 3 ($x, y, z$) | 0 | Point-like clusters / spheres | Quantum dots, Fullerene ($\\text{C}_{60}$), Au NPs |\n| **1D** | 2 ($x, y$) | 1 ($z$) | Needle, wire, or tube-like | Carbon nanotubes (CNTs), Nanowires, Nanorods |\n| **2D** | 1 ($z$) | 2 ($x, y$) | Thin sheet, plate, or film | Graphene, $\\text{MoS}_2$ sheets, Nanofilms |\n| **3D** | 0 (nanoscale internal grains/pores) | 3 ($x, y, z$) | Bulk nanostructured assemblies | Dendrimers, Graphite, Nanocomposites |\n\n**Final Answer:** 0D, 1D, 2D, and 3D nanomaterials differ by having 3, 2, 1, and 0 spatial dimensions confined below $100\\text{ nm}$, exemplified by quantum dots/fullerenes (0D), CNTs (1D), graphene (2D), and dendrimers/nanocomposites (3D).",
+      "commonMistakes": "Remember the number in 0D/1D/2D/3D counts UNCONFINED dimensions (>100 nm), not confined dimensions."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "driveId": "1K1mR_4rIzCTliRozQUFUNEx_q9rkfZEs",
+  "clusterId": "communication-skills_c4",
+  "subjectSlug": "communication-skills",
+  "subjectTitle": "Communication Skills",
+  "courseTitle": "Communication Skills",
+  "courseCode": "T7383",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2024-10-16",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": null,
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Transactional Analysis",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define Transactional Analysis",
+      "solutionMarkdown": "### Definition\n**Transactional Analysis (TA)** is a communication and behavioral psychology model developed by **Dr. Eric Berne** in the 1950s. It examines interpersonal exchanges—called **transactions**—by identifying which internal **ego state** initiates a stimulus and which responds.\n\n### The Three Ego States (P-A-C Model)\n1. **Parent Ego (P):** Borrowed attitudes and rules from authority figures—either *Nurturing Parent* (caring, encouraging) or *Critical Parent* (controlling, judgmental).\n2. **Adult Ego (A):** Rational, objective, fact-checking state that evaluates evidence calmly in the present.\n3. **Child Ego (C):** Emotional, spontaneous instincts (*Free Child*) or learned defensive/compliant reactions (*Adapted Child*).\n\n### Types of Transactions\n- **Complementary:** Parallel vectors (e.g., **Adult → Adult**); promotes clear, respectful workplace dialogue.\n- **Crossed:** Intersecting vectors (e.g., Adult question met with a Child emotional outburst); halts productive communication.\n- **Ulterior:** Dual-layered message combining a polite surface statement with a covert psychological sting.\n\n### Workplace Example\nWhen a mechanical engineer says calmly, *\"The shaft tolerance exceeded 0.05 mm; let's recalibrate the lathe\"* (**Adult → Adult**), and the technician replies, *\"Agreed, I'll run a test cut now\"* (**Adult → Adult**), the transaction is complementary and constructive.\n\n**Final Answer:** Transactional Analysis (Eric Berne) is an interpersonal framework that diagnoses communication through Parent, Adult, and Child ego states and Complementary, Crossed, and Ulterior transactions.",
+      "commonMistakes": "For 5 marks, go beyond a one-line definition: detail all three ego states, the three transaction types, and a short example."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": null,
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Communication Process & Feedback",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Process of Communication. Explain.",
+      "solutionMarkdown": "### Definition\nThe **process of communication** is a continuous, cyclic sequence of steps through which a sender conveys meaning to a receiver and confirms shared understanding via feedback.\n\n### Step-by-Step Diagram\n```text\nSender --> Ideation --> Encoding --> Message --> Channel --> Receiver --> Decoding --> Feedback\n  ^                                                                                        |\n  +----------------------------------- (Noise may disrupt any step) -----------------------+ \n```\n\n### Core Elements\n1. **Sender (Source):** Initiates the exchange with an intent or piece of information.\n2. **Ideation & Encoding:** Translates the thought into understandable words, diagrams, or gestures.\n3. **Message:** The actual encoded verbal, written, or visual information.\n4. **Channel (Medium):** The vehicle of transmission (face-to-face talk, email, phone call, notice board).\n5. **Receiver:** The person or group targeted by the message.\n6. **Decoding:** The receiver's mental process of interpreting the symbols into meaning.\n7. **Feedback:** The receiver's reply confirming whether decoding matched the sender's intent—closing the loop.\n8. **Noise:** Environmental, semantic, or psychological distractions that degrade message accuracy.\n\n### Brief Example\nA plant supervisor emails a revised safety checklist (**Encoding → Message → Channel**) to technicians (**Receivers**), who read it (**Decoding**) and sign off confirmation (**Feedback**).\n\n**Final Answer:** The communication process moves cyclically through Sender, Encoding, Message, Channel, Receiver, Decoding, and Feedback while managing potential Noise.",
+      "commonMistakes": "Never stop at Receiver/Decoding—Feedback is mandatory to explain why communication is a two-way closed loop rather than one-way broadcasting."
+    }
+  ]
+}

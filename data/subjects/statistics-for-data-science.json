@@ -1,0 +1,736 @@
+{
+  "slug": "statistics-for-data-science",
+  "title": "Statistics for Data Science",
+  "branches": [
+    "AIML",
+    "CSE-AIML"
+  ],
+  "codes": [
+    "0707220209",
+    "0707250202"
+  ],
+  "distinctPaperCount": 4,
+  "totalFileRefs": 5,
+  "observedFormats": [
+    15,
+    60
+  ],
+  "defaultTargetMarks": 60,
+  "overview": "Bridges descriptive statistics, moments/kurtosis, and correlation/regression with inferential statistics for AI/ML—specifically sampling techniques, Central Limit Theorem sampling distributions, confidence intervals, and hypothesis testing (Z, t, F, and Chi-Square tests).",
+  "units": [
+    {
+      "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+      "summary": "Covers central tendency (mean, median, mode, combined mean), dispersion (variance, SD, coefficient of variation), corrected mean/SD after misreporting, and moments, skewness & kurtosis.",
+      "keyFormulas": [
+        "$\\bar{x}_{12} = \\frac{n_1\\bar{x}_1 + n_2\\bar{x}_2}{n_1 + n_2}, \\quad \\text{CV} = \\frac{\\sigma}{\\bar{x}} \\times 100\\%$",
+        "$\\mu_2 = \\mu_2' - (\\mu_1')^2,\\; \\mu_3 = \\mu_3' - 3\\mu_2'\\mu_1' + 2(\\mu_1')^3,\\; \\mu_4 = \\mu_4' - 4\\mu_3'\\mu_1' + 6\\mu_2'(\\mu_1')^2 - 3(\\mu_1')^4$",
+        "$\\beta_1 = \\frac{\\mu_3^2}{\\mu_2^3}, \\quad \\gamma_1 = \\frac{\\mu_3}{\\sigma^3}, \\quad \\beta_2 = \\frac{\\mu_4}{\\sigma^4}, \\quad \\gamma_2 = \\beta_2 - 3$",
+        "$\\text{Kurtosis: } \\beta_2 > 3 \\;(\\text{Leptokurtic}),\\; \\beta_2 = 3 \\;(\\text{Mesokurtic}),\\; \\beta_2 < 3 \\;(\\text{Platykurtic})$"
+      ]
+    },
+    {
+      "unit": "Unit 2: Correlation & Regression Analysis",
+      "summary": "Covers Karl Pearson correlation coefficient and proof of -1 <= r <= 1, Spearman rank correlation (with ties), and least-squares regression lines (Y on X and X on Y) for bivariate prediction.",
+      "keyFormulas": [
+        "$r = \\frac{n\\sum XY - (\\sum X)(\\sum Y)}{\\sqrt{[n\\sum X^2 - (\\sum X)^2][n\\sum Y^2 - (\\sum Y)^2]}}, \\quad -1 \\le r \\le 1$",
+        "$\\rho = 1 - \\frac{6\\left(\\sum d_i^2 + \\sum \\frac{m_k^3 - m_k}{12}\\right)}{n(n^2 - 1)}$",
+        "$Y - \\bar{Y} = b_{YX}(X - \\bar{X}), \\quad b_{YX} = \\frac{\\sum (X-\\bar{X})(Y-\\bar{Y})}{\\sum (X-\\bar{X})^2}$",
+        "$r = \\pm\\sqrt{b_{YX}\\cdot b_{XY}}, \\quad b_{YX}\\cdot b_{XY} \\le 1$"
+      ]
+    },
+    {
+      "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+      "summary": "Covers probability sampling techniques (simple random, stratified, systematic) and Central Limit Theorem applications for sampling distributions of the sample mean and sample proportion.",
+      "keyFormulas": [
+        "$\\bar{X} \\sim N\\!\\left(\\mu,\\, \\frac{\\sigma^2}{n}\\right) \\implies Z = \\frac{\\bar{X} - \\mu}{\\sigma / \\sqrt{n}}$",
+        "$\\hat{p} \\sim N\\!\\left(p,\\, \\frac{p(1-p)}{n}\\right) \\implies Z = \\frac{\\hat{p} - p}{\\sqrt{p(1-p)/n}}$"
+      ]
+    },
+    {
+      "unit": "Unit 4: Estimation & Hypothesis Testing",
+      "summary": "Covers point and interval estimation, confidence intervals for population mean, one-sample Z-tests, two-sample pooled t-tests, F-tests for variance equality, and chi-square tests of independence.",
+      "keyFormulas": [
+        "$\\text{CI for } \\mu: \\bar{x} \\pm Z_{\\alpha/2}\\frac{\\sigma}{\\sqrt{n}}$",
+        "$Z = \\frac{\\bar{x} - \\mu_0}{\\sigma/\\sqrt{n}}, \\quad t = \\frac{\\bar{x}_1 - \\bar{x}_2}{s_p\\sqrt{\\frac{1}{n_1} + \\frac{1}{n_2}}},\\; s_p^2 = \\frac{(n_1-1)s_1^2 + (n_2-1)s_2^2}{n_1 + n_2 - 2}$",
+        "$F = \\frac{s_1^2}{s_2^2} \\;\\; (s_1^2 > s_2^2) \\text{ with } (n_1 - 1, n_2 - 1)\\text{ df}$",
+        "$\\chi^2 = \\sum \\frac{(O_{ij} - E_{ij})^2}{E_{ij}}, \\quad E_{ij} = \\frac{R_i \\times C_j}{N}, \\quad \\text{df} = (r - 1)(c - 1)$"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Kurtosis & Central Moments (Leptokurtic / Mesokurtic / Platykurtic)",
+      "seenInCount": 4,
+      "outOfDistinct": 4,
+      "notes": "Appears in 100% of papers: raw data 4 central moments (c1 Q3), mu4 threshold for sigma=5 (c2 Q1 & c3 Q2), raw moments to central moments (c4 Q2).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Karl Pearson Correlation & Proof of Bounds (-1 <= r <= 1)",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Appears in c1 Q4 (numeric), c2 Q4 (proof), and c3 Q1 + Q3 (proof + numeric). Memorize the Cauchy-Schwarz sum-of-squares proof and deviation shortcut.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Linear Regression Lines & Bivariate Prediction",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Appears in every 60-mark End-Sem/Backlog paper: least squares line fit (c1 Q5), two regression lines + 10-point Y-on-X & X-on-Y dataset (c2 Q5 & Q6; c4 Q4 & Q5).",
+      "tier": "long"
+    },
+    {
+      "concept": "Sampling Distribution of Mean / Proportion (Central Limit Theorem)",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Appears in every 60-mark paper (c1 Q7, c2 Q7 & Q8, c4 Q6 & Q7). Standardize using SE = sigma/sqrt(n) for means or sqrt(p(1-p)/n) for proportions.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Chi-Square Test of Independence (Contingency Table)",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Guaranteed 6–8M CO4 question in every 60-mark paper (c1 Q10 3x2, c2 Q10 2x4, c4 Q9 3x2). Compute expected cells E = (Row*Col)/N and df = (r-1)(c-1).",
+      "tier": "long"
+    },
+    {
+      "concept": "Parametric Hypothesis Testing (Z-test, Two-Sample t-test, F-test)",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Each 60-mark paper pairs Chi-square with a parametric test: Z-test (c1 Q9), Two-sample t-test (c2 Q9), or F-test for variance ratio (c4 Q8).",
+      "tier": "long"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "statistics-for-data-science_c1",
+      "representativeDriveId": "1AIkeeohOhAm48IJS0jHbIllKUHzljWXq",
+      "driveIds": [
+        "1AIkeeohOhAm48IJS0jHbIllKUHzljWXq",
+        "1SbeNmtJ7bdZu2WnG7CDcI_sp7tIzdCXw"
+      ],
+      "branchesCovered": [
+        "AIML",
+        "CSE-AIML"
+      ],
+      "branch": "CSE-AIML",
+      "batch": "2025-29",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Statistics for Data Science",
+      "courseCode": "0707250202",
+      "examDate": "2026-06-09",
+      "maximumMarks": 60,
+      "durationMinutes": 150,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are necessary. Use of calculators is permitted without sharing.",
+          "totalMarks": 60
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Mean, Median & Mode",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Calculate the arithmetic mean, median, and mode for the following data set and comment on the nature of the distribution: $12, 15, 18, 20, 22, 24, 25, 27, 30, 35$.",
+          "solutionMarkdown": "The $n = 10$ observations are already in ascending order: $12, 15, 18, 20, 22, 24, 25, 27, 30, 35$.\n\n**1. Arithmetic Mean**\n$$\\bar{x} = \\frac{12 + 15 + 18 + 20 + 22 + 24 + 25 + 27 + 30 + 35}{10} = \\frac{228}{10} = 22.8$$\n\n**2. Median** ($n = 10$, even)\n$$\\text{Median} = \\frac{x_{(5)} + x_{(6)}}{2} = \\frac{22 + 24}{2} = 23$$\n\n**3. Mode**\nEvery observation appears exactly once (no repeated value), so there is **no exact modal value** directly from frequencies. Using Karl Pearson's empirical relation for moderately skewed distributions:\n$$\\text{Mode} \\approx 3\\,\\text{Median} - 2\\,\\text{Mean} = 3(23) - 2(22.8) = 69 - 45.6 = 23.4$$\n\n**4. Nature of Distribution**\nSince $\\text{Mean} (22.8) < \\text{Median} (23) < \\text{Empirical Mode} (23.4)$ (all very close, with $\\text{Mean} < \\text{Median}$ slightly), the distribution is **nearly symmetrical with very slight negative skewness**.\n\n**Final Answer:** Mean $= \\mathbf{22.8}$, Median $= \\mathbf{23}$, Empirical Mode $= \\mathbf{23.4}$ (no exact repeat mode); distribution is nearly symmetrical (slightly negatively skewed).",
+          "commonMistakes": "When all values occur once, state clearly that there is no raw mode and then use the empirical formula 3*Median - 2*Mean rather than inventing a mode."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Variance, SD & Coefficient of Variation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "For the following frequency distribution, calculate variance, standard deviation, and coefficient of variation.\n\n| Class | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Frequency | 5 | 9 | 12 | 8 | 6 |",
+          "solutionMarkdown": "Use step-deviation with $A = 25$ and $h = 10$, $d_i = \\frac{x_i - 25}{10}$:\n\n| Class | Mid-point ($x_i$) | $f_i$ | $d_i$ | $f_i d_i$ | $f_i d_i^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 0–10 | 5 | 5 | -2 | -10 | 20 |\n| 10–20 | 15 | 9 | -1 | -9 | 9 |\n| 20–30 | 25 | 12 | 0 | 0 | 0 |\n| 30–40 | 35 | 8 | 1 | 8 | 8 |\n| 40–50 | 45 | 6 | 2 | 12 | 24 |\n| **Total** | | **$N = 40$** | | **$\\sum f_i d_i = 1$** | **$\\sum f_i d_i^2 = 61$** |\n\n**Step 1: Mean**\n$$\\bar{x} = 25 + \\frac{1}{40} \\times 10 = 25.25$$\n\n**Step 2: Variance and Standard Deviation**\n$$\\sigma^2 = \\left[\\frac{61}{40} - \\left(\\frac{1}{40}\\right)^2\\right] \\times 10^2 = (1.525 - 0.000625) \\times 100 = 152.4375$$\n$$\\sigma = \\sqrt{152.4375} \\approx 12.3466$$\n\n**Step 3: Coefficient of Variation (CV)**\n$$\\text{CV} = \\frac{\\sigma}{\\bar{x}} \\times 100 = \\frac{12.3466}{25.25} \\times 100 \\approx 48.90\\%$$\n\n**Final Answer:** Variance $= \\mathbf{152.4375}$, Standard Deviation $= \\mathbf{12.35}$, and Coefficient of Variation $= \\mathbf{48.90\\%}$.",
+          "commonMistakes": "Compute the arithmetic mean first since CV = (sigma / x_bar) * 100 requires both SD and mean."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Moments, Skewness & Kurtosis",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Compute the first four central moments for the given data and determine skewness and kurtosis: $8, 10, 12, 15, 18, 20, 22$.",
+          "solutionMarkdown": "**Step 1: Compute the arithmetic mean ($n = 7$)**\n$$\\bar{x} = \\frac{8 + 10 + 12 + 15 + 18 + 20 + 22}{7} = \\frac{105}{7} = 15$$\n\n**Step 2: Compute deviations $d = x - 15$ and powers**\n\n| $x$ | $d = x - 15$ | $d^2$ | $d^3$ | $d^4$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 8 | -7 | 49 | -343 | 2401 |\n| 10 | -5 | 25 | -125 | 625 |\n| 12 | -3 | 9 | -27 | 81 |\n| 15 | 0 | 0 | 0 | 0 |\n| 18 | 3 | 9 | 27 | 81 |\n| 20 | 5 | 25 | 125 | 625 |\n| 22 | 7 | 49 | 343 | 2401 |\n| **Total** | **0** | **166** | **0** | **6214** |\n\n**Step 3: First four central moments ($\\mu_r = \\frac{1}{7}\\sum (x - \\bar{x})^r$)**\n- $\\mu_1 = \\frac{0}{7} = 0$\n- $\\mu_2 = \\frac{166}{7} \\approx 23.7143$\n- $\\mu_3 = \\frac{0}{7} = 0$\n- $\\mu_4 = \\frac{6214}{7} \\approx 887.7143$\n\n**Step 4: Skewness and Kurtosis**\n- **Skewness:** $\\beta_1 = \\frac{\\mu_3^2}{\\mu_2^3} = 0$, $\\gamma_1 = 0 \\implies$ **Symmetrical** distribution.\n- **Kurtosis:** $\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{6214/7}{(166/7)^2} = \\frac{7 \\times 6214}{166^2} = \\frac{43498}{27556} \\approx 1.5785$, $\\gamma_2 = \\beta_2 - 3 \\approx -1.4215 < 0 \\implies$ **Platykurtic**.\n\n**Final Answer:** Central moments are **$\\mu_1 = 0,\\; \\mu_2 \\approx 23.71,\\; \\mu_3 = 0,\\; \\mu_4 \\approx 887.71$**. The distribution is **symmetrical** ($\\beta_1 = 0$) and **platykurtic** ($\\beta_2 \\approx 1.579 < 3$).",
+          "commonMistakes": "Notice the dataset is symmetric around 15 (-7, -5, -3, 0, +3, +5, +7), so sum(d^3) must cancel to exactly 0; any non-zero mu_3 indicates an arithmetic error."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Karl Pearson Correlation",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Calculate Karl Pearson's coefficient of correlation for the following data and interpret the result.\n\n| $X$ | 10 | 12 | 15 | 18 | 20 | 25 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| $Y$ | 14 | 16 | 18 | 22 | 24 | 30 |",
+          "solutionMarkdown": "Here $n = 6$. Compute sums using the direct formula:\n\n| $X$ | $Y$ | $X^2$ | $Y^2$ | $XY$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 10 | 14 | 100 | 196 | 140 |\n| 12 | 16 | 144 | 256 | 192 |\n| 15 | 18 | 225 | 324 | 270 |\n| 18 | 22 | 324 | 484 | 396 |\n| 20 | 24 | 400 | 576 | 480 |\n| 25 | 30 | 625 | 900 | 750 |\n| **$\\sum X = 100$** | **$\\sum Y = 124$** | **$\\sum X^2 = 1818$** | **$\\sum Y^2 = 2736$** | **$\\sum XY = 2228$** |\n\n**Apply Karl Pearson's Formula:**\n$$r = \\frac{n\\sum XY - (\\sum X)(\\sum Y)}{\\sqrt{[n\\sum X^2 - (\\sum X)^2][n\\sum Y^2 - (\\sum Y)^2]}}$$\n- Numerator: $6(2228) - (100)(124) = 13368 - 12400 = 968$\n- $n\\sum X^2 - (\\sum X)^2 = 6(1818) - 100^2 = 10908 - 10000 = 908$\n- $n\\sum Y^2 - (\\sum Y)^2 = 6(2736) - 124^2 = 16416 - 15376 = 1040$\n\n$$r = \\frac{968}{\\sqrt{908 \\times 1040}} = \\frac{968}{\\sqrt{944320}} = \\frac{968}{971.7613} \\approx 0.9961$$\n\n**Interpretation:** Since $r = +0.9961$ is very close to $+1$, there is a **very strong positive linear correlation** between $X$ and $Y$ (as $X$ increases, $Y$ increases almost linearly).\n\n**Final Answer:** **$r \\approx 0.9961$** (very strong positive linear correlation).",
+          "commonMistakes": "Do not omit the factor n = 6 in n*sum(XY) - sum(X)*sum(Y) and the denominator terms."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Linear Regression & Prediction",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Using the principle of least squares, fit a straight line $y = ax + b$ for the following data. Hence, predict the value of $y$ when $x = 6$.\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| $y$ | 2 | 5 | 5 | 8 | 10 |",
+          "solutionMarkdown": "Here $n = 5$. Compute the normal-equation sums:\n\n| $x$ | $y$ | $x^2$ | $xy$ |\n| :---: | :---: | :---: | :---: |\n| 1 | 2 | 1 | 2 |\n| 2 | 5 | 4 | 10 |\n| 3 | 5 | 9 | 15 |\n| 4 | 8 | 16 | 32 |\n| 5 | 10 | 25 | 50 |\n| **$\\sum x = 15$** | **$\\sum y = 30$** | **$\\sum x^2 = 55$** | **$\\sum xy = 109$** |\n\n**Step 1: Solve the normal equations for $y = ax + b$**\n- $\\sum y = a\\sum x + nb \\implies 30 = 15a + 5b \\implies 3a + b = 6 \\quad \\text{--- (1)}$\n- $\\sum xy = a\\sum x^2 + b\\sum x \\implies 109 = 55a + 15b \\quad \\text{--- (2)}$\n\nMultiply (1) by 15: $45a + 15b = 90$. Subtract from (2):\n$$10a = 19 \\implies a = 1.9$$\nSubstitute into (1): $b = 6 - 3(1.9) = 6 - 5.7 = 0.3$.\n\nThus, the fitted line is **$y = 1.9x + 0.3$**.\n\n**Step 2: Predict $y$ when $x = 6$**\n$$\\hat{y}(6) = 1.9(6) + 0.3 = 11.4 + 0.3 = 11.7$$\n\n**Final Answer:** The fitted least-squares line is **$y = 1.9x + 0.3$**, and predicted value at $x = 6$ is **$11.7$**.",
+          "commonMistakes": "Note the question defines the line as y = ax + b (so a is the slope and b is the intercept), which reverses the usual y = a + bx notation."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+          "topic": "Sampling Methods",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Differentiate between simple random sampling, stratified sampling, and systematic sampling with suitable examples. Also explain their advantages and limitations.",
+          "solutionMarkdown": "| Feature | Simple Random Sampling (SRS) | Stratified Sampling | Systematic Sampling |\n| :--- | :--- | :--- | :--- |\n| **Mechanism** | Every member of the population of size $N$ has an equal, independent chance of selection (lottery / RNG). | Population is partitioned into homogeneous, non-overlapping **strata**; SRS is drawn proportionally or optimally from each stratum. | Population is ordered; a random start $r \\in [1, k]$ is picked, then every $k$-th item ($k = N/n$) is selected. |\n| **Example** | Selecting 50 students randomly from a university list of 1000 students using a random number generator. | Dividing 1000 students by year (1st–4th) and randomly sampling 15 from each year to measure GPA. | Picking every 20th transaction log starting from a randomly chosen log #7 in a stream of 2000 logs. |\n| **Advantages** | Unbiased, mathematically simple, requires minimal prior population knowledge. | Lower sampling variance when strata differ; guarantees representation of minority subgroups. | Easy and fast to execute; evenly spreads the sample across an ordered list/time stream. |\n| **Limitations** | Needs a complete sampling frame; may under-represent small subgroups by chance. | Requires knowing stratum membership for every unit beforehand; more complex weighting if disproportionate. | Severe bias if the list has a **periodic pattern** matching interval $k$. |\n\n**Final Answer:** SRS gives equal independent selection probability, Stratified ensures subgroup representation via homogeneous strata, and Systematic selects every $k$-th unit from a random start.",
+          "commonMistakes": "Give concrete examples and explicitly mention periodicity risk as the key limitation of systematic sampling."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+          "topic": "Sampling Distribution of Mean",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "A random sample of size 64 is drawn from a population with a mean 50 and standard deviation 16. Using the Central Limit Theorem, find the probability that the sample mean lies between 48 and 53. Given that $P(z < 1) = 0.1587$ and $P(Z < -1.5) = 0.0668$.",
+          "solutionMarkdown": "**Step 1: Sampling distribution of $\\bar{X}$ via CLT**\nGiven $n = 64,\\; \\mu = 50,\\; \\sigma = 16$, the sample mean $\\bar{X}$ is approximately normal with mean $\\mu = 50$ and standard error:\n$$SE = \\frac{\\sigma}{\\sqrt{n}} = \\frac{16}{\\sqrt{64}} = \\frac{16}{8} = 2$$\n\n**Step 2: Standardize the bounds 48 and 53**\n$$z_1 = \\frac{48 - 50}{2} = -1.0, \\quad z_2 = \\frac{53 - 50}{2} = +1.5$$\n\n**Step 3: Compute $P(48 < \\bar{X} < 53) = P(-1.0 < Z < 1.5)$**\n*(Note on paper's printed tail value: the question prints \"$P(z < 1) = 0.1587$\", which is a sign/inequality typo for the standard lower/upper tail $P(Z < -1) = P(Z > 1) = 0.1587$.)*\n- Left tail below $-1$: $P(Z < -1.0) = 0.1587$\n- By symmetry, right tail above $+1.5$: $P(Z > 1.5) = P(Z < -1.5) = 0.0668$, so $P(Z < 1.5) = 1 - 0.0668 = 0.9332$\n\n$$P(-1.0 < Z < 1.5) = P(Z < 1.5) - P(Z < -1.0) = 0.9332 - 0.1587 = 0.7745$$\n*(Equivalently: $1 - 0.1587 - 0.0668 = 0.7745$.)*\n\n**Final Answer:** The probability that the sample mean lies between 48 and 53 is **$0.7745$** ($77.45\\%$).",
+          "commonMistakes": "Recognize that P(Z < 1) cannot be 0.1587 (that is the tail P(Z > 1) = P(Z < -1)); use tail symmetry 1 - 0.1587 - 0.0668 = 0.7745."
+        },
+        {
+          "qNo": "8",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Estimation & Hypothesis Testing",
+          "topic": "Point & Interval Estimation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Define point estimation and interval estimation. Construct a 95% confidence interval for a population mean when the sample mean $= 45$, population standard deviation $= 8$, and sample size $= 64$. Given that $Z_{0.025} = 1.96$.",
+          "solutionMarkdown": "**Definitions:**\n- **Point Estimation:** Using sample observations to calculate a single value (e.g., $\\bar{x}$) as the best estimate of an unknown population parameter (e.g., $\\mu$).\n- **Interval Estimation:** Specifying an interval $[L, U]$ along with a confidence level $(1 - \\alpha)$ (e.g., 95%) that is expected to contain the true population parameter.\n\n**95% Confidence Interval Calculation:**\nGiven $\\bar{x} = 45,\\; \\sigma = 8,\\; n = 64,\\; Z_{0.025} = 1.96$:\n$$SE = \\frac{\\sigma}{\\sqrt{n}} = \\frac{8}{\\sqrt{64}} = 1$$\n$$\\text{CI} = \\bar{x} \\pm Z_{0.025} \\cdot SE = 45 \\pm 1.96(1) = [43.04,\\; 46.96]$$\n\n**Final Answer:** The 95% confidence interval for the population mean is **$[43.04,\\; 46.96]$**.",
+          "commonMistakes": "Divide sigma by sqrt(64) = 8 to get standard error 1 rather than using sigma = 8 directly as the margin."
+        },
+        {
+          "qNo": "9",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Estimation & Hypothesis Testing",
+          "topic": "Z-Test for Mean",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "A machine learning model claims that the average prediction error is less than 5 units. A sample of 36 observations gives a mean error of 4.2 with a standard deviation of 1.8. Test the claim at 5% significance level using a Z-test. Given that for a one-tailed z test $|Z_{0.05}| = |1.96|$.",
+          "solutionMarkdown": "**Step 1: State Hypotheses**\n- Null Hypothesis $H_0$: $\\mu = 5$ (or $\\mu \\ge 5$)\n- Alternative Hypothesis $H_1$: $\\mu < 5$ (left-tailed test matching the claim)\n\n**Step 2: Compute the Z-test statistic**\nGiven $n = 36,\\; \\bar{x} = 4.2,\\; s = 1.8,\\; \\mu_0 = 5$:\n$$SE = \\frac{s}{\\sqrt{n}} = \\frac{1.8}{\\sqrt{36}} = \\frac{1.8}{6} = 0.3$$\n$$Z = \\frac{\\bar{x} - \\mu_0}{SE} = \\frac{4.2 - 5}{0.3} = \\frac{-0.8}{0.3} = -2.6667$$\n\n**Step 3: Decision at $\\alpha = 0.05$**\nUsing the paper's given critical magnitude $|Z_{0.05}| = 1.96$ (note: the exact standard one-tailed 5% critical value is $-1.645$, while $-1.96$ corresponds to two-tailed $\\alpha=0.05$):\n$$|Z| = 2.6667 > 1.96 \\quad (\\text{and } Z = -2.6667 < -1.96 < -1.645)$$\nUnder both critical thresholds, $Z$ falls well inside the rejection region, so we **reject $H_0$**.\n\n**Final Answer:** **$Z = -2.667$** ($|Z| = 2.667 > 1.96$); **reject $H_0$**. There is statistically significant evidence at the 5% level supporting the claim that the average prediction error is less than 5 units.",
+          "commonMistakes": "Keep the sign of Z = -2.667 matching the left-tailed alternative H1: mu < 5, and note clearly why |Z| = 2.667 rejects H0 against the paper's stated critical value."
+        },
+        {
+          "qNo": "10",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Estimation & Hypothesis Testing",
+          "topic": "Chi-Square Test of Independence",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "A data scientist wants to test whether customer preferences are independent of age groups. The observed frequencies are given below:\n\n| Age Group | Product A | Product B |\n| :--- | :---: | :---: |\n| Young | 25 | 25 |\n| Adult | 30 | 20 |\n| Senior | 10 | 18 |\n\nPerform a chi-square test of independence at 5% significance level and interpret the result in the context of AI-driven recommendation systems. Given that $\\chi^2_{0.05, 2} = 5.991$.",
+          "solutionMarkdown": "**Step 1: Hypotheses**\n- $H_0$: Customer product preference is independent of age group.\n- $H_1$: Customer product preference depends on age group.\n\n**Step 2: Row/Column Totals and Expected Frequencies ($E_{ij} = \\frac{R_i \\times C_j}{N}$)**\nRow totals: Young $= 50$, Adult $= 50$, Senior $= 28$. Column totals: Product A $= 65$, Product B $= 63$. Grand total $N = 128$.\n\n| Cell | $O$ | $E = \\frac{R_i C_j}{128}$ | $(O - E)^2 / E$ |\n| :--- | :---: | :---: | :---: |\n| Young, Product A | 25 | $50\\times 65/128 = 25.3906$ | $0.00601$ |\n| Young, Product B | 25 | $50\\times 63/128 = 24.6094$ | $0.00620$ |\n| Adult, Product A | 30 | $50\\times 65/128 = 25.3906$ | $0.83678$ |\n| Adult, Product B | 20 | $50\\times 63/128 = 24.6094$ | $0.86335$ |\n| Senior, Product A | 10 | $28\\times 65/128 = 14.2188$ | $1.25171$ |\n| Senior, Product B | 18 | $28\\times 63/128 = 13.7813$ | $1.29145$ |\n\n**Step 3: Chi-square statistic and decision ($\\text{df} = (3-1)(2-1) = 2$)**\n$$\\chi^2_{\\text{calc}} = \\sum \\frac{(O - E)^2}{E} = 4.2555$$\nCompare with $\\chi^2_{0.05, 2} = 5.991$: since $4.2555 < 5.991$, we **fail to reject $H_0$**.\n\n**AI Recommendation Context:** There is insufficient statistical evidence at $\\alpha = 0.05$ that product preference varies by age group. An AI recommender does not gain statistically validated signal from segmenting Product A vs. B solely by age on this sample and should rely on richer behavioral/interaction features or collect more data.\n\n**Final Answer:** **$\\chi^2 = 4.2555 < 5.991$**; fail to reject $H_0$. Customer preferences appear independent of age group at the 5% significance level.",
+          "commonMistakes": "Use the exact total N = 128 (50 + 50 + 28) when computing expected frequencies; do not round E too aggressively before squaring."
+        }
+      ]
+    },
+    {
+      "clusterId": "statistics-for-data-science_c2",
+      "representativeDriveId": "1VcuGyFfegfY7zwndVwr-OIpBTRhc0eVE",
+      "driveIds": [
+        "1VcuGyFfegfY7zwndVwr-OIpBTRhc0eVE"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Statistics for Data Science",
+      "courseCode": "0707220209",
+      "examDate": "2025-05-23",
+      "maximumMarks": 60,
+      "durationMinutes": 150,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use of calculator is allowed without sharing.",
+          "totalMarks": 60
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Moments, Skewness & Kurtosis",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The standard deviation of a symmetric frequency distribution is 5. Determine the value of the fourth moment about the mean in order that the distribution be leptokurtic, mesokurtic and platykurtic.",
+          "solutionMarkdown": "Given standard deviation $\\sigma = 5$, the second central moment is $\\mu_2 = \\sigma^2 = 25$, and $\\sigma^4 = \\mu_2^2 = 625$.\nThe coefficient of kurtosis is:\n$$\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{\\mu_4}{625}$$\n\n- **Mesokurtic ($\\beta_2 = 3$):** $\\frac{\\mu_4}{625} = 3 \\implies \\mu_4 = 1875$\n- **Leptokurtic ($\\beta_2 > 3$):** $\\frac{\\mu_4}{625} > 3 \\implies \\mu_4 > 1875$\n- **Platykurtic ($\\beta_2 < 3$):** $\\frac{\\mu_4}{625} < 3 \\implies \\mu_4 < 1875$ (with $\\mu_4 \\ge \\mu_2^2 = 625$ for any distribution)\n\n**Final Answer:** Leptokurtic: **$\\mu_4 > 1875$**, Mesokurtic: **$\\mu_4 = 1875$**, Platykurtic: **$\\mu_4 < 1875$**.",
+          "commonMistakes": "Remember beta_2 = mu_4 / sigma^4 = mu_4 / 625 (sigma to the 4th power, not 5^2 = 25)."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Corrected Mean & Standard Deviation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The mean and standard deviation scores for a group of 200 candidates were 40 and 15, respectively. Later, it was discovered that scores 43 and 35 were misreported as 34 and 53, respectively. Find the corrected mean and standard deviation corresponding to the corrected figures.",
+          "solutionMarkdown": "**Given:** $N = 200,\\; \\bar{x}_{\\text{old}} = 40,\\; \\sigma_{\\text{old}} = 15$. True scores $(43, 35)$ were misreported as $(34, 53)$.\n\n**Step 1: Incorrect sums**\n$$\\sum x_{\\text{old}} = 200 \\times 40 = 8000$$\n$$\\sum x^2_{\\text{old}} = N(\\sigma^2_{\\text{old}} + \\bar{x}^2_{\\text{old}}) = 200(225 + 1600) = 365000$$\n\n**Step 2: Apply corrections**\n$$\\sum x_{\\text{corr}} = 8000 - (34 + 53) + (43 + 35) = 8000 - 87 + 78 = 7991$$\n$$\\sum x^2_{\\text{corr}} = 365000 - (34^2 + 53^2) + (43^2 + 35^2) = 365000 - 3965 + 3074 = 364109$$\n\n**Step 3: Corrected mean and standard deviation**\n$$\\bar{x}_{\\text{corr}} = \\frac{7991}{200} = 39.955$$\n$$\\sigma_{\\text{corr}} = \\sqrt{\\frac{364109}{200} - (39.955)^2} = \\sqrt{1820.545 - 1596.402025} = \\sqrt{224.142975} \\approx 14.9714$$\n\n**Final Answer:** Corrected mean $= \\mathbf{39.955}$ and corrected standard deviation $= \\mathbf{14.9714}$.",
+          "commonMistakes": "Do not swap the misreported values (34, 53) and the true values (43, 35) when subtracting and adding."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Combined Mean & Proportions",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "The monthly salary paid to all employees in a company was Rs. 8000. The average monthly salary paid to male and female were Rs. 10600 and Rs. 7500 respectively. Find out the percentage of males and females employed by the company.",
+          "solutionMarkdown": "Let the percentage of male employees be $p\\%$ and female employees be $(100 - p)\\%$.\n\n**Apply the combined mean formula:**\n$$8000 = \\frac{p(10600) + (100 - p)(7500)}{100}$$\n$$800000 = 10600p + 750000 - 7500p$$\n$$3100p = 50000 \\implies p = \\frac{500}{31} \\approx 16.129\\%$$\n$$100 - p = 100 - 16.129 = \\frac{2600}{31} \\approx 83.871\\%$$\n\n**Final Answer:** Males $= \\mathbf{16.13\\%}$ and Females $= \\mathbf{83.87\\%}$.",
+          "commonMistakes": "Do not assume equal group sizes (50%–50%); express the unknown share as p and (100 - p)."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Bounds of Correlation Coefficient",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Show that the correlation coefficient lies between $-1$ and $1$.",
+          "solutionMarkdown": "Let $u_i = x_i - \\bar{x}$ and $v_i = y_i - \\bar{y}$ ($i = 1, \\dots, n$). Then:\n$$r = \\frac{\\sum u_i v_i}{\\sqrt{\\sum u_i^2 \\sum v_i^2}}$$\n\nFor any real scalar $k$, consider the non-negative sum:\n$$\\sum_{i=1}^n (u_i - k v_i)^2 = \\sum u_i^2 - 2k\\sum u_i v_i + k^2 \\sum v_i^2 \\ge 0$$\nSince this quadratic in $k$ is always $\\ge 0$, its discriminant must be $\\le 0$:\n$$\\Delta = \\left(-2\\sum u_i v_i\\right)^2 - 4\\left(\\sum v_i^2\\right)\\left(\\sum u_i^2\\right) \\le 0$$\n$$\\implies \\left(\\sum u_i v_i\\right)^2 \\le \\left(\\sum u_i^2\\right)\\left(\\sum v_i^2\\right)$$\nDividing by $\\left(\\sum u_i^2\\right)\\left(\\sum v_i^2\\right) > 0$ gives:\n$$r^2 \\le 1 \\implies -1 \\le r \\le 1$$\n\n**Final Answer:** Since the quadratic discriminant is non-positive, $r^2 \\le 1$, which proves **$-1 \\le r \\le 1$**.",
+          "commonMistakes": "Make sure to invoke non-negativity of sum((u_i - k v_i)^2) >= 0 (Cauchy-Schwarz inequality) cleanly."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Regression Lines & Correlation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The equations of two lines of regression obtained in a correlation analysis are the following: $2X = 8 - 3Y$ and $2Y = 5 - X$. Obtain the value of the regression coefficients and the correlation coefficient.",
+          "solutionMarkdown": "**Step 1: Identify which line is $X$ on $Y$ and which is $Y$ on $X$**\nTake $2X = 8 - 3Y$ as $X$ on $Y$ and $2Y = 5 - X$ as $Y$ on $X$:\n- $X = 4 - \\frac{3}{2}Y \\implies b_{XY} = -\\frac{3}{2} = -1.5$\n- $Y = \\frac{5}{2} - \\frac{1}{2}X \\implies b_{YX} = -\\frac{1}{2} = -0.5$\n\n**Step 2: Check validity**\n$$b_{XY} \\cdot b_{YX} = (-1.5)(-0.5) = 0.75 \\le 1 \\quad (\\text{Valid!})$$\n*(Reversing the lines would give $b_{XY} = -2$ and $b_{YX} = -2/3$, whose product is $4/3 > 1$, invalid.)*\n\n**Step 3: Find correlation coefficient $r$**\nSince both $b_{XY} < 0$ and $b_{YX} < 0$, $r$ must be negative:\n$$r = -\\sqrt{b_{XY} \\cdot b_{YX}} = -\\sqrt{0.75} = -\\frac{\\sqrt{3}}{2} \\approx -0.8660$$\n\n**Final Answer:** Regression coefficients are **$b_{XY} = -1.5$** and **$b_{YX} = -0.5$**, and correlation coefficient is **$r = -\\frac{\\sqrt{3}}{2} \\approx -0.8660$**.",
+          "commonMistakes": "Because both regression coefficients are negative (-1.5 and -0.5), r must carry a MINUS sign (-0.8660), not +0.8660."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Linear Regression & Prediction",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "The following data gives the age and blood pressure (BP) of 10 sports persons.\n\n| Name | A | B | C | D | E | F | G | H | I | J |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Age ($X$) | 42 | 36 | 55 | 58 | 35 | 65 | 60 | 50 | 48 | 51 |\n| BP ($Y$) | 98 | 93 | 110 | 85 | 105 | 108 | 82 | 102 | 118 | 99 |\n\na. Find the regression equation of $Y$ on $X$ and $X$ on $Y$. (5 Marks)\nb. Find the correlation coefficient. (2 Marks)\nc. Estimate the blood pressure of a sports person whose age is 45. (1 Mark)",
+          "solutionMarkdown": "First find the means: $\\bar{X} = \\frac{500}{10} = 50$ and $\\bar{Y} = \\frac{1000}{10} = 100$. Use deviations $u = X - 50$ and $v = Y - 100$:\n\n| Name | $X$ | $Y$ | $u = X-50$ | $v = Y-100$ | $u^2$ | $v^2$ | $uv$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| A | 42 | 98 | -8 | -2 | 64 | 4 | 16 |\n| B | 36 | 93 | -14 | -7 | 196 | 49 | 98 |\n| C | 55 | 110 | 5 | 10 | 25 | 100 | 50 |\n| D | 58 | 85 | 8 | -15 | 64 | 225 | -120 |\n| E | 35 | 105 | -15 | 5 | 225 | 25 | -75 |\n| F | 65 | 108 | 15 | 8 | 225 | 64 | 120 |\n| G | 60 | 82 | 10 | -18 | 100 | 324 | -180 |\n| H | 50 | 102 | 0 | 2 | 0 | 4 | 0 |\n| I | 48 | 118 | -2 | 18 | 4 | 324 | -36 |\n| J | 51 | 99 | 1 | -1 | 1 | 1 | -1 |\n| **Total** | **500** | **1000** | **0** | **0** | **904** | **1120** | **-128** |\n\n**a. Regression Equations**\n- $b_{YX} = \\frac{\\sum uv}{\\sum u^2} = \\frac{-128}{904} = -\\frac{16}{113} \\approx -0.1416$\n  Regression of $Y$ on $X$: $Y - 100 = -0.1416(X - 50) \\implies \\mathbf{Y = -0.1416X + 107.0796}$\n- $b_{XY} = \\frac{\\sum uv}{\\sum v^2} = \\frac{-128}{1120} = -\\frac{4}{35} \\approx -0.1143$\n  Regression of $X$ on $Y$: $X - 50 = -0.1143(Y - 100) \\implies \\mathbf{X = -0.1143Y + 61.4286}$\n\n**b. Correlation Coefficient**\n$$r = \\frac{\\sum uv}{\\sqrt{\\sum u^2 \\sum v^2}} = \\frac{-128}{\\sqrt{904 \\times 1120}} = \\frac{-128}{1006.2207} \\approx -0.1272$$\n\n**c. Estimated BP at Age $X = 45$**\n$$\\hat{Y} = 100 - \\frac{16}{113}(45 - 50) = 100 + \\frac{80}{113} \\approx 100.71$$\n\n**Final Answer:** a) **$Y = -0.1416X + 107.08$** and **$X = -0.1143Y + 61.43$**, b) **$r \\approx -0.1272$**, c) **$100.71$**.",
+          "commonMistakes": "Because X_bar = 50 and Y_bar = 100 are clean integers, subtracting the means simplifies arithmetic enormously and preserves the negative sign on sum(uv) = -128."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+          "topic": "Sampling Distribution of Mean",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "In a normally distributed population, average income (per month) per household is Rs. 10000 with the standard deviation of Rs. 800. A survey based on a random sample of 100 households is undertaken. What is the probability that the sample mean will be between Rs. 9800 and Rs. 10100? (The area left to the values $z = -2.5$ and $z = 1.25$ is $0.0062$ and $0.89435$ respectively).",
+          "solutionMarkdown": "**Step 1: Standard Error of Sample Mean ($n = 100, \\mu = 10000, \\sigma = 800$)**\n$$SE = \\frac{\\sigma}{\\sqrt{n}} = \\frac{800}{\\sqrt{100}} = 80$$\n\n**Step 2: Standardize 9800 and 10100**\n$$z_1 = \\frac{9800 - 10000}{80} = -2.5, \\quad z_2 = \\frac{10100 - 10000}{80} = 1.25$$\n\n**Step 3: Compute Probability**\n$$P(9800 < \\bar{X} < 10100) = P(-2.5 < Z < 1.25) = \\Phi(1.25) - \\Phi(-2.5)$$\n$$= 0.89435 - 0.0062 = 0.88815$$\n\n**Final Answer:** The probability is **$0.88815$** ($88.82\\%$).",
+          "commonMistakes": "Use SE = 800/sqrt(100) = 80, not sigma = 800, when computing z-scores for the sample mean."
+        },
+        {
+          "qNo": "8",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+          "topic": "Sampling Distribution of Proportion",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "It has been found that 7% of the tools manufactured by a factory are defective. What is the probability that in a shipment of 625 such tools?\na. 8% or more will be defective. (3 Marks)\nb. 10% or more will be defective. (3 Marks)\n(The area left to the values $z = 2.94$ and $z = 0.9803$ is $0.99836$ and $0.83646$ respectively).",
+          "solutionMarkdown": "Given population proportion $p = 0.07$, $q = 1 - p = 0.93$, and sample size $n = 625$.\n\n**Step 1: Standard Error of Sample Proportion $\\hat{p}$**\n$$SE = \\sqrt{\\frac{pq}{n}} = \\sqrt{\\frac{0.07 \\times 0.93}{625}} = \\frac{\\sqrt{0.0651}}{25} \\approx \\frac{0.255147}{25} \\approx 0.010206$$\n\n**a. Probability that 8% or more ($\\hat{p} \\ge 0.08$) will be defective**\n$$z = \\frac{0.08 - 0.07}{0.010206} \\approx 0.9803$$\n$$P(\\hat{p} \\ge 0.08) = P(Z \\ge 0.9803) = 1 - 0.83646 = 0.16354$$\n\n**b. Probability that 10% or more ($\\hat{p} \\ge 0.10$) will be defective**\n$$z = \\frac{0.10 - 0.07}{0.010206} \\approx 2.94$$\n$$P(\\hat{p} \\ge 0.10) = P(Z \\ge 2.94) = 1 - 0.99836 = 0.00164$$\n\n**Final Answer:** a) **$0.16354$** ($16.35\\%$), b) **$0.00164$** ($0.164\\%$).",
+          "commonMistakes": "Because the problem asks for 'or more' (upper tail) and gives area LEFT of z, subtract the table area from 1."
+        },
+        {
+          "qNo": "9",
+          "part": "Main",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Estimation & Hypothesis Testing",
+          "topic": "Two-Sample t-Test",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Two salesmen, A and B, are employed by a company. A sample survey was conducted, and following data were obtained:\n\n| Metric | Salesman A | Salesman B |\n| :--- | :---: | :---: |\n| Number of sales | 20 | 22 |\n| Average weekly sales (Rs. lakh) | 30 | 25 |\n| Standard deviation (Rs. lakh) | 10 | 7 |\n\nIs there any significant difference between the average sales of the two salesmen at 5% level of significance? (at $\\alpha = 0.05$, $40$ degrees of freedom, for two-tailed test, the critical value of $t$ is $2.021$).",
+          "solutionMarkdown": "**Step 1: State Hypotheses**\n- $H_0: \\mu_1 = \\mu_2$ (no significant difference between the average sales of A and B)\n- $H_1: \\mu_1 \\ne \\mu_2$ (two-tailed test)\n\n**Step 2: Compute Pooled Variance and Two-Sample $t$-Statistic**\nGiven $n_1 = 20,\\; \\bar{x}_1 = 30,\\; s_1 = 10$ and $n_2 = 22,\\; \\bar{x}_2 = 25,\\; s_2 = 7$, with $\\text{df} = n_1 + n_2 - 2 = 40$:\n$$s_p^2 = \\frac{(n_1 - 1)s_1^2 + (n_2 - 1)s_2^2}{n_1 + n_2 - 2} = \\frac{19(100) + 21(49)}{40} = \\frac{1900 + 1029}{40} = \\frac{2929}{40} = 73.225$$\n$$SE = \\sqrt{s_p^2\\left(\\frac{1}{n_1} + \\frac{1}{n_2}\\right)} = \\sqrt{73.225\\left(\\frac{1}{20} + \\frac{1}{22}\\right)} = \\sqrt{73.225 \\times 0.095455} = \\sqrt{6.9897} \\approx 2.6438$$\n$$t = \\frac{\\bar{x}_1 - \\bar{x}_2}{SE} = \\frac{30 - 25}{2.6438} \\approx 1.8912$$\n*(Note: If the given SDs are treated as biased sample SDs so $s_p^2 = \\frac{20(100)+22(49)}{40} = 76.95$, then $t \\approx 1.8449$; the conclusion is identical.)*\n\n**Step 3: Decision at $\\alpha = 0.05$**\nSince $|t| = 1.8912 < t_{0.05, 40} = 2.021$, we **fail to reject $H_0$**.\n\n**Final Answer:** **$t \\approx 1.891 < 2.021$**; fail to reject $H_0$. There is **no statistically significant difference** between the average weekly sales of Salesman A and Salesman B at the 5% level.",
+          "commonMistakes": "Because sample sizes are small (20 and 22) and population variances are unknown, use the pooled t-test with df = n1 + n2 - 2 = 40, not a Z-test."
+        },
+        {
+          "qNo": "10",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Estimation & Hypothesis Testing",
+          "topic": "Chi-Square Test of Independence",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "For a brand, in a survey, the country was divided into four geographical regions, and a random sampling of 100 consumers in each region was surveyed with the following results:\n\n| Region | NE | NW | SE | SW |\n| :--- | :---: | :---: | :---: | :---: |\n| Purchase the brand | 40 | 55 | 45 | 50 |\n| Do not purchase | 60 | 45 | 55 | 50 |\n\nAt $\\alpha = 0.05$, test whether brand share is the same across the four regions. (at $\\alpha = 0.05$, $3$ degrees of freedom, the critical value of $\\chi^2$ is $7.815$).",
+          "solutionMarkdown": "**Step 1: State Hypotheses**\n- $H_0$: Brand share (purchase proportion) is the same across all four regions.\n- $H_1$: Brand share differs across at least two regions.\n\n**Step 2: Expected Frequencies**\nTotal Purchase $= 40 + 55 + 45 + 50 = 190$, Total Do not purchase $= 60 + 45 + 55 + 50 = 210$, Grand total $N = 400$, and each column total $= 100$.\n- Expected Purchase in each region: $E_{1j} = \\frac{190 \\times 100}{400} = 47.5$\n- Expected Do not purchase in each region: $E_{2j} = \\frac{210 \\times 100}{400} = 52.5$\n\n| Region | $O_1$ (Purch.) | $E_1$ | $\\frac{(O_1-E_1)^2}{E_1}$ | $O_2$ (Not) | $E_2$ | $\\frac{(O_2-E_2)^2}{E_2}$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| NE | 40 | 47.5 | $56.25/47.5 = 1.1842$ | 60 | 52.5 | $56.25/52.5 = 1.0714$ |\n| NW | 55 | 47.5 | $56.25/47.5 = 1.1842$ | 45 | 52.5 | $56.25/52.5 = 1.0714$ |\n| SE | 45 | 47.5 | $6.25/47.5 = 0.1316$ | 55 | 52.5 | $6.25/52.5 = 0.1190$ |\n| SW | 50 | 47.5 | $6.25/47.5 = 0.1316$ | 50 | 52.5 | $6.25/52.5 = 0.1190$ |\n\n**Step 3: Chi-Square Statistic and Decision ($\\text{df} = (2-1)(4-1) = 3$)**\n$$\\chi^2_{\\text{calc}} = 2(1.1842 + 1.0714) + 2(0.1316 + 0.1190) = 4.5113 + 0.5013 = 5.0125$$\nSince $\\chi^2_{\\text{calc}} = 5.0125 < \\chi^2_{0.05, 3} = 7.815$, we **fail to reject $H_0$**.\n\n**Final Answer:** **$\\chi^2 = 5.0125 < 7.815$**; fail to reject $H_0$. Brand share can be considered the **same across all four regions** at $\\alpha = 0.05$.",
+          "commonMistakes": "Include BOTH rows (Purchase AND Do not purchase) in the chi-square summation; summing only the Purchase row undercounts chi-square by nearly half."
+        }
+      ]
+    },
+    {
+      "clusterId": "statistics-for-data-science_c3",
+      "representativeDriveId": "1YYpWGwnjfP4iMjmhAV8QRIiuPFmlR_p5",
+      "driveIds": [
+        "1YYpWGwnjfP4iMjmhAV8QRIiuPFmlR_p5"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Statistics for Data Science",
+      "courseCode": "0707220209",
+      "examDate": "2025-03-24",
+      "maximumMarks": 15,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. The use of calculators is allowed without sharing.",
+          "totalMarks": 15
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Bounds of Correlation Coefficient",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Prove that Karl-Pearson's coefficient of correlation lies between $-1$ and $1$.",
+          "solutionMarkdown": "Let $u_i = x_i - \\bar{x}$ and $v_i = y_i - \\bar{y}$ for $i = 1, 2, \\dots, n$. Karl Pearson's correlation coefficient is:\n$$r = \\frac{\\sum_{i=1}^n u_i v_i}{\\sqrt{\\sum_{i=1}^n u_i^2 \\cdot \\sum_{i=1}^n v_i^2}}$$\n\nFor any real number $k$, consider the non-negative sum of squares:\n$$\\sum_{i=1}^n (u_i - k v_i)^2 = \\sum u_i^2 - 2k\\sum u_i v_i + k^2\\sum v_i^2 \\ge 0$$\nSubstitute $k = \\frac{\\sum u_i v_i}{\\sum v_i^2}$ (assuming $\\sum v_i^2 > 0$):\n$$\\sum u_i^2 - \\frac{2(\\sum u_i v_i)^2}{\\sum v_i^2} + \\frac{(\\sum u_i v_i)^2}{\\sum v_i^2} \\ge 0$$\n$$\\implies \\sum u_i^2 \\cdot \\sum v_i^2 \\ge \\left(\\sum u_i v_i\\right)^2$$\nDividing both sides by $\\sum u_i^2 \\sum v_i^2 > 0$:\n$$r^2 = \\frac{\\left(\\sum u_i v_i\\right)^2}{\\sum u_i^2 \\sum v_i^2} \\le 1 \\implies -1 \\le r \\le 1$$\n\n**Final Answer:** By the Cauchy–Schwarz inequality, $r^2 \\le 1$, proving **$-1 \\le r \\le 1$**.",
+          "commonMistakes": "Define deviations u_i = x_i - x_bar and v_i = y_i - y_bar clearly and show why r^2 <= 1 implies -1 <= r <= 1."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Moments, Skewness & Kurtosis",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The standard deviation of a symmetrical distribution is 5. What must be the value of the fourth moment about the mean in order that the distribution be (i) Leptokurtic, (ii) Mesokurtic, and (iii) Platykurtic.",
+          "solutionMarkdown": "Given $\\sigma = 5$, we have $\\mu_2 = \\sigma^2 = 25$ and $\\mu_2^2 = \\sigma^4 = 625$.\nUsing Pearson's kurtosis coefficient $\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{\\mu_4}{625}$:\n\n- **(i) Leptokurtic ($\\beta_2 > 3$):** $\\frac{\\mu_4}{625} > 3 \\implies \\mu_4 > 1875$\n- **(ii) Mesokurtic ($\\beta_2 = 3$):** $\\frac{\\mu_4}{625} = 3 \\implies \\mu_4 = 1875$\n- **(iii) Platykurtic ($\\beta_2 < 3$):** $\\frac{\\mu_4}{625} < 3 \\implies \\mu_4 < 1875$ (with $\\mu_4 \\ge 625$)\n\n**Final Answer:** (i) **$\\mu_4 > 1875$**, (ii) **$\\mu_4 = 1875$**, (iii) **$\\mu_4 < 1875$**.",
+          "commonMistakes": "Divide mu_4 by sigma^4 = 625, not sigma^2 = 25."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Karl Pearson Correlation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Obtain the correlation coefficient for the following data:\n\n| $x$ | 68 | 64 | 15 | 50 | 64 | 80 | 75 | 40 | 55 | 64 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $y$ | 62 | 58 | 68 | 45 | 81 | 60 | 68 | 48 | 50 | 70 |",
+          "solutionMarkdown": "Here $n = 10$. Compute direct sums (or deviations from $A_x = 60, A_y = 60$):\n\n| $x$ | $y$ | $u = x - 60$ | $v = y - 60$ | $u^2$ | $v^2$ | $uv$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 68 | 62 | 8 | 2 | 64 | 4 | 16 |\n| 64 | 58 | 4 | -2 | 16 | 4 | -8 |\n| 15 | 68 | -45 | 8 | 2025 | 64 | -360 |\n| 50 | 45 | -10 | -15 | 100 | 225 | 150 |\n| 64 | 81 | 4 | 21 | 16 | 441 | 84 |\n| 80 | 60 | 20 | 0 | 400 | 0 | 0 |\n| 75 | 68 | 15 | 8 | 225 | 64 | 120 |\n| 40 | 48 | -20 | -12 | 400 | 144 | 240 |\n| 55 | 50 | -5 | -10 | 25 | 100 | 50 |\n| 64 | 70 | 4 | 10 | 16 | 100 | 40 |\n| **575** | **610** | **-25** | **10** | **3287** | **1146** | **332** |\n\n**Apply Karl Pearson's Formula:**\n- $n\\sum uv - (\\sum u)(\\sum v) = 10(332) - (-25)(10) = 3320 + 250 = 3570$\n- $n\\sum u^2 - (\\sum u)^2 = 10(3287) - (-25)^2 = 32870 - 625 = 32245$\n- $n\\sum v^2 - (\\sum v)^2 = 10(1146) - 10^2 = 11460 - 100 = 11360$\n\n$$r = \\frac{3570}{\\sqrt{32245 \\times 11360}} = \\frac{3570}{\\sqrt{366303200}} = \\frac{3570}{19139.0491} \\approx 0.1865$$\n\n**Final Answer:** Karl Pearson's correlation coefficient is **$r \\approx 0.1865$** (weak positive linear correlation).",
+          "commonMistakes": "Note this paper asks for the correlation coefficient (Karl Pearson r = 0.1865), unlike the CSE/CST Unit Test on the same data which asked for Spearman rank correlation."
+        }
+      ]
+    },
+    {
+      "clusterId": "statistics-for-data-science_c4",
+      "representativeDriveId": "1TciQOsNcyZrZKjhrMCIC72CFiSfr0L-j",
+      "driveIds": [
+        "1TciQOsNcyZrZKjhrMCIC72CFiSfr0L-j"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Backlog",
+      "courseTitle": "Statistics for Data Science (Nov 2025)",
+      "courseCode": "0707220209",
+      "examDate": "2025-11-27",
+      "maximumMarks": 60,
+      "durationMinutes": 150,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are necessary. Use of calculator is allowed without sharing.",
+          "totalMarks": 60
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Missing Frequencies & Mean",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The mean of the following frequency distribution is 1.46. Calculate the missing frequencies.\n\n| No. of accidents | 0 | 1 | 2 | 3 | 4 | 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| No. of days | 46 | ? | ? | 25 | 10 | 5 |",
+          "solutionMarkdown": "Let the missing frequencies for $x = 1$ and $x = 2$ be $f_1$ and $f_2$, and total days be $N = 86 + f_1 + f_2$.\n\n**Step 1: Set up the mean equation ($\\bar{x} = 1.46$)**\n$$\\sum f_i x_i = 0(46) + 1(f_1) + 2(f_2) + 3(25) + 4(10) + 5(5) = 140 + f_1 + 2f_2$$\n$$1.46 = \\frac{140 + f_1 + 2f_2}{86 + f_1 + f_2} \\implies 125.56 + 1.46f_1 + 1.46f_2 = 140 + f_1 + 2f_2$$\n$$0.46f_1 - 0.54f_2 = 14.44$$\n\n**Step 2: Apply the standard total $N = 200$ days**\n*(Note: This printed paper omitted \"for 200 days\" from the standard problem statement; with two unknowns $f_1, f_2$, knowing $N$ is required for a unique solution. In the standard problem and parallel Nov 2025 paper, $N = 200$.)*\n$$86 + f_1 + f_2 = 200 \\implies f_1 + f_2 = 114 \\quad \\text{--- (1)}$$\n$$140 + f_1 + 2f_2 = 200(1.46) = 292 \\implies f_1 + 2f_2 = 152 \\quad \\text{--- (2)}$$\nSubtracting (1) from (2): $f_2 = 152 - 114 = 38$, and $f_1 = 114 - 38 = 76$.\n\n**Final Answer:** Taking the standard total $N = 200$ days, the missing frequencies are **$f_1 = 76$** and **$f_2 = 38$** (in general, $0.46f_1 - 0.54f_2 = 14.44$).",
+          "commonMistakes": "Notice that solving for two missing frequencies requires two equations (the mean equation and total N); explicitly state N = 200 if omitted on the paper."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+          "topic": "Moments, Skewness & Kurtosis",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "For a distribution, first four moments about zero are $1$, $7$, $38$ and $155$ respectively. Discuss the skewness and kurtosis of the distribution.",
+          "solutionMarkdown": "**Given:** Raw moments about the origin ($0$) are $\\mu_1' = 1,\\; \\mu_2' = 7,\\; \\mu_3' = 38,\\; \\mu_4' = 155$.\n\n**Step 1: Compute the central moments**\n- $\\mu_1 = 0$\n- $\\mu_2 = \\mu_2' - (\\mu_1')^2 = 7 - 1^2 = 6$\n- $\\mu_3 = \\mu_3' - 3\\mu_2'\\mu_1' + 2(\\mu_1')^3 = 38 - 3(7)(1) + 2(1)^3 = 38 - 21 + 2 = 19$\n- $\\mu_4 = \\mu_4' - 4\\mu_3'\\mu_1' + 6\\mu_2'(\\mu_1')^2 - 3(\\mu_1')^4 = 155 - 4(38)(1) + 6(7)(1)^2 - 3(1)^4 = 155 - 152 + 42 - 3 = 42$\n\n**Step 2: Skewness ($\\beta_1, \\gamma_1$)**\n$$\\beta_1 = \\frac{\\mu_3^2}{\\mu_2^3} = \\frac{19^2}{6^3} = \\frac{361}{216} \\approx 1.6713$$\n$$\\gamma_1 = \\frac{\\mu_3}{\\mu_2^{3/2}} = \\frac{19}{6\\sqrt{6}} \\approx +1.2928$$\nSince $\\mu_3 > 0$, the distribution is **positively skewed**.\n\n**Step 3: Kurtosis ($\\beta_2, \\gamma_2$)**\n$$\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{42}{6^2} = \\frac{42}{36} = \\frac{7}{6} \\approx 1.1667$$\n$$\\gamma_2 = \\beta_2 - 3 = 1.1667 - 3 = -1.8333$$\nSince $\\beta_2 < 3$, the distribution is **platykurtic**.\n*(Note: Mathematically, any valid distribution satisfies $\\beta_2 \\ge \\beta_1 + 1$; here the printed value $\\mu_4' = 155$ violates this slightly, though the exam computation follows directly from the given moments.)*\n\n**Final Answer:** Central moments are $\\mu_2 = 6,\\; \\mu_3 = 19,\\; \\mu_4 = 42$. The distribution is **positively skewed** ($\\beta_1 \\approx 1.671, \\gamma_1 \\approx +1.293$) and **platykurtic** ($\\beta_2 \\approx 1.167 < 3$).",
+          "commonMistakes": "Always convert raw moments about zero into central moments before computing beta_1 and beta_2."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Spearman Rank Correlation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Determine the Spearman's rank correlation coefficient for the following data.\n\n| Student | A | B | C | D | E | F | G | H |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Marks in Urdu | 45 | 46 | 55 | 62 | 43 | 45 | 62 | 60 |\n| Marks in Hindi | 57 | 62 | 55 | 46 | 45 | 60 | 43 | 63 |",
+          "solutionMarkdown": "Rank marks in descending order ($1 =$ highest, $n = 8$):\n- **Urdu ties:** $62$ occurs twice at positions 1, 2 $\\implies$ rank $1.5$ ($m_1 = 2$); $45$ occurs twice at positions 6, 7 $\\implies$ rank $6.5$ ($m_2 = 2$).\n- **Hindi:** All 8 scores are distinct (no ties).\n\n| Student | Urdu ($X$) | Hindi ($Y$) | $R_X$ | $R_Y$ | $d = R_X - R_Y$ | $d^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| A | 45 | 57 | 6.5 | 4 | 2.5 | 6.25 |\n| B | 46 | 62 | 5 | 2 | 3.0 | 9.00 |\n| C | 55 | 55 | 4 | 5 | -1.0 | 1.00 |\n| D | 62 | 46 | 1.5 | 6 | -4.5 | 20.25 |\n| E | 43 | 45 | 8 | 7 | 1.0 | 1.00 |\n| F | 45 | 60 | 6.5 | 3 | 3.5 | 12.25 |\n| G | 62 | 43 | 1.5 | 8 | -6.5 | 42.25 |\n| H | 60 | 63 | 3 | 1 | 2.0 | 4.00 |\n| **Total** | | | | | **$\\sum d = 0$** | **$\\sum d^2 = 96$** |\n\n**Tie Correction Factor:**\n$$CF = \\frac{2^3 - 2}{12} + \\frac{2^3 - 2}{12} = 0.5 + 0.5 = 1$$\n\n**Spearman's Formula ($n = 8$):**\n$$\\rho = 1 - \\frac{6(\\sum d^2 + CF)}{n(n^2 - 1)} = 1 - \\frac{6(96 + 1)}{8(63)} = 1 - \\frac{582}{504} = -\\frac{78}{504} = -\\frac{13}{84} \\approx -0.1548$$\n*(Note: Exact Pearson correlation on midranks gives $-0.1566$; textbook tie-correction formula gives $-0.1548$.)*\n\n**Final Answer:** Spearman's rank correlation coefficient is **$\\rho = -\\frac{13}{84} \\approx -0.1548$**.",
+          "commonMistakes": "Watch out for BOTH ties in Urdu (62 twice and 45 twice) and use average ranks 1.5 and 6.5."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Regression Lines & Correlation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The equations of two lines of regression obtained in a correlation analysis are the following: $4X = 8 - 3Y$ and $4Y = 5 - X$. Obtain the value of the regression coefficients and correlation coefficient.",
+          "solutionMarkdown": "**Step 1: Identify regression lines**\nTake $4X = 8 - 3Y$ as $X$ on $Y$ and $4Y = 5 - X$ as $Y$ on $X$:\n- $X = 2 - \\frac{3}{4}Y \\implies b_{XY} = -\\frac{3}{4} = -0.75$\n- $Y = \\frac{5}{4} - \\frac{1}{4}X \\implies b_{YX} = -\\frac{1}{4} = -0.25$\n\n**Step 2: Check validity**\n$$b_{XY} \\cdot b_{YX} = (-0.75)(-0.25) = \\frac{3}{16} = 0.1875 \\le 1 \\quad (\\text{Valid!})$$\n*(Reversing gives $(-4/3)(-4) = 16/3 > 1$, invalid.)*\n\n**Step 3: Correlation coefficient $r$**\nSince both $b_{XY}$ and $b_{YX}$ are negative:\n$$r = -\\sqrt{\\frac{3}{16}} = -\\frac{\\sqrt{3}}{4} \\approx -0.4330$$\n\n**Final Answer:** **$b_{XY} = -0.75$**, **$b_{YX} = -0.25$**, and **$r = -\\frac{\\sqrt{3}}{4} \\approx -0.4330$**.",
+          "commonMistakes": "Since both regression coefficients are negative, r must be negative (-0.4330)."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Correlation & Regression Analysis",
+          "topic": "Linear Regression & Prediction",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "The following data gives the age and height of 10 persons.\n\n| Age ($X$) | 42 | 36 | 55 | 58 | 35 | 65 | 60 | 50 | 48 | 51 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Height ($Y$) | 98 | 93 | 110 | 85 | 105 | 108 | 82 | 102 | 118 | 99 |\n\na. Find regression equation of $Y$ on $X$ and $X$ on $Y$. (5 Marks)\nb. Find the correlation coefficient. (2 Marks)\nc. Estimate the height of a person whose age is 45. (1 Mark)",
+          "solutionMarkdown": "Means: $\\bar{X} = \\frac{500}{10} = 50$ and $\\bar{Y} = \\frac{1000}{10} = 100$. Take deviations $u = X - 50$, $v = Y - 100$:\n\n| $X$ | $Y$ | $u = X-50$ | $v = Y-100$ | $u^2$ | $v^2$ | $uv$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 42 | 98 | -8 | -2 | 64 | 4 | 16 |\n| 36 | 93 | -14 | -7 | 196 | 49 | 98 |\n| 55 | 110 | 5 | 10 | 25 | 100 | 50 |\n| 58 | 85 | 8 | -15 | 64 | 225 | -120 |\n| 35 | 105 | -15 | 5 | 225 | 25 | -75 |\n| 65 | 108 | 15 | 8 | 225 | 64 | 120 |\n| 60 | 82 | 10 | -18 | 100 | 324 | -180 |\n| 50 | 102 | 0 | 2 | 0 | 4 | 0 |\n| 48 | 118 | -2 | 18 | 4 | 324 | -36 |\n| 51 | 99 | 1 | -1 | 1 | 1 | -1 |\n| **500** | **1000** | **0** | **0** | **904** | **1120** | **-128** |\n\n**a. Regression Equations**\n- $b_{YX} = \\frac{-128}{904} = -\\frac{16}{113} \\approx -0.1416 \\implies Y - 100 = -0.1416(X - 50) \\implies \\mathbf{Y = -0.1416X + 107.0796}$\n- $b_{XY} = \\frac{-128}{1120} = -\\frac{4}{35} \\approx -0.1143 \\implies X - 50 = -0.1143(Y - 100) \\implies \\mathbf{X = -0.1143Y + 61.4286}$\n\n**b. Correlation Coefficient**\n$$r = \\frac{-128}{\\sqrt{904 \\times 1120}} = \\frac{-128}{1006.2207} \\approx -0.1272$$\n\n**c. Estimated Height when Age $X = 45$**\n$$\\hat{Y} = 100 - \\frac{16}{113}(45 - 50) = 100 + \\frac{80}{113} \\approx 100.71$$\n\n**Final Answer:** a) **$Y = -0.1416X + 107.08$** and **$X = -0.1143Y + 61.43$**, b) **$r \\approx -0.1272$**, c) **$100.71$**.",
+          "commonMistakes": "Use the Y-on-X regression line (not X-on-Y) to predict height Y at age X = 45."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+          "topic": "Sampling Distribution of Mean",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "A population has a normal distribution with an unknown mean and standard deviation 5. Find the probability that the sample mean will be within $\\pm 1$ unit of the population mean when sample size is 100. (The area left to the values $z = 2$ is $0.9772$).",
+          "solutionMarkdown": "**Step 1: Compute Standard Error ($\\sigma = 5, n = 100$)**\n$$SE = \\frac{\\sigma}{\\sqrt{n}} = \\frac{5}{\\sqrt{100}} = 0.5$$\n\n**Step 2: Standardize $\\pm 1$ unit around $\\mu$**\n$$P(|\\bar{X} - \\mu| \\le 1) = P\\left(\\left|\\frac{\\bar{X} - \\mu}{0.5}\\right| \\le \\frac{1}{0.5}\\right) = P(-2 \\le Z \\le 2)$$\n\n**Step 3: Compute Probability using $\\Phi(2) = 0.9772$**\nBy symmetry, $\\Phi(-2) = 1 - \\Phi(2) = 1 - 0.9772 = 0.0228$.\n$$P(-2 \\le Z \\le 2) = 0.9772 - 0.0228 = 0.9544$$\n\n**Final Answer:** The probability that the sample mean lies within $\\pm 1$ unit of the population mean is **$0.9544$** ($95.44\\%$).",
+          "commonMistakes": "Even when the population mean mu is unknown, (X_bar - mu) cancels mu directly in P(|X_bar - mu| <= 1)."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+          "topic": "Sampling Distribution of Mean",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "A random sample of 25 observations is selected from a population with mean 15 and standard deviation 11. Determine the probability that the sample mean will be:\na. Less than 14. (3 Marks)\nb. More than 14. (2 Marks)\nc. $\\pm 1$ of the population mean 15. (3 Marks)\n(The area left to the value $z = -0.5$ is $0.3084$).",
+          "solutionMarkdown": "**Note on Printed Data vs. Given Table Value:**\nWith $n = 25$, $\\mu = 15$, and printed $\\sigma = 11$, the exact standard error is $SE = \\frac{11}{\\sqrt{25}} = 2.2$, giving $z = \\frac{14 - 15}{2.2} = -0.4545$. The paper provides $\\Phi(-0.5) = 0.3084$ (which corresponds to $\\sigma = 10$, giving $SE = 2$ and $z = \\pm 0.5$ for $\\bar{X} = 15 \\pm 1$). Both calculations are shown below:\n\n**Using the Paper's Given Table Value ($z = \\pm 0.5$, corresponding to $SE = 2$):**\n- **a. $P(\\bar{X} < 14)$:** $z = -0.5 \\implies P(Z < -0.5) = \\mathbf{0.3084}$\n- **b. $P(\\bar{X} > 14)$:** $1 - P(\\bar{X} < 14) = 1 - 0.3084 = \\mathbf{0.6916}$\n- **c. $P(14 < \\bar{X} < 16)$ (within $\\pm 1$ of 15):** $P(-0.5 < Z < 0.5) = \\Phi(0.5) - \\Phi(-0.5) = 0.6916 - 0.3084 = \\mathbf{0.3832}$\n\n**Exact Values Using Printed $\\sigma = 11$ ($SE = 2.2$, $z = \\pm 0.4545$):**\n- **a.** $P(Z < -0.4545) \\approx \\mathbf{0.3247}$\n- **b.** $P(Z > -0.4545) \\approx \\mathbf{0.6753}$\n- **c.** $P(-0.4545 < Z < 0.4545) \\approx \\mathbf{0.3506}$\n\n**Final Answer:** Using the paper's provided table value ($z = -0.5$): a) **$0.3084$**, b) **$0.6916$**, c) **$0.3832$** (exact with $\\sigma = 11$: a) $0.3247$, b) $0.6753$, c) $0.3506$).",
+          "commonMistakes": "In an exam without full Z-tables, compute SE = 11/5 = 2.2 and also show the calculation using the given z = -0.5 value so the grader sees you caught the printing mismatch."
+        },
+        {
+          "qNo": "8",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Estimation & Hypothesis Testing",
+          "topic": "F-Test for Variance Ratio",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "A company manufacturing light bulbs is using two different processes, A and B. The data about the two processes is as follows:\n\n| Metric | Sample A | Sample B |\n| :--- | :---: | :---: |\n| Sample size | 16 | 21 |\n| Mean | 1200 Hr | 1300 Hr |\n| Standard deviation | 60 Hr | 50 Hr |\n\nAt $\\alpha = 0.05$, test the hypothesis that the variability of the two processes is the same. (at $\\alpha = 0.05$, for a two-tailed test, the critical value of $F(15, 20)$ is $2.20$).",
+          "solutionMarkdown": "**Step 1: State Hypotheses**\n- $H_0: \\sigma_A^2 = \\sigma_B^2$ (the two processes have equal variability)\n- $H_1: \\sigma_A^2 \\ne \\sigma_B^2$ (two-tailed F-test)\n\n**Step 2: Compute the F-statistic (larger variance in numerator)**\nGiven $n_A = 16,\\; s_A = 60$ ($\\nu_1 = 15$) and $n_B = 21,\\; s_B = 50$ ($\\nu_2 = 20$):\n$$F = \\frac{s_A^2}{s_B^2} = \\frac{60^2}{50^2} = \\frac{3600}{2500} = 1.44$$\n*(Note: If Bessel's correction $\\hat{s}^2 = \\frac{n}{n-1}s^2$ is applied, $\\hat{s}_A^2 = 3840$ and $\\hat{s}_B^2 = 2625$, giving $F = 1.4629$; the decision is unchanged.)*\n\n**Step 3: Compare with Critical Value**\nGiven $F_{\\text{crit}}(15, 20) = 2.20$. Since $F_{\\text{calc}} = 1.44 < 2.20$, we **fail to reject $H_0$**.\n\n**Final Answer:** **$F = 1.44 < 2.20$** (or $1.463 < 2.20$); **fail to reject $H_0$**. There is no significant difference in the variability of the two processes at $\\alpha = 0.05$.",
+          "commonMistakes": "Put the larger variance (60^2) in the numerator so F >= 1 and match the numerator/denominator degrees of freedom (15, 20) accordingly."
+        },
+        {
+          "qNo": "9",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Estimation & Hypothesis Testing",
+          "topic": "Chi-Square Test of Independence",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "From the data given in the following table, at 5% level of significance, find out whether there is any relationship between gender and the preference of the color.\n\n| Color | Male | Female |\n| :--- | :---: | :---: |\n| Red | 30 | 40 |\n| Blue | 50 | 20 |\n| Green | 40 | 20 |\n\n(at $\\alpha = 0.05$, $2$ degree of freedom, the critical value of $\\chi^2$ is $5.991$).",
+          "solutionMarkdown": "**Step 1: Hypotheses**\n- $H_0$: Color preference is independent of gender.\n- $H_1$: There is a relationship between gender and color preference.\n\n**Step 2: Marginal Totals and Expected Frequencies ($E_{ij} = \\frac{R_i \\times C_j}{200}$)**\nRow totals: Red $= 70$, Blue $= 70$, Green $= 60$. Column totals: Male $= 120$, Female $= 80$. Grand total $N = 200$.\n\n| Cell | $O$ | $E$ | $(O - E)^2 / E$ |\n| :--- | :---: | :---: | :---: |\n| Red, Male | 30 | $70\\times 120/200 = 42$ | $(-12)^2 / 42 = 3.4286$ |\n| Red, Female | 40 | $70\\times 80/200 = 28$ | $(12)^2 / 28 = 5.1429$ |\n| Blue, Male | 50 | $70\\times 120/200 = 42$ | $(8)^2 / 42 = 1.5238$ |\n| Blue, Female | 20 | $70\\times 80/200 = 28$ | $(-8)^2 / 28 = 2.2857$ |\n| Green, Male | 40 | $60\\times 120/200 = 36$ | $(4)^2 / 36 = 0.4444$ |\n| Green, Female | 20 | $60\\times 80/200 = 24$ | $(-4)^2 / 24 = 0.6667$ |\n\n**Step 3: Chi-Square Statistic and Decision ($\\text{df} = (3-1)(2-1) = 2$)**\n$$\\chi^2_{\\text{calc}} = 3.4286 + 5.1429 + 1.5238 + 2.2857 + 0.4444 + 0.6667 = 13.4921$$\nSince $\\chi^2_{\\text{calc}} = 13.4921 > \\chi^2_{0.05, 2} = 5.991$, we **reject $H_0$**.\n\n**Final Answer:** **$\\chi^2 = 13.492 > 5.991$**; **reject $H_0$**. There is a statistically significant relationship between gender and color preference at the 5% level.",
+          "commonMistakes": "Compute expected frequencies for all 6 cells using marginal totals (Male 120, Female 80), not assuming 50-50 gender split."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "sds_var_1",
+      "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+      "topic": "Combined Mean & Proportions",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "The average monthly salary of all 120 engineers in a data science division is Rs. 90,000. The average salaries of senior and junior engineers are Rs. 1,20,000 and Rs. 75,000 respectively. Find the percentage and count of senior and junior engineers.",
+      "solutionMarkdown": "Let the proportion of senior engineers be $p$ and junior engineers be $1 - p$.\n\n**Step 1: Apply the combined mean formula**\n$$\\bar{x} = p\\bar{x}_1 + (1 - p)\\bar{x}_2$$\n$$90000 = 120000\\,p + 75000(1 - p) = 75000 + 45000\\,p$$\n$$45000\\,p = 15000 \\implies p = \\frac{1}{3} \\approx 33.33\\%$$\n\n**Step 2: Compute proportions and counts ($N = 120$)**\n- Senior engineers: $\\frac{1}{3} = 33.33\\%$, count $= 120 \\times \\frac{1}{3} = 40$\n- Junior engineers: $\\frac{2}{3} = 66.67\\%$, count $= 120 - 40 = 80$\n\n**Final Answer:** **$33.33\\%$** ($40$) senior engineers and **$66.67\\%$** ($80$) junior engineers.",
+      "commonMistakes": "Express proportions as p and (1 - p) before solving; check that the weighted average lies between the two group means."
+    },
+    {
+      "id": "sds_var_2",
+      "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+      "topic": "Variance, SD & Coefficient of Variation",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "For the following grouped latency distribution (in ms) of 50 API requests, compute the variance, standard deviation, and coefficient of variation:\n\n| Latency (ms) | 10–20 | 20–30 | 30–40 | 40–50 | 50–60 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Frequency | 4 | 8 | 16 | 12 | 10 |",
+      "solutionMarkdown": "Choose assumed mean $A = 35$ and class width $h = 10$, with $d_i = \\frac{x_i - 35}{10}$.\n\n| Class | Mid-point ($x_i$) | $f_i$ | $d_i$ | $f_i d_i$ | $f_i d_i^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 10–20 | 15 | 4 | -2 | -8 | 16 |\n| 20–30 | 25 | 8 | -1 | -8 | 8 |\n| 30–40 | 35 | 16 | 0 | 0 | 0 |\n| 40–50 | 45 | 12 | 1 | 12 | 12 |\n| 50–60 | 55 | 10 | 2 | 20 | 40 |\n| **Total** | | **$N = 50$** | | **$\\sum f_i d_i = 16$** | **$\\sum f_i d_i^2 = 76$** |\n\n**Step 1: Mean**\n$$\\bar{x} = 35 + \\frac{16}{50} \\times 10 = 38.2\\text{ ms}$$\n\n**Step 2: Variance and Standard Deviation**\n$$\\sigma^2 = \\left[\\frac{76}{50} - \\left(\\frac{16}{50}\\right)^2\\right] \\times 10^2 = (1.52 - 0.1024) \\times 100 = 141.76\\text{ ms}^2$$\n$$\\sigma = \\sqrt{141.76} \\approx 11.9063\\text{ ms}$$\n\n**Step 3: Coefficient of Variation**\n$$\\text{CV} = \\frac{\\sigma}{\\bar{x}} \\times 100 = \\frac{11.9063}{38.2} \\times 100 \\approx 31.17\\%$$\n\n**Final Answer:** Variance $= \\mathbf{141.76}$, SD $= \\mathbf{11.91\\text{ ms}}$, CV $= \\mathbf{31.17\\%}$.",
+      "commonMistakes": "Remember CV uses standard deviation divided by the mean (times 100%), not variance divided by the mean."
+    },
+    {
+      "id": "sds_var_3",
+      "unit": "Unit 2: Correlation & Regression Analysis",
+      "topic": "Linear Regression & Prediction",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Medium",
+      "questionText": "For the following dataset of 5 observations:\n\n| $x$ | 2 | 4 | 6 | 8 | 10 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| $y$ | 5 | 7 | 11 | 13 | 14 |\n\n(a) Fit both regression equations ($y$ on $x$ and $x$ on $y$).\n(b) Compute Karl Pearson's correlation coefficient $r$.\n(c) Predict $y$ when $x = 12$.",
+      "solutionMarkdown": "Here $n = 5$, $\\bar{x} = \\frac{30}{5} = 6$, and $\\bar{y} = \\frac{50}{5} = 10$.\n\n| $x$ | $y$ | $u = x - 6$ | $v = y - 10$ | $u^2$ | $v^2$ | $uv$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 2 | 5 | -4 | -5 | 16 | 25 | 20 |\n| 4 | 7 | -2 | -3 | 4 | 9 | 6 |\n| 6 | 11 | 0 | 1 | 0 | 1 | 0 |\n| 8 | 13 | 2 | 3 | 4 | 9 | 6 |\n| 10 | 14 | 4 | 4 | 16 | 16 | 16 |\n| **30** | **50** | **0** | **0** | **40** | **60** | **48** |\n\n**(a) Regression Equations**\n- $b_{yx} = \\frac{\\sum uv}{\\sum u^2} = \\frac{48}{40} = 1.2 \\implies y - 10 = 1.2(x - 6) \\implies \\mathbf{y = 1.2x + 2.8}$\n- $b_{xy} = \\frac{\\sum uv}{\\sum v^2} = \\frac{48}{60} = 0.8 \\implies x - 6 = 0.8(y - 10) \\implies \\mathbf{x = 0.8y - 2}$\n\n**(b) Correlation Coefficient**\n$$r = +\\sqrt{b_{yx} \\cdot b_{xy}} = +\\sqrt{1.2 \\times 0.8} = \\sqrt{0.96} \\approx 0.9798$$\n\n**(c) Prediction at $x = 12$**\nUsing $y$ on $x$: $\\hat{y} = 1.2(12) + 2.8 = 14.4 + 2.8 = 17.2$.\n\n**Final Answer:** (a) **$y = 1.2x + 2.8$** and **$x = 0.8y - 2$**, (b) **$r \\approx 0.9798$**, (c) **$\\hat{y} = 17.2$**.",
+      "commonMistakes": "Always predict y from x using the Y-on-X line (y = 1.2x + 2.8), not by rearranging the X-on-Y line."
+    },
+    {
+      "id": "sds_var_4",
+      "unit": "Unit 3: Sampling Techniques & Sampling Distributions",
+      "topic": "Sampling Distribution of Mean",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "A random sample of size $n = 100$ is drawn from a population with mean $\\mu = 65$ and standard deviation $\\sigma = 15$. Using the Central Limit Theorem, determine:\n(a) $P(62 < \\bar{X} < 68)$ (3 Marks)\n(b) $P(\\bar{X} > 67.25)$ (3 Marks)\n\nGiven: Area left to $z = 1.5$ is $0.9332$ and area left to $z = 2.0$ is $0.9772$.",
+      "solutionMarkdown": "By the Central Limit Theorem, $\\bar{X} \\sim N\\!\\left(\\mu = 65,\\; \\sigma_{\\bar{X}}^2 = \\frac{\\sigma^2}{n}\\right)$ with standard error:\n$$SE = \\frac{\\sigma}{\\sqrt{n}} = \\frac{15}{\\sqrt{100}} = 1.5$$\n\n**(a) $P(62 < \\bar{X} < 68)$**\n$$z_1 = \\frac{62 - 65}{1.5} = -2.0, \\quad z_2 = \\frac{68 - 65}{1.5} = +2.0$$\n$$P(-2.0 < Z < 2.0) = \\Phi(2.0) - \\Phi(-2.0) = 0.9772 - (1 - 0.9772) = 0.9772 - 0.0228 = 0.9544$$\n\n**(b) $P(\\bar{X} > 67.25)$**\n$$z = \\frac{67.25 - 65}{1.5} = \\frac{2.25}{1.5} = 1.5$$\n$$P(\\bar{X} > 67.25) = 1 - \\Phi(1.5) = 1 - 0.9332 = 0.0668$$\n\n**Final Answer:** (a) **$0.9544$** ($95.44\\%$), (b) **$0.0668$** ($6.68\\%$).",
+      "commonMistakes": "Divide population SD sigma = 15 by sqrt(n) = 10 to get SE = 1.5 before computing z-scores for the sample mean."
+    },
+    {
+      "id": "sds_var_5",
+      "unit": "Unit 4: Estimation & Hypothesis Testing",
+      "topic": "Point & Interval Estimation",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Differentiate between point estimation and interval estimation. Construct a 95% confidence interval for the population mean request latency when a sample of $n = 49$ requests gives $\\bar{x} = 120$ ms and population standard deviation $\\sigma = 14$ ms (given $Z_{0.025} = 1.96$).",
+      "solutionMarkdown": "**Point vs. Interval Estimation:**\n- **Point Estimation** uses sample data to compute a single numeric estimate (e.g., $\\bar{x} = 120$ ms) of a population parameter, offering no measure of precision.\n- **Interval Estimation** provides a range $[L, U]$ constructed around the point estimate with an associated confidence level $(1 - \\alpha)$ reflecting sampling uncertainty.\n\n**95% Confidence Interval Calculation:**\n$$SE = \\frac{\\sigma}{\\sqrt{n}} = \\frac{14}{\\sqrt{49}} = 2\\text{ ms}$$\n$$\\text{Margin of Error} = Z_{0.025} \\cdot SE = 1.96 \\times 2 = 3.92\\text{ ms}$$\n$$\\text{CI} = 120 \\pm 3.92 = [116.08,\\; 123.92]\\text{ ms}$$\n\n**Final Answer:** The 95% confidence interval for the population mean latency is **$[116.08,\\; 123.92]$ ms**.",
+      "commonMistakes": "Use Z_{alpha/2} = Z_{0.025} = 1.96 for a two-sided 95% confidence interval, not Z_{0.05} = 1.645."
+    },
+    {
+      "id": "sds_var_6",
+      "unit": "Unit 4: Estimation & Hypothesis Testing",
+      "topic": "Chi-Square Test of Independence",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "A machine learning team evaluates whether user satisfaction (Satisfied vs. Unsatisfied) is independent of model version (v1, v2, v3) across 200 test sessions:\n\n| User Feedback | Model v1 | Model v2 | Model v3 |\n| :--- | :---: | :---: | :---: |\n| Satisfied | 45 | 35 | 20 |\n| Unsatisfied | 25 | 35 | 40 |\n\nTest at $\\alpha = 0.05$ whether user satisfaction depends on the model version. (Given $\\chi^2_{0.05, 2} = 5.991$.)",
+      "solutionMarkdown": "**Step 1: State Hypotheses**\n- $H_0$: User satisfaction is independent of the model version.\n- $H_1$: User satisfaction depends on the model version.\n\n**Step 2: Marginal totals and Expected Frequencies ($E_{ij} = \\frac{R_i \\times C_j}{200}$)**\nRow totals: Satisfied $= 100$, Unsatisfied $= 100$. Column totals: v1 $= 70$, v2 $= 70$, v3 $= 60$. Total $N = 200$.\n- $E_{\\cdot,\\text{v1}} = \\frac{100 \\times 70}{200} = 35$, $E_{\\cdot,\\text{v2}} = \\frac{100 \\times 70}{200} = 35$, $E_{\\cdot,\\text{v3}} = \\frac{100 \\times 60}{200} = 30$.\n\n| Cell | $O$ | $E$ | $(O - E)^2 / E$ |\n| :--- | :---: | :---: | :---: |\n| Satisfied, v1 | 45 | 35 | $100/35 = 2.8571$ |\n| Satisfied, v2 | 35 | 35 | $0/35 = 0$ |\n| Satisfied, v3 | 20 | 30 | $100/30 = 3.3333$ |\n| Unsatisfied, v1 | 25 | 35 | $100/35 = 2.8571$ |\n| Unsatisfied, v2 | 35 | 35 | $0/35 = 0$ |\n| Unsatisfied, v3 | 40 | 30 | $100/30 = 3.3333$ |\n\n**Step 3: Test Statistic and Decision**\n$$\\chi^2_{\\text{calc}} = 2(2.8571) + 0 + 2(3.3333) = 5.7143 + 6.6667 = 12.3810$$\nDegrees of freedom $= (2 - 1)(3 - 1) = 2$. Critical value $\\chi^2_{0.05, 2} = 5.991$.\nSince $\\chi^2_{\\text{calc}} = 12.381 > 5.991$, we **reject $H_0$**.\n\n**Final Answer:** **$\\chi^2 = 12.381 > 5.991$**; reject $H_0$. User satisfaction is **significantly dependent** on the model version (v1 performs significantly better than v3).",
+      "commonMistakes": "Degrees of freedom for an r x c contingency table is (r - 1)(c - 1) = 2, not (r*c - 1) = 5."
+    }
+  ]
+}

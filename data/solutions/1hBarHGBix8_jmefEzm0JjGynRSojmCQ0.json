@@ -1,0 +1,173 @@
+{
+  "driveId": "1hBarHGBix8_jmefEzm0JjGynRSojmCQ0",
+  "clusterId": "database-management-systems_c1",
+  "subjectSlug": "database-management-systems",
+  "subjectTitle": "Database Management Systems",
+  "courseTitle": "Database Management Systems",
+  "courseCode": "0707210403",
+  "examType": "End-Sem",
+  "examDate": "2026-06-09",
+  "batch": "2024-28",
+  "semester": "Sem 4",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Part A",
+      "rule": "Answer all questions.",
+      "totalMarks": 10
+    },
+    {
+      "name": "Part B",
+      "rule": "Answer all questions.",
+      "totalMarks": 35
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Part A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "Referential Integrity Constraint",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain referential integrity constraint.",
+      "solutionMarkdown": "### Definition\n**Referential Integrity** is a relational database constraint ensuring consistency between two linked tables via a **Foreign Key (FK)** and a **Primary Key (PK)** (or candidate key).\n\n### Rule & SQL Example\nIf a child table $R_1$ holds a foreign key referencing the primary key of parent table $R_2$, every value in $R_1.\\text{FK}$ must either:\n1. Match an existing primary key value in $R_2$, **OR**\n2. Be **`NULL`** (if permitted).\n\n```sql\nCREATE TABLE EMP (\n    EID INT PRIMARY KEY,\n    DeptID INT REFERENCES DEPT(DeptID) ON DELETE RESTRICT\n);\n```\nThis prevents *dangling references* (e.g., an employee assigned to a non-existent `DeptID`).\n\n**Final Answer:** Referential integrity requires every non-NULL foreign key value in a referencing table to match an existing primary/candidate key value in the referenced parent table, preventing orphan records.",
+      "commonMistakes": "Do not omit the `NULL` exception—a foreign key may legitimately be `NULL` unless also declared `NOT NULL`."
+    },
+    {
+      "qNo": "2",
+      "part": "Part A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "Purpose of HAVING Clause in SQL",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the purpose of the HAVING clause in SQL?",
+      "solutionMarkdown": "### Purpose of `HAVING`\nThe **`HAVING` clause** filters **grouped rows** formed by `GROUP BY` based on aggregate function conditions (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`). Unlike `WHERE` (which filters individual rows *before* grouping and cannot use aggregates), `HAVING` operates *after* grouping.\n\n```sql\nSELECT DeptID, COUNT(*) AS EmpCount\nFROM EMPLOYEE\nGROUP BY DeptID\nHAVING COUNT(*) > 5;\n```\n\n**Final Answer:** `HAVING` filters groups created by `GROUP BY` using aggregate conditions (e.g., `HAVING COUNT(*) > 5`), whereas `WHERE` filters individual tuples prior to grouping.",
+      "commonMistakes": "Explicitly contrast `HAVING` (post-grouping, allows aggregates) with `WHERE` (pre-grouping, row-level)."
+    },
+    {
+      "qNo": "3",
+      "part": "Part A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functional Dependencies & Normalization",
+      "topic": "Normalization Definition & Purpose",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define normalization and state its purpose.",
+      "solutionMarkdown": "### Definition\n**Normalization** is the systematic process of organizing relational schemas and decomposing large tables into smaller, well-structured relations based on functional dependencies (1NF, 2NF, 3NF, BCNF).\n\n### Core Purpose\n1. **Minimize Data Redundancy:** Avoid repeating identical facts across multiple rows.\n2. **Eliminate Data Anomalies:** Prevent **Insertion anomalies** (unable to add an entity without unrelated data), **Update anomalies** (inconsistent edits across duplicates), and **Deletion anomalies** (unintended loss of unrelated data).\n3. **Ensure Data Integrity:** Preserve lossless joins and functional dependencies cleanly.\n\n**Final Answer:** Normalization is the decomposition of relations using functional dependencies to minimize data redundancy and eliminate insertion, update, and deletion anomalies.",
+      "commonMistakes": "Name all three anomalies—insertion, update, and deletion—when stating the purpose of normalization."
+    },
+    {
+      "qNo": "4",
+      "part": "Part A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Transactions & Recovery Management",
+      "topic": "ACID Properties in Transactions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are ACID properties in transactions?",
+      "solutionMarkdown": "**ACID** represents four guarantees ensuring reliable database transaction processing:\n1. **Atomicity (All-or-Nothing):** Either every operation of a transaction executes completely or none take effect (rolled back on failure).\n2. **Consistency:** A transaction transforms the database from one valid consistent state to another, preserving all integrity constraints.\n3. **Isolation:** Concurrent transactions execute without interfering with each other; intermediate states remain hidden until commit.\n4. **Durability:** Once a transaction commits, its changes persist permanently in non-volatile storage even across power/system crashes.\n\n**Final Answer:** ACID stands for **Atomicity** (all-or-nothing), **Consistency** (constraint preservation), **Isolation** (concurrent independence), and **Durability** (permanent commit persistence).",
+      "commonMistakes": "Do not confuse *Consistency* (preserving database invariants/constraints) with *Durability* (persisting committed data across crashes)."
+    },
+    {
+      "qNo": "5",
+      "part": "Part A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO6",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "SQL CREATE TABLE & INSERT",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write an SQL query to create an EMPLOYEE table with attributes EID, ENAME, and SALARY. Insert any two records into the table.",
+      "solutionMarkdown": "```sql\n-- 1. Create EMPLOYEE table\nCREATE TABLE EMPLOYEE (\n    EID INT PRIMARY KEY,\n    ENAME VARCHAR(50) NOT NULL,\n    SALARY DECIMAL(10, 2)\n);\n\n-- 2. Insert two records\nINSERT INTO EMPLOYEE (EID, ENAME, SALARY)\nVALUES (101, 'Aarav', 55000.00);\n\nINSERT INTO EMPLOYEE (EID, ENAME, SALARY)\nVALUES (102, 'Diya', 68000.00);\n```\n\n**Final Answer:** `CREATE TABLE EMPLOYEE (EID INT PRIMARY KEY, ENAME VARCHAR(50), SALARY DECIMAL(10, 2));` followed by two `INSERT INTO EMPLOYEE VALUES ...;` statements.",
+      "commonMistakes": "Always specify valid SQL data types (`INT`, `VARCHAR`, `DECIMAL`/`NUMBER`) and quote string literals (`'Aarav'`) in `INSERT`."
+    },
+    {
+      "qNo": "6",
+      "part": "Part B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Database Fundamentals & ER Modeling",
+      "topic": "Hospital Management System ER Diagram",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "A hospital management system needs to store information about doctors, patients, departments, appointments, and prescribed treatments. Each doctor belongs to one department, a patient can consult multiple doctors, and each appointment may result in multiple treatments. Design a suitable ER diagram showing entities, attributes, primary keys, relationships, and cardinality constraints.",
+      "solutionMarkdown": "### 1. Entities, Primary Keys & Attributes\n| Entity | Primary Key (Underlined) | Other Attributes |\n| :--- | :--- | :--- |\n| **DEPARTMENT** | `Dept_ID` | `Dept_Name`, `Location` |\n| **DOCTOR** | `Doc_ID` | `Name`, `Specialization`, `Phone` |\n| **PATIENT** | `Pat_ID` | `Name`, `DOB`, `Gender`, `Phone` |\n| **APPOINTMENT** | `Appt_ID` | `Appt_Date`, `Appt_Time`, `Status` |\n| **TREATMENT** | `Treat_ID` | `Diagnosis`, `Medication`, `Cost` |\n\n*(Modeling `APPOINTMENT` as an associative entity resolves the M:N consultation between `DOCTOR` and `PATIENT` cleanly while letting each appointment link directly to multiple prescribed `TREATMENT` records.)*\n\n### 2. ER Diagram (Chen Style)\n```text\n  [DEPARTMENT] ---- 1 ---- < Belongs_To > ---- N ---- [DOCTOR]\n  (Dept_ID*,                                          (Doc_ID*, Name,\n   Dept_Name, Location)                                Specialization, Phone)\n                                                           |\n                                                           1\n                                                           |\n                                                    < Attends >\n                                                           |\n                                                           N\n  [PATIENT] ---- 1 ---- < Books > ---- N ---- [APPOINTMENT]\n  (Pat_ID*, Name,                             (Appt_ID*, Appt_Date,\n   DOB, Gender, Phone)                         Appt_Time, Status)\n                                                     |\n                                                     1\n                                                     |\n                                              < Prescribes >\n                                                     |\n                                                     N\n                                                [TREATMENT]\n                                                (Treat_ID*, Diagnosis,\n                                                 Medication, Cost)\n```\n*(Note: `*` indicates Primary Key. `PATIENT` and `DOCTOR` share an effective **M:N** consultation relationship mediated through `APPOINTMENT`.)*\n\n### 3. Relationship & Cardinality Summary\n1. **`Belongs_To` (`DEPARTMENT` 1 : N `DOCTOR`):** One department employs multiple doctors; every doctor belongs to exactly one department.\n2. **`Books` (`PATIENT` 1 : N `APPOINTMENT`) & `Attends` (`DOCTOR` 1 : N `APPOINTMENT`):** Together allow a patient to consult multiple doctors and a doctor to see multiple patients across dated appointments (**M:N** overall).\n3. **`Prescribes` (`APPOINTMENT` 1 : N `TREATMENT`):** One appointment may yield zero or more prescribed treatments; each treatment record belongs to one appointment.\n\n**Final Answer:** The ER model captures `DEPARTMENT`, `DOCTOR`, `PATIENT`, `APPOINTMENT`, and `TREATMENT` with primary keys and cardinalities (`DEPARTMENT` 1:N `DOCTOR`, `PATIENT`/`DOCTOR` M:N via `APPOINTMENT`, and `APPOINTMENT` 1:N `TREATMENT`).",
+      "commonMistakes": "Avoid drawing a direct M:N line between `DOCTOR` and `PATIENT` while leaving `APPOINTMENT` disconnected—use `APPOINTMENT` as the bridge entity linking both to `TREATMENT`."
+    },
+    {
+      "qNo": "7",
+      "part": "Part B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "Types of SQL Joins with Examples",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Explain different types of joins in SQL with suitable examples.",
+      "solutionMarkdown": "### Sample Tables\n- **`EMP(EID, Name, DeptID)`:** `(1, 'Anu', 10)`, `(2, 'Raj', 20)`, `(3, 'Mia', NULL)`\n- **`DEPT(DeptID, DName)`:** `(10, 'CSE')`, `(30, 'ECE')`\n\n### 1. `INNER JOIN`\nReturns only tuples with matching join-key values in **both** tables.\n```sql\nSELECT e.Name, d.DName\nFROM EMP e INNER JOIN DEPT d ON e.DeptID = d.DeptID;\n```\n*Result:* `('Anu', 'CSE')`.\n\n### 2. `LEFT (OUTER) JOIN`\nReturns **all rows from the left table** (`EMP`) plus matched rows from the right table (`DEPT`), filling unmatched right columns with `NULL`.\n```sql\nSELECT e.Name, d.DName\nFROM EMP e LEFT JOIN DEPT d ON e.DeptID = d.DeptID;\n```\n*Result:* `('Anu', 'CSE')`, `('Raj', NULL)`, `('Mia', NULL)`.\n\n### 3. `RIGHT (OUTER) JOIN`\nReturns **all rows from the right table** (`DEPT`) plus matched rows from the left table (`EMP`), filling unmatched left columns with `NULL`.\n```sql\nSELECT e.Name, d.DName\nFROM EMP e RIGHT JOIN DEPT d ON e.DeptID = d.DeptID;\n```\n*Result:* `('Anu', 'CSE')`, `(NULL, 'ECE')`.\n\n### 4. `FULL (OUTER) JOIN`\nReturns all rows from **both** tables, matching pairs where possible and padding unmatched rows with `NULL`.\n```sql\nSELECT e.Name, d.DName\nFROM EMP e FULL OUTER JOIN DEPT d ON e.DeptID = d.DeptID;\n```\n*Result:* `('Anu', 'CSE')`, `('Raj', NULL)`, `('Mia', NULL)`, `(NULL, 'ECE')`.\n\n### 5. `CROSS JOIN` & `SELF JOIN`\n- **`CROSS JOIN`:** Cartesian product returning all $m \\times n$ combinations (`SELECT * FROM EMP CROSS JOIN DEPT;`).\n- **`SELF JOIN`:** Joins a table to itself using aliases (e.g., matching employees to their managers in `EMP`).\n\n**Final Answer:** SQL supports `INNER JOIN` (intersection), `LEFT`/`RIGHT`/`FULL OUTER JOIN` (preserving unmatched rows with `NULL`s), `CROSS JOIN` (Cartesian product), and `SELF JOIN` (same-table alias join).",
+      "commonMistakes": "Always show concrete result outputs (including `NULL` rows for outer joins) alongside the SQL syntax for full 7-mark credit."
+    },
+    {
+      "qNo": "8",
+      "part": "Part B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functional Dependencies & Normalization",
+      "topic": "3NF Check & Decomposition for R(P,Q,R,S,T)",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Consider the relation R(P, Q, R, S, T) with functional dependencies P → Q, QR → S, S → T, and T → P. Check whether the relation is in Third Normal Form (3NF), and decompose it into suitable 3NF relations if required.",
+      "solutionMarkdown": "### Step 1: Find All Candidate Keys of $R(P, Q, R, S, T)$\nGiven $F = \\{P \\to Q,\\ QR \\to S,\\ S \\to T,\\ T \\to P\\}$.\nNotice that attribute **$R$ does not appear on the RHS of any FD**, so every candidate key **must contain $R$**.\n\nComputing attribute closures containing $R$:\n- $(PR)^+ = \\{P, R\\} \\xrightarrow{P \\to Q} \\{P, Q, R\\} \\xrightarrow{QR \\to S} \\{P, Q, R, S\\} \\xrightarrow{S \\to T} \\{P, Q, R, S, T\\}$ (Superkey; neither $P^+$ nor $R^+$ is $R$ $\\implies$ **`PR` is a Candidate Key**)\n- $(QR)^+ = \\{Q, R\\} \\xrightarrow{QR \\to S} \\{Q, R, S\\} \\xrightarrow{S \\to T} \\{Q, R, S, T\\} \\xrightarrow{T \\to P} \\{P, Q, R, S, T\\}$ $\\implies$ **`QR` is a Candidate Key**\n- $(SR)^+ = \\{S, R\\} \\xrightarrow{S \\to T} \\{S, R, T\\} \\xrightarrow{T \\to P} \\{P, R, S, T\\} \\xrightarrow{P \\to Q} \\{P, Q, R, S, T\\}$ $\\implies$ **`SR` is a Candidate Key**\n- $(TR)^+ = \\{T, R\\} \\xrightarrow{T \\to P} \\{P, R, T\\} \\xrightarrow{P \\to Q} \\{P, Q, R, T\\} \\xrightarrow{QR \\to S} \\{P, Q, R, S, T\\}$ $\\implies$ **`TR` is a Candidate Key**\n\nThus, **Candidate Keys = $\\{PR, QR, SR, TR\\}$**.\n- **Prime Attributes** (attributes belonging to at least one candidate key) $= \\mathbf{\\{P, Q, R, S, T\\}}$ *(all attributes are prime!)*.\n- **Non-Prime Attributes** $= \\emptyset$.\n\n### Step 2: Check Third Normal Form (3NF)\nA relation is in **3NF** if for every non-trivial FD $X \\to A$ in $F^+$, **either** (i) $X$ is a superkey, **or** (ii) $A$ is a prime attribute.\n\n| FD | Is LHS a Superkey? | Is RHS a Prime Attribute? | Satisfies 3NF? | Satisfies BCNF? |\n| :--- | :---: | :---: | :---: | :---: |\n| $P \\to Q$ | No | Yes ($Q \\in QR$) | **Yes** | No |\n| $QR \\to S$ | Yes ($QR$ is CK) | Yes ($S \\in SR$) | **Yes** | Yes |\n| $S \\to T$ | No | Yes ($T \\in TR$) | **Yes** | No |\n| $T \\to P$ | No | Yes ($P \\in PR$) | **Yes** | No |\n\nBecause **every attribute of $R$ is prime**, there are no non-prime attributes at all, so **no partial or transitive dependency onto a non-prime attribute exists**.\n\n### Step 3: Conclusion on Decomposition\n- **For 3NF:** **$R(P, Q, R, S, T)$ is ALREADY in 3NF**, so **no further decomposition is required**.\n- *(Remark for BCNF / Canonical 3NF Synthesis Comparison)*: Note that $R$ is **not** in BCNF because $P, S, T$ are not superkeys. A dependency-preserving 3NF synthesis from the minimal cover would split $R$ into $R_1(\\underline{P}, Q)$, $R_2(\\underline{Q, R}, S)$, $R_3(\\underline{S}, T)$, $R_4(\\underline{T}, P)$ (which preserves all FDs and achieves lossless join via $QR$), though $R$ itself already passes the formal 3NF definition.\n\n**Final Answer:** The candidate keys of $R$ are $PR, QR, SR, TR$, making all five attributes $\\{P, Q, R, S, T\\}$ prime. Hence **$R$ is already in 3NF** and no 3NF decomposition is required.",
+      "commonMistakes": "Check *all* candidate keys (`PR, QR, SR, TR`), not just `PR`—missing `QR, SR, TR` falsely makes `Q, S, T` look non-prime."
+    },
+    {
+      "qNo": "9",
+      "part": "Part B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Transactions & Recovery Management",
+      "topic": "Log-Based Recovery & Shadow Paging",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Explain log-based recovery and shadow paging techniques.",
+      "solutionMarkdown": "### 1. Log-Based Recovery\nA **system log** stored on stable non-volatile storage records every transaction update sequentially before database pages are overwritten (**Write-Ahead Logging, WAL**). Key log records are `<Ti, start>`, `<Ti, X, old_val, new_val>`, `<Ti, commit>`, and `<Ti, abort>`.\n\n- **Deferred Database Modification (No-UNDO / REDO):**\n  Updates are buffered and written to disk **only after `<Ti, commit>`** is logged. On crash, uncommitted transactions never touched disk (no UNDO needed); committed transactions after the last checkpoint are **REDOne** using `new_val`.\n- **Immediate Database Modification (UNDO / REDO):**\n  Buffer writes may flush to disk *before* commit, provided the log record (`old_val` and `new_val`) is flushed first. On crash:\n  - **UNDO** uncommitted transactions backward using `old_val`.\n  - **REDO** committed transactions forward using `new_val`.\n- **Checkpointing:** Periodically flushes dirty pages and writes `<checkpoint L>` to bound recovery scan distance.\n\n### 2. Shadow Paging\n**Shadow Paging** maintains **two page tables** instead of a write-ahead log:\n1. **Shadow Page Table:** Points to the original consistent disk pages before the transaction starts (never modified during execution; kept on non-volatile disk).\n2. **Current Page Table:** Used for active operations. Whenever a page is modified (**Copy-on-Write**), a **new shadow-free disk page** is allocated and the Current Page Table points to the new copy while the original page remains untouched.\n- **Commit:** Flush modified pages to disk and atomically switch the single disk root pointer from Shadow Page Table to Current Page Table.\n- **Crash / Abort:** Simply discard the Current Page Table; the intact Shadow Page Table instantly restores the pre-transaction state without UNDO/REDO.\n\n### 3. Quick Comparison\n| Aspect | Log-Based Recovery | Shadow Paging |\n| :--- | :--- | :--- |\n| **Overhead** | Log I/O + UNDO/REDO scan on crash | No log; fast recovery, but fragments contiguous disk blocks |\n| **Concurrency** | Excellent (supports high concurrency + ARIES) | Poor for concurrent multi-user transactions |\n\n**Final Answer:** Log-based recovery records `<Ti, X, old, new>` before disk writes and recovers crashes via UNDO/REDO (deferred or immediate modification), whereas shadow paging uses copy-on-write over dual Shadow/Current page tables and commits by atomically swapping the page-table pointer.",
+      "commonMistakes": "Explain *both* deferred and immediate modification under log-based recovery, and emphasize the dual page tables + Copy-on-Write swap in shadow paging."
+    },
+    {
+      "qNo": "10",
+      "part": "Part B",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: File Organization & Indexing",
+      "topic": "File Organization Methods in DBMS",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Explain different file organization methods used in DBMS.",
+      "solutionMarkdown": "**File organization** determines how database records are physically stored inside disk blocks and accessed efficiently.\n\n### 1. Heap (Unordered) File Organization\n- **Mechanism:** New records are appended at the end of the file (or first free slot) in no particular order.\n- **Performance:** Insertions are **$O(1)$** (very fast), but searching or sorting requires a full linear scan ($O(B)$ blocks).\n- **Use Case:** Bulk loading, small tables, or staging logs.\n\n### 2. Sequential (Ordered) File Organization\n- **Mechanism:** Records are stored physically sorted by a **search key** (or chained logically with overflow blocks).\n- **Performance:** Supports fast **binary search** ($O(\\log_2 B)$) and sequential range scans, but insertions/deletions are costly due to record shifting or overflow chains.\n- **Use Case:** Batch processing and sorted report generation.\n\n### 3. Hash File Organization\n- **Mechanism:** A hash function $h(K)$ maps each record's search key directly to a disk bucket address (using static buckets or extensible/linear dynamic hashing for overflow).\n- **Performance:** **$O(1)$ average** for exact-match queries (`WHERE ID = 105`), but **unsuitable for range queries** (`BETWEEN`) because keys are scattered.\n\n### 4. Indexed (B-Tree / B+-Tree) File Organization\n- **Mechanism:** Stores an auxiliary multi-level search tree (typically a **B+-Tree**) mapping keys to record pointers (or storing records directly inside leaf nodes for clustered indexes).\n- **Performance:** Logarithmic $O(\\log_f B)$ search, insert, and delete, plus fast range queries via linked leaf pages.\n\n### 5. Clustered File Organization\n- **Mechanism:** Related records from multiple frequently joined tables (e.g., `DEPT` and its `EMP` rows) are physically co-located within the **same disk blocks** based on a shared cluster key (`DeptID`).\n- **Performance:** Dramatically speeds up joins on the cluster key by minimizing block I/O, though full scans on individual tables become slower.\n\n**Final Answer:** Major DBMS file organizations are **Heap** ($O(1)$ insert, linear scan), **Sequential** (sorted key, fast range scan), **Hashing** ($O(1)$ equality search), **B+-Tree Indexed** ($O(\\log B)$ balanced equality & range), and **Clustered** (co-locating joined tables in shared blocks).",
+      "commonMistakes": "Include at least 4–5 distinct methods with explicit pros, cons, and query suitability (exact match vs. range scan vs. insert cost)."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "slug": "fundamentals-of-quantum-physics",
+  "title": "Fundamentals of Quantum Physics",
+  "branches": [
+    "CSE"
+  ],
+  "codes": [
+    "0707210102"
+  ],
+  "distinctPaperCount": 2,
+  "totalFileRefs": 2,
+  "observedFormats": [
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "Fundamentals of Quantum Physics follows an identical 5-question, 45-mark End-Sem/Backlog blueprint (CO1 through CO5, 9 marks per question) covering wave-particle quantum mechanics, solid-state band theory, Hall effect in conductors/semiconductors, laser physics and photoluminescence, and superconductivity. Hall Effect (CO3) appears in 100% of papers with full 9M derivations, while CO1, CO2, CO4, and CO5 alternate between paired core derivations within each unit.",
+  "units": [
+    {
+      "unit": "Unit 1: Quantum Mechanics Foundations",
+      "summary": "Covers de Broglie matter waves, Heisenberg's Uncertainty Principle and its application to 1D linear harmonic oscillator zero-point energy, and derivation of the time-independent Schrödinger wave equation.",
+      "keyFormulas": [
+        "\\lambda = \\frac{h}{p},\\qquad \\Delta x \\cdot \\Delta p_x \\ge \\frac{\\hbar}{2}",
+        "E_{\\min} = \\frac{1}{2}\\hbar\\omega = \\frac{1}{2} h\\nu \\quad \\text{(1D Harmonic Oscillator Ground State)}",
+        "\\frac{d^2\\psi}{dx^2} + \\frac{2m}{\\hbar^2}(E - V)\\psi = 0 \\quad \\text{(1D Time-Independent Schrödinger Equation)}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Band Theory of Solids",
+      "summary": "Covers origin of allowed/forbidden energy bands in periodic crystals, band-gap classification of metals, semiconductors, and insulators, $E$-$k$ dispersion diagrams, and electron effective mass $m^*$.",
+      "keyFormulas": [
+        "E(k) = \\frac{\\hbar^2 k^2}{2m} \\text{ (free electron)}, \\qquad v_g = \\frac{1}{\\hbar}\\frac{dE}{dk}",
+        "m^* = \\frac{\\hbar^2}{d^2E / dk^2} \\quad \\text{(Effective Mass from } E\\text{-}k \\text{ curvature)}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Hall Effect & Charge Transport",
+      "summary": "Covers Lorentz force equilibrium in a current-carrying slab under transverse magnetic field, Hall electric field, Hall voltage $V_H$, Hall coefficient $R_H$, carrier sign identification, and carrier concentration $n$ or $p$.",
+      "keyFormulas": [
+        "E_H = v_d B,\\qquad V_H = \\frac{I B}{n q t} = \\frac{R_H I B}{t}",
+        "R_H = \\frac{E_H}{J_x B_z} = \\pm \\frac{1}{n e} \\quad (- \\text{ for } n\\text{-type electrons},\\; + \\text{ for } p\\text{-type holes})"
+      ]
+    },
+    {
+      "unit": "Unit 4: Lasers & Photoluminescence",
+      "summary": "Covers absorption, spontaneous emission, and stimulated emission, population inversion and pumping schemes, Einstein's $A$ and $B$ coefficient relations, and photoluminescence (fluorescence and phosphorescence).",
+      "keyFormulas": [
+        "B_{12} = B_{21},\\qquad \\frac{A_{21}}{B_{21}} = \\frac{8\\pi h \\nu^3}{c^3} \\quad \\text{(or } \\frac{\\hbar \\omega^3}{\\pi^2 c^3}\\text{)}",
+        "\\frac{N_2}{N_1} = \\exp\\!\\left(-\\frac{h\\nu}{k_B T}\\right) < 1 \\text{ (thermal equilibrium)};\\quad N_2 > N_1 \\text{ (population inversion)}"
+      ]
+    },
+    {
+      "unit": "Unit 5: Superconductivity",
+      "summary": "Covers zero electrical resistance below $T_c$, Meissner effect (magnetic flux exclusion and perfect diamagnetism $\\chi = -1$), and London's first and second electrodynamic equations with penetration depth $\\lambda_L$.",
+      "keyFormulas": [
+        "\\text{London I: } \\frac{\\partial \\mathbf{J}_s}{\\partial t} = \\frac{n_s e^2}{m}\\mathbf{E}, \\qquad \\text{London II: } \\nabla \\times \\mathbf{J}_s = -\\frac{n_s e^2}{m}\\mathbf{B}",
+        "\\nabla^2 \\mathbf{B} = \\frac{1}{\\lambda_L^2}\\mathbf{B},\\quad \\lambda_L = \\sqrt{\\frac{m}{\\mu_0 n_s e^2}},\\quad \\mathbf{B}_{\\text{inside}}=0 \\implies \\chi_m = -1"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Hall Effect & Transverse Carrier Transport",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Tested in 100% of papers as Q.3 (9M CO3): End-Sem requires full Hall voltage derivation plus carrier type/concentration determination; Backlog asks for Hall effect along x-axis with perpendicular B-field.",
+      "tier": "long"
+    },
+    {
+      "concept": "Solid-State Band Theory & Electronic Properties",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Asked as Q.2 (9M CO2) in both papers: End-Sem tests origin of band gaps and metal/semiconductor/insulator classification; Backlog tests E-k dispersion vs band diagram and effective mass derivation.",
+      "tier": "long"
+    },
+    {
+      "concept": "Wave Mechanics & Quantum Equations",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Asked as Q.1 (9M CO1) in both papers: End-Sem tests Heisenberg Uncertainty Principle + 1D harmonic oscillator ground-state energy; Backlog tests free-particle time-independent Schrödinger equation.",
+      "tier": "long"
+    },
+    {
+      "concept": "LASER Action & Optical Transitions",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Asked as Q.4 (9M CO4) in both papers: End-Sem covers population inversion + Einstein's A & B coefficients; Backlog covers stimulated emission + photoluminescence.",
+      "tier": "long"
+    },
+    {
+      "concept": "Superconductor Electrodynamics (Meissner & London Equations)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Asked as Q.5 (9M CO5) in both papers: End-Sem derives London's equations; Backlog derives perfect diamagnetism from Meissner effect and Maxwell's equations.",
+      "tier": "long"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "fundamentals-of-quantum-physics_c1",
+      "representativeDriveId": "1F1oZaoq0jEOHI6ViYufMQ1Hn5EjW_vAD",
+      "driveIds": [
+        "1F1oZaoq0jEOHI6ViYufMQ1Hn5EjW_vAD"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 1",
+      "examType": "End-Sem",
+      "courseTitle": "Fundamentals of Quantum Physics",
+      "courseCode": "0707210102",
+      "examDate": "2025-12-23",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All Questions are compulsory. (5 x 9 = 45)",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Quantum Mechanics Foundations",
+          "topic": "Uncertainty Principle & Harmonic Oscillator",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "State and explain Heisenberg's Uncertainty Principle. Further, apply the principle to derive the ground-state energy of a one-dimensional linear harmonic oscillator.",
+          "solutionMarkdown": "### 1. Statement & Explanation of Heisenberg's Uncertainty Principle\nIt is impossible to measure simultaneously and with arbitrary precision both members of a canonically conjugate pair of observables (such as position $x$ and linear momentum $p_x$, or energy $E$ and time $t$):\n$$\\Delta x \\cdot \\Delta p_x \\ge \\frac{\\hbar}{2} \\qquad \\left(\\hbar = \\frac{h}{2\\pi}\\right)$$\nSimilarly, $\\Delta E \\cdot \\Delta t \\ge \\frac{\\hbar}{2}$.\n\n**Physical Meaning:** Uncertainty is not caused by imperfect measuring instruments; it is an intrinsic consequence of wave-particle duality. Localizing a matter wave in space ($\\Delta x$ small) requires superposing a broad spectrum of wavelengths/wavenumbers ($\\Delta k = \\Delta p_x / \\hbar$ large), and vice versa.\n\n### 2. Ground-State Energy of a 1D Linear Harmonic Oscillator\nConsider a particle of mass $m$ in a harmonic potential $V(x) = \\frac{1}{2} k x^2 = \\frac{1}{2} m \\omega^2 x^2$, where $\\omega = \\sqrt{k/m}$ is the classical angular frequency.\n\nLet the particle oscillate around equilibrium $x = 0$ with spatial spread $\\Delta x$ and momentum spread $\\Delta p$. Taking $\\langle x \\rangle = 0$ and $\\langle p \\rangle = 0$, the mean-square values satisfy $\\langle x^2 \\rangle = (\\Delta x)^2$ and $\\langle p^2 \\rangle = (\\Delta p)^2$.\n\nThus, total energy is:\n$$E = \\frac{\\langle p^2 \\rangle}{2m} + \\frac{1}{2}m\\omega^2 \\langle x^2 \\rangle = \\frac{(\\Delta p)^2}{2m} + \\frac{1}{2}m\\omega^2 (\\Delta x)^2$$\n\nFrom Heisenberg's uncertainty relation at the minimum uncertainty limit:\n$$\\Delta x \\cdot \\Delta p = \\frac{\\hbar}{2} \\implies \\Delta p = \\frac{\\hbar}{2\\,\\Delta x}$$\n\nSubstituting $\\Delta p$ into $E$:\n$$E(\\Delta x) = \\frac{\\hbar^2}{8m(\\Delta x)^2} + \\frac{1}{2}m\\omega^2(\\Delta x)^2$$\n\n### 3. Minimize Total Energy with Respect to $\\Delta x$\nDifferentiate $E$ with respect to $\\Delta x$ and set $\\frac{dE}{d(\\Delta x)} = 0$:\n$$\\frac{dE}{d(\\Delta x)} = -\\frac{\\hbar^2}{4m(\\Delta x)^3} + m\\omega^2(\\Delta x) = 0$$\n$$(\\Delta x)^4 = \\frac{\\hbar^2}{4m^2\\omega^2} \\implies (\\Delta x)_0^2 = \\frac{\\hbar}{2m\\omega}$$\n*(Check second derivative: $\\frac{d^2 E}{d(\\Delta x)^2} = \\frac{3\\hbar^2}{4m(\\Delta x)^4} + m\\omega^2 > 0$, confirming a true minimum.)*\n\nSubstitute $(\\Delta x)_0^2 = \\frac{\\hbar}{2m\\omega}$ back into $E$:\n$$E_0 = \\frac{\\hbar^2}{8m\\left(\\frac{\\hbar}{2m\\omega}\\right)} + \\frac{1}{2}m\\omega^2\\left(\\frac{\\hbar}{2m\\omega}\\right) = \\frac{1}{4}\\hbar\\omega + \\frac{1}{4}\\hbar\\omega = \\frac{1}{2}\\hbar\\omega = \\frac{1}{2}h\\nu$$\n\nNotice that $E_0 = \\frac{1}{2}\\hbar\\omega > 0$ (the **zero-point energy**), showing a quantum oscillator cannot rest completely motionless at $x=0, p=0$.\n\n**Final Answer:** Heisenberg's Uncertainty Principle states $\\Delta x\\,\\Delta p_x \\ge \\hbar/2$; minimizing $E(\\Delta x)$ gives the exact 1D harmonic oscillator ground-state energy $E_0 = \\frac{1}{2}\\hbar\\omega = \\frac{1}{2}h\\nu$.",
+          "commonMistakes": "Use the exact bound `Delta x * Delta p = hbar / 2` (not `hbar` or `h`) so the minimization yields the exact `1/2 hbar omega` zero-point energy."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Band Theory of Solids",
+          "topic": "Band Gaps & Solid Classification",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Explain the origin of electronic band gaps in solids using band theory. Based on the band structure, differentiate between metals, semiconductors, and insulators with proper justification.",
+          "solutionMarkdown": "### 1. Origin of Electronic Energy Bands and Band Gaps\n1. **Isolated Atoms to Solid Crystal:** An isolated atom has sharp, discrete energy levels ($1s, 2s, 2p, \\dots$). When $N$ atoms are brought closely together into a periodic crystal lattice, their outer atomic orbitals overlap and interact. By the **Pauli Exclusion Principle**, each discrete atomic level splits into $N$ closely spaced sub-levels ($\\sim 10^{23}$ states in a macroscopic crystal), forming nearly continuous **energy bands** separated by forbidden **band gaps ($E_g$)**.\n2. **Kronig–Penney / Bragg Reflection Picture:** An electron moving in the periodic potential of positive lattice ions experiences Bragg reflection whenever $k = \\pm \\frac{n\\pi}{a}$ (Brillouin zone boundaries). The two standing-wave combinations $\\psi_+ \\propto \\cos(\\pi x/a)$ (concentrated near attractive ion cores, lower potential energy) and $\\psi_- \\propto \\sin(\\pi x/a)$ (concentrated between ions, higher potential energy) have different energies at the same $k$, opening a **forbidden energy gap $E_g$** where no propagating electron wave functions exist.\n\n### 2. Band-Structure Diagrams\n```text\n   METALS (Conductors)            SEMICONDUCTORS                 INSULATORS\n  +-------------------+         +-------------------+         +-------------------+\n  |  Conduction Band  |         |  Conduction Band  |         |  Conduction Band  |\n  | (partially filled |         |  (empty at 0 K)   |         |     (empty)       |\n  +--/--/--/--/--/--/-+         +-------------------+         +-------------------+\n  |  Overlapping /    |                ^   Eg ~ 0.5-3 eV              ^\n  |  Valence Band     |                v   (e.g., Si 1.12 eV)         | Eg > 4-5 eV\n  +-------------------+         +-------------------+                 | (e.g., Diamond ~5.5 eV)\n                                |   Valence Band    |                 v\n                                |  (filled at 0 K)  |         +-------------------+\n                                +-------------------+         |   Valence Band    |\n                                                              |     (filled)      |\n                                                              +-------------------+\n```\n\n### 3. Differentiation Between Metals, Semiconductors, and Insulators\n\n| Property | Metals (Conductors) | Semiconductors | Insulators |\n| :--- | :--- | :--- | :--- |\n| **Band Gap ($E_g$)** | $E_g = 0$ (valence & conduction bands overlap, or conduction band partially filled) | Small ($0.2\\text{ eV} \\lesssim E_g \\lesssim 3\\text{ eV}$, e.g., Ge $0.67\\text{ eV}$, Si $1.12\\text{ eV}$) | Large ($E_g > 4\\text{ eV}$, e.g., Diamond $5.5\\text{ eV}$, $\\text{SiO}_2 \\approx 9\\text{ eV}$) |\n| **Occupancy at $T = 0\\text{ K}$** | Free states immediately above Fermi level $E_F$ | Valence band completely full, conduction band empty | Valence band completely full, conduction band empty |\n| **Carrier Density ($300\\text{ K}$)** | Very high ($\\sim 10^{28}\\text{ m}^{-3}$) | Moderate ($10^{16}\\text{--}10^{24}\\text{ m}^{-3}$ depending on $T$ and doping) | Negligibly small ($< 10^{10}\\text{ m}^{-3}$) |\n| **Temperature Effect on Conductivity $\\sigma$** | $\\sigma$ **decreases** as $T$ rises (increased phonon scattering) | $\\sigma$ **increases exponentially** as $T$ rises ($n_i \\propto e^{-E_g / 2k_B T}$) | $\\sigma$ remains negligible at ordinary temperatures |\n| **Justification** | Applied electric field readily accelerates electrons into empty adjacent states | Thermal energy $k_B T$ or doping excites carriers across the narrow gap | Thermal energy at $300\\text{ K}$ ($\\approx 0.026\\text{ eV}$) cannot excite electrons across $E_g$ |\n\n**Final Answer:** Energy bands arise from atomic orbital splitting and Bragg standing-wave splitting in a periodic crystal potential; metals exhibit zero band gap/overlapping bands, semiconductors have narrow band gaps ($E_g \\sim 0.5\\text{--}3\\text{ eV}$), and insulators have wide band gaps ($E_g > 4\\text{ eV}$) that block thermal excitation.",
+          "commonMistakes": "Explain *why* bands and gaps form (Pauli splitting + standing-wave energy split at Brillouin zone boundaries `k = n pi / a`), not just the comparison table."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Hall Effect & Charge Transport",
+          "topic": "Hall Effect & Voltage Derivation",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Discuss the Hall Effect. Derive the mathematical expression for Hall voltage and explain how it is used to determine the type of charge carriers and carrier concentration in a material.",
+          "solutionMarkdown": "### 1. What is the Hall Effect?\nWhen a current-carrying conductor or semiconductor slab (current $I_x$ along the $+x$-axis) is placed in a transverse magnetic field ($\\mathbf{B} = B_z \\hat{z}$ along $+z$), the Lorentz force deflects moving charge carriers along the $y$-axis toward one side face of the specimen. This charge accumulation creates a transverse **Hall electric field** $E_H$ (along $y$) and a measurable potential difference called the **Hall voltage ($V_H$)** perpendicular to both the current and the magnetic field.\n\n```text\n          z (B_z upward)\n          ^\n          |   +---------------------+\n          |  /       t (thickness) /|\n          | +---------------------+ |  <-- width w (y-axis)\n   I_x -->| |   (+) or (-) build  | |\n          | +---------------------+\n          +-------------------------> x (Current I_x)\n```\n\n### 2. Mathematical Derivation of Hall Voltage ($V_H$)\nConsider a rectangular slab of width $w$ (along $y$) and thickness $t$ (along $z$), so cross-sectional area is $A = w\\,t$.\n1. Suppose carriers have charge $q$ ($q = +e$ for holes, $q = -e$ for electrons), concentration $n$, and drift velocity $v_d$ along $+x$ (or $-x$ for electrons):\n   $$J_x = \\frac{I}{w\\,t} = n |q| v_d \\implies v_d = \\frac{I}{n q w t}$$\n   *(using signed $q$ and signed $v_d$ such that $J_x = n q v_d$).*\n2. The magnetic Lorentz force deflects carriers along $y$ until the accumulated surface charges create a transverse Hall field $E_H = E_y$ that cancels the magnetic deflection:\n   $$q E_H + q (v_d \\hat{x} \\times B_z \\hat{z})_y = 0 \\implies E_H = v_d B_z = \\frac{J_x B_z}{n q}$$\n3. Integrating $E_H$ across the width $w$ yields the **Hall Voltage**:\n   $$V_H = E_H \\cdot w = \\frac{I B_z}{n q t} = \\frac{R_H I B_z}{t}$$\n   where the **Hall Coefficient** is defined as:\n   $$R_H = \\frac{E_H}{J_x B_z} = \\frac{1}{n q}$$\n\n### 3. Determining Carrier Type and Carrier Concentration\n1. **Type of Charge Carriers (Polarity of $V_H$ / Sign of $R_H$):**\n   - For **electrons ($n$-type, $q = -e$):** Electrons move in $-x$, so $\\mathbf{F}_B = (-e)(-v_d \\hat{x} \\times B_z \\hat{z}) = -e v_d B_z \\hat{y}$ deflects electrons to the same face ($-y$ side), making that face **negative** ($R_H = -\\frac{1}{ne} < 0$).\n   - For **holes ($p$-type, $q = +e$):** Holes move in $+x$, so $\\mathbf{F}_B = (+e)(v_d \\hat{x} \\times B_z \\hat{z}) = -e v_d B_z \\hat{y}$ deflects holes to the **same** $-y$ face, making that face **positive** ($R_H = +\\frac{1}{pe} > 0$).\n   - Measuring the sign of $V_H$ between opposite side faces unambiguously reveals whether conduction is dominated by electrons ($n$-type) or holes ($p$-type).\n2. **Carrier Concentration ($n$ or $p$):**\n   From $V_H = \\frac{I B_z}{n e t}$, measuring $V_H$, current $I$, magnetic field $B_z$, and sample thickness $t$ gives:\n   $$n = \\frac{I B_z}{e \\, |V_H| \\, t} = \\frac{1}{e \\, |R_H|}$$\n   (Combined with conductivity $\\sigma = n e \\mu$, Hall mobility $\\mu = |R_H|\\,\\sigma$ is also obtained.)\n\n**Final Answer:** Hall voltage is $V_H = \\frac{I B_z}{n q t} = \\frac{R_H I B_z}{t}$ with $R_H = \\frac{1}{nq}$; the sign of $V_H$ (and $R_H$) identifies carrier polarity ($n$-type vs $p$-type), while magnitude yields carrier concentration $n = \\frac{I B_z}{e|V_H|t}$.",
+          "commonMistakes": "Note carefully that both electrons and holes are deflected to the *same* side wall by the Lorentz force, which is why the resulting voltage polarity reverses sign between n-type and p-type samples."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Lasers & Photoluminescence",
+          "topic": "Population Inversion & Einstein Coefficients",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Define population inversion and explain the mechanisms used to achieve it in LASER systems. Derive the expressions for Einstein's A and B coefficients.",
+          "solutionMarkdown": "### 1. Population Inversion\nUnder normal thermal equilibrium at temperature $T$, the Boltzmann distribution dictates that lower energy states are more populated than higher energy states:\n$$\\frac{N_2}{N_1} = \\exp\\!\\left(-\\frac{E_2 - E_1}{k_B T}\\right) < 1 \\implies N_1 > N_2$$\n**Population Inversion** is the non-equilibrium state in an active medium where a higher energy (metastable) state $E_2$ contains more atoms than a lower energy state $E_1$ ($N_2 > N_1$), enabling stimulated emission to dominate over absorption and produce optical amplification (LASER action).\n\n### 2. Mechanisms (Pumping) Used to Achieve Population Inversion\nPopulation inversion requires an external energy source (**pumping**) combined with a **3-level** (e.g., Ruby laser) or **4-level** (e.g., He-Ne, Nd:YAG) scheme involving a long-lived **metastable state** ($\\tau \\sim 10^{-3}\\text{ s}$ vs $\\sim 10^{-8}\\text{ s}$ for ordinary excited states):\n1. **Optical Pumping:** Intense light from flash lamps or another laser excites atoms from ground state to a pump band (e.g., Ruby laser, Nd:YAG).\n2. **Electrical Discharge / Electron Impact Pumping:** High-voltage DC/RF discharge accelerates electrons that collide and transfer energy to gas atoms (e.g., He-Ne, $\\text{CO}_2$, Argon-ion lasers).\n3. **Inelastic Atom–Atom Collisions:** Pump electrons excite helper atoms (He), which resonantly transfer energy to lasing atoms (Ne) via collisions.\n4. **Direct Electrical Injection:** Forward-biasing a heavily doped $p$-$n$ junction injects electrons and holes into the active depletion region (semiconductor diode lasers).\n5. **Chemical Pumping:** Exothermic chemical reactions directly populate excited vibrational/rotational states (e.g., HF/DF chemical lasers).\n\n### 3. Derivation of Einstein's $A$ and $B$ Coefficients\nConsider an ensemble of atoms with energy levels $E_1$ (population $N_1$) and $E_2$ (population $N_2$, $\\Delta E = E_2 - E_1 = h\\nu$) inside an optical cavity at thermal equilibrium with spectral energy density $u(\\nu)$:\n- Rate of **stimulated absorption**: $R_{12} = B_{12} N_1 u(\\nu)$\n- Rate of **spontaneous emission**: $R_{21}^{\\text{sp}} = A_{21} N_2$\n- Rate of **stimulated emission**: $R_{21}^{\\text{st}} = B_{21} N_2 u(\\nu)$\n\nAt dynamic thermal equilibrium, upward and downward transition rates balance:\n$$B_{12} N_1 u(\\nu) = A_{21} N_2 + B_{21} N_2 u(\\nu)$$\nSolve for $u(\\nu)$:\n$$u(\\nu)\\bigl(B_{12} N_1 - B_{21} N_2\\bigr) = A_{21} N_2 \\implies u(\\nu) = \\frac{A_{21}/B_{21}}{\\frac{B_{12}}{B_{21}}\\left(\\frac{N_1}{N_2}\\right) - 1}$$\nSubstitute Boltzmann's ratio $\\frac{N_1}{N_2} = e^{h\\nu / k_B T}$ (for non-degenerate levels):\n$$u(\\nu) = \\frac{A_{21}/B_{21}}{\\frac{B_{12}}{B_{21}} e^{h\\nu / k_B T} - 1}$$\n\nCompare this directly with **Planck's Radiation Formula**:\n$$u(\\nu) = \\frac{8\\pi h \\nu^3}{c^3} \\cdot \\frac{1}{e^{h\\nu / k_B T} - 1}$$\n\nEquating coefficients yields Einstein's relations:\n1. $B_{12} = B_{21}$ (coefficients of stimulated absorption and stimulated emission are equal)\n2. $\\frac{A_{21}}{B_{21}} = \\frac{8\\pi h \\nu^3}{c^3}$ (or in terms of angular frequency $\\omega = 2\\pi\\nu$, $\\frac{A_{21}}{B_{21}} = \\frac{\\hbar\\omega^3}{\\pi^2 c^3}$)\n\nThus, $A_{21} = \\frac{8\\pi h \\nu^3}{c^3} B_{21}$, showing that the ratio of spontaneous to stimulated emission scales as $\\nu^3$.\n\n**Final Answer:** Population inversion is achieving $N_2 > N_1$ via optical, electrical-discharge, collisional, or injection pumping across 3/4-level systems; Einstein's coefficients satisfy $B_{12} = B_{21}$ and $\\frac{A_{21}}{B_{21}} = \\frac{8\\pi h \\nu^3}{c^3}$.",
+          "commonMistakes": "Mention the essential role of a long-lived metastable state in 3-level/4-level pumping schemes, and match the exponential denominator `- 1` cleanly with Planck's law."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Superconductivity",
+          "topic": "London's Equations for Superconductors",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Derive London's equations for superconductors starting from the electrodynamic behavior of superconducting current.",
+          "solutionMarkdown": "### 1. Two-Fluid Model & Electrodynamics of Supercurrent\nIn a superconductor below $T_c$, total current splits into normal electrons ($\\mathbf{J}_n$) and superconducting Cooper pairs ($\\mathbf{J}_s$). Let $n_s$, $m$, and $q = -e$ (or $-2e$ for Cooper pairs; $e^2/m$ cancels identically since $q^2/m_{\\text{pair}} = 4e^2/(2m_e)$ vs single carrier—using effective carrier density $n_s$ with mass $m$ and charge $-e$ is standard) denote the density, mass, and charge of superconducting carriers moving **without scattering/resistance**.\n\n### 2. Derivation of First London Equation (Zero Resistance)\nNewton's second law for a superconducting electron under electric field $\\mathbf{E}$ (no damping/collision term):\n$$m \\frac{d\\mathbf{v}_s}{dt} = -e \\mathbf{E}$$\nSince supercurrent density is $\\mathbf{J}_s = -n_s e \\mathbf{v}_s$, differentiating with respect to time gives:\n$$\\frac{\\partial \\mathbf{J}_s}{\\partial t} = -n_s e \\frac{\\partial \\mathbf{v}_s}{\\partial t} = -n_s e \\left(-\\frac{e\\mathbf{E}}{m}\\right) = \\frac{n_s e^2}{m}\\mathbf{E}$$\nDefining the **London parameter** $\\Lambda = \\frac{m}{n_s e^2}$:\n$$\\mathbf{E} = \\Lambda \\frac{\\partial \\mathbf{J}_s}{\\partial t} \\quad \\text{or} \\quad \\boxed{\\frac{\\partial \\mathbf{J}_s}{\\partial t} = \\frac{n_s e^2}{m}\\mathbf{E}} \\quad \\text{(First London Equation)}$$\n**Implication:** A steady supercurrent ($\\partial \\mathbf{J}_s/\\partial t = 0$) requires $\\mathbf{E} = 0$, explaining infinite DC conductivity ($\\rho = 0$).\n\n### 3. Derivation of Second London Equation (Meissner Effect)\nTake the curl of the First London Equation:\n$$\\nabla \\times \\frac{\\partial \\mathbf{J}_s}{\\partial t} = \\frac{n_s e^2}{m}(\\nabla \\times \\mathbf{E})$$\nApply Faraday's law of induction ($\\nabla \\times \\mathbf{E} = -\\frac{\\partial \\mathbf{B}}{\\partial t}$):\n$$\\frac{\\partial}{\\partial t}\\left(\\nabla \\times \\mathbf{J}_s + \\frac{n_s e^2}{m}\\mathbf{B}\\right) = 0$$\nThis shows $\\nabla \\times \\mathbf{J}_s + \\frac{n_s e^2}{m}\\mathbf{B} = \\text{const}$ for any perfect conductor. However, a **true superconductor** exhibits the **Meissner effect**: regardless of cooling history, the interior magnetic field vanishes ($\\mathbf{B} = 0$, $\\mathbf{J}_s = 0$ deep inside), forcing the integration constant to be strictly zero:\n$$\\boxed{\\nabla \\times \\mathbf{J}_s = -\\frac{n_s e^2}{m}\\mathbf{B}} \\quad \\text{(or } \\nabla \\times (\\Lambda \\mathbf{J}_s) = -\\mathbf{B}\\text{)} \\quad \\text{(Second London Equation)}$$\n\n### 4. Consistency with Flux Screening ($\\lambda_L$)\nCombining with $\\nabla \\times \\mathbf{B} = \\mu_0 \\mathbf{J}_s$ and $\\nabla \\cdot \\mathbf{B} = 0$:\n$$\\nabla^2 \\mathbf{B} = \\frac{1}{\\lambda_L^2}\\mathbf{B}, \\qquad \\lambda_L = \\sqrt{\\frac{m}{\\mu_0 n_s e^2}}$$\ngiving exponential field decay $B(x) = B_0 e^{-x/\\lambda_L}$ inside the surface.\n\n**Final Answer:** London's First Equation is $\\frac{\\partial \\mathbf{J}_s}{\\partial t} = \\frac{n_s e^2}{m}\\mathbf{E}$ (zero resistance) and London's Second Equation is $\\nabla \\times \\mathbf{J}_s = -\\frac{n_s e^2}{m}\\mathbf{B}$ (Meissner flux expulsion with penetration depth $\\lambda_L = \\sqrt{m/(\\mu_0 n_s e^2)}$).",
+          "commonMistakes": "Explicitly justify setting the time-integration constant to zero in the Second London Equation—that step differentiates a true superconductor (Meissner effect) from an ideal zero-resistance classical conductor."
+        }
+      ]
+    },
+    {
+      "clusterId": "fundamentals-of-quantum-physics_c2",
+      "representativeDriveId": "1eaaDYSjh9KmRU8Hs1Ar6A09kJiHphdbX",
+      "driveIds": [
+        "1eaaDYSjh9KmRU8Hs1Ar6A09kJiHphdbX"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Fundamentals of Quantum Physics",
+      "courseCode": "0707210102",
+      "examDate": "2026-06-10",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All Questions are compulsory. (5 x 9 = 45)",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Quantum Mechanics Foundations",
+          "topic": "Time-Independent Schrödinger Equation",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Derive the time-independent Schrödinger wave equation for a free particle starting from the classical wave equation and de Broglie hypothesis. Clearly state the assumptions involved.",
+          "solutionMarkdown": "### 1. Assumptions Involved\n1. The particle behaves as a non-relativistic matter wave ($v \\ll c$) with de Broglie wavelength $\\lambda = \\frac{h}{p}$.\n2. For a **free particle**, external potential energy is zero everywhere ($V(x,y,z) = 0$), so total energy $E$ is purely kinetic: $E = \\frac{p^2}{2m}$.\n3. Total energy $E$ is constant (stationary state), allowing separation of spatial and temporal parts of the wave function: $\\Psi(\\mathbf{r}, t) = \\psi(\\mathbf{r}) e^{-i\\omega t}$.\n4. $\\psi$ is finite, single-valued, and twice differentiable.\n\n### 2. Classical Wave Equation\nConsider a classical traveling wave in 1D (or 3D) described by $\\Psi(x, t)$ propagating with phase velocity $u$:\n$$\\frac{\\partial^2 \\Psi}{\\partial x^2} = \\frac{1}{u^2}\\frac{\\partial^2 \\Psi}{\\partial t^2}$$\nAssume a stationary monochromatic harmonic wave $\\Psi(x, t) = \\psi(x) e^{-i\\omega t}$ (where $\\omega = 2\\pi\\nu$ and $u = \\nu \\lambda$):\n$$\\frac{\\partial^2 \\Psi}{\\partial t^2} = -\\omega^2 \\psi(x) e^{-i\\omega t}$$\nSubstituting into the wave equation and dividing by $e^{-i\\omega t}$:\n$$\\frac{d^2\\psi}{dx^2} + \\frac{\\omega^2}{u^2}\\psi(x) = 0$$\nSince $\\frac{\\omega}{u} = \\frac{2\\pi\\nu}{\\nu\\lambda} = \\frac{2\\pi}{\\lambda}$:\n$$\\frac{d^2\\psi}{dx^2} + \\frac{4\\pi^2}{\\lambda^2}\\psi(x) = 0$$\n\n### 3. Incorporating de Broglie Hypothesis\nBy de Broglie's hypothesis:\n$$\\lambda = \\frac{h}{p} \\implies \\frac{1}{\\lambda^2} = \\frac{p^2}{h^2}$$\nFor a **free particle** ($V = 0$), kinetic energy equals total energy:\n$$E = \\frac{p^2}{2m} \\implies p^2 = 2mE$$\nSubstitute $\\frac{1}{\\lambda^2} = \\frac{2mE}{h^2}$ and $\\hbar = \\frac{h}{2\\pi}$ ($h^2 = 4\\pi^2 \\hbar^2$):\n$$\\frac{d^2\\psi}{dx^2} + \\frac{4\\pi^2 (2mE)}{4\\pi^2 \\hbar^2}\\psi(x) = 0$$\n$$\\boxed{\\frac{d^2\\psi}{dx^2} + \\frac{2mE}{\\hbar^2}\\psi(x) = 0} \\quad \\text{or} \\quad \\boxed{-\\frac{\\hbar^2}{2m}\\frac{d^2\\psi}{dx^2} = E\\psi(x)}$$\n*(In 3D, replace $\\frac{d^2}{dx^2}$ by the Laplacian $\\nabla^2$: $\\nabla^2\\psi + \\frac{2mE}{\\hbar^2}\\psi = 0$.)*\n\n### 4. Free-Particle Plane Wave Solution\nWriting $k = \\frac{\\sqrt{2mE}}{\\hbar} = \\frac{p}{\\hbar}$, the general solution is $\\psi(x) = A e^{ikx} + B e^{-ikx}$, corresponding to free-particle momentum eigenstates with continuous energy $E = \\frac{\\hbar^2 k^2}{2m} \\ge 0$.\n\n**Final Answer:** Starting from $\\frac{\\partial^2\\Psi}{\\partial x^2} = \\frac{1}{u^2}\\frac{\\partial^2\\Psi}{\\partial t^2}$ with $\\Psi = \\psi(x)e^{-i\\omega t}$, $\\lambda = h/p$, and $V=0$ ($E = p^2/2m$), the 1D (3D) free-particle time-independent Schrödinger equation is $\\frac{d^2\\psi}{dx^2} + \\frac{2mE}{\\hbar^2}\\psi = 0$ ($\\nabla^2\\psi + \\frac{2mE}{\\hbar^2}\\psi = 0$).",
+          "commonMistakes": "Notice the question specifies a *free particle* (`V = 0`) and asks explicitly for the *assumptions involved*—state `V = 0`, non-relativistic `v << c`, stationary time-separable `Psi = psi e^{-i omega t}`, and constant total energy `E`."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Band Theory of Solids",
+          "topic": "E-k Diagram & Effective Mass",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Differentiate between an energy band diagram and an $E$-$k$ (dispersion) diagram. Define the effective mass of an electron in a crystal and derive an expression for it from the $E$-$k$ relation. Discuss the physical significance of effective mass.",
+          "solutionMarkdown": "### 1. Energy Band Diagram vs. $E$-$k$ (Dispersion) Diagram\n\n| Feature | Energy Band Diagram ($E$ vs. Position $x$) | $E$-$k$ Dispersion Diagram ($E$ vs. Wave Vector $k$) |\n| :--- | :--- | :--- |\n| **Axes** | Vertical: Energy $E$; Horizontal: Real-space coordinate $x$ | Vertical: Energy $E$; Horizontal: Reciprocal-space wave vector $k$ |\n| **What it Represents** | Spatial variation of band edges ($E_c(x), E_v(x)$), Fermi level $E_F$, and band bending across junctions/devices | Energy eigenvalues $E(k)$ as a function of crystal momentum $\\hbar k$ inside a homogeneous crystal |\n| **Key Information** | Band gap $E_g$, barrier heights, depletion region band bending | Direct vs. indirect band gap, group velocity ($\\frac{1}{\\hbar}\\frac{dE}{dk}$), effective mass ($\\frac{\\hbar^2}{d^2E/dk^2}$) |\n\n### 2. Definition & Derivation of Effective Mass ($m^*$)\n**Definition:** Inside a periodic crystal lattice, an electron experiences both the applied external electric field $F_{\\text{ext}}$ and internal periodic crystal forces. **Effective mass ($m^*$)** is the apparent mass an electron exhibits if we incorporate all internal crystal lattice forces into its inertia so that Newton's law takes the simple form $F_{\\text{ext}} = m^* a$.\n\n**Derivation:**\n1. The **group velocity** of an electron wave packet is:\n   $$v_g = \\frac{d\\omega}{dk} = \\frac{1}{\\hbar}\\frac{dE}{dk}$$\n2. Under an external electric force $F_{\\text{ext}} = -e\\mathcal{E}$, work done in time $dt$ increases the electron's energy by:\n   $$dE = F_{\\text{ext}} \\, v_g \\, dt \\implies \\frac{dE}{dk}\\,dk = F_{\\text{ext}} \\left(\\frac{1}{\\hbar}\\frac{dE}{dk}\\right) dt \\implies F_{\\text{ext}} = \\hbar \\frac{dk}{dt}$$\n3. Differentiating group velocity $v_g$ with respect to time gives the acceleration $a$:\n   $$a = \\frac{dv_g}{dt} = \\frac{1}{\\hbar}\\frac{d}{dt}\\left(\\frac{dE}{dk}\\right) = \\frac{1}{\\hbar}\\frac{d^2E}{dk^2}\\frac{dk}{dt}$$\n4. Substitute $\\frac{dk}{dt} = \\frac{F_{\\text{ext}}}{\\hbar}$:\n   $$a = \\frac{1}{\\hbar^2}\\frac{d^2E}{dk^2} F_{\\text{ext}} \\implies F_{\\text{ext}} = \\left(\\frac{\\hbar^2}{d^2E / dk^2}\\right) a$$\nComparing with $F_{\\text{ext}} = m^* a$:\n$$\\boxed{m^* = \\frac{\\hbar^2}{d^2 E / d k^2}}$$\n\n### 3. Physical Significance of Effective Mass\n1. **Curvature Determines Inertia:** Sharp $E$-$k$ valleys (large $\\frac{d^2E}{dk^2}$) give **small $m^*$** and high carrier mobility; flat bands give large $m^*$ and sluggish transport.\n2. **Negative Effective Mass & Holes:** Near the top of a valence band, $\\frac{d^2E}{dk^2} < 0 \\implies m^* < 0$, meaning an electron accelerates opposite to $-e\\mathcal{E}$. Equivalently, an unfilled state behaves as a positively charged **hole** with positive effective mass $m_h^* = -m^* > 0$.\n3. **Transfer of Momentum to Lattice:** When $m^* \\ne m_e$ (or even $m^* \\to \\infty$ at inflection points), the crystal lattice is absorbing or supplying momentum during electron Bragg interactions.\n\n**Final Answer:** Energy band diagrams plot $E(x)$ in real space while $E$-$k$ diagrams plot $E(k)$ in momentum space; effective mass is $m^* = \\frac{\\hbar^2}{d^2E/dk^2}$, quantifying how periodic lattice forces modify an electron's response to external fields.",
+          "commonMistakes": "Remember both steps of the derivation: `v_g = (1/hbar) dE/dk` and `F_ext = hbar dk/dt`, then apply the chain rule to `dv_g/dt`."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Hall Effect & Charge Transport",
+          "topic": "Hall Effect along X-Axis",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "What is Hall effect? Discuss the Hall effect for a specimen carrying current along the $x$-axis kept in a magnetic field perpendicular to it.",
+          "solutionMarkdown": "### 1. Definition of Hall Effect\nWhen a current-carrying metal or semiconductor specimen is placed in a magnetic field perpendicular to the current direction, a transverse electric field (and measurable potential difference, the **Hall voltage**) develops across the specimen perpendicular to both the current and the magnetic field. Discovered by Edwin Hall (1879).\n\n### 2. Geometry & Coordinate Analysis ($I$ along $+x$, $\\mathbf{B}$ along $+z$)\nConsider a rectangular bar of length $l$ (along $x$), width $w$ (along $y$), and thickness $t$ (along $z$, area $A = w\\,t$):\n- Current density along $+x$: $J_x = \\frac{I_x}{w t}$.\n- Perpendicular magnetic field: $\\mathbf{B} = B_z \\hat{z}$.\n\n```text\n          z (B_z)\n          ^\n          |    +---------------------+\n          |   /         t           /|\n          |  +---------------------+ |  y (width w, Hall voltage V_H across y)\n   I_x -->|  |                     | |\n          |  +---------------------+\n          +--------------------------> x\n```\n\n### 3. Force Balance & Derivations\n1. **Magnetic Lorentz Force:**\n   - For holes ($q = +e$, drift $\\mathbf{v}_d = +v_d \\hat{x}$):\n     $$\\mathbf{F}_B = (+e)(v_d \\hat{x} \\times B_z \\hat{z}) = -e v_d B_z \\hat{y}$$\n   - For electrons ($q = -e$, drift $\\mathbf{v}_d = -v_d \\hat{x}$):\n     $$\\mathbf{F}_B = (-e)(-v_d \\hat{x} \\times B_z \\hat{z}) = -e v_d B_z \\hat{y}$$\n   In both cases, majority carriers are deflected toward the $-y$ face!\n2. **Steady-State Equilibrium:** Accumulated charge on the $\\mp y$ faces sets up a transverse Hall electric field $E_H = E_y$ until electrostatic force balances Lorentz force:\n   $$q E_H = -q (\\mathbf{v}_d \\times \\mathbf{B})_y \\implies E_H = v_d B_z = \\frac{J_x B_z}{n q}$$\n3. **Hall Coefficient & Hall Voltage:**\n   $$R_H = \\frac{E_H}{J_x B_z} = \\frac{1}{n q} \\qquad \\left(R_H = -\\frac{1}{ne}\\text{ for electrons},\\quad R_H = +\\frac{1}{pe}\\text{ for holes}\\right)$$\n   $$V_H = E_H \\cdot w = R_H J_x B_z w = \\frac{R_H I_x B_z}{t} = \\frac{I_x B_z}{n q t}$$\n\n### 4. Experimental Significance & Applications\n- **Sign of $V_H$ / $R_H$:** Determines whether carriers are electrons ($n$-type, negative $R_H$) or holes ($p$-type, positive $R_H$).\n- **Carrier Concentration:** $n = \\frac{1}{e |R_H|} = \\frac{I_x B_z}{e |V_H| t}$.\n- **Carrier Mobility:** $\\mu = |R_H|\\,\\sigma$, where $\\sigma$ is electrical conductivity.\n- **Hall Probes:** Measuring unknown magnetic flux densities $B_z \\propto V_H$ and contactless current sensing.\n\n**Final Answer:** For current $I_x$ along $+x$ and $\\mathbf{B} = B_z \\hat{z}$, Lorentz deflection along $y$ produces steady-state Hall field $E_H = R_H J_x B_z$, Hall coefficient $R_H = \\frac{1}{nq}$, and Hall voltage $V_H = \\frac{I_x B_z}{nqt}$, enabling measurement of carrier sign, density $n$, mobility $\\mu$, and magnetic field $B_z$.",
+          "commonMistakes": "Explicitly align the three mutually orthogonal vectors: current along `x`, magnetic field along `z`, and Hall field/voltage across `y` (thickness `t` along `z`, width `w` along `y`)."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Lasers & Photoluminescence",
+          "topic": "Stimulated Emission & Photoluminescence",
+          "tier": "long",
+          "hasDiagram": true,
+          "questionText": "Write short notes on the following: (a) Stimulated emission – explain the process, necessary conditions, and its role in laser action. (b) Photoluminescence – describe the mechanism, energy-level diagram, and typical applications.",
+          "solutionMarkdown": "### (a) Stimulated Emission\n\n1. **Process:** When an atom already resides in an excited energy state $E_2$ and an external incident photon of exact matching energy $h\\nu = E_2 - E_1$ interacts with it, the incident photon triggers the atom to drop to the lower state $E_1$ and emit a second photon. Crucially, the emitted photon is **identical** to the stimulating photon in frequency, phase, polarization, and propagation direction (coherent cloning: $1\\text{ photon} \\to 2\\text{ photons}$).\n```text\n   Before:  E2 ---(*)---    +  ~hν~>     After:  E2 ----------\n            E1 -----------                       E1 ---(*)---   +  2 × ~hν~> (coherent)\n```\n2. **Necessary Conditions:**\n   - Exact resonance: $h\\nu = E_2 - E_1$.\n   - **Population Inversion ($N_2 > N_1$):** So that stimulated emission rate $B_{21}N_2 u(\\nu)$ exceeds absorption rate $B_{12}N_1 u(\\nu)$ (since $B_{12} = B_{21}$).\n   - High photon density $u(\\nu)$ inside an optical resonator cavity and a long-lived **metastable state** $E_2$ ($\\tau \\sim 10^{-3}\\text{ s}$).\n3. **Role in Laser Action:** Stimulated emission provides the **light amplification** (gain) in LASER (*Light Amplification by Stimulated Emission of Radiation*). Inside a mirrored optical cavity, cascading stimulated emissions create an intense, monochromatic, collimated, and phase-coherent beam.\n\n---\n\n### (b) Photoluminescence (PL)\n\n1. **Mechanism:** Photoluminescence is the emission of photons from a material after absorbing higher-energy incident photons ($h\\nu_{\\text{ex}}$):\n   - **Excitation:** An electron absorbs a photon $h\\nu_{\\text{ex}} \\ge E_g$ and jumps to an excited singlet state $S_1$ (or conduction band).\n   - **Non-radiative Relaxation:** The electron rapidly loses excess vibrational energy as heat (phonons, $\\sim 10^{-12}\\text{ s}$) down to the lowest vibrational sublevel of $S_1$ (or crosses via intersystem crossing to a triplet state $T_1$).\n   - **Radiative Emission:** It returns to the ground state $S_0$, emitting a lower-energy (longer-wavelength) photon $h\\nu_{\\text{em}} < h\\nu_{\\text{ex}}$ (**Stokes shift**).\n     - **Fluorescence:** Fast $S_1 \\to S_0$ spin-allowed decay ($\\sim 10^{-9}\\text{--}10^{-7}\\text{ s}$), stops immediately when excitation ends.\n     - **Phosphorescence:** Slow $T_1 \\to S_0$ spin-forbidden decay ($\\sim 10^{-3}\\text{ s}$ to hours), produces afterglow.\n2. **Energy-Level Diagram (Jablonski Diagram):**\n```text\n           ____  Higher vibrational S1\n     ^    |   |  (non-radiative phonon relaxation)\n  hν_ex   |   v\n  (Abs)   |____  Lowest S1 ---> (ISC) ---> ____ T1 (metastable)\n     |      |                              |\n     |      | hν_em (Fluorescence, fast)   | hν_em' (Phosphorescence, slow)\n     |      v                              v\n   __|______|______________________________|___ S0 (Ground State)\n```\n3. **Typical Applications:**\n   - Measuring semiconductor band gaps $E_g$ and defect/impurity states (PL spectroscopy).\n   - White LED phosphors (blue GaN LED exciting yellow YAG:Ce phosphor), fluorescent lamps, and OLED/QLED displays.\n   - Biomedical fluorescence microscopy, bio-imaging markers, and anti-counterfeit security inks.\n\n**Final Answer:** (a) Stimulated emission coherently clones resonant photons and drives optical gain in lasers once $N_2 > N_1$ is established in a cavity; (b) Photoluminescence involves optical absorption, non-radiative relaxation, and radiative Stokes-shifted emission (fluorescence or phosphorescence), widely used in band-gap characterization, LEDs/displays, and bio-imaging.",
+          "commonMistakes": "Include the Jablonski energy-level diagram with non-radiative relaxation and Stokes shift (`lambda_em > lambda_ex`) for full marks on Photoluminescence."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Superconductivity",
+          "topic": "Meissner Effect & Perfect Diamagnetism",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Explain the Meissner effect in superconductors. Using Maxwell's equations and the concept of magnetic field exclusion, show that an ideal superconductor behaves as a perfect diamagnet.",
+          "solutionMarkdown": "### 1. The Meissner Effect\nDiscovered by W. Meissner and R. Ochsenfeld (1933), the **Meissner effect** is the **spontaneous expulsion of magnetic flux** from the interior of a material when it is cooled below its critical transition temperature $T_c$ in the presence of a weak magnetic field ($H < H_c$).\n\nUnlike a hypothetical classical \"perfect conductor\" (which merely freezes whatever magnetic flux was already inside it when cooled), a superconductor actively expels internal magnetic flux regardless of whether the magnetic field was applied before or after cooling ($\\mathbf{B}_{\\text{inside}} = 0$ is a reversible thermodynamic equilibrium state).\n\n```text\n   T > Tc (Normal State)              T < Tc (Superconducting State)\n    ---> ---> --->                    --->  /-------\\  --->\n    ---> [  B != 0 ] --->      ===>        |  B = 0  |     (Flux lines expelled)\n    ---> ---> --->                    --->  \\-------/  --->\n```\n\n### 2. Proof of Perfect Diamagnetism via Maxwell's Equations\nFrom Maxwell's constitutive relation inside a magnetic medium:\n$$\\mathbf{B} = \\mu_0(\\mathbf{H} + \\mathbf{M})$$\nwhere $\\mathbf{B}$ is magnetic flux density, $\\mathbf{H}$ is magnetizing field, and $\\mathbf{M}$ is magnetization.\n\n1. By the Meissner effect (or London's equation $\\nabla^2 \\mathbf{B} = \\mathbf{B}/\\lambda_L^2$ yielding $B(x) = B_0 e^{-x/\\lambda_L} \\to 0$ in the bulk), inside the bulk of an ideal superconductor:\n   $$\\mathbf{B} = 0$$\n2. Setting $\\mathbf{B} = 0$ in the constitutive equation:\n   $$0 = \\mu_0(\\mathbf{H} + \\mathbf{M}) \\implies \\mathbf{M} = -\\mathbf{H}$$\n3. By definition, magnetic susceptibility $\\chi_m$ satisfies $\\mathbf{M} = \\chi_m \\mathbf{H}$:\n   $$\\chi_m = \\frac{M}{H} = -1$$\n4. Relative permeability is:\n   $$\\mu_r = 1 + \\chi_m = 1 + (-1) = 0$$\n\n### 3. Connection to Maxwell's Curl Equations & Screening Currents\nFrom Ampere's law ($\\nabla \\times \\mathbf{B} = \\mu_0 \\mathbf{J}_{\\text{total}} = \\mu_0(\\mathbf{J}_f + \\nabla \\times \\mathbf{M})$) and $\\nabla \\cdot \\mathbf{B} = 0$:\nSince $\\mathbf{B} = 0$ inside the bulk while $\\mathbf{B}_{\\text{ext}} = \\mu_0 \\mathbf{H} \\ne 0$ outside, boundary conditions require persistent surface screening supercurrents $\\mathbf{J}_s$ flowing within depth $\\lambda_L$. These surface currents generate an induced internal field $\\mu_0 \\mathbf{M} = -\\mu_0 \\mathbf{H}$ that exactly cancels the applied magnetic field $\\mu_0 \\mathbf{H}$ inside the bulk.\n\nBecause $\\chi_m = -1$ (the strongest negative susceptibility physically possible), an ideal superconductor is a **perfect diamagnet**.\n\n**Final Answer:** The Meissner effect is active magnetic flux expulsion below $T_c$ ($\\mathbf{B} = 0$ inside); substituting $\\mathbf{B} = 0$ into Maxwell's relation $\\mathbf{B} = \\mu_0(\\mathbf{H} + \\mathbf{M})$ gives $\\mathbf{M} = -\\mathbf{H}$ and $\\chi_m = -1$ ($\\mu_r = 0$), proving that an ideal superconductor is a perfect diamagnet.",
+          "commonMistakes": "Clearly contrast a superconductor (Meissner effect, path-independent `B = 0` via persistent surface currents) against a hypothetical zero-resistance classical conductor (which traps initial flux due to Lenz's law `dB/dt = 0`)."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "qp_var_1",
+      "unit": "Unit 1: Quantum Mechanics Foundations",
+      "topic": "Uncertainty Principle & Particle in Box",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Using Heisenberg's Uncertainty Principle, estimate the minimum kinetic energy of an electron confined inside a one-dimensional potential box of width $L = 1\\text{ \\AA}$ ($10^{-10}\\text{ m}$). (Given $m_e = 9.11 \\times 10^{-31}\\text{ kg}$, $\\hbar = 1.054 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$).",
+      "solutionMarkdown": "### 1. Position and Momentum Uncertainty\nIf an electron is confined within width $L = 10^{-10}\\text{ m}$, the maximum uncertainty in position is $\\Delta x \\approx L$ (or $\\Delta x \\le L/2$ depending on convention; using $\\Delta x \\approx L$ with $\\Delta x\\,\\Delta p \\ge \\hbar/2$ or $\\Delta p \\approx \\hbar / L$):\nUsing the exact Heisenberg inequality $\\Delta x \\cdot \\Delta p \\ge \\frac{\\hbar}{2}$ with $\\Delta x \\le L$:\n$$\\Delta p_{\\min} = \\frac{\\hbar}{2L}$$\n\nTaking minimum momentum magnitude $p_{\\min} \\sim \\Delta p_{\\min} = \\frac{\\hbar}{2L}$:\n$$E_{\\min} = \\frac{p_{\\min}^2}{2m_e} = \\frac{\\hbar^2}{8 m_e L^2}$$\n*(Note: Using $\\Delta x \\cdot \\Delta p \\approx \\hbar$ yields $E_{\\min} = \\frac{\\hbar^2}{2m_e L^2}$; the exact Schrödinger ground-state energy in an infinite well is $\\frac{\\pi^2 \\hbar^2}{2m_e L^2}$.)*\n\n### 2. Numerical Substitution ($\\Delta x \\cdot \\Delta p \\ge \\hbar/2$)\n$$E_{\\min} = \\frac{(1.054 \\times 10^{-34})^2}{8 \\times (9.11 \\times 10^{-31}) \\times (10^{-10})^2} = \\frac{1.1109 \\times 10^{-68}}{7.288 \\times 10^{-50}} \\approx 1.52 \\times 10^{-19}\\text{ J}$$\nConverting to electron-volts ($1\\text{ eV} = 1.602 \\times 10^{-19}\\text{ J}$):\n$$E_{\\min} \\approx \\frac{1.524 \\times 10^{-19}}{1.602 \\times 10^{-19}} \\approx 0.95\\text{ eV}$$\n\n**Final Answer:** Minimum energy estimate via $\\Delta x\\,\\Delta p \\ge \\hbar/2$ is $E_{\\min} = \\frac{\\hbar^2}{8 m_e L^2} \\approx 1.52 \\times 10^{-19}\\text{ J} \\approx 0.95\\text{ eV}$.",
+      "commonMistakes": "Keep track of units carefully: convert Joules to eV by dividing by `1.602e-19`, and clearly state whether you apply `hbar/2` or `hbar` as the uncertainty bound."
+    },
+    {
+      "id": "qp_var_2",
+      "unit": "Unit 3: Hall Effect & Charge Transport",
+      "topic": "Hall Coefficient Numerical",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "A $n$-type semiconductor strip of thickness $t = 0.5\\text{ mm}$ and width $w = 4\\text{ mm}$ carries a current $I = 10\\text{ mA}$ along the $x$-axis in a perpendicular magnetic field $B_z = 0.8\\text{ T}$. If the measured Hall voltage is $V_H = -3.2\\text{ mV}$, calculate (a) the Hall coefficient $R_H$ and (b) the majority electron concentration $n$.",
+      "solutionMarkdown": "### 1. Given Data\n- Thickness $t = 0.5\\text{ mm} = 5 \\times 10^{-4}\\text{ m}$\n- Current $I = 10\\text{ mA} = 10^{-2}\\text{ A}$\n- Magnetic field $B_z = 0.8\\text{ T}$\n- Hall voltage $V_H = -3.2\\text{ mV} = -3.2 \\times 10^{-3}\\text{ V}$\n- Electron charge $e = 1.6 \\times 10^{-19}\\text{ C}$\n\n### 2. Part (a): Hall Coefficient ($R_H$)\nFrom the Hall voltage formula $V_H = \\frac{R_H I B_z}{t}$:\n$$R_H = \\frac{V_H \\, t}{I \\, B_z} = \\frac{(-3.2 \\times 10^{-3})(5 \\times 10^{-4})}{(10^{-2})(0.8)} = \\frac{-1.6 \\times 10^{-6}}{8 \\times 10^{-3}} = -2.0 \\times 10^{-4}\\text{ m}^3/\\text{C}$$\n*(Note: Width $w$ cancels out when expressing $V_H$ in terms of $I$ and $t$.)*\n\n### 3. Part (b): Electron Concentration ($n$)\nFor an $n$-type semiconductor, $R_H = -\\frac{1}{n e}$:\n$$n = -\\frac{1}{e\\, R_H} = \\frac{1}{(1.6 \\times 10^{-19})(2.0 \\times 10^{-4})} = \\frac{1}{3.2 \\times 10^{-23}} = 3.125 \\times 10^{22}\\text{ m}^{-3}$$\n\n**Final Answer:** (a) $R_H = -2.0 \\times 10^{-4}\\text{ m}^3/\\text{C}$, (b) $n = 3.125 \\times 10^{22}\\text{ m}^{-3}$.",
+      "commonMistakes": "Do not plug the strip width `w` into `V_H = R_H * I * B / t`; `V_H = E_H * w` and `J_x = I / (w * t)` cause `w` to cancel out cleanly."
+    },
+    {
+      "id": "qp_var_3",
+      "unit": "Unit 2: Band Theory of Solids",
+      "topic": "Effective Mass & E-k Curve",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Consider a 1D tight-binding crystal band given by $E(k) = E_0 - 2\\gamma \\cos(ka)$, where $a$ is the lattice constant and $\\gamma > 0$. Derive the expression for group velocity $v_g(k)$ and effective mass $m^*(k)$, and evaluate $m^*$ at the band bottom ($k = 0$) and band top ($k = \\pi/a$).",
+      "solutionMarkdown": "### 1. Group Velocity $v_g(k)$\nUsing $v_g(k) = \\frac{1}{\\hbar}\\frac{dE}{dk}$:\n$$\\frac{dE}{dk} = 2\\gamma a \\sin(ka) \\implies v_g(k) = \\frac{2\\gamma a}{\\hbar}\\sin(ka)$$\nAt $k = 0$ and $k = \\pm \\pi/a$, $v_g = 0$ (standing Bragg-reflected waves).\n\n### 2. Effective Mass $m^*(k)$\nUsing $m^*(k) = \\frac{\\hbar^2}{d^2E / dk^2}$:\n$$\\frac{d^2E}{dk^2} = 2\\gamma a^2 \\cos(ka) \\implies m^*(k) = \\frac{\\hbar^2}{2\\gamma a^2 \\cos(ka)}$$\n\n### 3. Evaluation at Band Bottom and Band Top\n- **At band bottom ($k = 0$):** $\\cos(0) = +1$, so\n  $$m^*(0) = +\\frac{\\hbar^2}{2\\gamma a^2} > 0 \\quad \\text{(positive electron-like mass)}$$\n- **At band top ($k = \\pi/a$):** $\\cos(\\pi) = -1$, so\n  $$m^*\\!\\left(\\frac{\\pi}{a}\\right) = -\\frac{\\hbar^2}{2\\gamma a^2} < 0 \\quad \\text{(negative effective mass, corresponding to holes with } m_h^* = +|m^*|\\text{)}$$\n- **At inflection point ($k = \\pi/(2a)$):** $\\frac{d^2E}{dk^2} = 0 \\implies m^* \\to \\infty$ (zero net acceleration by external field).\n\n**Final Answer:** $v_g(k) = \\frac{2\\gamma a}{\\hbar}\\sin(ka)$ and $m^*(k) = \\frac{\\hbar^2}{2\\gamma a^2 \\cos(ka)}$, giving $m^*(0) = +\\frac{\\hbar^2}{2\\gamma a^2}$ and $m^*(\\pi/a) = -\\frac{\\hbar^2}{2\\gamma a^2}$.",
+      "commonMistakes": "Do not confuse positive and negative band curvature: upward curvature (`d^2E/dk^2 > 0`) near the band bottom gives positive effective mass, while downward curvature near the band top gives negative effective mass."
+    },
+    {
+      "id": "qp_var_4",
+      "unit": "Unit 4: Lasers & Photoluminescence",
+      "topic": "Einstein Coefficients & Pumping",
+      "tier": "long",
+      "baseMarks": 9,
+      "difficulty": "Medium",
+      "questionText": "Explain the three fundamental radiation-matter interaction processes in a two-level atomic system. Derive the relationship between Einstein's $A$ and $B$ coefficients, and show why optical pumping in a two-level system cannot achieve steady-state population inversion.",
+      "solutionMarkdown": "### 1. Three Radiation–Matter Interaction Processes\nConsider two energy levels $E_1$ (lower, population $N_1$) and $E_2$ (upper, population $N_2$) separated by $\\Delta E = E_2 - E_1 = h\\nu$, exposed to radiation of spectral energy density $u(\\nu)$:\n1. **Stimulated Absorption:** An atom in $E_1$ absorbs a photon $h\\nu$ and jumps to $E_2$. Rate: $R_{12} = B_{12} N_1 u(\\nu)$.\n2. **Spontaneous Emission:** An excited atom in $E_2$ spontaneously decays to $E_1$ emitting an incoherent photon of random phase/direction. Rate: $R_{21}^{\\text{sp}} = A_{21} N_2$.\n3. **Stimulated Emission:** An incident photon $h\\nu$ triggers an atom in $E_2$ to emit an identical coherent photon (same frequency, phase, polarization, and direction). Rate: $R_{21}^{\\text{st}} = B_{21} N_2 u(\\nu)$.\n\n### 2. Derivation of Einstein's Relations\nAt thermal equilibrium, total upward transitions equal total downward transitions:\n$$B_{12} N_1 u(\\nu) = A_{21} N_2 + B_{21} N_2 u(\\nu) \\implies u(\\nu) = \\frac{A_{21}}{B_{12}\\frac{N_1}{N_2} - B_{21}}$$\nUsing Boltzmann distribution $\\frac{N_1}{N_2} = e^{h\\nu / k_B T}$ (assuming non-degenerate states $g_1 = g_2$):\n$$u(\\nu) = \\frac{A_{21}/B_{21}}{\\frac{B_{12}}{B_{21}}e^{h\\nu / k_B T} - 1}$$\nComparing directly with **Planck's Blackbody Radiation Law**:\n$$u(\\nu) = \\frac{8\\pi h \\nu^3}{c^3} \\cdot \\frac{1}{e^{h\\nu / k_B T} - 1}$$\nwe obtain:\n1. $B_{12} = B_{21}$ (equal probabilities of stimulated absorption and stimulated emission)\n2. $\\frac{A_{21}}{B_{21}} = \\frac{8\\pi h \\nu^3}{c^3}$ (spontaneous emission grows rapidly as $\\nu^3$)\n\n### 3. Why a 2-Level System Cannot Achieve Population Inversion\nFor stimulated emission to exceed absorption ($R_{21}^{\\text{st}} > R_{12}$), we require $N_2 > N_1$. In a 2-level system pumped optically at frequency $\\nu$, the pump both excites ($B_{12} N_1 u$) and de-excites via stimulated emission ($B_{21} N_2 u$) at equal rates since $B_{12} = B_{21}$. Even under infinite pump intensity ($u(\\nu) \\to \\infty$), spontaneous decay $A_{21} N_2$ ensures:\n$$\\frac{N_2}{N_1} = \\frac{B_{12} u}{A_{21} + B_{21} u} < 1 \\implies \\lim_{u \\to \\infty} N_2 = \\frac{N_{\\text{total}}}{2} \\le N_1$$\nThus, at least **3 or 4 energy levels** (with a long-lived metastable state) are required to sustain population inversion.\n\n**Final Answer:** Einstein's relations are $B_{12} = B_{21}$ and $\\frac{A_{21}}{B_{21}} = \\frac{8\\pi h \\nu^3}{c^3}$; because $B_{12}=B_{21}$ and $A_{21}>0$, steady-state two-level pumping saturates at $N_2 \\le N_1$ and cannot achieve population inversion.",
+      "commonMistakes": "Explicitly state the thermal-equilibrium rate balance and equate it term-by-term with Planck's radiation law rather than quoting `8 pi h nu^3 / c^3` without justification."
+    },
+    {
+      "id": "qp_var_5",
+      "unit": "Unit 5: Superconductivity",
+      "topic": "London Penetration Depth & Meissner",
+      "tier": "long",
+      "baseMarks": 9,
+      "difficulty": "Hard",
+      "questionText": "Starting from London's electrodynamic equations and Maxwell's curl equations, derive the differential equation for the magnetic field inside a superconductor, define London penetration depth $\\lambda_L$, and show how it explains the Meissner effect.",
+      "solutionMarkdown": "### 1. London's Equations\nFor superconducting electrons of density $n_s$, mass $m$, and charge $-e$ experiencing frictionless acceleration:\n- **First London Equation:** $\\frac{\\partial \\mathbf{J}_s}{\\partial t} = \\frac{n_s e^2}{m}\\mathbf{E}$\n- **Second London Equation:** $\\nabla \\times \\mathbf{J}_s = -\\frac{n_s e^2}{m}\\mathbf{B}$\n\n### 2. Derivation of Magnetic Field Decay Equation\nTake Ampere–Maxwell's law under magnetostatic / quasi-static conditions ($\\partial \\mathbf{D}/\\partial t \\approx 0$):\n$$\\nabla \\times \\mathbf{B} = \\mu_0 \\mathbf{J}_s$$\nTake the curl on both sides:\n$$\\nabla \\times (\\nabla \\times \\mathbf{B}) = \\mu_0 (\\nabla \\times \\mathbf{J}_s)$$\nApply the vector identity $\\nabla \\times (\\nabla \\times \\mathbf{B}) = \\nabla(\\nabla \\cdot \\mathbf{B}) - \\nabla^2 \\mathbf{B}$ along with Gauss's law for magnetism ($\\nabla \\cdot \\mathbf{B} = 0$) and London's second equation:\n$$-\\nabla^2 \\mathbf{B} = \\mu_0 \\left(-\\frac{n_s e^2}{m}\\mathbf{B}\\right) \\implies \\nabla^2 \\mathbf{B} = \\frac{1}{\\lambda_L^2}\\mathbf{B}$$\nwhere the **London penetration depth** is:\n$$\\lambda_L = \\sqrt{\\frac{m}{\\mu_0 n_s e^2}}$$\n\n### 3. Solution & Meissner Effect Explanation\nConsider a semi-infinite superconductor occupying $x \\ge 0$ with external field $\\mathbf{B} = B_0 \\hat{z}$ at the surface $x = 0$. The 1D equation $\\frac{d^2 B_z}{dx^2} = \\frac{B_z}{\\lambda_L^2}$ yields the physically bounded solution:\n$$B_z(x) = B_0\\, e^{-x / \\lambda_L}$$\n\n```text\nB_z(x)\n  B0 |*\n     |  *\n     |     *\n     |         *\n     |______________*_______ x\n     0   lambda_L         bulk (B -> 0)\n```\n\nSince $\\lambda_L \\sim 10\\text{--}100\\text{ nm}$ is microscopic compared to bulk sample dimensions, the magnetic field decays exponentially to zero inside the bulk ($x \\gg \\lambda_L$), demonstrating active flux expulsion (**Meissner effect**) and bulk perfect diamagnetism ($\\mathbf{B} = 0 \\implies \\chi_m = -1$).\n\n**Final Answer:** Combining $\\nabla \\times \\mathbf{B} = \\mu_0 \\mathbf{J}_s$ with London's second equation gives $\\nabla^2 \\mathbf{B} = \\mathbf{B}/\\lambda_L^2$ where $\\lambda_L = \\sqrt{m / (\\mu_0 n_s e^2)}$, producing exponential screening $B(x) = B_0 e^{-x/\\lambda_L}$ that explains the Meissner effect.",
+      "commonMistakes": "Do not drop the negative sign in London's second equation—if it were positive, the Helmholtz equation would yield oscillatory solutions instead of exponential magnetic flux screening."
+    },
+    {
+      "id": "qp_var_6",
+      "unit": "Unit 1: Quantum Mechanics Foundations",
+      "topic": "Time-Independent Schrödinger Equation",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Derive the 1D time-independent Schrödinger equation for a particle moving in a potential $V(x)$, clearly stating the physical meaning of the wave function $\\psi(x)$ and boundary conditions required for physically acceptable solutions.",
+      "solutionMarkdown": "### 1. Classical Wave Equation to Matter-Wave Form\nConsider a 1D classical wave with spatial amplitude $\\psi(x)$ and angular frequency $\\omega = 2\\pi\\nu$:\n$$\\frac{d^2\\psi}{dx^2} + \\frac{4\\pi^2}{\\lambda^2}\\psi = 0$$\nUsing **de Broglie's hypothesis** ($\\lambda = h/p$) and total energy $E = \\frac{p^2}{2m} + V(x) \\implies p^2 = 2m(E - V(x))$:\n$$\\frac{1}{\\lambda^2} = \\frac{p^2}{h^2} = \\frac{2m(E - V(x))}{h^2}$$\nSubstituting $\\hbar = \\frac{h}{2\\pi}$ ($h^2 = 4\\pi^2 \\hbar^2$):\n$$\\frac{d^2\\psi}{dx^2} + \\frac{2m}{\\hbar^2}\\bigl(E - V(x)\\bigr)\\psi(x) = 0$$\nIn operator form ($\\hat{H}\\psi = E\\psi$):\n$$\\left[-\\frac{\\hbar^2}{2m}\\frac{d^2}{dx^2} + V(x)\\right]\\psi(x) = E\\psi(x)$$\n\n### 2. Physical Meaning of $\\psi(x)$ (Born Interpretation)\n- $\\psi(x)$ itself is a complex probability amplitude with no direct observable meaning.\n- $|\\psi(x)|^2 = \\psi^*(x)\\psi(x)$ is the **probability density**, so $|\\psi(x)|^2\\,dx$ represents the probability of finding the particle between $x$ and $x + dx$, normalized by $\\int_{-\\infty}^{\\infty} |\\psi(x)|^2\\,dx = 1$.\n\n### 3. Conditions for Physically Acceptable Wave Functions\n1. $\\psi(x)$ must be **finite** everywhere (otherwise $|\\psi|^2$ diverges).\n2. $\\psi(x)$ must be **single-valued** at every point (probability cannot be ambiguous).\n3. $\\psi(x)$ and $\\frac{d\\psi}{dx}$ must be **continuous** everywhere (for finite potentials $V(x)$).\n4. $\\psi(x) \\to 0$ as $|x| \\to \\infty$ (square-integrability for bound states).\n\n**Final Answer:** The 1D time-independent Schrödinger equation is $-\\frac{\\hbar^2}{2m}\\frac{d^2\\psi}{dx^2} + V(x)\\psi(x) = E\\psi(x)$, where $|\\psi|^2$ gives probability density and $\\psi$ must be finite, single-valued, continuous, and square-integrable.",
+      "commonMistakes": "Remember to state Born's probabilistic interpretation (`|psi|^2`, not `psi`) and list all continuity/normalization requirements for acceptable eigenfunctions."
+    }
+  ]
+}

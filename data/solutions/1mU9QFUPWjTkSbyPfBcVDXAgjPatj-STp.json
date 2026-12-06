@@ -1,0 +1,126 @@
+{
+  "driveId": "1mU9QFUPWjTkSbyPfBcVDXAgjPatj-STp",
+  "clusterId": "statistics-and-probability_c3",
+  "subjectSlug": "statistics-and-probability",
+  "subjectTitle": "Statistics and Probability",
+  "courseTitle": "Statistics and Probability",
+  "courseCode": "0707210209",
+  "examType": "Backlog",
+  "examDate": "2026-06-10",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Use of calculator is allowed without sharing.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Measures of Central Tendency",
+      "topic": "Corrected Mean",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The Mean of 200 items was 50. Later on, it was discovered that two items were misread as 92 and 8 instead of 192 and 88. Determine the corrected mean.",
+      "solutionMarkdown": "**Step 1: Compute the incorrect sum of 200 items**\n$$\\sum x_{\\text{wrong}} = 200 \\times 50 = 10000$$\n\n**Step 2: Adjust for the misread items**\nSubtract wrong values $(92 + 8 = 100)$ and add correct values $(192 + 88 = 280)$:\n$$\\sum x_{\\text{correct}} = 10000 - (92 + 8) + (192 + 88) = 10000 - 100 + 280 = 10180$$\n\n**Step 3: Compute the corrected mean**\n$$\\bar{x}_{\\text{correct}} = \\frac{10180}{200} = 50.9$$\n\n**Final Answer:** The corrected mean is **$50.9$**.",
+      "commonMistakes": "Watch the phrasing 'misread as A instead of B': subtract A (the wrong recorded values 92, 8) and add B (the true values 192, 88)."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+      "topic": "Variance of Grouped Data",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "The following data represent the distribution of marks obtained by students in an examination:\n\n| Marks | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 | 50–60 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Frequency | 5 | 9 | 15 | 20 | 7 | 4 |\n\nBy applying the suitable formula, calculate the variance of the marks.",
+      "solutionMarkdown": "Using the step-deviation formula with assumed mean $A = 25$ and class width $h = 10$, where $d_i = \\frac{x_i - 25}{10}$:\n\n| Marks | Mid-point ($x_i$) | $f_i$ | $d_i$ | $f_i d_i$ | $f_i d_i^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 0–10 | 5 | 5 | -2 | -10 | 20 |\n| 10–20 | 15 | 9 | -1 | -9 | 9 |\n| 20–30 | 25 | 15 | 0 | 0 | 0 |\n| 30–40 | 35 | 20 | 1 | 20 | 20 |\n| 40–50 | 45 | 7 | 2 | 14 | 28 |\n| 50–60 | 55 | 4 | 3 | 12 | 36 |\n| **Total** | | **$N = 60$** | | **$\\sum f_i d_i = 27$** | **$\\sum f_i d_i^2 = 113$** |\n\n**Step 1: Mean (for verification)**\n$$\\bar{x} = 25 + \\frac{27}{60} \\times 10 = 29.5$$\n\n**Step 2: Variance ($\\sigma^2$)**\n$$\\sigma^2 = \\left[\\frac{\\sum f_i d_i^2}{N} - \\left(\\frac{\\sum f_i d_i}{N}\\right)^2\\right] h^2$$\n$$\\sigma^2 = \\left[\\frac{113}{60} - \\left(\\frac{27}{60}\\right)^2\\right] \\times 10^2 = (1.883333 - 0.2025) \\times 100 = 1.680833 \\times 100 = 168.0833$$\n*(Note: If sample variance with $N-1 = 59$ denominator is used, $s^2 = \\frac{10085}{59} \\approx 170.9322$.)*\n\n**Final Answer:** The variance of the marks is **$\\sigma^2 = \\frac{2017}{12} \\approx 168.08$** (with $\\text{SD} \\approx 12.96$).",
+      "commonMistakes": "Remember to multiply by h^2 = 100 (not h = 10) when converting step-deviation variance back to original units."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Measures of Central Tendency",
+      "topic": "Mean by Step Deviation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the arithmetic mean of the given data by step deviation method.\n\n| Class | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Frequency | 7 | 8 | 20 | 10 | 5 |",
+      "solutionMarkdown": "Choose assumed mean $A = 25$ (mid-point of $20\\text{–}30$) and class width $h = 10$, with $d_i = \\frac{x_i - 25}{10}$.\n\n| Class | Mid-point ($x_i$) | Frequency ($f_i$) | $d_i = \\frac{x_i - 25}{10}$ | $f_i d_i$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 0–10 | 5 | 7 | -2 | -14 |\n| 10–20 | 15 | 8 | -1 | -8 |\n| 20–30 | 25 | 20 | 0 | 0 |\n| 30–40 | 35 | 10 | 1 | 10 |\n| 40–50 | 45 | 5 | 2 | 10 |\n| **Total** | | **$N = 50$** | | **$\\sum f_i d_i = -2$** |\n\n**Apply the step-deviation formula:**\n$$\\bar{x} = A + \\frac{\\sum f_i d_i}{N} \\times h = 25 + \\frac{-2}{50} \\times 10 = 25 - 0.4 = 24.6$$\n\n**Final Answer:** The arithmetic mean is **$24.6$**.",
+      "commonMistakes": "The question explicitly specifies the step-deviation method; show the d_i = (x_i - A)/h column explicitly rather than computing sum(f_i x_i) directly."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Karl Pearson Correlation",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Ten students got the following percentage of marks in Economics and Statistics.\n\n| Roll No. | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Marks in Economics ($X$) | 78 | 36 | 98 | 25 | 75 | 82 | 90 | 62 | 65 | 39 |\n| Marks in Statistics ($Y$) | 84 | 51 | 91 | 60 | 68 | 62 | 86 | 58 | 53 | 47 |\n\nUsing Karl Pearson's formula, calculate the coefficient of correlation.",
+      "solutionMarkdown": "First compute the means: $\\bar{X} = \\frac{650}{10} = 65$ and $\\bar{Y} = \\frac{660}{10} = 66$ (both exact integers!).\nUsing deviations $u = X - 65$ and $v = Y - 66$:\n\n| Roll No. | $X$ | $Y$ | $u = X-65$ | $v = Y-66$ | $u^2$ | $v^2$ | $uv$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | 78 | 84 | 13 | 18 | 169 | 324 | 234 |\n| 2 | 36 | 51 | -29 | -15 | 841 | 225 | 435 |\n| 3 | 98 | 91 | 33 | 25 | 1089 | 625 | 825 |\n| 4 | 25 | 60 | -40 | -6 | 1600 | 36 | 240 |\n| 5 | 75 | 68 | 10 | 2 | 100 | 4 | 20 |\n| 6 | 82 | 62 | 17 | -4 | 289 | 16 | -68 |\n| 7 | 90 | 86 | 25 | 20 | 625 | 400 | 500 |\n| 8 | 62 | 58 | -3 | -8 | 9 | 64 | 24 |\n| 9 | 65 | 53 | 0 | -13 | 0 | 169 | 0 |\n| 10 | 39 | 47 | -26 | -19 | 676 | 361 | 494 |\n| **Total** | **650** | **660** | **0** | **0** | **5398** | **2224** | **2704** |\n\n**Apply Karl Pearson's formula:**\n$$r = \\frac{\\sum uv}{\\sqrt{\\sum u^2 \\cdot \\sum v^2}} = \\frac{2704}{\\sqrt{5398 \\times 2224}} = \\frac{2704}{\\sqrt{12005152}} = \\frac{2704}{3464.8452} \\approx 0.7804$$\n\n**Final Answer:** Karl Pearson's coefficient of correlation is **$r \\approx 0.7804$** (strong positive correlation).",
+      "commonMistakes": "Since both X_bar = 65 and Y_bar = 66 are integers, taking deviations from the actual means makes sum(u)=0 and sum(v)=0 and avoids huge X^2 and Y^2 sums."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Regression Lines & Correlation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the correlation coefficient between $x$ and $y$, when the lines of regression are: $2x - 9y + 6 = 0$ and $x - 2y + 1 = 0$.",
+      "solutionMarkdown": "**Step 1: Test which line is $Y$ on $X$ and which is $X$ on $Y$**\n- **Hypothesis A:** Assume $2x - 9y + 6 = 0$ is $Y$ on $X$ and $x - 2y + 1 = 0$ is $X$ on $Y$:\n  - $y = \\frac{2}{9}x + \\frac{6}{9} \\implies b_{yx} = \\frac{2}{9}$\n  - $x = 2y - 1 \\implies b_{xy} = 2$\n  - Product check: $b_{yx} \\cdot b_{xy} = \\frac{2}{9} \\times 2 = \\frac{4}{9} \\le 1$ (**Valid!**)\n\n- *(Check Hypothesis B: reversing gives $b_{yx} = \\frac{1}{2}$ and $b_{xy} = \\frac{9}{2} = 4.5$, so $b_{yx} \\cdot b_{xy} = \\frac{9}{4} > 1$, which violates $r^2 \\le 1$.)*\n\n**Step 2: Compute $r$**\nSince both $b_{yx} > 0$ and $b_{xy} > 0$, $r$ must be positive:\n$$r = +\\sqrt{b_{yx} \\cdot b_{xy}} = +\\sqrt{\\frac{4}{9}} = +\\frac{2}{3} \\approx 0.6667$$\n\n**Final Answer:** The correlation coefficient is **$r = \\frac{2}{3} \\approx 0.6667$**.",
+      "commonMistakes": "If your chosen assignment gives r^2 > 1, swap the roles of the two regression lines immediately."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Probability Distributions",
+      "topic": "Exponential Distribution",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The lifetime (in hours) of an electronic component follows an exponential distribution with parameter $\\lambda = 0.2$. Find:\ni) The probability that the component lasts more than 5 hours (3 Marks)\nii) The mean lifetime of the component. (2 Marks)",
+      "solutionMarkdown": "Let $X \\sim \\text{Exp}(\\lambda = 0.2)$, whose PDF is $f(x) = 0.2 e^{-0.2x}$ for $x \\ge 0$.\n\n**i) Probability that the component lasts more than 5 hours**\n$$P(X > 5) = \\int_5^{\\infty} 0.2 e^{-0.2x}\\,dx = \\left[-e^{-0.2x}\\right]_5^{\\infty} = e^{-0.2(5)} = e^{-1} \\approx 0.3679$$\n\n**ii) Mean lifetime of the component**\n$$E[X] = \\int_0^{\\infty} x \\cdot \\lambda e^{-\\lambda x}\\,dx = \\frac{1}{\\lambda} = \\frac{1}{0.2} = 5 \\text{ hours}$$\n\n**Final Answer:** i) **$e^{-1} \\approx 0.3679$**, ii) **$5\\text{ hours}$**.",
+      "commonMistakes": "Do not confuse rate parameter lambda with mean 1/lambda; for lambda = 0.2, the mean is 1/0.2 = 5, not 0.2."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Probability Distributions",
+      "topic": "Binomial Distribution",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "An underground mine has 5 pumps installed for pumping out storm water; the probability of a pump failing during the storm is $1/8$. Calculate the probability that during a particular storm,\n(i) At least 2 pumps will be working? (4 Marks)\n(ii) All the pumps will be working? (4 Marks)",
+      "solutionMarkdown": "Let $W$ be the number of pumps **working** out of $n = 5$ independent pumps.\n- Probability a pump fails: $q = \\frac{1}{8}$\n- Probability a pump works: $p = 1 - \\frac{1}{8} = \\frac{7}{8}$\n- Thus $W \\sim \\text{Binomial}\\left(n = 5,\\; p = \\frac{7}{8}\\right)$, with $P(W = k) = \\binom{5}{k}\\left(\\frac{7}{8}\\right)^k \\left(\\frac{1}{8}\\right)^{5-k}$.\n\n**(i) Probability that at least 2 pumps will be working ($P(W \\ge 2)$)**\nUsing the complement rule:\n$$P(W \\ge 2) = 1 - [P(W = 0) + P(W = 1)]$$\n- $P(W = 0) = \\binom{5}{0}\\left(\\frac{7}{8}\\right)^0\\left(\\frac{1}{8}\\right)^5 = \\frac{1}{32768} \\approx 0.0000305$\n- $P(W = 1) = \\binom{5}{1}\\left(\\frac{7}{8}\\right)^1\\left(\\frac{1}{8}\\right)^4 = \\frac{35}{32768} \\approx 0.0010681$\n$$P(W \\ge 2) = 1 - \\frac{36}{32768} = \\frac{32732}{32768} = \\frac{8183}{8192} \\approx 0.9989$$\n\n**(ii) Probability that all the pumps will be working ($P(W = 5)$)**\n$$P(W = 5) = \\binom{5}{5}\\left(\\frac{7}{8}\\right)^5\\left(\\frac{1}{8}\\right)^0 = \\frac{16807}{32768} \\approx 0.5129$$\n\n**Final Answer:** (i) **$\\frac{8183}{8192} \\approx 0.9989$**, (ii) **$\\frac{16807}{32768} \\approx 0.5129$**.",
+      "commonMistakes": "Note carefully that 1/8 is the probability of FAILING, whereas the questions ask about pumps WORKING (p = 7/8)."
+    }
+  ]
+}

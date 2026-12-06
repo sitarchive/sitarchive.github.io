@@ -1,0 +1,125 @@
+{
+  "driveId": "1jf1fg830PS9M4VzdEGbO1jymm3vznffD",
+  "clusterId": "design-thinking_c1",
+  "subjectSlug": "design-thinking",
+  "subjectTitle": "Design Thinking",
+  "courseTitle": "Design Thinking",
+  "courseCode": "0707250308",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-28",
+  "batch": "2025-29",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 20,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 20
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Creative vs. Critical Thinking & Ideation Tools",
+      "topic": "Creative Thinking Tools",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "List any four creative thinking tools used for problem solving.",
+      "solutionMarkdown": "Four widely used creative thinking tools in problem solving are:\n\n1. **Brainstorming:** Group or individual rapid generation of diverse ideas while deferring judgment.\n2. **Mind Mapping:** Visual radial diagram branching outward from a central problem to explore associations and sub-themes.\n3. **SCAMPER:** Structured checklist (*Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse*) to transform existing solutions.\n4. **Six Thinking Hats:** Parallel-thinking framework examining a problem from six viewpoints (facts, emotions, risks, benefits, creativity, process control).\n\n*(Other valid tools: Crazy 8s, Brainwriting 6-3-5, Lateral Thinking, Affinity Diagramming.)*\n\n**Final Answer:** Four creative thinking tools are **Brainstorming, Mind Mapping, SCAMPER, and Six Thinking Hats**.",
+      "commonMistakes": "Adding a concise one-line description of each tool guarantees full marks rather than writing four bare words."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Creative vs. Critical Thinking & Ideation Tools",
+      "topic": "Creative vs. Critical Thinking",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following statement best distinguishes Creative Thinking from Critical Thinking?\n\na) Creative Thinking finds one correct answer, while Critical Thinking generates many answers.\nb) Creative Thinking generates possibilities, while Critical Thinking evaluates those possibilities.\nc) Both have exactly the same purpose.\nd) Critical Thinking is used only after the final solution is implemented.",
+      "solutionMarkdown": "- **Option (a)** reverses divergent and convergent roles.\n- **Option (b)** accurately captures the distinction: **Creative Thinking** is divergent (generating possibilities), while **Critical Thinking** is convergent (evaluating feasibility, logic, and evidence).\n- **Option (c)** and **(d)** are false because their functions differ and critical evaluation occurs *before* final implementation as well.\n\n**Final Answer:** **b) Creative Thinking generates possibilities, while Critical Thinking evaluates those possibilities.**",
+      "commonMistakes": "Do not confuse divergent (creative/many possibilities) with convergent (critical/evaluative selection)."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Creative vs. Critical Thinking & Ideation Tools",
+      "topic": "Thinking Modes & Ideation Concepts",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Name the concept/tools/thinking that best describes the following:\n\na) Selecting the most appropriate idea after examining evidence, constraints and consequences\nb) Understanding users' experiences, needs and frustrations before defining the problem\nc) Producing multiple possibilities beyond the conventional solution\nd) A team examines a problem through facts, emotions, risks, benefits and possibilities before making a decision",
+      "solutionMarkdown": "Matching each description to its exact Design Thinking concept/tool:\n\n- **a)** **Critical Thinking** *(or Convergent Thinking)* — evaluates evidence, constraints, and consequences to select the strongest option.\n- **b)** **Empathy** *(Empathize phase of Design Thinking)* — uncovers genuine user experiences, needs, and pain points prior to problem definition.\n- **c)** **Creative Thinking** *(or Divergent Thinking / Ideation)* — generates diverse, unconventional possibilities.\n- **d)** **Six Thinking Hats** *(Edward de Bono)* — examines facts (White), emotions (Red), risks (Black), benefits (Yellow), and creative possibilities (Green) under Blue-hat process control.\n\n**Final Answer:** **(a) Critical Thinking (Convergent Thinking)**; **(b) Empathy (Empathize)**; **(c) Creative Thinking (Divergent Thinking)**; **(d) Six Thinking Hats**.",
+      "commonMistakes": "Notice how part (d) lists the exact domains of the White, Red, Black, Yellow, and Green hats—that is unambiguously **Six Thinking Hats**."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Creative vs. Critical Thinking & Ideation Tools",
+      "topic": "Design Thinking Myths",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write any two Design Thinking Myths or misconceptions.",
+      "solutionMarkdown": "Two common myths about Design Thinking are:\n\n1. **Myth 1 — \"Design Thinking is strictly a linear, step-by-step process\":** In reality, it is **iterative and non-linear**; insights from prototyping or testing routinely loop teams back to Empathize, Define, or Ideate.\n2. **Myth 2 — \"Design Thinking is only for visual designers or product aesthetics\":** It is a domain-agnostic, human-centred problem-solving methodology used in software engineering, healthcare, education, and business strategy.\n\n**Final Answer:** (1) That Design Thinking is strictly **linear** (it is iterative), and (2) that it applies **only to graphic/visual designers** (it applies across engineering, healthcare, and policy).",
+      "commonMistakes": "State *why* each myth is a misconception in one phrase rather than writing vague statements."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Empathy & User-Centred Problem Framing",
+      "topic": "Empathy-First User Research",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "A team is trying to understand why students frequently leave food uneaten in the college mess. Which of the following would be the best first step?\n\na. Buy smaller plates\nb. Develop an AI model to predict food waste\nc. Observe and talk to students to understand their behavior\nd. Advise students to take less food",
+      "solutionMarkdown": "Design Thinking always begins with the **Empathize** phase—investigating real user motivations and behaviors before proposing fixes (options a, b, and d all jump prematurely to solutions without knowing *why* food is left uneaten).\n\n**Final Answer:** **c. Observe and talk to students to understand their behavior**",
+      "commonMistakes": "Avoid jumping straight to technical or policy interventions (smaller plates, AI models, advisories) before gathering user empathy insights."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Empathy & User-Centred Problem Framing",
+      "topic": "User-Centred Problem Statement (POV)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Identify any one suitable reason for the following problem and write a user-centred problem statement:\n\nLarge quantities of single-use plastic packaging are generated from daily consumption, while people continue to rely heavily on packaged products despite their environmental impact.",
+      "solutionMarkdown": "### 1. Root Reason for Continued Reliance\n- **Convenience, affordability, and lack of accessible refill infrastructure:** Busy urban consumers buy single-use packaged groceries and takeout because unpackaged/reusable alternatives require carrying bulky containers, cost more upfront, or are unavailable at local retail touchpoints.\n\n### 2. User-Centred Problem Statement (POV Formula: `[User] + [Need] + [Insight]`)\n> **Busy daily commuters and household shoppers** need **a hygienic, convenient, and affordable way to buy everyday essentials without single-use wrappers** because **existing eco-friendly refill options demand extra travel, time, and upfront cost despite shoppers caring about plastic waste**.\n\n*(Optional HMW bridge: \"How might we make zero-waste packaging as fast and affordable as grab-and-go plastic wrappers?\")*\n\n**Final Answer:** **Reason:** High convenience, low unit price, and lack of accessible zero-waste refill touchpoints. **User-Centred Problem Statement:** *Busy daily shoppers need an effortless, affordable, and hygienic zero-waste way to purchase daily essentials because current sustainable alternatives add friction, time, and cost.*",
+      "commonMistakes": "Do not embed a specific product solution (like 'need a smartphone app') inside the problem statement; keep it focused on the user's underlying need and insight."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 10,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Prototyping & Human-Centred Solution Workflows",
+      "topic": "5-Stage Design Thinking Case Study",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Design a Better Student Experience for the following problem by applying design thinking approach. Include a flow chart describing workflow of your proposed solution.\n\nProblem: Students frequently complain about managing too many things in college - classes, assignments, deadlines, events, attendance, examinations and communication from different platforms.",
+      "solutionMarkdown": "Applying the **five-stage Design Thinking framework** to unify fragmented campus tools into a cohesive **Unified Campus Companion (OneCampus)**:\n\n### 1. Empathize\n- **Methods:** Shadow 15 students across semesters, map their daily tool switching (LMS, WhatsApp/Telegram groups, official email, ERP attendance portal, Google Classroom), and conduct empathy interviews.\n- **Key Pain Points:** Missed assignment deadlines buried in chat floods, anxiety over attendance thresholds, and conflicting event vs. exam notifications.\n\n### 2. Define\n- **POV Statement:** *Overwhelmed undergraduate students* need *a single, prioritized, action-oriented view of academic tasks, attendance, and official announcements* because *fragmented communication across 5+ channels causes missed deadlines and constant cognitive overload*.\n- **HMW Prompt:** *How might we automatically consolidate class schedules, deadlines, attendance alerts, and verified announcements into one calm daily workflow?*\n\n### 3. Ideate\n- **Selected Core Concept (OneCampus Hub):**\n  1. **Unified Feed & Channel Aggregator:** Pulls verified announcements from ERP, LMS, and faculty channels with tags (`Exam`, `Assignment`, `Event`).\n  2. **Smart Priority Timeline:** Ranks tasks by urgency and weightage with automated reminders ($48\\text{h}$ / $12\\text{h}$).\n  3. **Live Attendance Cushion Meter:** Shows current percentage and safe absences per course.\n  4. **Conflict-Aware Calendar:** Syncs timetable, exam dates, and opt-in club events.\n\n### 4. Prototype\n- Build interactive clickable Figma wireframes with three primary tabs: **Today (Priority Hub)**, **Courses & Attendance**, and **Verified Inbox**, plus a 1-tap \"Add to My Schedule\" button.\n\n### 5. Test\n- Run a 2-week usability pilot with $50$ students tracking: (a) missed deadline rate, (b) time spent checking portals daily, and (c) System Usability Scale (SUS) score; iterate notification filters based on feedback.\n\n### Proposed Solution Workflow Flowchart\n```text\n[LMS / ERP / Faculty Email / Club Portal]\n                   |\n                   v\n    [Unified Ingestion & Deduplication Engine]\n                   |\n       +-----------+-----------+-----------+\n       |                       |           |\n       v                       v           v\n[Classes & Exam       [Assignments &   [Attendance &\n  Timetable]           Deadlines]     Alert Engine]\n       |                       |           |\n       +-----------+-----------+-----------+\n                   |\n                   v\n     [Prioritized 'Today' Dashboard]\n                   |\n        (Urgent Deadline or Attendance < 75%?)\n           |--Yes--> [Smart Push Notification & Action Card]\n           |--No---> [Daily Digest & Calendar Sync]\n                   |\n                   v\n    [Student Completes Task / Marks Done] --> [Analytics & Pilot Feedback Loop]\n```\n\n**Final Answer:** Applying **Empathize -> Define -> Ideate -> Prototype -> Test** yields **OneCampus**, a unified dashboard that aggregates fragmented campus feeds into a prioritized daily timeline, attendance cushion monitor, and conflict-aware notification workflow.",
+      "commonMistakes": "For a 10-mark Design Thinking case study, walk systematically through all five stages—including a user-centred POV statement and measurable testing criteria—alongside the required workflow flowchart."
+    }
+  ]
+}

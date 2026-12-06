@@ -1,0 +1,112 @@
+{
+  "driveId": "1kM886xbdQkuM9xJZ-KRXBmEyTByzP_55",
+  "clusterId": "deld_c1",
+  "subjectSlug": "deld",
+  "subjectTitle": "Digital Electronics & Logic Design",
+  "courseTitle": "Digital Electronics and Logic Design",
+  "courseCode": "0707210103",
+  "examType": "End-Sem",
+  "examDate": "2025-12-24",
+  "batch": "2025-29",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE",
+    "CSE-AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All Questions are compulsory.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Number Systems & Binary Codes",
+      "topic": "Decimal to Binary Octal Hex",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Convert the decimal number $63$ to binary, octal and hexadecimal number system.",
+      "solutionMarkdown": "### 1. Decimal to Binary (Repeated Division by 2)\n- $63 \\div 2 = 31$, remainder $1$ (LSB)\n- $31 \\div 2 = 15$, remainder $1$\n- $15 \\div 2 = 7$, remainder $1$\n- $7 \\div 2 = 3$, remainder $1$\n- $3 \\div 2 = 1$, remainder $1$\n- $1 \\div 2 = 0$, remainder $1$ (MSB)\n\nReading remainders bottom to top:\n$$(63)_{10} = (111111)_2$$\n\n### 2. Decimal to Octal (Repeated Division by 8)\n- $63 \\div 8 = 7$, remainder $7$\n- $7 \\div 8 = 0$, remainder $7$\n$$(63)_{10} = (77)_8$$\n*(Check via 3-bit grouping: $111\\,111_2 = 77_8$.)*\n\n### 3. Decimal to Hexadecimal (Repeated Division by 16)\n- $63 \\div 16 = 3$, remainder $15$ ($\\text{F}_{16}$)\n- $3 \\div 16 = 0$, remainder $3$\n$$(63)_{10} = (3\\text{F})_{16}$$\n*(Check via 4-bit grouping: $0011\\,1111_2 = 3\\text{F}_{16}$.)*\n\n**Final Answer:** $(63)_{10} = (111111)_2 = (77)_8 = (3\\text{F})_{16}$.",
+      "commonMistakes": "Remember to represent remainder 15 in hexadecimal as F (not 15) and read remainders from the last division upward."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Number Systems & Binary Codes",
+      "topic": "BCD and Gray Code",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Represent $43$ in BCD code and Gray code.",
+      "solutionMarkdown": "### 1. 8421 BCD Representation of $43$\nConvert each decimal digit independently into its 4-bit binary nibble:\n- $4_{10} \\rightarrow 0100$\n- $3_{10} \\rightarrow 0011$\n\n$$(43)_{10} = (0100\\,0011)_{\\text{BCD}}$$\n\n### 2. Gray Code Representation of $43$\nFirst express $(43)_{10}$ in pure binary ($43 = 32 + 8 + 2 + 1$):\n$$(43)_{10} = (101011)_2$$\n\nApply Binary-to-Gray conversion ($G_{n-1} = B_{n-1}$ and $G_i = B_{i+1} \\oplus B_i$):\n- $G_5 = B_5 = 1$\n- $G_4 = B_5 \\oplus B_4 = 1 \\oplus 0 = 1$\n- $G_3 = B_4 \\oplus B_3 = 0 \\oplus 1 = 1$\n- $G_2 = B_3 \\oplus B_2 = 1 \\oplus 0 = 1$\n- $G_1 = B_2 \\oplus B_1 = 0 \\oplus 1 = 1$\n- $G_0 = B_1 \\oplus B_0 = 1 \\oplus 1 = 0$\n\n$$(43)_{10} = (111110)_{\\text{Gray}}$$\n\n**Final Answer:** $\\text{BCD} = (0100\\,0011)_{\\text{BCD}}$ and $\\text{Gray} = (111110)_{\\text{Gray}}$.",
+      "commonMistakes": "Never compute Gray code directly from the BCD nibbles; convert 43 to pure binary (101011) first before XORing adjacent bits."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+      "topic": "4-Variable K-Map Minimization",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Minimize the following boolean function using K-Map: $F(A, B, C, D) = \\Sigma m(0, 1, 2, 5, 7, 8, 9, 10, 13, 15)$.",
+      "solutionMarkdown": "### 1. 4-Variable K-Map Representation\n| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $1$ ($m_0$) | $1$ ($m_1$) | $0$ ($m_3$) | $1$ ($m_2$) |\n| **$\\bar{A}B$ (01)** | $0$ ($m_4$) | $1$ ($m_5$) | $1$ ($m_7$) | $0$ ($m_6$) |\n| **$AB$ (11)** | $0$ ($m_{12}$) | $1$ ($m_{13}$) | $1$ ($m_{15}$) | $0$ ($m_{14}$) |\n| **$A\\bar{B}$ (10)** | $1$ ($m_8$) | $1$ ($m_9$) | $0$ ($m_{11}$) | $1$ ($m_{10}$) |\n\n### 2. Identifying Essential & Covering Prime Implicants\n1. **Quad $\\{5, 7, 13, 15\\}$ (Essential):** Covers $m_7$ and $m_{15}$ uniquely. Variables $B=1, D=1$ stay constant $\\implies BD$.\n2. **Quad $\\{0, 2, 8, 10\\}$ (Essential):** Four corners of rows $\\bar{A}\\bar{B}$ and $A\\bar{B}$ cover $m_2$ and $m_{10}$ uniquely. Constants $B=0, D=0 \\implies \\bar{B}\\bar{D}$.\n3. **Covering Remaining Minterms $\\{1, 9\\}$:** Two equivalent quad choices cover $\\{m_1, m_9\\}$:\n   - **Option A — Quad $\\{0, 1, 8, 9\\}$:** Constants $B=0, C=0 \\implies \\bar{B}\\bar{C}$.\n   - **Option B — Quad $\\{1, 5, 9, 13\\}$:** Constants $C=0, D=1 \\implies \\bar{C}D$.\n\nBoth give the minimal 3-term, 6-literal SOP form covering all 10 minterms:\n$$F(A,B,C,D) = BD + \\bar{B}\\bar{D} + \\bar{B}\\bar{C} \\quad \\text{or} \\quad F(A,B,C,D) = BD + \\bar{B}\\bar{D} + \\bar{C}D$$\n\n**Final Answer:** $F(A,B,C,D) = BD + \\bar{B}\\bar{D} + \\bar{B}\\bar{C}$ (equivalently $BD + \\bar{B}\\bar{D} + \\bar{C}D$).",
+      "commonMistakes": "Do not forget wrap-around corner adjacency {0, 2, 8, 10} for B'D', and check that m1 and m9 can be merged into a quad rather than left as a 2-cell pair."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Combinational Logic Circuits",
+      "topic": "Full Adder Design",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Design a full adder circuit with the help of necessary truth table.",
+      "solutionMarkdown": "### 1. Definition & Truth Table\nA **Full Adder** adds three 1-bit binary inputs ($A, B$, and carry-in $C_{\\text{in}}$) to produce a 1-bit **Sum ($S$)** and **Carry-out ($C_{\\text{out}}$)**.\n\n| $A$ | $B$ | $C_{\\text{in}}$ | Sum ($S$) | Carry-out ($C_{\\text{out}}$) |\n| :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 | 0 |\n| 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 1 | 0 |\n| 1 | 0 | 1 | 0 | 1 |\n| 1 | 1 | 0 | 0 | 1 |\n| 1 | 1 | 1 | 1 | 1 |\n\n### 2. K-Map Simplification\n- **For Sum ($S = \\Sigma m(1, 2, 4, 7)$):** No adjacent 1s can be grouped (checkerboard pattern):\n  $$S = \\bar{A}\\bar{B}C_{\\text{in}} + \\bar{A}B\\bar{C}_{\\text{in}} + A\\bar{B}\\bar{C}_{\\text{in}} + ABC_{\\text{in}} = A \\oplus B \\oplus C_{\\text{in}}$$\n- **For Carry-out ($C_{\\text{out}} = \\Sigma m(3, 5, 6, 7)$):**\n  - Pair $\\{3, 7\\} \\to B C_{\\text{in}}$\n  - Pair $\\{5, 7\\} \\to A C_{\\text{in}}$\n  - Pair $\\{6, 7\\} \\to A B$\n  $$C_{\\text{out}} = AB + BC_{\\text{in}} + AC_{\\text{in}} = AB + C_{\\text{in}}(A \\oplus B)$$\n\n### 3. Logic Circuit Diagram (Using Two Half Adders + OR Gate)\n```text\nA ---+---[XOR]---+---[XOR]----------------------> S = A (+) B (+) Cin\n     |   (HA1)   |   (HA2)\nB ---|---+-------|---+\n     |   |       |   |\n     |   |       +---|--[AND]---+\n     |   |           |  (HA2)   +--[OR]---------> Cout = AB + Cin(A (+) B)\nCin -|---|-----------+          |\n     +---|--[AND]---------------+\n         +-- (HA1)\n```\n\n**Final Answer:** A Full Adder is realized by $S = A \\oplus B \\oplus C_{\\text{in}}$ and $C_{\\text{out}} = AB + C_{\\text{in}}(A \\oplus B)$ using two XOR gates, two AND gates, and one OR gate.",
+      "commonMistakes": "Write both the SOP K-map form (AB + BCin + ACin) and the XOR factored form Cin(A (+) B) + AB used in the two-half-adder circuit."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Sequential Logic & Counters",
+      "topic": "MOD-10 Counter Using T-FF",
+      "tier": "long",
+      "hasDiagram": true,
+      "questionText": "Design a MOD 10 counter with the help of T flip flop.",
+      "solutionMarkdown": "### 1. Flip-Flop Count & T Flip-Flop Excitation Table\nA MOD-10 (decade BCD) counter sequences through 10 states ($0000$ to $1001$, i.e., $0$ to $9$). Since $2^3 < 10 \\le 2^4$, **$4$ T flip-flops** ($Q_3, Q_2, Q_1, Q_0$, where $Q_3$ is MSB) are required. Unused states $1010$ through $1111$ ($10$–$15$) are don't-cares (`X`).\n\n| $Q_n$ | $Q_{n+1}$ | $T = Q_n \\oplus Q_{n+1}$ |\n| :---: | :---: | :---: |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |\n\n### 2. Present-to-Next State Excitation Table\n| Decimal | $Q_3 Q_2 Q_1 Q_0$ | $Q_3^+ Q_2^+ Q_1^+ Q_0^+$ | $T_3$ | $T_2$ | $T_1$ | $T_0$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 0 0 0 | 0 0 0 1 | 0 | 0 | 0 | 1 |\n| 1 | 0 0 0 1 | 0 0 1 0 | 0 | 0 | 1 | 1 |\n| 2 | 0 0 1 0 | 0 0 1 1 | 0 | 0 | 0 | 1 |\n| 3 | 0 0 1 1 | 0 1 0 0 | 0 | 1 | 1 | 1 |\n| 4 | 0 1 0 0 | 0 1 0 1 | 0 | 0 | 0 | 1 |\n| 5 | 0 1 0 1 | 0 1 1 0 | 0 | 0 | 1 | 1 |\n| 6 | 0 1 1 0 | 0 1 1 1 | 0 | 0 | 0 | 1 |\n| 7 | 0 1 1 1 | 1 0 0 0 | 1 | 1 | 1 | 1 |\n| 8 | 1 0 0 0 | 1 0 0 1 | 0 | 0 | 0 | 1 |\n| 9 | 1 0 0 1 | 0 0 0 0 | 1 | 0 | 0 | 1 |\n| 10–15 | 1010–1111 | X X X X | X | X | X | X |\n\n### 3. 4-Variable K-Map Simplifications\n- **$T_0$:** Equals $1$ for all valid states $0\\text{--}9$ and $X$ for $10\\text{--}15$:\n  $$T_0 = 1$$\n- **$T_1 = \\Sigma m(1,3,5,7) + \\Sigma d(10\\text{--}15)$:** Quad $\\{1,3,5,7\\}$ gives:\n  $$T_1 = \\bar{Q}_3 Q_0$$\n- **$T_2 = \\Sigma m(3,7) + \\Sigma d(10\\text{--}15)$:** Quad $\\{3,7,11,15\\}$ gives:\n  $$T_2 = Q_1 Q_0$$\n- **$T_3 = \\Sigma m(7,9) + \\Sigma d(10\\text{--}15)$:** Pair $\\{7,15\\}$ + Quad $\\{9,11,13,15\\}$ gives:\n  $$T_3 = Q_2 Q_1 Q_0 + Q_3 Q_0$$\n\n### 4. Synchronous Logic Diagram\n```text\nLogic '1' ---> T0 (FF0) ---> Q0\n                     |\nQ3' & Q0 ---[AND]---> T1 (FF1) ---> Q1\n                     |\nQ1 & Q0 ----[AND]---> T2 (FF2) ---> Q2\n                     |\n(Q2Q1Q0) ---[AND]-+\n                  +--[OR]--> T3 (FF3) ---> Q3\n(Q3 & Q0) --[AND]-+\n(All four T flip-flops share the common Clock pulse; asynchronous CLEAR resets at power-on.)\n```\n*(Note: In an asynchronous/ripple implementation, $T_0=T_1=T_2=T_3=1$ with negative-edge clocking from each preceding $Q$ and an active-low NAND reset $\\overline{Q_3 Q_1}$ clears state $1010_2$ back to $0000_2$.)*\n\n**Final Answer:** A synchronous MOD-10 counter requires $4$ T flip-flops with excitation equations $T_0 = 1$, $T_1 = \\bar{Q}_3 Q_0$, $T_2 = Q_1 Q_0$, and $T_3 = Q_2 Q_1 Q_0 + Q_3 Q_0$.",
+      "commonMistakes": "Do not omit state 9 (1001 -> 0000) when deriving T3 and T1; forgetting Q3' in T1 causes state 9 to advance incorrectly to 1010."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Semiconductor Memories",
+      "topic": "RAM vs ROM Comparison",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between RAM and ROM.",
+      "solutionMarkdown": "| Parameter | RAM (Random Access Memory) | ROM (Read-Only Memory) |\n| :--- | :--- | :--- |\n| **Volatility** | **Volatile** — loses stored data when power is switched off | **Non-volatile** — retains stored data even without power |\n| **Read / Write Operations** | Both fast read and write operations are supported during normal operation | Primarily read-only during normal operation (factory-programmed or special programming/erasing in PROM/EPROM/EEPROM) |\n| **Speed** | Very high access speed (nanoseconds) | Slower write/erase speed compared to RAM |\n| **Cost per Bit** | Higher cost per byte | Lower cost per byte |\n| **Types** | SRAM, DRAM | Masked ROM, PROM, EPROM, EEPROM / Flash |\n| **Primary Use** | Temporary workspace for OS, active programs, and runtime variables | Permanent firmware, BIOS/UEFI, bootstrap loader, embedded control tables |\n\n**Final Answer:** RAM is volatile, read/write working memory used for active programs and data, whereas ROM is non-volatile memory used for permanent firmware and boot instructions.",
+      "commonMistakes": "Include at least 5 clear comparison dimensions (volatility, R/W capability, speed, types, and application) in a structured table."
+    }
+  ]
+}

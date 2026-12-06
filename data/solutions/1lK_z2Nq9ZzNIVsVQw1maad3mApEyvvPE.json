@@ -1,0 +1,97 @@
+{
+  "driveId": "1lK_z2Nq9ZzNIVsVQw1maad3mApEyvvPE",
+  "clusterId": "database-concepts-for-data-science_c2",
+  "subjectSlug": "database-concepts-for-data-science",
+  "subjectTitle": "Database Concepts for Data Science",
+  "courseTitle": "Database Concepts for Data Science",
+  "courseCode": "0707220305",
+  "examType": "Backlog",
+  "examDate": "2026-06-12",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "1. Answer all questions",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DBMS Fundamentals & Architecture",
+      "topic": "DBMS Advantages & Data Models",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "(a) Discuss the advantages of DBMS over a file system.\n(b) Explain the Hierarchical data model",
+      "solutionMarkdown": "### (a) Advantages of DBMS over Traditional File Systems\n1. **Reduced Data Redundancy & Inconsistency:** Centralized schema eliminates duplicate files across departments and keeps updates consistent.\n2. **Data Sharing & Concurrency Control:** Multiple users/applications access data simultaneously with ACID transaction locking preventing lost updates.\n3. **Data Integrity & Constraints:** Enforces primary/foreign keys, domain types, and `CHECK` constraints automatically.\n4. **Enhanced Security & Authorization:** Role-based access permissions control which users view or modify specific tables/columns.\n5. **Backup, Crash Recovery & Data Independence:** Transaction logs recover cleanly from failures, and applications remain insulated from physical storage changes.\n\n### (b) Hierarchical Data Model\n- **Definition:** One of the earliest database models (e.g., IBM IMS) that organizes records in an **inverted tree structure** of parent–child relationships.\n- **Key Rules:**\n  - A single **root** node sits at the top.\n  - Each **parent** record can have **many children** ($1:N$), but every **child** record has **at most one parent**.\n  - Deleting a parent node cascades to its child subtree.\n```text\n           [ University ]          (Root)\n            /          \\\n     [ CSE Dept ]   [ AIML Dept ]  (Parents)\n       /      \\           \\\n [Student1] [Student2] [Student3]  (Children)\n```\n- **Pros & Cons:** Fast top-down pointer traversal for $1:N$ hierarchies, but rigid schema and cannot directly represent $M:N$ relationships without duplicating records.\n\n**Final Answer:** DBMS improves on file systems through redundancy control, integrity, security, concurrency, and recovery; the **Hierarchical data model** stores data as a strict $1:N$ parent-child tree rooted at a single node.",
+      "commonMistakes": "Include at least 4-5 clear DBMS advantages in (a) and draw a small parent-child tree in (b) noting the single-parent restriction."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Entity-Relationship (E-R) Modeling",
+      "topic": "E-R Diagram Design",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "A University Management System needs to store information about students, courses, and instructors. Each student can enroll in many courses, and each course can have many students (many-to-many). Each course is taught by exactly one instructor, but an instructor can teach many courses (one-to-many). Based on this scenario, draw an E–R diagram showing entities, attributes, relationships, and cardinality ratios.",
+      "solutionMarkdown": "### 1. Entities & Attributes\n- **`STUDENT`**: `<u>Stud_ID</u>` (PK), `Stud_Name`, `Email`, `Semester`, `Branch`\n- **`COURSE`**: `<u>Course_ID</u>` (PK), `Course_Name`, `Credits`, `Department`\n- **`INSTRUCTOR`**: `<u>Instructor_ID</u>` (PK), `Instructor_Name`, `Designation`, `Email`\n\n### 2. Relationships & Cardinality Ratios\n- **`ENROLLS_IN` (`STUDENT` $M : N$ `COURSE`):** Each student can enroll in many courses, and each course can have many students. *(Optional descriptive attribute on relationship: `Enrollment_Date`, `Grade`.)*\n- **`TEACHES` (`INSTRUCTOR` $1 : N$ `COURSE`):** One instructor teaches many courses; each course is taught by exactly one instructor (total participation on `COURSE`).\n\n### 3. Complete E-R Diagram\n```text\n(Stud_ID*) (Stud_Name) (Branch)        (Course_ID*) (Course_Name) (Credits)      (Instructor_ID*) (Instructor_Name)\n     \\          |        /                  \\            |          /                  \\               |\n   +-----------------------+   M         N  +------------------------+  N (Total)    1  +-----------------------+\n   |        STUDENT        |---< ENROLLS >--|         COURSE         |====< TEACHES >---|      INSTRUCTOR       |\n   +-----------------------+        |       +------------------------+                  +-----------------------+\n                                (Grade/Date)                                                      |\n                                                                                            (Designation)\n```\n\n**Final Answer:** The University Management System E-R diagram comprises `STUDENT`, `COURSE`, and `INSTRUCTOR` entities with primary keys underlined, an **$M:N$ `ENROLLS`** relationship between `STUDENT` and `COURSE`, and a **$1:N$ `TEACHES`** relationship from `INSTRUCTOR` to `COURSE`.",
+      "commonMistakes": "Double-check the direction of 1:N on `TEACHES`—the `1` sits on `INSTRUCTOR` and the `N` sits on `COURSE` (each course has exactly one instructor)."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Relational Algebra & SQL Queries",
+      "topic": "SQL & Relational Algebra",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "(a) Write a relational-algebra expression to list department names having more than three employees earning above ₹50,000.\n(b) Convert it into equivalent SQL queries using JOIN, GROUP BY, and HAVING.",
+      "solutionMarkdown": "*Assumed Schema:* `EMPLOYEE(Emp_ID, Emp_Name, Salary, Dept_ID)` and `DEPARTMENT(Dept_ID, Dept_Name)`.\n\n### (a) Relational-Algebra Expression\n1. **Filter employees earning above ₹50,000:**\n   $$E_{50} \\leftarrow \\sigma_{\\text{Salary} > 50000}(\\text{EMPLOYEE})$$\n2. **Join with `DEPARTMENT` on `Dept_ID`:**\n   $$J \\leftarrow E_{50} \\bowtie_{E_{50}.\\text{Dept\\_ID} = \\text{DEPARTMENT}.\\text{Dept\\_ID}} \\text{DEPARTMENT}$$\n3. **Group by `(Dept_ID, Dept_Name)` and count qualifying employees:**\n   $$G \\leftarrow {}_{\\text{Dept\\_ID}, \\text{Dept\\_Name}}\\mathcal{G}_{\\text{COUNT}(\\text{Emp\\_ID}) \\text{ as Emp\\_Count}}(J)$$\n4. **Select groups with more than 3 such employees and project `Dept_Name`:**\n   $$\\pi_{\\text{Dept\\_Name}}\\bigl(\\sigma_{\\text{Emp\\_Count} > 3}(G)\\bigr)$$\n\n*Combined single-line form:*\n$$\\pi_{\\text{Dept\\_Name}}\\Big(\\sigma_{\\text{Emp\\_Count} > 3}\\bigl({}_{\\text{Dept\\_ID}, \\text{Dept\\_Name}}\\mathcal{G}_{\\text{COUNT}(\\text{Emp\\_ID}) \\text{ as Emp\\_Count}}(\\sigma_{\\text{Salary} > 50000}(\\text{EMPLOYEE}) \\bowtie \\text{DEPARTMENT})\\bigr)\\Big)$$\n\n### (b) Equivalent SQL Query (`JOIN`, `GROUP BY`, `HAVING`)\n```sql\nSELECT D.Dept_Name\nFROM DEPARTMENT D\nJOIN EMPLOYEE E ON D.Dept_ID = E.Dept_ID\nWHERE E.Salary > 50000\nGROUP BY D.Dept_ID, D.Dept_Name\nHAVING COUNT(E.Emp_ID) > 3;\n```\n\n**Final Answer:** Filter `Salary > 50000` before grouping (using $\\sigma$ before $\\mathcal{G}$ in relational algebra and `WHERE E.Salary > 50000` before `GROUP BY` in SQL), then filter `Emp_Count > 3` via `HAVING COUNT(E.Emp_ID) > 3` and project `Dept_Name`.",
+      "commonMistakes": "Apply the row-level condition `Salary > 50000` in WHERE *before* grouping, and apply the group-level count condition `COUNT(E.Emp_ID) > 3` in HAVING *after* GROUP BY."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Normalization & Functional Dependencies",
+      "topic": "Normalization & 3NF Checking",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Given the relation $\\text{STUDENT}(\\text{STUD\\_ID}, \\text{STUD\\_NAME}, \\text{COURSE\\_ID}, \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}, \\text{INSTRUCTOR\\_NAME})$ with dependencies:\n- $\\text{STUD\\_ID} \\rightarrow \\text{STUD\\_NAME}, \\text{COURSE\\_ID}$\n- $\\text{COURSE\\_ID} \\rightarrow \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}$\n- $\\text{INSTRUCTOR\\_ID} \\rightarrow \\text{INSTRUCTOR\\_NAME}$\n\nCheck if the relation is in Third Normal Form (3NF)",
+      "solutionMarkdown": "### 1. Identify Candidate Key\nCompute attribute closure of `STUD_ID`:\n- From $\\text{STUD\\_ID} \\to \\text{STUD\\_NAME}, \\text{COURSE\\_ID}$, add `STUD_NAME`, `COURSE_ID`.\n- From $\\text{COURSE\\_ID} \\to \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}$, add `COURSE_NAME`, `INSTRUCTOR_ID`.\n- From $\\text{INSTRUCTOR\\_ID} \\to \\text{INSTRUCTOR\\_NAME}$, add `INSTRUCTOR_NAME`.\n\n$$(\\text{STUD\\_ID})^+ = \\{\\text{STUD\\_ID}, \\text{STUD\\_NAME}, \\text{COURSE\\_ID}, \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}, \\text{INSTRUCTOR\\_NAME}\\}$$\nSince `STUD_ID` does not appear on the RHS of any FD, **`STUD_ID` is the sole Candidate Key**.\n- **Prime Attribute:** `STUD_ID`\n- **Non-Prime Attributes:** `STUD_NAME`, `COURSE_ID`, `COURSE_NAME`, `INSTRUCTOR_ID`, `INSTRUCTOR_NAME`\n\n### 2. Normal Form Evaluation (1NF, 2NF, 3NF)\n- **1NF & 2NF:** With atomic attributes and a single-attribute candidate key (`STUD_ID`), there are no partial dependencies, so `STUDENT` is in **2NF**.\n- **3NF Rule:** For every non-trivial FD $X \\to Y$, either $X$ is a **superkey** OR every attribute in $Y \\setminus X$ is **prime**.\n\n| Functional Dependency | Is LHS a Superkey? | Are RHS Attributes Prime? | 3NF Status |\n| :--- | :---: | :---: | :--- |\n| $\\text{STUD\\_ID} \\to \\text{STUD\\_NAME}, \\text{COURSE\\_ID}$ | **Yes** (`STUD_ID` is CK) | No | **Satisfies 3NF** |\n| $\\text{COURSE\\_ID} \\to \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}$ | **No** | **No** | **Violates 3NF** (Transitive FD) |\n| $\\text{INSTRUCTOR\\_ID} \\to \\text{INSTRUCTOR\\_NAME}$ | **No** | **No** | **Violates 3NF** (Transitive FD) |\n\n### 3. Equivalent 3NF Decomposition\n- `STUDENT_1(STUD_ID, STUD_NAME, COURSE_ID)`\n- `COURSE(COURSE_ID, COURSE_NAME, INSTRUCTOR_ID)`\n- `INSTRUCTOR(INSTRUCTOR_ID, INSTRUCTOR_NAME)`\n\n**Final Answer:** **No, the relation `STUDENT` is NOT in 3NF** (it is in 2NF) due to the chained transitive dependencies $\\text{STUD\\_ID} \\to \\text{COURSE\\_ID} \\to \\{\\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}\\}$ and $\\text{COURSE\\_ID} \\to \\text{INSTRUCTOR\\_ID} \\to \\text{INSTRUCTOR\\_NAME}$.",
+      "commonMistakes": "Do not miss the second-hop transitive violation (`INSTRUCTOR_ID -> INSTRUCTOR_NAME`); both `COURSE_ID` and `INSTRUCTOR_ID` are non-superkeys determining non-prime attributes."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: NoSQL Databases & MongoDB",
+      "topic": "MongoDB CRUD & Queries",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Create a simple database in MongoDB for a product inventory system containing product name, category, and price.\nWrite two MongoDB queries on this database, for example:\n1. To list all products in the \"Electronics\" category.\n2. To display products with price greater than ₹10,000.",
+      "solutionMarkdown": "### 1. Creating the MongoDB Database, Collection & Sample Documents\n```javascript\n// Create or switch to the inventory database\nuse product_inventory_db;\n\n// Insert sample product documents into the 'products' collection\ndb.products.insertMany([\n  { product_name: \"Smartphone\",     category: \"Electronics\", price: 24999 },\n  { product_name: \"Wireless Mouse\", category: \"Electronics\", price: 1200 },\n  { product_name: \"Office Chair\",   category: \"Furniture\",   price: 11500 },\n  { product_name: \"LED Monitor\",    category: \"Electronics\", price: 14500 }\n]);\n```\n\n### 2. Required MongoDB Queries\n\n**1. List all products in the `\"Electronics\"` category:**\n```javascript\ndb.products.find({ category: \"Electronics\" });\n```\n*Output:* Returns Smartphone, Wireless Mouse, and LED Monitor.\n\n**2. Display products with price greater than ₹10,000:**\n```javascript\ndb.products.find({ price: { $gt: 10000 } });\n```\n*Output:* Returns Smartphone (`24999`), Office Chair (`11500`), and LED Monitor (`14500`).\n\n**Final Answer:** Create `product_inventory_db` using `use product_inventory_db` and `db.products.insertMany([...])`, then execute `db.products.find({ category: \"Electronics\" })` and `db.products.find({ price: { $gt: 10000 } })`.",
+      "commonMistakes": "Store `price` as a numeric integer (10000, not a currency string like \"₹10,000\") so MongoDB's `$gt` numeric comparison works properly."
+    }
+  ]
+}

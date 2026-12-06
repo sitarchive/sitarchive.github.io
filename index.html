@@ -332,12 +332,12 @@
                 </div>
                 <span class="text-lg sm:text-xl font-bold tracking-tight">SIT Archive</span>
             </a>
-            <div class="hidden md:flex items-center gap-8">
-                <div class="flex items-center gap-6">
+            <div class="hidden lg:flex items-center gap-5 xl:gap-8">
+                <div class="flex items-center gap-4 xl:gap-6 whitespace-nowrap">
                     <a class="text-sm font-semibold text-primary" href="index.html">Home</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="browse.html">Browse Papers</a>
+                    <a class="inline-flex items-center gap-1.5 text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="mocks.html"><span>Mocks</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="submit.html">Submit Papers</a>
-                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="contributors.html">Contributors</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="changelog.html">Changelog</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="donate.html">Donate</a>
                     <div class="relative" id="more-dropdown-wrap">
@@ -348,6 +348,7 @@
                         </button>
                         <div id="more-dropdown-menu"
                             class="hidden absolute right-0 mt-2 w-48 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary shadow-lg py-2 z-50">
+                            <a href="contributors.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Contributors</a>
                             <a href="collaborate.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Collaborate</a>
                             <a href="about.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">About Us</a>
                             <a href="faq.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">FAQ</a>
@@ -370,7 +371,7 @@
             </div>
 
             <!-- Mobile Menu Button -->
-            <div class="md:hidden flex items-center gap-2 sm:gap-3 ml-auto">
+            <div class="lg:hidden flex items-center gap-2 sm:gap-3 ml-auto">
                 <button onclick="toggleTheme()"
                     class="flex items-center justify-center w-10 h-10 rounded-lg bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark">
                     <span id="theme-icon-mobile" class="material-symbols-outlined text-[20px]">dark_mode</span>
@@ -385,18 +386,19 @@
 
         <!-- Mobile Menu -->
         <div id="mobile-menu"
-            class="hidden md:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
+            class="hidden lg:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
             <div class="px-4 py-4 space-y-3">
                 <!-- Auth slot (mobile menu) -->
                 <div id="nav-auth-slot-mobile" class="pb-2 border-b border-border-light dark:border-border-dark"></div>
                 <a class="block text-sm font-semibold text-primary py-2" href="index.html">Home</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="browse.html">Browse Papers</a>
+                <a class="flex items-center gap-2 text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="mocks.html"><span>Mocks &amp; Solutions</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="submit.html">Submit Papers</a>
-                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="changelog.html">Changelog</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="donate.html">Donate</a>
                 <div class="pt-2 mt-2 border-t border-border-light dark:border-border-dark">
                     <p class="px-0 pb-1 text-xs font-bold uppercase tracking-wider text-text-light-muted dark:text-text-dark-muted">More</p>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="collaborate.html">Collaborate</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="about.html">About Us</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="faq.html">FAQ</a>
@@ -453,14 +455,20 @@
                             Easy navigation, instant downloads.
                         </p>
 
-                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <div class="flex flex-col sm:flex-row flex-wrap gap-3 justify-center lg:justify-start">
                             <a href="browse.html"
-                                class="magnetic inline-flex items-center justify-center gap-2 h-12 px-8 rounded-lg bg-primary text-white font-bold text-sm tracking-wide shadow-glow hover:bg-primary-hover transition-all btn-animated btn-ripple hover-glow btn-shimmer">
+                                class="magnetic inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-primary text-white font-bold text-sm tracking-wide shadow-glow hover:bg-primary-hover transition-all btn-animated btn-ripple hover-glow btn-shimmer">
                                 <span class="material-symbols-outlined text-[20px]">folder_open</span>
                                 Browse Papers
                             </a>
+                            <a href="mocks.html"
+                                class="group inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg border border-primary/40 bg-primary/10 hover:bg-primary hover:text-white text-primary font-bold text-sm tracking-wide transition-all btn-ripple hover-lift-sm">
+                                <span class="material-symbols-outlined text-[20px]">quiz</span>
+                                <span>Mocks &amp; Solutions</span>
+                                <span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/15 text-primary group-hover:bg-white/20 group-hover:text-white transition-colors">Beta</span>
+                            </a>
                             <a href="about.html"
-                                class="inline-flex items-center justify-center gap-2 h-12 px-8 rounded-lg border border-border-light dark:border-border-dark bg-bg-light-secondary dark:bg-bg-dark-secondary hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary font-bold text-sm tracking-wide transition-all btn-ripple hover-lift-sm">
+                                class="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-lg border border-border-light dark:border-border-dark bg-bg-light-secondary dark:bg-bg-dark-secondary hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary font-bold text-sm tracking-wide transition-all btn-ripple hover-lift-sm">
                                 <span class="material-symbols-outlined text-[20px]">info</span>
                                 Learn More
                             </a>
@@ -756,6 +764,7 @@
                     <ul class="space-y-3">
                         <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors"
                                 href="browse.html">Browse Papers</a></li>
+                        <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="mocks.html">Mocks &amp; Solutions</a></li>
                         <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors"
                                 href="about.html">About Us</a></li>
                         <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors"
@@ -829,6 +838,7 @@
     <!-- Data Store (for dynamic stats) -->
     <script src="js/data.js?v=12"></script>
     <script src="js/paper-stats.js?v=3"></script>
+    <script src="js/study-hub.js?v=4"></script>
 
     <!-- PDF preview modal -->
     <script>
@@ -958,6 +968,12 @@
             const recent = papers.slice(0, 6);
             if (recent.length === 0) return; // section stays hidden
 
+            const buildPaperReportLink = (paper) => {
+                const sub = encodeURIComponent(`SIT Archive - Report Issue: ${paper.name} (${paper.code})`);
+                const body = encodeURIComponent(`Hi SIT Archive Team,\n\nI would like to report an issue with the following paper:\n\n📍 Location: ${paper.pathStr || 'N/A'}\n📄 Paper: ${paper.name}\n📝 Code: ${paper.code}\n📌 Type: ${paper.type || 'N/A'}\n🔗 Link: ${paper.file}\n\n🔴 Issue Description:\n[Please describe the issue here - e.g., wrong paper, blurry scan, missing pages, incorrect subject, etc.]\n\nThank you!`);
+                return `mailto:students.sit.archive@gmail.com?subject=${sub}&body=${body}`;
+            };
+
             document.getElementById('recently-added-grid').innerHTML = recent.map(paper => `
 
                 <div class="folder-card h-full flex flex-col p-4 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50 hover:shadow-glow-sm animate-on-scroll relative group">
@@ -968,57 +984,64 @@
                         <button type="button" onclick="if(navigator.share){navigator.share({title: '${paper.name}', text: 'Check out this paper: ${paper.name}', url: '${paper.file}'}).catch(console.error);}else{navigator.clipboard.writeText('${paper.file}');alert('Link copied to clipboard!');}; event.stopPropagation(); event.preventDefault();" class="p-1.5 rounded-lg hover:bg-blue-50 dark:hover:bg-blue-900/20 text-text-light-muted dark:text-text-dark-muted hover:text-blue-500 dark:hover:text-blue-400 transition-colors" title="Share Paper">
                             <span class="material-symbols-outlined text-[18px]">share</span>
                         </button>
-                        <a href="mailto:students.sit.archive@gmail.com?subject=Issue with ${paper.name}&body=File: ${paper.file}" onclick="event.stopPropagation();" class="p-1.5 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/20 text-text-light-muted dark:text-text-dark-muted hover:text-red-500 dark:hover:text-red-400 transition-colors" title="Report an issue">
+                        <a href="${buildPaperReportLink(paper)}" onclick="event.stopPropagation();" class="p-1.5 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/20 text-text-light-muted dark:text-text-dark-muted hover:text-red-500 dark:hover:text-red-400 transition-colors" title="Report an issue">
                             <span class="material-symbols-outlined text-[18px]">flag</span>
                         </a>
                     </div>
-                    <div class="flex items-start gap-3 mb-2 pr-24">
+                    <div class="flex items-start gap-3 mb-3 pr-24 flex-1">
                         <span class="material-symbols-outlined text-primary text-2xl shrink-0">description</span>
                         <div class="min-w-0 flex-1">
                             <h3 class="font-semibold text-sm group-hover:text-primary transition-colors text-wrap break-words">${paper.name}</h3>
-                            <p class="text-xs text-text-light-muted dark:text-text-dark-muted">${paper.code}</p>
+                            <p class="text-xs text-text-light-muted dark:text-text-dark-muted mt-0.5">${paper.code}</p>
                         </div>
                     </div>
-                    <div class="mb-3 px-2 py-1 rounded bg-bg-light-tertiary dark:bg-bg-dark-tertiary">
-                        <p class="text-[10px] text-text-light-muted dark:text-text-dark-muted text-wrap break-words" title="${paper.pathStr}">${paper.pathStr}</p>
-                    </div>
-                    <div class="flex items-center justify-between gap-2">
-                        ${paper.type ? `<span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium ${paper.type.includes('Mid') ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' : (paper.type === 'Internals' ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400' : 'bg-primary/10 text-primary')} btn-shimmer">${paper.type.split(' ')[0]}</span>` : '<div></div>'}
-                        <div class="flex items-center gap-1.5">
-                            <button type="button" data-preview-file="${paper.file}" data-preview-title="${paper.name}" data-recent-obj="${encodeURIComponent(JSON.stringify(paper))}"
-                                class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 hover:text-primary transition-colors" title="Preview">
-                                <span class="material-symbols-outlined text-[18px]">visibility</span>
-                            </button>
-                            <a href="${paper.file}" target="_blank" onclick="if(window.PaperStats) window.PaperStats.recordDownload('${paper.file}')" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-colors btn-shimmer">
-                                <span class="material-symbols-outlined text-[16px]">download</span>
-                                <span class="hidden sm:inline">Download</span>
-                            </a>
+                    <div class="mt-auto space-y-2.5">
+                        <div class="px-2.5 py-1.5 rounded bg-bg-light-tertiary dark:bg-bg-dark-tertiary">
+                            <p class="text-[10px] text-text-light-muted dark:text-text-dark-muted truncate" title="${paper.pathStr}">${paper.pathStr}</p>
                         </div>
-                    </div>
-                    ${(() => {
-                        const stats = window.PaperStats ? window.PaperStats.getStats(paper.file) : {downloads:0, upvotes:0, downvotes:0};
-                            const userVote = localStorage.getItem('voted_' + paper.file);
-                            const upClass = userVote === 'up' ? 'text-green-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-green-500');
-                            const downClass = userVote === 'down' ? 'text-red-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-red-500');
-                            return `
-                            <div class="mt-auto pt-4 flex items-center justify-between text-xs text-text-light-muted dark:text-text-dark-muted">
-                                <div class="flex items-center gap-1">
-                                    <span class="material-symbols-outlined text-[14px]">download</span>
-                                    <span>${stats.downloads}</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <button type="button" onclick="handleVote(this, '${paper.file}', 'up'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${upClass}" title="Helpful">
-                                        <span class="material-symbols-outlined text-[14px]">thumb_up</span>
-                                        <span class="vote-count">${stats.upvotes}</span>
-                                    </button>
-                                    <button type="button" onclick="handleVote(this, '${paper.file}', 'down'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${downClass}" title="Not Helpful">
-                                        <span class="material-symbols-outlined text-[14px]">thumb_down</span>
-                                        <span class="vote-count">${stats.downvotes}</span>
-                                    </button>
-                                </div>
+                        <div class="flex items-center justify-between gap-2">
+                            ${paper.type ? `<span title="${paper.type}" class="inline-flex items-center px-2 py-1 rounded text-xs font-medium whitespace-nowrap shrink-0 ${paper.type.includes('Mid') ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' : (paper.type === 'Internals' ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400' : 'bg-primary/10 text-primary')} btn-shimmer">${paper.type.split(' ')[0]}</span>` : '<div></div>'}
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button type="button" data-solution-file="${paper.file}" data-solution-title="${paper.name}" data-solution-code="${paper.code}"
+                                    class="inline-flex items-center gap-1 px-2 md:px-2.5 py-1.5 rounded-lg border border-primary/40 bg-primary/10 hover:bg-primary hover:text-white text-primary text-xs font-bold transition-colors whitespace-nowrap" title="Worked Solutions">
+                                    <span class="material-symbols-outlined text-[15px]">psychology</span>
+                                    <span class="hidden md:inline">Solve</span>
+                                </button>
+                                <button type="button" data-preview-file="${paper.file}" data-preview-title="${paper.name}" data-recent-obj="${encodeURIComponent(JSON.stringify(paper))}"
+                                    class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 hover:text-primary transition-colors shrink-0" title="Preview">
+                                    <span class="material-symbols-outlined text-[18px]">visibility</span>
+                                </button>
+                                <a href="${paper.file}" target="_blank" onclick="if(window.PaperStats) window.PaperStats.recordDownload('${paper.file}')" class="inline-flex items-center gap-1 px-2 md:px-2.5 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-colors btn-shimmer whitespace-nowrap" title="Download PDF">
+                                    <span class="material-symbols-outlined text-[15px]">download</span>
+                                    <span class="hidden md:inline">Download</span>
+                                </a>
                             </div>
-                            `;
-                    })()}
+                        </div>
+                        ${(() => {
+                            const stats = window.PaperStats ? window.PaperStats.getStats(paper.file) : {downloads:0, upvotes:0, downvotes:0};
+                                const userVote = localStorage.getItem('voted_' + paper.file);
+                                const upClass = userVote === 'up' ? 'text-green-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-green-500');
+                                const downClass = userVote === 'down' ? 'text-red-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-red-500');
+                                return `
+                                <div class="pt-1 flex items-center justify-between text-xs text-text-light-muted dark:text-text-dark-muted">
+                                    <div class="flex items-center gap-1">
+                                        <span class="material-symbols-outlined text-[14px]">download</span>
+                                        <span>${stats.downloads}</span>
+                                    </div>
+                                    <div class="flex items-center gap-2">
+                                        <button type="button" onclick="handleVote(this, '${paper.file}', 'up'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${upClass}" title="Helpful">
+                                            <span class="material-symbols-outlined text-[14px]">thumb_up</span>
+                                            <span class="vote-count">${stats.upvotes}</span>
+                                        </button>
+                                        <button type="button" onclick="handleVote(this, '${paper.file}', 'down'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${downClass}" title="Not Helpful">
+                                            <span class="material-symbols-outlined text-[14px]">thumb_down</span>
+                                            <span class="vote-count">${stats.downvotes}</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                `;
+                        })()}
+                    </div>
                 </div>
             `).join('');
             document.getElementById('recently-added-section').classList.remove('hidden');
@@ -1074,6 +1097,12 @@
             // If no papers have any engagement yet, we don't render the section.
             if (trending.length === 0) return;
 
+            const buildTrendingReportLink = (paper) => {
+                const sub = encodeURIComponent(`SIT Archive - Report Issue: ${paper.name} (${paper.code})`);
+                const body = encodeURIComponent(`Hi SIT Archive Team,\n\nI would like to report an issue with the following paper:\n\n📍 Location: ${paper.pathStr || 'N/A'}\n📄 Paper: ${paper.name}\n📝 Code: ${paper.code}\n📌 Type: ${paper.type || 'N/A'}\n🔗 Link: ${paper.file}\n\n🔴 Issue Description:\n[Please describe the issue here - e.g., wrong paper, blurry scan, missing pages, incorrect subject, etc.]\n\nThank you!`);
+                return `mailto:students.sit.archive@gmail.com?subject=${sub}&body=${body}`;
+            };
+
             document.getElementById('trending-grid').innerHTML = trending.map(paper => `
  
 
@@ -1085,57 +1114,64 @@
                         <button type="button" onclick="if(navigator.share){navigator.share({title: '${paper.name}', text: 'Check out this paper: ${paper.name}', url: '${paper.file}'}).catch(console.error);}else{navigator.clipboard.writeText('${paper.file}');alert('Link copied to clipboard!');}; event.stopPropagation(); event.preventDefault();" class="p-1.5 rounded-lg hover:bg-blue-50 dark:hover:bg-blue-900/20 text-text-light-muted dark:text-text-dark-muted hover:text-blue-500 dark:hover:text-blue-400 transition-colors" title="Share Paper">
                             <span class="material-symbols-outlined text-[18px]">share</span>
                         </button>
-                        <a href="mailto:students.sit.archive@gmail.com?subject=Issue with ${paper.name}&body=File: ${paper.file}" onclick="event.stopPropagation();" class="p-1.5 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/20 text-text-light-muted dark:text-text-dark-muted hover:text-red-500 dark:hover:text-red-400 transition-colors" title="Report an issue">
+                        <a href="${buildTrendingReportLink(paper)}" onclick="event.stopPropagation();" class="p-1.5 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/20 text-text-light-muted dark:text-text-dark-muted hover:text-red-500 dark:hover:text-red-400 transition-colors" title="Report an issue">
                             <span class="material-symbols-outlined text-[18px]">flag</span>
                         </a>
                     </div>
-                    <div class="flex items-start gap-3 mb-2 pr-24">
+                    <div class="flex items-start gap-3 mb-3 pr-24 flex-1">
                         <span class="material-symbols-outlined text-primary text-2xl shrink-0">description</span>
                         <div class="min-w-0 flex-1">
                             <h3 class="font-semibold text-sm group-hover:text-primary transition-colors text-wrap break-words">${paper.name}</h3>
-                            <p class="text-xs text-text-light-muted dark:text-text-dark-muted">${paper.code}</p>
+                            <p class="text-xs text-text-light-muted dark:text-text-dark-muted mt-0.5">${paper.code}</p>
                         </div>
                     </div>
-                    <div class="mb-3 px-2 py-1 rounded bg-bg-light-tertiary dark:bg-bg-dark-tertiary">
-                        <p class="text-[10px] text-text-light-muted dark:text-text-dark-muted text-wrap break-words" title="${paper.pathStr}">${paper.pathStr}</p>
-                    </div>
-                    <div class="flex items-center justify-between gap-2">
-                        ${paper.type ? `<span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium ${paper.type.includes('Mid') ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' : (paper.type === 'Internals' ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400' : 'bg-primary/10 text-primary')} btn-shimmer">${paper.type.split(' ')[0]}</span>` : '<div></div>'}
-                        <div class="flex items-center gap-1.5">
-                            <button type="button" data-preview-file="${paper.file}" data-preview-title="${paper.name}" data-recent-obj="${encodeURIComponent(JSON.stringify(paper))}"
-                                class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 hover:text-primary transition-colors" title="Preview">
-                                <span class="material-symbols-outlined text-[18px]">visibility</span>
-                            </button>
-                            <a href="${paper.file}" target="_blank" onclick="if(window.PaperStats) window.PaperStats.recordDownload('${paper.file}')" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-colors btn-shimmer">
-                                <span class="material-symbols-outlined text-[16px]">download</span>
-                                <span class="hidden sm:inline">Download</span>
-                            </a>
+                    <div class="mt-auto space-y-2.5">
+                        <div class="px-2.5 py-1.5 rounded bg-bg-light-tertiary dark:bg-bg-dark-tertiary">
+                            <p class="text-[10px] text-text-light-muted dark:text-text-dark-muted truncate" title="${paper.pathStr}">${paper.pathStr}</p>
                         </div>
-                    </div>
-                    ${(() => {
-                        const stats = window.PaperStats ? window.PaperStats.getStats(paper.file) : {downloads:0, upvotes:0, downvotes:0};
-                            const userVote = localStorage.getItem('voted_' + paper.file);
-                            const upClass = userVote === 'up' ? 'text-green-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-green-500');
-                            const downClass = userVote === 'down' ? 'text-red-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-red-500');
-                            return `
-                            <div class="mt-auto pt-4 flex items-center justify-between text-xs text-text-light-muted dark:text-text-dark-muted">
-                                <div class="flex items-center gap-1">
-                                    <span class="material-symbols-outlined text-[14px]">download</span>
-                                    <span>${stats.downloads}</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <button type="button" onclick="handleVote(this, '${paper.file}', 'up'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${upClass}" title="Helpful">
-                                        <span class="material-symbols-outlined text-[14px]">thumb_up</span>
-                                        <span class="vote-count">${stats.upvotes}</span>
-                                    </button>
-                                    <button type="button" onclick="handleVote(this, '${paper.file}', 'down'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${downClass}" title="Not Helpful">
-                                        <span class="material-symbols-outlined text-[14px]">thumb_down</span>
-                                        <span class="vote-count">${stats.downvotes}</span>
-                                    </button>
-                                </div>
+                        <div class="flex items-center justify-between gap-2">
+                            ${paper.type ? `<span title="${paper.type}" class="inline-flex items-center px-2 py-1 rounded text-xs font-medium whitespace-nowrap shrink-0 ${paper.type.includes('Mid') ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' : (paper.type === 'Internals' ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400' : 'bg-primary/10 text-primary')} btn-shimmer">${paper.type.split(' ')[0]}</span>` : '<div></div>'}
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button type="button" data-solution-file="${paper.file}" data-solution-title="${paper.name}" data-solution-code="${paper.code}"
+                                    class="inline-flex items-center gap-1 px-2 md:px-2.5 py-1.5 rounded-lg border border-primary/40 bg-primary/10 hover:bg-primary hover:text-white text-primary text-xs font-bold transition-colors whitespace-nowrap" title="Worked Solutions">
+                                    <span class="material-symbols-outlined text-[15px]">psychology</span>
+                                    <span class="hidden md:inline">Solve</span>
+                                </button>
+                                <button type="button" data-preview-file="${paper.file}" data-preview-title="${paper.name}" data-recent-obj="${encodeURIComponent(JSON.stringify(paper))}"
+                                    class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 hover:text-primary transition-colors shrink-0" title="Preview">
+                                    <span class="material-symbols-outlined text-[18px]">visibility</span>
+                                </button>
+                                <a href="${paper.file}" target="_blank" onclick="if(window.PaperStats) window.PaperStats.recordDownload('${paper.file}')" class="inline-flex items-center gap-1 px-2 md:px-2.5 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-colors btn-shimmer whitespace-nowrap" title="Download PDF">
+                                    <span class="material-symbols-outlined text-[15px]">download</span>
+                                    <span class="hidden md:inline">Download</span>
+                                </a>
                             </div>
-                            `;
-                    })()}
+                        </div>
+                        ${(() => {
+                            const stats = window.PaperStats ? window.PaperStats.getStats(paper.file) : {downloads:0, upvotes:0, downvotes:0};
+                                const userVote = localStorage.getItem('voted_' + paper.file);
+                                const upClass = userVote === 'up' ? 'text-green-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-green-500');
+                                const downClass = userVote === 'down' ? 'text-red-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-red-500');
+                                return `
+                                <div class="pt-1 flex items-center justify-between text-xs text-text-light-muted dark:text-text-dark-muted">
+                                    <div class="flex items-center gap-1">
+                                        <span class="material-symbols-outlined text-[14px]">download</span>
+                                        <span>${stats.downloads}</span>
+                                    </div>
+                                    <div class="flex items-center gap-2">
+                                        <button type="button" onclick="handleVote(this, '${paper.file}', 'up'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${upClass}" title="Helpful">
+                                            <span class="material-symbols-outlined text-[14px]">thumb_up</span>
+                                            <span class="vote-count">${stats.upvotes}</span>
+                                        </button>
+                                        <button type="button" onclick="handleVote(this, '${paper.file}', 'down'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${downClass}" title="Not Helpful">
+                                            <span class="material-symbols-outlined text-[14px]">thumb_down</span>
+                                            <span class="vote-count">${stats.downvotes}</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                `;
+                        })()}
+                    </div>
                 </div>
             `).join('');
             document.getElementById('trending-section').classList.remove('hidden');

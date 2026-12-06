@@ -1,0 +1,159 @@
+{
+  "driveId": "1MmC4Hpal7u4riT70bGDNxmFp7ZwRtR8o",
+  "clusterId": "data-structures_c2",
+  "subjectSlug": "data-structures",
+  "subjectTitle": "Data Structures",
+  "courseTitle": "Data Structures",
+  "courseCode": "TE7960",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-09-10",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "PART - A",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 3
+    },
+    {
+      "name": "PART - B",
+      "rule": "Answer one question from Q.4 or Q.5, and one complete question (both A and B parts) from Q.6 or Q.7.",
+      "totalMarks": 7
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "PART - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Sequential vs Binary Search",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "State the worst-case time complexity of binary search.",
+      "solutionMarkdown": "Because Binary Search divides the sorted search interval of size $n$ in half at every comparison ($n \\rightarrow n/2 \\rightarrow n/4 \\rightarrow \\dots \\rightarrow 1$), it performs at most $\\lfloor \\log_2 n \\rfloor + 1$ comparisons when the target is absent or at a leaf boundary.\n\n**Final Answer:** The worst-case time complexity of binary search is **$O(\\log n)$** (specifically $O(\\log_2 n)$).",
+      "commonMistakes": "Remember that logarithmic base does not change Big-O, though in CS exams specifying $O(\\log_2 n)$ explicitly shows the halving step."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "PART - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Self-Referential Structure in C",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a self-referential structure in C? Explain with a suitable example.",
+      "solutionMarkdown": "A **self-referential structure** in C is a `struct` that contains at least one **pointer member pointing to a structure of the exact same `struct` type** (used to build linked lists, trees, and graphs).\n\n```c\nstruct Node {\n    int data;\n    struct Node *next; // Pointer to another struct Node\n};\n```\n\n**Final Answer:** A self-referential structure is a C `struct` containing a pointer to the same `struct` type (e.g., `struct Node *next;` inside `struct Node`).",
+      "commonMistakes": "A `struct` cannot contain an instance of itself directly (infinite size), only a **pointer** to its own type."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "PART - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Binary Trees, Traversals & BST",
+      "topic": "Binary Tree Definition & Properties",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define a Binary Tree and demonstrate its structure with an example.",
+      "solutionMarkdown": "A **Binary Tree** is a hierarchical data structure that is either empty or consists of a distinguished **root** node and two disjoint subtrees called the **left subtree** and **right subtree**, so every node has **at most $2$ children**.\n\n```text\n        10        <- Root\n       /  \\\n     20    30     <- Internal / Leaf children\n    /  \\\n  40    50        <- Leaves\n```\n\n**Final Answer:** A binary tree is a tree in which every node has at most two ordered children (left and right), as shown with root `10`, left child `20` (having `40, 50`), and right child `30`.",
+      "commonMistakes": "Do not confuse a general Binary Tree with a Binary Search Tree (BST); a Binary Tree imposes no sorted key ordering."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "PART - B",
+      "marks": 3,
+      "orGroup": "Q4-Q5",
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Selection Sort Algorithm & Complexity",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Describe the working of Selection Sort algorithm. Trace the algorithm for the array [64, 25, 12, 22, 11].",
+      "solutionMarkdown": "**Working:** Selection Sort partitions the array into a sorted prefix and an unsorted suffix. In pass $i$ ($0 \\le i < n-1$), it finds the minimum element in $A[i \\dots n-1]$ and swaps it with $A[i]$.\n\n### Trace for $A = [64, 25, 12, 22, 11]$ ($n = 5$)\n\n| Pass | Unsorted Subarray Scanned | Minimum Found | Swap Performed | Array After Pass |\n| :--- | :--- | :--- | :--- | :--- |\n| **Pass 1 ($i=0$)** | $[64, 25, 12, 22, 11]$ | $11$ (index 4) | Swap $A[0]=64 \\leftrightarrow A[4]=11$ | $[\\mathbf{11}, 25, 12, 22, 64]$ |\n| **Pass 2 ($i=1$)** | $[25, 12, 22, 64]$ | $12$ (index 2) | Swap $A[1]=25 \\leftrightarrow A[2]=12$ | $[\\mathbf{11, 12}, 25, 22, 64]$ |\n| **Pass 3 ($i=2$)** | $[25, 22, 64]$ | $22$ (index 3) | Swap $A[2]=25 \\leftrightarrow A[3]=22$ | $[\\mathbf{11, 12, 22}, 25, 64]$ |\n| **Pass 4 ($i=3$)** | $[25, 64]$ | $25$ (index 3) | No swap ($minIdx = i$) | $[\\mathbf{11, 12, 22, 25, 64}]$ |\n\n**Final Answer:** Selection Sort finds the minimum element per pass and places it at index $i$, sorting `[64, 25, 12, 22, 11]` in 4 passes to **`[11, 12, 22, 25, 64]`**.",
+      "commonMistakes": "Do not shift elements or bubble adjacent pairs—Selection Sort performs at most **one swap per pass** directly between `A[i]` and `A[minIdx]`."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "PART - B",
+      "marks": 3,
+      "orGroup": "Q4-Q5",
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Merge Sort Algorithm & Complexity",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Describe the Merge Sort algorithm with an example.",
+      "solutionMarkdown": "**Merge Sort** is a **Divide-and-Conquer** sorting algorithm:\n1. **Divide:** Split the array $A[l\\dots r]$ into two halves at $m = \\lfloor(l+r)/2\\rfloor$.\n2. **Conquer:** Recursively sort the left half $A[l\\dots m]$ and right half $A[m+1\\dots r]$ until subarrays have size $1$.\n3. **Combine (Merge):** Merge the two sorted halves back into one sorted array in $O(n)$ using two-pointer comparison.\n\n### Example Trace on $[38, 27, 43, 10]$\n- **Divide:** $[38, 27, 43, 10] \\rightarrow [38, 27] \\mid [43, 10] \\rightarrow [38] \\mid [27] \\mid [43] \\mid [10]$\n- **Merge Step 1:** $[38] + [27] \\rightarrow [27, 38]$; $[43] + [10] \\rightarrow [10, 43]$\n- **Merge Step 2:** $[27, 38] + [10, 43] \\rightarrow [10, 27, 38, 43]$\n- **Complexity:** $T(n) = 2T(n/2) + \\Theta(n) \\implies \\Theta(n \\log n)$ (Best, Average, Worst), $O(n)$ auxiliary space, **stable**.\n\n**Final Answer:** Merge Sort recursively halves an array to single elements and merges sorted halves in $O(n \\log n)$ time (e.g., $[38, 27, 43, 10] \\rightarrow [10, 27, 38, 43]$).",
+      "commonMistakes": "Do not confuse Merge Sort's space complexity ($O(n)$ temporary merge buffer) with Quick Sort ($O(\\log n)$ stack space)."
+    },
+    {
+      "qNo": "Q.6A",
+      "part": "PART - B",
+      "marks": 3,
+      "orGroup": "Q6A-Q7A",
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Queue Using Singly Linked List",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write a menu driven C program to implement QUEUE operations using a Singly Linked List.",
+      "solutionMarkdown": "In a linked-list Queue, `enqueue` inserts at `rear` ($O(1)$) and `dequeue` removes from `front` ($O(1)$).\n\n```c\n#include <stdio.h>\n#include <stdlib.h>\n\nstruct Node {\n    int data;\n    struct Node *next;\n};\nstruct Node *front = NULL, *rear = NULL;\n\nvoid enqueue(int x) {\n    struct Node *n = (struct Node *)malloc(sizeof(struct Node));\n    if (!n) { printf(\"Memory allocation failed\\n\"); return; }\n    n->data = x; n->next = NULL;\n    if (rear == NULL) { front = rear = n; }\n    else { rear->next = n; rear = n; }\n}\n\nvoid dequeue() {\n    if (front == NULL) { printf(\"Queue Underflow\\n\"); return; }\n    struct Node *temp = front;\n    printf(\"Deleted: %d\\n\", temp->data);\n    front = front->next;\n    if (front == NULL) rear = NULL;\n    free(temp);\n}\n\nvoid display() {\n    if (front == NULL) { printf(\"Queue is empty\\n\"); return; }\n    for (struct Node *p = front; p != NULL; p = p->next)\n        printf(\"%d -> \", p->data);\n    printf(\"NULL\\n\");\n}\n\nint main() {\n    int ch, val;\n    do {\n        printf(\"1.Enqueue 2.Dequeue 3.Display 4.Exit: \");\n        scanf(\"%d\", &ch);\n        if (ch == 1) { printf(\"Value: \"); scanf(\"%d\", &val); enqueue(val); }\n        else if (ch == 2) dequeue();\n        else if (ch == 3) display();\n    } while (ch != 4);\n    return 0;\n}\n```\n\n**Final Answer:** The menu-driven C program maintains `front` and `rear` pointers for $O(1)$ `enqueue`, `dequeue`, and `display` operations on a singly linked list queue.",
+      "commonMistakes": "When dequeuing the last remaining element (`front == NULL`), remember to also reset `rear = NULL`; otherwise `rear` becomes a dangling pointer."
+    },
+    {
+      "qNo": "Q.6B",
+      "part": "PART - B",
+      "marks": 1,
+      "orGroup": "Q6B-Q7B",
+      "coTag": "CO3",
+      "unit": "Unit 3: Binary Trees, Traversals & BST",
+      "topic": "Binary Tree Traversals",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write a recursive algorithm to perform preorder traversal of a Binary Tree.",
+      "solutionMarkdown": "**Preorder Traversal** visits **Root $\\rightarrow$ Left Subtree $\\rightarrow$ Right Subtree**:\n\n```text\nAlgorithm PREORDER(root):\n1. If root == NULL: return\n2. Print root.data\n3. PREORDER(root.left)\n4. PREORDER(root.right)\n```\n\n**Final Answer:** `PREORDER(root)` prints `root.data` first, then recursively calls `PREORDER(root.left)` and `PREORDER(root.right)` with base case `root == NULL`.",
+      "commonMistakes": "Do not swap steps 2 and 3—printing before recursing left defines Preorder, whereas printing between left and right defines Inorder."
+    },
+    {
+      "qNo": "Q.7A",
+      "part": "PART - B",
+      "marks": 3,
+      "orGroup": "Q6A-Q7A",
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Doubly Linked List Operations",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write a menu driven C program to implement following operations on Doubly Linked List:\ni) Insert at the Beginning\nii) Delete from the Last\niii) Display the list",
+      "solutionMarkdown": "```c\n#include <stdio.h>\n#include <stdlib.h>\n\nstruct DNode {\n    int data;\n    struct DNode *prev, *next;\n};\nstruct DNode *head = NULL;\n\nvoid insertBeginning(int x) {\n    struct DNode *n = (struct DNode *)malloc(sizeof(struct DNode));\n    n->data = x; n->prev = NULL; n->next = head;\n    if (head != NULL) head->prev = n;\n    head = n;\n}\n\nvoid deleteLast() {\n    if (head == NULL) { printf(\"List is empty\\n\"); return; }\n    struct DNode *temp = head;\n    while (temp->next != NULL) temp = temp->next;\n    printf(\"Deleted: %d\\n\", temp->data);\n    if (temp->prev != NULL) temp->prev->next = NULL;\n    else head = NULL;\n    free(temp);\n}\n\nvoid display() {\n    if (head == NULL) { printf(\"List is empty\\n\"); return; }\n    for (struct DNode *p = head; p != NULL; p = p->next)\n        printf(\"%d <-> \", p->data);\n    printf(\"NULL\\n\");\n}\n\nint main() {\n    int ch, val;\n    do {\n        printf(\"1.Insert Beg 2.Delete Last 3.Display 4.Exit: \");\n        scanf(\"%d\", &ch);\n        if (ch == 1) { printf(\"Value: \"); scanf(\"%d\", &val); insertBeginning(val); }\n        else if (ch == 2) deleteLast();\n        else if (ch == 3) display();\n    } while (ch != 4);\n    return 0;\n}\n```\n\n**Final Answer:** The C program implements DLL `insertBeginning` ($O(1)$), `deleteLast` ($O(n)$ with single-node `head = NULL` handling), and `display` in a menu loop.",
+      "commonMistakes": "In `deleteLast()`, handle the single-node case (`temp->prev == NULL` $\\rightarrow$ `head = NULL`) before freeing `temp`."
+    },
+    {
+      "qNo": "Q.7B",
+      "part": "PART - B",
+      "marks": 1,
+      "orGroup": "Q6B-Q7B",
+      "coTag": "CO3",
+      "unit": "Unit 3: Binary Trees, Traversals & BST",
+      "topic": "Binary Tree Definition & Properties",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define leaf node and height of a binary tree.",
+      "solutionMarkdown": "- **Leaf Node (External Node):** A node in a binary tree that has **no children** (`node->left == NULL && node->right == NULL`).\n- **Height of a Binary Tree:** The number of **edges** on the longest downward path from the root node to any leaf node (height of an empty tree is $-1$, and a single-node tree is $0$; equivalently measured as $1 + \\max(\\text{height(left)}, \\text{height(right)})$).\n\n**Final Answer:** A **leaf node** has zero children, and the **height** of a binary tree is the length (edge count) of the longest path from the root to a leaf.",
+      "commonMistakes": "State clearly whether height is measured in edges (leaf height $= 0$, empty $=-1$) or nodes (leaf $= 1$, empty $= 0$) so there is no ambiguity."
+    }
+  ]
+}

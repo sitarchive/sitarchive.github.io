@@ -1,0 +1,158 @@
+{
+  "driveId": "1lrpvjyM_42jtLRZHTrUkex2Lp4DD7Ias",
+  "clusterId": "calculus_c4",
+  "subjectSlug": "calculus",
+  "subjectTitle": "Calculus",
+  "courseTitle": "Calculus",
+  "courseCode": "0707220201",
+  "examType": "End-Sem",
+  "examDate": "2025-05-19",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Short Answer type questions. All questions are compulsory.",
+      "totalMarks": 9
+    },
+    {
+      "name": "Section - B",
+      "rule": "Long answer type questions. All questions are compulsory.",
+      "totalMarks": 36
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Multivariable Limits",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\lim_{(x,y) \\to (0,0)} \\frac{x^2 y}{x^4 + y^2}$.",
+      "solutionMarkdown": "**Step 1: Check the form at $(0, 0)$**\nDirect substitution gives the indeterminate form $\\frac{0}{0}$. We test limits along different paths approaching $(0, 0)$.\n\n**Step 2: Approach along straight lines $y = mx$**\nFor any real slope $m$:\n$$\\lim_{x \\to 0} \\frac{x^2(mx)}{x^4 + (mx)^2} = \\lim_{x \\to 0} \\frac{m x^3}{x^2(x^2 + m^2)} = \\lim_{x \\to 0} \\frac{mx}{x^2 + m^2}$$\n- If $m \\neq 0$, the limit is $\\frac{0}{m^2} = 0$.\n- Along the coordinate axes ($y = 0$ or $x = 0$), the function is identically $0$, so the limit is also $0$.\n\n**Step 3: Approach along the parabolic path $y = x^2$**\n$$\\lim_{x \\to 0} \\frac{x^2(x^2)}{x^4 + (x^2)^2} = \\lim_{x \\to 0} \\frac{x^4}{2x^4} = \\frac{1}{2}$$\n\n**Step 4: Conclude**\nSince the limit along $y = mx$ is $0$ while along $y = x^2$ it is $\\frac{1}{2} \\neq 0$, the limit depends on the path of approach.\n\n**Final Answer:** The limit does not exist.",
+      "commonMistakes": "Do not conclude the limit is $0$ after testing only straight-line paths $y = mx$; always check curved paths matching denominator degree balances such as $y = x^2$."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Reduction Formulae",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int \\sin^2 x \\cos^4 x\\,dx$, by using the reduction formula.",
+      "solutionMarkdown": "**Step 1: Apply the reduction formula for $I_{m,n} = \\int \\sin^m x \\cos^n x\\,dx$**\n$$I_{m,n} = -\\frac{\\sin^{m-1} x \\cos^{n+1} x}{m + n} + \\frac{m - 1}{m + n} I_{m-2, n}$$\nFor $m = 2, n = 4$:\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{1}{6} I_{0,4}$$\n\n**Step 2: Reduce $I_{0,4} = \\int \\cos^4 x\\,dx$**\nUsing $I_{0,n} = \\frac{\\sin x \\cos^{n-1} x}{n} + \\frac{n - 1}{n} I_{0, n-2}$:\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3}{4} I_{0,2}$$\n$$I_{0,2} = \\frac{\\sin x \\cos x}{2} + \\frac{1}{2}\\int dx = \\frac{\\sin x \\cos x}{2} + \\frac{x}{2}$$\nSo:\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3\\sin x \\cos x}{8} + \\frac{3x}{8}$$\n\n**Step 3: Substitute back into $I_{2,4}$**\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{1}{6}\\left(\\frac{\\sin x \\cos^3 x}{4} + \\frac{3\\sin x \\cos x}{8} + \\frac{3x}{8}\\right) + C$$\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16} + C$$\n\n**Final Answer:** $-\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16} + C$.",
+      "commonMistakes": "Ensure the denominator in the first step is $m + n = 2 + 4 = 6$, and remember the constant of integration $+C$ for indefinite integrals."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Higher-Order Linear ODEs",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Solve $(D^4 - 6D^3 + 12D^2 - 8D)y = 0$, where $D = \\frac{d}{dx}$.",
+      "solutionMarkdown": "**Step 1: Form and factor the Auxiliary Equation**\n$$m^4 - 6m^3 + 12m^2 - 8m = 0$$\nFactor out $m$ and recognize the binomial cube $(m - 2)^3 = m^3 - 6m^2 + 12m - 8$:\n$$m(m - 2)^3 = 0 \\implies m = 0, 2, 2, 2$$\n\n**Step 2: Write the Complementary Function (General Solution)**\nSince $m = 0$ is simple ($e^{0x} = 1$) and $m = 2$ has multiplicity $3$:\n$$y = C_1 + (C_2 + C_3 x + C_4 x^2)e^{2x}$$\n\n**Final Answer:** $y = C_1 + (C_2 + C_3 x + C_4 x^2)e^{2x}$.",
+      "commonMistakes": "Do not overlook the root $m = 0$ after factoring out $m$, and make sure the repeated root $m = 2$ of multiplicity $3$ carries $(C_2 + C_3 x + C_4 x^2)e^{2x}$."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Euler's Theorem & Partial Derivatives",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "If $u = \\sin^{-1}\\left(\\frac{x}{y}\\right) + \\tan^{-1}\\left(\\frac{y}{x}\\right)$, then find the value of $x \\frac{\\partial u}{\\partial x} + y \\frac{\\partial u}{\\partial y} = 1$. *(Note: `= 1` is printed on the paper.)*",
+      "solutionMarkdown": "> **Note on Question Paper Typo:** The paper prints `$\\dots = 1$` at the end of the prompt. Because $u$ is homogeneous of degree $0$, the true value of $x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y}$ is **$0$** (not $1$).\n\n**Method 1: Euler's Theorem on Homogeneous Functions**\nFor any $k > 0$:\n$$u(kx, ky) = \\sin^{-1}\\left(\\frac{kx}{ky}\\right) + \\tan^{-1}\\left(\\frac{ky}{kx}\\right) = k^0 u(x, y)$$\nThus $u$ is homogeneous of degree $n = 0$. By Euler's Theorem:\n$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 0 \\cdot u = 0$$\n\n**Method 2: Direct Verification (for $y > 0$, $|x| < y$, $x \\neq 0$)**\n$$\\frac{\\partial u}{\\partial x} = \\frac{1}{\\sqrt{1 - (x/y)^2}}\\cdot\\frac{1}{y} + \\frac{1}{1 + (y/x)^2}\\left(-\\frac{y}{x^2}\\right) = \\frac{1}{\\sqrt{y^2 - x^2}} - \\frac{y}{x^2 + y^2}$$\n$$\\frac{\\partial u}{\\partial y} = \\frac{1}{\\sqrt{1 - (x/y)^2}}\\left(-\\frac{x}{y^2}\\right) + \\frac{1}{1 + (y/x)^2}\\cdot\\frac{1}{x} = -\\frac{x}{y\\sqrt{y^2 - x^2}} + \\frac{x}{x^2 + y^2}$$\nComputing $x u_x + y u_y$:\n$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = \\left(\\frac{x}{\\sqrt{y^2 - x^2}} - \\frac{xy}{x^2 + y^2}\\right) + \\left(-\\frac{x}{\\sqrt{y^2 - x^2}} + \\frac{xy}{x^2 + y^2}\\right) = 0$$\n*(For $y < 0$, $\\sqrt{y^2} = -y$ flips the sign of both $\\frac{x}{\\sqrt{y^2-x^2}}$ terms simultaneously, so they still sum to $0$.)*\n\n**Final Answer:** $x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 0$ (correcting the printed typo `= 1`).",
+      "commonMistakes": "Recognize that both $\\sin^{-1}(x/y)$ and $\\tan^{-1}(y/x)$ have degree $0$, so $x u_x + y u_y = 0$ regardless of the `= 1` misprint on the question paper."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Two-Variable Taylor Series",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the expansion for $f(x, y) = \\cos x \\cos y$ in powers of $x, y$ up to $4^{\\text{th}}$ order terms by using Taylor's theorem.",
+      "solutionMarkdown": "**Step 1: Recall Taylor's expansion about $(0, 0)$ up to order $4$**\n$$f(x, y) = \\sum_{k=0}^{4} \\frac{1}{k!}\\left(x\\frac{\\partial}{\\partial x} + y\\frac{\\partial}{\\partial y}\\right)^k f(0, 0) + \\cdots$$\n\n**Step 2: Evaluate partial derivatives at $(0, 0)$**\nSince $\\sin(0) = 0$ and $\\cos(0) = 1$, every partial derivative containing an odd number of $x$-derivatives or an odd number of $y$-derivatives vanishes at $(0, 0)$:\n- Order $0$: $f(0, 0) = \\cos 0 \\cos 0 = 1$\n- Order $1$: $f_x(0, 0) = 0, \\; f_y(0, 0) = 0$\n- Order $2$: $f_{xx}(0, 0) = -\\cos 0\\cos 0 = -1, \\; f_{xy}(0, 0) = 0, \\; f_{yy}(0, 0) = -\\cos 0\\cos 0 = -1$\n- Order $3$: $f_{xxx} = f_{xxy} = f_{xyy} = f_{yyy} = 0$ at $(0, 0)$\n- Order $4$: $f_{xxxx}(0, 0) = 1, \\; f_{xxyy}(0, 0) = 1, \\; f_{yyyy}(0, 0) = 1$, while $f_{xxxy}(0, 0) = f_{xyyy}(0, 0) = 0$\n\n**Step 3: Assemble the expansion up to 4th order terms**\n$$\\cos x \\cos y = 1 + \\frac{1}{2!}(-x^2 - y^2) + \\frac{1}{4!}\\left(x^4 + \\binom{4}{2}x^2 y^2 + y^4\\right) + \\cdots$$\n$$\\cos x \\cos y = 1 - \\frac{x^2 + y^2}{2} + \\frac{x^4 + 6x^2 y^2 + y^4}{24} + \\cdots$$\n\n**Final Answer:** $\\cos x \\cos y = 1 - \\frac{x^2 + y^2}{2} + \\frac{x^4 + 6x^2 y^2 + y^4}{24} + \\cdots$.",
+      "commonMistakes": "Do not forget the binomial coefficient $\\binom{4}{2} = 6$ on the mixed $x^2 y^2$ term inside $\\frac{1}{4!}(x\\partial_x + y\\partial_y)^4 f$."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Beta and Gamma Functions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Prove that $\\Gamma(n)\\Gamma\\left(\\frac{1-n}{2}\\right) = \\frac{\\sqrt{\\pi}\\,\\Gamma\\left(\\frac{n}{2}\\right)}{2^{1-p}\\cos\\frac{n\\pi}{2}}$. *(Note: `2^{1-p}` is printed on the paper for $2^{1-n}$.)*",
+      "solutionMarkdown": "> **Note on Question Paper Typo:** The printed paper has $2^{1-p}$ in the denominator; the exact mathematical identity has **$2^{1-n}$**.\n\n**Step 1: Apply Legendre's Duplication Formula**\nRecall the duplication formula:\n$$\\Gamma\\left(\\frac{n}{2}\\right)\\Gamma\\left(\\frac{n+1}{2}\\right) = \\frac{\\sqrt{\\pi}}{2^{n-1}}\\Gamma(n) \\implies \\Gamma(n) = \\frac{2^{n-1}}{\\sqrt{\\pi}}\\Gamma\\left(\\frac{n}{2}\\right)\\Gamma\\left(\\frac{n+1}{2}\\right)$$\n\n**Step 2: Multiply both sides by $\\Gamma\\left(\\frac{1 - n}{2}\\right)$**\n$$\\Gamma(n)\\Gamma\\left(\\frac{1 - n}{2}\\right) = \\frac{2^{n-1}}{\\sqrt{\\pi}}\\Gamma\\left(\\frac{n}{2}\\right)\\left[\\Gamma\\left(\\frac{1 - n}{2}\\right)\\Gamma\\left(\\frac{1 + n}{2}\\right)\\right]$$\n\n**Step 3: Apply Euler's Reflection Formula**\nUsing $\\Gamma(z)\\Gamma(1 - z) = \\frac{\\pi}{\\sin(\\pi z)}$ with $z = \\frac{1 - n}{2}$ (so $1 - z = \\frac{1 + n}{2}$):\n$$\\Gamma\\left(\\frac{1 - n}{2}\\right)\\Gamma\\left(\\frac{1 + n}{2}\\right) = \\frac{\\pi}{\\sin\\left(\\frac{\\pi}{2} - \\frac{n\\pi}{2}\\right)} = \\frac{\\pi}{\\cos\\left(\\frac{n\\pi}{2}\\right)}$$\n\n**Step 4: Substitute back and simplify powers of $2$ and $\\pi$**\n$$\\Gamma(n)\\Gamma\\left(\\frac{1 - n}{2}\\right) = \\frac{2^{n-1}}{\\sqrt{\\pi}}\\Gamma\\left(\\frac{n}{2}\\right) \\cdot \\frac{\\pi}{\\cos\\left(\\frac{n\\pi}{2}\\right)} = \\frac{\\sqrt{\\pi}\\,\\Gamma\\left(\\frac{n}{2}\\right)}{2^{1-n}\\cos\\left(\\frac{n\\pi}{2}\\right)}$$\n\n**Final Answer:** $\\Gamma(n)\\Gamma\\left(\\frac{1-n}{2}\\right) = \\frac{\\sqrt{\\pi}\\,\\Gamma\\left(\\frac{n}{2}\\right)}{2^{1-n}\\cos\\frac{n\\pi}{2}}$ (where `2^{1-p}` on the printed paper is a typo for $2^{1-n}$).",
+      "commonMistakes": "Combine Legendre's duplication formula for $\\Gamma(n)$ with Euler's reflection formula on $z = \\frac{1-n}{2}$, and simplify $\\sin\\left(\\frac{\\pi}{2} - \\frac{n\\pi}{2}\\right) = \\cos\\frac{n\\pi}{2}$."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Volume of Solid of Revolution",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the volume of the solid formed by the revolution of the curve $xy^2 = a^2(a - x)$ through four right angles about the $y$-axis.",
+      "solutionMarkdown": "**Step 1: Analyze the curve and express $x$ in terms of $y$**\nFrom $xy^2 = a^2(a - x)$ ($a > 0$):\n$$x(y^2 + a^2) = a^3 \\implies x = \\frac{a^3}{a^2 + y^2}$$\nNotice $0 < x \\le a$ and as $x \\to 0^+$, $y \\to \\pm\\infty$ (so the $y$-axis is an asymptote). Revolving through four right angles ($2\\pi$ radians) about the $y$-axis gives:\n$$V = \\pi \\int_{-\\infty}^{\\infty} x^2\\,dy = 2\\pi \\int_0^{\\infty} \\frac{a^6}{(a^2 + y^2)^2}\\,dy$$\n\n**Step 2: Evaluate via trigonometric substitution $y = a\\tan\\theta$**\nLet $y = a\\tan\\theta$, so $dy = a\\sec^2\\theta\\,d\\theta$. Limits become $\\theta = 0$ to $\\theta = \\frac{\\pi}{2}$:\n$$V = 2\\pi \\int_0^{\\pi/2} \\frac{a^6 \\cdot a\\sec^2\\theta}{a^4 \\sec^4\\theta}\\,d\\theta = 2\\pi a^3 \\int_0^{\\pi/2} \\cos^2\\theta\\,d\\theta$$\n\n**Step 3: Compute the definite integral**\nUsing $\\int_0^{\\pi/2} \\cos^2\\theta\\,d\\theta = \\frac{\\pi}{4}$:\n$$V = 2\\pi a^3 \\cdot \\frac{\\pi}{4} = \\frac{\\pi^2 a^3}{2}$$\n\n**Final Answer:** $V = \\frac{\\pi^2 a^3}{2}$ cubic units.",
+      "commonMistakes": "Revolution about the $y$-axis integrates $\\pi\\int x^2\\,dy$ (not $\\pi\\int y^2\\,dx$), and $y$ spans $(-\\infty, \\infty)$ because the $y$-axis is a vertical asymptote."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Exact Differential Equations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve the following exact differential equation: $\\left(x\\sqrt{1 - x^2 y^2} - y\\right)dy + \\left(x + y\\sqrt{1 - x^2 y^2}\\right)dx = 0$.",
+      "solutionMarkdown": "**Step 1: Write in standard form $M\\,dx + N\\,dy = 0$ and verify exactness**\nHere:\n$$M = x + y\\sqrt{1 - x^2 y^2}, \\qquad N = x\\sqrt{1 - x^2 y^2} - y$$\nCompute partial derivatives:\n$$\\frac{\\partial M}{\\partial y} = \\sqrt{1 - x^2 y^2} + y\\cdot\\frac{-2x^2 y}{2\\sqrt{1 - x^2 y^2}} = \\frac{1 - 2x^2 y^2}{\\sqrt{1 - x^2 y^2}}$$\n$$\\frac{\\partial N}{\\partial x} = \\sqrt{1 - x^2 y^2} + x\\cdot\\frac{-2x y^2}{2\\sqrt{1 - x^2 y^2}} = \\frac{1 - 2x^2 y^2}{\\sqrt{1 - x^2 y^2}}$$\nSince $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$, the equation is exact.\n\n**Step 2: Integrate $M$ with respect to $x$ (treating $y$ as constant)**\n$$\\int M\\,dx = \\int \\left(x + y\\sqrt{1 - (xy)^2}\\right)dx = \\frac{x^2}{2} + \\int \\sqrt{1 - u^2}\\,du \\quad (u = xy, \\; du = y\\,dx)$$\nUsing $\\int \\sqrt{1 - u^2}\\,du = \\frac{u}{2}\\sqrt{1 - u^2} + \\frac{1}{2}\\sin^{-1} u$:\n$$\\int M\\,dx = \\frac{x^2}{2} + \\frac{xy}{2}\\sqrt{1 - x^2 y^2} + \\frac{1}{2}\\sin^{-1}(xy)$$\n\n**Step 3: Add integral of terms in $N$ free from $x$**\nThe term in $N$ free from $x$ is $-y$, whose integral wrt $y$ is $-\\frac{y^2}{2}$. Hence:\n$$\\frac{x^2 - y^2}{2} + \\frac{xy}{2}\\sqrt{1 - x^2 y^2} + \\frac{1}{2}\\sin^{-1}(xy) = C$$\nMultiplying by $2$ (letting $C_1 = 2C$):\n$$x^2 - y^2 + xy\\sqrt{1 - x^2 y^2} + \\sin^{-1}(xy) = C_1$$\n\n**Final Answer:** $x^2 - y^2 + xy\\sqrt{1 - x^2 y^2} + \\sin^{-1}(xy) = C$.",
+      "commonMistakes": "Watch the order of terms: $dy$ comes first and $dx$ second in the question, so identify $M$ as the coefficient of $dx$ and $N$ as the coefficient of $dy$."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Method of Variation of Parameters",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve $(D^2 - 1)y = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$ by using the method of variation of parameters.",
+      "solutionMarkdown": "**Step 1: Find the Complementary Function ($y_c$)**\nThe homogeneous equation is $(D^2 - 1)y = 0$. Its auxiliary equation is:\n$$m^2 - 1 = 0 \\implies m = 1, -1$$\nHence:\n$$y_c = C_1 e^x + C_2 e^{-x}$$\nTake $y_1 = e^x$, $y_2 = e^{-x}$, and $R(x) = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$.\n\n**Step 2: Compute the Wronskian $W$**\n$$W = \\begin{vmatrix} y_1 & y_2 \\\\ y_1' & y_2' \\end{vmatrix} = \\begin{vmatrix} e^x & e^{-x} \\\\ e^x & -e^{-x} \\end{vmatrix} = -1 - 1 = -2$$\n\n**Step 3: Set up Particular Integral $y_p = u y_1 + v y_2$**\nBy Variation of Parameters, $u = -\\int \\frac{y_2 R(x)}{W}\\,dx$ and $v = \\int \\frac{y_1 R(x)}{W}\\,dx$.\n\n**Step 4: Evaluate $u$**\n$$u = -\\int \\frac{e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\,dx = \\frac{1}{2}\\int e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]dx$$\nLet $t = e^{-x}$, so $dt = -e^{-x}\\,dx$ (i.e., $e^{-x}\\,dx = -dt$):\n$$u = -\\frac{1}{2}\\int (t\\sin t + \\cos t)\\,dt$$\nUsing integration by parts on $\\int t\\sin t\\,dt = -t\\cos t + \\sin t$:\n$$u = -\\frac{1}{2}\\left(-t\\cos t + \\sin t + \\sin t\\right) = \\frac{1}{2}t\\cos t - \\sin t = \\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})$$\n\n**Step 5: Evaluate $v$**\n$$v = \\int \\frac{e^x\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\,dx = -\\frac{1}{2}\\int \\left[\\sin(e^{-x}) + e^x\\cos(e^{-x})\\right]dx$$\nObserve the exact derivative $\\frac{d}{dx}\\left[e^x \\cos(e^{-x})\\right] = e^x\\cos(e^{-x}) + e^x(-\\sin(e^{-x}))(-e^{-x}) = e^x\\cos(e^{-x}) + \\sin(e^{-x})$. Therefore:\n$$v = -\\frac{1}{2}e^x\\cos(e^{-x})$$\n\n**Step 6: Combine $y_p$ and write the General Solution**\n$$y_p = u e^x + v e^{-x} = \\left[\\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})\\right]e^x - \\frac{1}{2}e^x\\cos(e^{-x})e^{-x}$$\n$$y_p = \\frac{1}{2}\\cos(e^{-x}) - e^x\\sin(e^{-x}) - \\frac{1}{2}\\cos(e^{-x}) = -e^x\\sin(e^{-x})$$\nGeneral solution $y = y_c + y_p$:\n$$y = C_1 e^x + C_2 e^{-x} - e^x\\sin(e^{-x})$$\n\n**Final Answer:** $y = C_1 e^x + C_2 e^{-x} - e^x\\sin(e^{-x})$.",
+      "commonMistakes": "Spot that $\\frac{d}{dx}[e^x\\cos(e^{-x})] = e^x\\cos(e^{-x}) + \\sin(e^{-x})$ when finding $v$, which cancels the cosine term in $y_p$ cleanly."
+    }
+  ]
+}

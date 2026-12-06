@@ -1,0 +1,112 @@
+{
+  "driveId": "10plqwYU9twQcHelKn2Y7KAGaQ0dABJQS",
+  "clusterId": "beee_c2",
+  "subjectSlug": "beee",
+  "subjectTitle": "Basic Electrical & Electronics Engineering",
+  "courseTitle": "Basic Electrical and Electronics Engineering",
+  "courseCode": "T7540",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2024-10-16",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML",
+    "CSE"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Use of non-programmable calculators is allowed.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1a",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "DC Dependent Source Analysis",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Find currents and voltages in the circuit shown in Fig",
+      "solutionMarkdown": "Let us label the circuit carefully with the bottom wire as the reference node ($0\\text{ V}$):\n\n```text\n           i1  2 Ω       i3  4 Ω\n      +---->-[ + v1 - ]--+---->-[ + v3 - ]--+\n      |                  |                  |\n    ( + )               +|                ( - )\n 5 V  |             v2 [ ] 8 Ω  i2          | 3 V\n    ( - )               -|      v         ( + )\n      |                  |                  |\n      +------------------+------------------+\n                        GND (0 V)\n```\n\nNotice the polarity of the right $3\\text{ V}$ source: $-$ is on top and $+$ is on the bottom, so the top-right node is at $-3\\text{ V}$ relative to ground, while the top-left node is at $+5\\text{ V}$.\n\n**Step 1: Apply Nodal Analysis (KCL) at the top central node**\nThe central node voltage equals $v_2$. By KCL ($i_1 = i_2 + i_3$):\n$$\\frac{5 - v_2}{2} = \\frac{v_2}{8} + \\frac{v_2 - (-3)}{4}$$\n$$\\frac{5 - v_2}{2} = \\frac{v_2}{8} + \\frac{v_2 + 3}{4}$$\n\nMultiply both sides by $8$:\n$$4(5 - v_2) = v_2 + 2(v_2 + 3)$$\n$$20 - 4 v_2 = 3 v_2 + 6 \\implies 7 v_2 = 14 \\implies v_2 = 2\\text{ V}$$\n\n**Step 2: Calculate all branch voltages and currents**\n- $v_2 = 2\\text{ V}$\n- $i_2 = \\dfrac{v_2}{8} = \\dfrac{2}{8} = 0.25\\text{ A}$\n- $v_1 = 5 - v_2 = 5 - 2 = 3\\text{ V}$\n- $i_1 = \\dfrac{v_1}{2} = \\dfrac{3}{2} = 1.5\\text{ A}$\n- $v_3 = v_2 - (-3) = 2 + 3 = 5\\text{ V}$\n- $i_3 = \\dfrac{v_3}{4} = \\dfrac{5}{4} = 1.25\\text{ A}$\n\n**Verification:** $i_1 = 1.5\\text{ A} = 0.25\\text{ A} + 1.25\\text{ A} = i_2 + i_3$ (KCL satisfied).\n\n**Final Answer:** $v_1 = 3\\text{ V}$, $v_2 = 2\\text{ V}$, $v_3 = 5\\text{ V}$, $i_1 = 1.5\\text{ A}$, $i_2 = 0.25\\text{ A}$, and $i_3 = 1.25\\text{ A}$.",
+      "commonMistakes": "Look closely at the polarity of the right $3\\text{ V}$ source ($-$ on top, $+$ on bottom), so the right-hand top node is at $-3\\text{ V}$, not $+3\\text{ V}$."
+    },
+    {
+      "qNo": "1b",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "Series-Parallel Equivalent Resistance",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Find $R_{eq}$ for the circuit shown",
+      "solutionMarkdown": "Let us reduce the resistor network from right to left:\n\n```text\n  o-----[ 4 Ω ]-----+-----[ 1 Ω ]-----+\n                    |                 |\n                   [ ] 2 Ω           [ ] 5 Ω\n                    |                 |\n   Req              +--------+        |\n   --->             |        |        |\n                   [ ] 6 Ω  [ ] 3 Ω   |\n                    |        |        |\n  o-----[ 8 Ω ]-----+--------+--------+\n```\n\n**Step 1: Parallel combination of $6\\,\\Omega$ and $3\\,\\Omega$**\n$$R_1 = 6\\,\\Omega \\parallel 3\\,\\Omega = \\frac{6 \\times 3}{6 + 3} = \\frac{18}{9} = 2\\,\\Omega$$\n\n**Step 2: Series combination with the $2\\,\\Omega$ vertical resistor**\n$$R_2 = 2\\,\\Omega + R_1 = 2 + 2 = 4\\,\\Omega$$\n\n**Step 3: Series combination of the far-right $1\\,\\Omega$ and $5\\,\\Omega$ resistors**\n$$R_3 = 1\\,\\Omega + 5\\,\\Omega = 6\\,\\Omega$$\n\n**Step 4: Parallel combination of $R_2 = 4\\,\\Omega$ and $R_3 = 6\\,\\Omega$**\n$$R_p = 4\\,\\Omega \\parallel 6\\,\\Omega = \\frac{4 \\times 6}{4 + 6} = \\frac{24}{10} = 2.4\\,\\Omega$$\n\n**Step 5: Total equivalent resistance in series with $4\\,\\Omega$ and $8\\,\\Omega$**\n$$R_{eq} = 4 + R_p + 8 = 4 + 2.4 + 8 = 14.4\\,\\Omega$$\n\n**Final Answer:** $R_{eq} = 14.4\\,\\Omega$.",
+      "commonMistakes": "Reduce inner parallel pairs ($6\\,\\Omega \\parallel 3\\,\\Omega = 2\\,\\Omega$) and series branches ($1 + 5 = 6\\,\\Omega$) step by step before adding the outer $4\\,\\Omega$ and $8\\,\\Omega$ resistors."
+    },
+    {
+      "qNo": "1c",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "Circuit Elements Classification",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define Bilateral and Unilateral Element with examples.",
+      "solutionMarkdown": "Comparison between **Bilateral** and **Unilateral** circuit elements:\n\n| Feature | Bilateral Element | Unilateral Element |\n| :--- | :--- | :--- |\n| **Definition** | Has the **same V-I relationship** for current flowing in either direction (voltage polarity reversal does not change impedance). | Has **different V-I characteristics** depending on the direction of current or polarity of voltage. |\n| **V-I Curve Symmetry** | Symmetric with respect to the origin. | Asymmetric with respect to the origin. |\n| **Examples** | Resistor ($R$), Inductor ($L$), Capacitor ($C$). | PN junction diode, Zener diode, BJT, SCR. |\n\n**Final Answer:** Bilateral elements (resistors, inductors, capacitors) conduct symmetrically in both directions, whereas unilateral elements (diodes, BJTs, SCRs) conduct asymmetrically depending on polarity.",
+      "commonMistakes": "Give at least two concrete examples for each (e.g., $R, L, C$ for bilateral; diode, BJT for unilateral) to secure full marks."
+    },
+    {
+      "qNo": "1d",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "Semiconductors & Diode Biasing",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the difference between P-Type and N-Type semiconductors",
+      "solutionMarkdown": "Comparison between **P-Type** and **N-Type** extrinsic semiconductors:\n\n| Feature | P-Type Semiconductor | N-Type Semiconductor |\n| :--- | :--- | :--- |\n| **Dopant Type** | Trivalent impurities (Group III / Acceptor atoms) | Pentavalent impurities (Group V / Donor atoms) |\n| **Examples of Dopants** | Boron (B), Gallium (Ga), Indium (In), Aluminum (Al) | Phosphorus (P), Arsenic (As), Antimony (Sb) |\n| **Majority Charge Carriers** | Holes ($h^+$) | Electrons ($e^-$) |\n| **Minority Charge Carriers** | Electrons ($e^-$) | Holes ($h^+$) |\n| **Fermi Level Position** | Closer to the **valence band** | Closer to the **conduction band** |\n| **Immobile Ions Created** | Negatively charged acceptor ions | Positively charged donor ions |\n| **Net Electrical Charge** | Electrically neutral | Electrically neutral |\n\n**Final Answer:** P-type semiconductors are doped with trivalent acceptor impurities making holes the majority carriers, whereas N-type semiconductors are doped with pentavalent donor impurities making electrons the majority carriers.",
+      "commonMistakes": "Remember that both P-type and N-type semiconductors are electrically neutral overall even though their majority charge carriers differ."
+    },
+    {
+      "qNo": "2a",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "Rectifiers & AC Waveforms",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Draw and explain Bridge rectifier with the help of diagram",
+      "solutionMarkdown": "**Bridge Rectifier:**\nA bridge rectifier is a full-wave rectifier circuit that uses **four diodes ($D_1, D_2, D_3, D_4$)** arranged in a closed bridge without requiring a center-tapped transformer.\n\n**Circuit Diagram & Waveforms:**\n```text\n              +------[ D1 -> ]------+\n              |                     |\n  AC ~ -------+                     +-----( + )\n              |      +--[<- D4 ]----+          [ RL ] V_out\n              |      |              |     ( - )\n              +---[<- D3 ]---+      |       |\n                     |       +-[ D2 -> ]----+\n                     +----------------------+\n  (Simplified Bridge: D1 & D2 conduct on +ve half; D3 & D4 on -ve half)\n\n  Input Vin:    /\\      /\\        Output Vout:  /\\  /\\  /\\  /\\\n               /  \\    /  \\                    /  \\/  \\/  \\/  \\\n                   \\  /    \\  /               -----------------\n                    \\/      \\/\n```\n\n**Working Principle:**\n1. **Positive Half-Cycle ($V_{\\text{in}} > 0$):** Diodes $D_1$ and $D_2$ are forward biased and conduct current through load resistor $R_L$ from top to bottom, while $D_3$ and $D_4$ are reverse biased.\n2. **Negative Half-Cycle ($V_{\\text{in}} < 0$):** Diodes $D_3$ and $D_4$ become forward biased and conduct current through $R_L$ in the **same direction** (top to bottom), while $D_1$ and $D_2$ are reverse biased.\n\n**Key Performance Parameters:**\n- Average DC voltage: $V_{dc} = \\dfrac{2V_m}{\\pi} \\approx 0.636\\,V_m$ (neglecting diode drops)\n- Maximum efficiency: $\\eta_{\\max} = 81.2\\%$, Ripple factor: $\\gamma = 0.482$, $\\text{PIV} = V_m$.\n\n**Final Answer:** A bridge rectifier uses four diodes in a bridge network so diagonal pairs ($D_1, D_2$ and $D_3, D_4$) conduct alternately during opposite AC half-cycles, producing unidirectional pulsating DC across $R_L$ with $81.2\\%$ max efficiency.",
+      "commonMistakes": "Draw the diode orientations carefully so diagonal pairs ($D_1, D_2$ and $D_3, D_4$) send current through $R_L$ in the exact same direction."
+    },
+    {
+      "qNo": "2b",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "Semiconductors & Diode Biasing",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain forward biasing of PN Junction diode with the help of appropriate diagrams.",
+      "solutionMarkdown": "**Forward Biasing of a PN Junction Diode:**\nA PN junction diode is **forward biased** when the **positive terminal** of an external DC source is connected to the **P-type** region (anode) and the **negative terminal** is connected to the **N-type** region (cathode).\n\n```text\n        +------[ R ]------+\n        |                 |\n      ( + )          [ P | N ]  (Narrow depletion layer)\n   V_DC |            ----> holes\n      ( - )          <---- electrons\n        |                 |\n        +-----------------+\n```\n\n**Step-by-step Physical Behavior:**\n1. **Reduction of Barrier Potential:** The applied voltage $V$ opposes the internal built-in barrier $V_0$ ($\\approx 0.7\\text{ V}$ for Si, $\\approx 0.3\\text{ V}$ for Ge), lowering the effective potential barrier to $(V_0 - V)$.\n2. **Narrowing of Depletion Region:** Majority carriers (holes in P, electrons in N) are pushed toward the junction, reducing the depletion width.\n3. **Exponential Current Rise:** Below the knee/cut-in voltage ($V_\\gamma \\approx 0.7\\text{ V}$ for Si), current is negligible. Once $V \\ge V_\\gamma$, majority-carrier diffusion increases sharply according to the Shockley diode equation:\n   $$I = I_0\\left(e^{V / \\eta V_T} - 1\\right)$$\n\n**Forward V-I Characteristic:**\n```text\n      I_F (mA)\n        ^        /  (Sharp rise beyond V_gamma ≈ 0.7 V for Si)\n        |       /\n        |     _/\n   -----+----/------------> V_F (V)\n        0   0.7 V\n```\n\n**Final Answer:** Connecting P to $+$ and N to $-$ forward biases the PN junction, narrowing the depletion region and lowering the barrier potential so large majority-carrier current flows above the cut-in voltage ($\\approx 0.7\\text{ V}$ for Si).",
+      "commonMistakes": "Include both the physical depletion-layer diagram and the forward V-I characteristic curve showing the $\\approx 0.7\\text{ V}$ silicon knee voltage."
+    }
+  ]
+}

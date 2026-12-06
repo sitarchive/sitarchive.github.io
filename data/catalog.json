@@ -1,0 +1,2895 @@
+{
+  "generatedAt": "2026-12-06T02:51:26Z",
+  "subjectCount": 50,
+  "distinctPaperCount": 160,
+  "totalFileRefs": 206,
+  "totalPyqQuestions": 1266,
+  "totalVariantQuestions": 266,
+  "subjects": [
+    {
+      "slug": "chemistry",
+      "title": "Chemistry",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CSE-AIML",
+        "CST"
+      ],
+      "codes": [
+        "0707210102",
+        "0707220102",
+        "0707240202",
+        "0707250102",
+        "TE7545",
+        "TE7694"
+      ],
+      "distinctPaperCount": 10,
+      "totalFileRefs": 12,
+      "observedFormats": [
+        10,
+        30,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "EDTA Hardness Titration",
+        "Hardness Unit Conversion",
+        "Hardness Calculation from Ions",
+        "Synthesis of Nylon-6,6"
+      ]
+    },
+    {
+      "slug": "programming-in-c",
+      "title": "Programming in C",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CSE-AIML",
+        "CST"
+      ],
+      "codes": [
+        "0707210206",
+        "0707220204",
+        "0707240206",
+        "0707250105",
+        "TE7288"
+      ],
+      "distinctPaperCount": 10,
+      "totalFileRefs": 13,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Recursion & Applications",
+        "Looping Constructs",
+        "Dynamic Memory Allocation",
+        "Nested Structures"
+      ]
+    },
+    {
+      "slug": "mathematics-i",
+      "title": "Mathematics I",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210101",
+        "0707240101",
+        "TE7680"
+      ],
+      "distinctPaperCount": 9,
+      "totalFileRefs": 10,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Successive Differentiation (nth Derivative)",
+        "Jacobians & Functional Inverse",
+        "Rank of a Matrix",
+        "Consistency of Linear Systems"
+      ]
+    },
+    {
+      "slug": "beee",
+      "title": "Basic Electrical & Electronics Engineering",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210104",
+        "0707220104",
+        "0707240204",
+        "T7540"
+      ],
+      "distinctPaperCount": 8,
+      "totalFileRefs": 12,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "DC Dependent Source Analysis",
+        "Rectifiers & AC Waveforms",
+        "Transformer Principles & Numericals",
+        "BJT Configurations & Parameters"
+      ]
+    },
+    {
+      "slug": "linear-algebra",
+      "title": "Linear Algebra",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707210201",
+        "0707220101",
+        "0707250101",
+        "TE7697"
+      ],
+      "distinctPaperCount": 8,
+      "totalFileRefs": 8,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Consistency & Gauss Elimination",
+        "Matrix Rank & Echelon Form",
+        "Canonical Reduction (Orthogonal)",
+        "Inverse via Elementary Operations"
+      ]
+    },
+    {
+      "slug": "calculus",
+      "title": "Calculus",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707210101",
+        "0707220201",
+        "0707250201"
+      ],
+      "distinctPaperCount": 7,
+      "totalFileRefs": 7,
+      "observedFormats": [
+        15,
+        45,
+        60
+      ],
+      "latestMaxMarks": 60,
+      "topTopics": [
+        "Arc Length of Curves",
+        "Higher-Order Linear ODEs",
+        "Beta and Gamma Functions",
+        "Cauchy-Euler Differential Equations"
+      ]
+    },
+    {
+      "slug": "communication-skills",
+      "title": "Communication Skills",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210204",
+        "0707220206",
+        "0707240104",
+        "T7383"
+      ],
+      "distinctPaperCount": 7,
+      "totalFileRefs": 9,
+      "observedFormats": [
+        10,
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Barriers to Communication",
+        "Phonetic Transcription & IPA",
+        "Types of Communication",
+        "Transactional Analysis"
+      ]
+    },
+    {
+      "slug": "intro-to-ai-and-python",
+      "title": "Introduction to AI & Python Programming",
+      "branches": [
+        "AIML",
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707220106",
+        "0707250205",
+        "TEE7093"
+      ],
+      "distinctPaperCount": 6,
+      "totalFileRefs": 6,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "AI Definition & Goals",
+        "Text File Handling Operations",
+        "Classes, Objects & Constructors",
+        "Machine Learning Algorithms & Types"
+      ]
+    },
+    {
+      "slug": "mathematics-ii",
+      "title": "Mathematics II",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210201",
+        "0707240201"
+      ],
+      "distinctPaperCount": 6,
+      "totalFileRefs": 8,
+      "observedFormats": [
+        15,
+        60
+      ],
+      "latestMaxMarks": 60,
+      "topTopics": [
+        "Bilinear (Möbius) Transformation & Image Mapping",
+        "Cauchy's Integral Formula & Higher Derivatives",
+        "Cauchy-Euler Differential Equations",
+        "Gradient & Unit Normal Vector"
+      ]
+    },
+    {
+      "slug": "physics-for-computer-engineers",
+      "title": "Physics for Computer Engineers",
+      "branches": [
+        "CSE",
+        "CSE-AIML",
+        "CST"
+      ],
+      "codes": [
+        "0707210202",
+        "0707240102",
+        "0707250204",
+        "TE7684"
+      ],
+      "distinctPaperCount": 6,
+      "totalFileRefs": 9,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Einstein's A and B Coefficients",
+        "Effective Mass & E-k Curvature",
+        "Energy Band Formation & Classification",
+        "Hall Effect & Hall Coefficient"
+      ]
+    },
+    {
+      "slug": "computer-organization",
+      "title": "Computer Organization",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210302",
+        "0707240302"
+      ],
+      "distinctPaperCount": 5,
+      "totalFileRefs": 6,
+      "observedFormats": [
+        15,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Computer System Structure & Function",
+        "Generations of Computers",
+        "Synchronous vs Asynchronous Data Transfer",
+        "Addressing Modes"
+      ]
+    },
+    {
+      "slug": "data-structures",
+      "title": "Data Structures",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210303",
+        "0707210304",
+        "0707240303",
+        "TE7960"
+      ],
+      "distinctPaperCount": 5,
+      "totalFileRefs": 7,
+      "observedFormats": [
+        10,
+        12,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Binary Tree Traversals",
+        "Selection Sort Algorithm & Complexity",
+        "Sequential vs Binary Search",
+        "Doubly Linked List Operations"
+      ]
+    },
+    {
+      "slug": "discrete-mathematics-and-graph-theory",
+      "title": "Discrete Mathematics & Graph Theory",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210301",
+        "0707220409",
+        "0707240301"
+      ],
+      "distinctPaperCount": 5,
+      "totalFileRefs": 6,
+      "observedFormats": [
+        15,
+        45,
+        60
+      ],
+      "latestMaxMarks": 60,
+      "topTopics": [
+        "Adjacency Matrices & Graph Isomorphism",
+        "Dijkstra's Shortest Path Algorithm",
+        "Graph Traversals: DFS and BFS",
+        "Inclusion-Exclusion Principle"
+      ]
+    },
+    {
+      "slug": "programming-paradigms",
+      "title": "Programming Paradigms",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210305",
+        "0707240305",
+        "T7512"
+      ],
+      "distinctPaperCount": 4,
+      "totalFileRefs": 6,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Inheritance and Access Specifiers",
+        "Constructors in C++",
+        "Operator Overloading in C++",
+        "Polymorphism and Virtual Functions"
+      ]
+    },
+    {
+      "slug": "statistics-and-probability",
+      "title": "Statistics and Probability",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210209",
+        "0707240209"
+      ],
+      "distinctPaperCount": 4,
+      "totalFileRefs": 7,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Binomial Distribution",
+        "Corrected Mean & Standard Deviation",
+        "Exponential Distribution",
+        "Regression Lines & Correlation"
+      ]
+    },
+    {
+      "slug": "statistics-for-data-science",
+      "title": "Statistics for Data Science",
+      "branches": [
+        "AIML",
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707220209",
+        "0707250202"
+      ],
+      "distinctPaperCount": 4,
+      "totalFileRefs": 5,
+      "observedFormats": [
+        15,
+        60
+      ],
+      "latestMaxMarks": 60,
+      "topTopics": [
+        "Moments, Skewness & Kurtosis",
+        "Sampling Distribution of Mean",
+        "Chi-Square Test of Independence",
+        "Linear Regression & Prediction"
+      ]
+    },
+    {
+      "slug": "creative-thinking",
+      "title": "Creative Thinking",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707240208",
+        "T6873"
+      ],
+      "distinctPaperCount": 3,
+      "totalFileRefs": 3,
+      "observedFormats": [
+        10
+      ],
+      "latestMaxMarks": 10,
+      "topTopics": [
+        "Challenging Conventions & Lateral Strategy",
+        "Bio-Inspired Sustainable Packaging",
+        "Biomimicry & Lotus Effect Material",
+        "Biomimicry & Shark Skin Coating"
+      ]
+    },
+    {
+      "slug": "data-structures-and-algorithms",
+      "title": "Data Structures and Algorithms",
+      "branches": [
+        "AIML",
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707220302",
+        "0707250302"
+      ],
+      "distinctPaperCount": 3,
+      "totalFileRefs": 3,
+      "observedFormats": [
+        12,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "AVL Tree Balance Factor Values",
+        "AVL Tree Rotations (LL, RR, LR, RL)",
+        "Adjacency Matrix vs Adjacency List",
+        "Applications of Symbol Tables"
+      ]
+    },
+    {
+      "slug": "database-management-systems",
+      "title": "Database Management Systems",
+      "branches": [
+        "CSE",
+        "CSE-AIML",
+        "CST"
+      ],
+      "codes": [
+        "0707210303",
+        "0707210403",
+        "0707240403",
+        "0707250304"
+      ],
+      "distinctPaperCount": 3,
+      "totalFileRefs": 4,
+      "observedFormats": [
+        16,
+        20,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "3NF Check & Decomposition for R(P,Q,R,S,T)",
+        "ACID Properties in Transactions",
+        "Candidate Keys, Partial/Transitive FDs & 3NF",
+        "DBMS Definition & Advantages"
+      ]
+    },
+    {
+      "slug": "deld",
+      "title": "Digital Electronics & Logic Design",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707210103",
+        "0707220502",
+        "0707250104"
+      ],
+      "distinctPaperCount": 3,
+      "totalFileRefs": 5,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "4-Variable K-Map Minimization",
+        "BCD and Gray Code",
+        "Decimal to Binary Octal Hex",
+        "16's Complement Calculation"
+      ]
+    },
+    {
+      "slug": "physics",
+      "title": "Physics",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "0707220202",
+        "TE7540"
+      ],
+      "distinctPaperCount": 3,
+      "totalFileRefs": 3,
+      "observedFormats": [
+        10,
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Expectation Value of Position",
+        "Compton Scattering Derivation",
+        "Damped Harmonic Motion Equation & Graphs",
+        "Damped Oscillation Graphs"
+      ]
+    },
+    {
+      "slug": "probability-and-random-processes",
+      "title": "Probability and Random Processes",
+      "branches": [
+        "AIML",
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707220301",
+        "0707250301"
+      ],
+      "distinctPaperCount": 3,
+      "totalFileRefs": 3,
+      "observedFormats": [
+        12,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Binomial Distribution Pass Probability",
+        "Contingency Table Marginals & Probability",
+        "Continuous Joint PDF & Marginals",
+        "Normal Distribution Standardization"
+      ]
+    },
+    {
+      "slug": "programming-and-problem-solving",
+      "title": "Programming and Problem Solving",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210106",
+        "0707240106",
+        "TE7286"
+      ],
+      "distinctPaperCount": 3,
+      "totalFileRefs": 6,
+      "observedFormats": [
+        10,
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Debugging & Flowcharts",
+        "Functions and Modularity",
+        "Inheritance in OOP",
+        "Logical Reasoning & Premises"
+      ]
+    },
+    {
+      "slug": "sensors-and-microcontrollers",
+      "title": "Sensors and Microcontrollers",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210307",
+        "0707240307",
+        "TE7745"
+      ],
+      "distinctPaperCount": 3,
+      "totalFileRefs": 6,
+      "observedFormats": [
+        10,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Accelerometer & Piezoelectric Sensors",
+        "CO2 Gas Sensors",
+        "Digital Multimeter Measurements",
+        "IoT in Healthcare"
+      ]
+    },
+    {
+      "slug": "computer-networks",
+      "title": "Computer Networks",
+      "branches": [
+        "AIML",
+        "CSE"
+      ],
+      "codes": [
+        "0707210503",
+        "0707220510"
+      ],
+      "distinctPaperCount": 2,
+      "totalFileRefs": 2,
+      "observedFormats": [
+        12
+      ],
+      "latestMaxMarks": 12,
+      "topTopics": [
+        "7-Layer OSI Reference Model",
+        "Cyclic Redundancy Check (CRC)",
+        "Data Link Layer Services",
+        "Error Control (BEC vs FEC)"
+      ]
+    },
+    {
+      "slug": "database-concepts-for-data-science",
+      "title": "Database Concepts for Data Science",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "0707220305"
+      ],
+      "distinctPaperCount": 2,
+      "totalFileRefs": 2,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "E-R Diagram Design",
+        "MongoDB CRUD & Queries",
+        "Normalization & 3NF Checking",
+        "SQL & Relational Algebra"
+      ]
+    },
+    {
+      "slug": "design-and-analysis-of-algorithms",
+      "title": "Design and Analysis of Algorithms",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210505",
+        "T7909"
+      ],
+      "distinctPaperCount": 2,
+      "totalFileRefs": 3,
+      "observedFormats": [
+        10,
+        15
+      ],
+      "latestMaxMarks": 15,
+      "topTopics": [
+        "Frequency Table Analysis",
+        "0/1 Knapsack Dynamic Programming",
+        "Algorithm & Pseudocode Conventions",
+        "Asymptotic Notations"
+      ]
+    },
+    {
+      "slug": "fundamentals-of-quantum-physics",
+      "title": "Fundamentals of Quantum Physics",
+      "branches": [
+        "CSE"
+      ],
+      "codes": [
+        "0707210102"
+      ],
+      "distinctPaperCount": 2,
+      "totalFileRefs": 2,
+      "observedFormats": [
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Band Gaps & Solid Classification",
+        "E-k Diagram & Effective Mass",
+        "Hall Effect & Voltage Derivation",
+        "Hall Effect along X-Axis"
+      ]
+    },
+    {
+      "slug": "operating-systems",
+      "title": "Operating Systems",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210405",
+        "0707240405"
+      ],
+      "distinctPaperCount": 2,
+      "totalFileRefs": 3,
+      "observedFormats": [
+        20,
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Banker's Algorithm Safety Check",
+        "Process States & Diagram",
+        "Deadlock Necessary Conditions",
+        "Demand Paging & Thrashing"
+      ]
+    },
+    {
+      "slug": "programming-paradigm-and-problem-solving",
+      "title": "Programming Paradigm and Problem Solving",
+      "branches": [
+        "CSE"
+      ],
+      "codes": [
+        "0707210104"
+      ],
+      "distinctPaperCount": 2,
+      "totalFileRefs": 2,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Algorithm & Flowchart",
+        "Array Declaration & Memory",
+        "Array of Structures in C",
+        "Block Diagram of Computer"
+      ]
+    },
+    {
+      "slug": "ai-ethics",
+      "title": "AI Ethics",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "0707220509"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        15
+      ],
+      "latestMaxMarks": 15,
+      "topTopics": [
+        "Birth of AI & Dartmouth Conference",
+        "Black Boxes & Accountability",
+        "Central Concern of AI Ethics",
+        "Legal Social Economic Impacts"
+      ]
+    },
+    {
+      "slug": "computer-architecture-and-organisation",
+      "title": "Computer Architecture & Organisation",
+      "branches": [
+        "CSE"
+      ],
+      "codes": [
+        "0707210205"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Architectural Design Trade-offs",
+        "Computer System Definition",
+        "Control Unit Architecture & Block Diagram",
+        "Function of Control Unit"
+      ]
+    },
+    {
+      "slug": "critical-thinking",
+      "title": "Critical Thinking",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "T6732"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 3,
+      "observedFormats": [
+        10
+      ],
+      "latestMaxMarks": 10,
+      "topTopics": [
+        "Bloom's Taxonomy Learning Domains",
+        "Creative vs. Critical Thinking",
+        "Paul-Elder Elements of Thought",
+        "Paul-Elder Intellectual Traits"
+      ]
+    },
+    {
+      "slug": "cyber-security",
+      "title": "Cyber Security",
+      "branches": [
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707250307"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        20
+      ],
+      "latestMaxMarks": 20,
+      "topTopics": [
+        "CIA Triad & Active vs. Passive Attacks",
+        "IT Act 2000 Objectives & Features",
+        "IT Act Offences, Penalties & Adjudication",
+        "Symmetric vs. Asymmetric Cryptography & Hashing"
+      ]
+    },
+    {
+      "slug": "deep-learning",
+      "title": "Deep Learning",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "0707220503"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        15
+      ],
+      "latestMaxMarks": 15,
+      "topTopics": [
+        "Backpropagation Through Hidden Neurons",
+        "Chain Rule in Backpropagation",
+        "Forward Propagation Equations",
+        "Loss Functions (MSE vs. BCE)"
+      ]
+    },
+    {
+      "slug": "design-thinking",
+      "title": "Design Thinking",
+      "branches": [
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707250308"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        20
+      ],
+      "latestMaxMarks": 20,
+      "topTopics": [
+        "5-Stage Design Thinking Case Study",
+        "Creative Thinking Tools",
+        "Creative vs. Critical Thinking",
+        "Design Thinking Myths"
+      ]
+    },
+    {
+      "slug": "engineering-mathematics-iii",
+      "title": "Engineering Mathematics III",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210401",
+        "0707240401"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 2,
+      "observedFormats": [
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Cauchy's Integral & Residue Theorem",
+        "Cauchy's Integral Formula",
+        "Cauchy-Riemann Equations & Analyticity",
+        "Difference Equations via Z-Transform"
+      ]
+    },
+    {
+      "slug": "entrepreneurship-venture",
+      "title": "Entrepreneurship Venture",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "T2646"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        15
+      ],
+      "latestMaxMarks": 15,
+      "topTopics": [
+        "Entrepreneurship Definition & Entrepreneur vs. Intrapreneur",
+        "Four Stages of Entrepreneurship in Emerging Economies"
+      ]
+    },
+    {
+      "slug": "introduction-to-image-processing",
+      "title": "Introduction to Image Processing",
+      "branches": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210516",
+        "0707220518",
+        "0707240516"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 3,
+      "observedFormats": [
+        15
+      ],
+      "latestMaxMarks": 15,
+      "topTopics": [
+        "Histogram Equalization",
+        "Ideal, Butterworth & Gaussian Low-Pass Filters",
+        "Laplacian, Prewitt & Sobel Operators",
+        "Noise Models & Mean Restoration Filters"
+      ]
+    },
+    {
+      "slug": "java",
+      "title": "Java",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "T7499"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 2,
+      "observedFormats": [
+        10
+      ],
+      "latestMaxMarks": 10,
+      "topTopics": [
+        "1D Array Average & Clearing",
+        "Abstract Classes & Method Implementation",
+        "Class Design & Parameterized Constructors",
+        "Encapsulation & Abstraction"
+      ]
+    },
+    {
+      "slug": "microcontrollers-and-sensors",
+      "title": "Microcontrollers and Sensors",
+      "branches": [
+        "CSE"
+      ],
+      "codes": [
+        "0707210202"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "I2C Communication Protocol (Read vs. Write)",
+        "Inductive & Capacitive Proximity Sensors",
+        "IoT Conceptual Framework & Healthcare Application",
+        "NPN Transistor Operation & Configurations"
+      ]
+    },
+    {
+      "slug": "natural-language-processing",
+      "title": "Natural Language Processing",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "0707220505"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        12
+      ],
+      "latestMaxMarks": 12,
+      "topTopics": [
+        "Bag-of-Words (BoW) Model",
+        "NLTK POS Tagging",
+        "Natural vs. Formal Language & NLP Applications",
+        "Probabilistic Parsing vs. Shallow Parsing"
+      ]
+    },
+    {
+      "slug": "python-programming",
+      "title": "Python Programming",
+      "branches": [
+        "CSE"
+      ],
+      "codes": [
+        "0707210207"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Constructors & Class Design",
+        "Creating & Importing Packages",
+        "File Handling & Reading Directory Files",
+        "Lists, Tuples, Indexing & Slicing"
+      ]
+    },
+    {
+      "slug": "self-management-i",
+      "title": "Self Management I",
+      "branches": [
+        "CSE-AIML"
+      ],
+      "codes": [
+        "0707250208"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Body, Mind, Heart & Spirit Balance",
+        "Miracles of Creation & Life",
+        "Nature of Perception & Expectations",
+        "Positive Habits & Stress Management"
+      ]
+    },
+    {
+      "slug": "software-engineering",
+      "title": "Software Engineering",
+      "branches": [
+        "CSE"
+      ],
+      "codes": [
+        "0707210206"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Process Model Comparison",
+        "Requirement Engineering Process",
+        "Requirement Validation",
+        "SDLC Phases"
+      ]
+    },
+    {
+      "slug": "supervised-machine-learning",
+      "title": "Supervised Machine Learning",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "0707220404"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        60
+      ],
+      "latestMaxMarks": 60,
+      "topTopics": [
+        "Bias-Variance Trade-off Diagnosis",
+        "Confusion Matrix & Healthcare Metrics",
+        "Covariance vs Correlation Proof",
+        "Gradient Descent vs Normal Equation"
+      ]
+    },
+    {
+      "slug": "supervised-machine-learning-and-advances",
+      "title": "Supervised Machine Learning and Advances",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210501",
+        "0707240501"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 2,
+      "observedFormats": [
+        30
+      ],
+      "latestMaxMarks": 30,
+      "topTopics": [
+        "Covariance vs Correlation",
+        "Dependent vs Independent Variables",
+        "Gradient Descent Numerical Trace",
+        "Importance of Gradient Descent"
+      ]
+    },
+    {
+      "slug": "theory-of-computation",
+      "title": "Theory of Computation",
+      "branches": [
+        "CSE",
+        "CST"
+      ],
+      "codes": [
+        "0707210507",
+        "0707240507"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 2,
+      "observedFormats": [
+        24
+      ],
+      "latestMaxMarks": 24,
+      "topTopics": [
+        "DFA Definition & Construction",
+        "Epsilon-NFA to DFA Conversion",
+        "NFA Construction & String Trace",
+        "RE to Finite Automaton (Thompson's Construction)"
+      ]
+    },
+    {
+      "slug": "unsupervised-learning",
+      "title": "Unsupervised Learning",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "0707220406"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        45
+      ],
+      "latestMaxMarks": 45,
+      "topTopics": [
+        "Autoencoder vs GAN",
+        "CURE Clustering Advantages",
+        "DBSCAN Concepts & Failure Modes",
+        "Degree Matrix & Graph Laplacian in Spectral Clustering"
+      ]
+    },
+    {
+      "slug": "web-application-development",
+      "title": "Web Application Development",
+      "branches": [
+        "AIML"
+      ],
+      "codes": [
+        "0707220516"
+      ],
+      "distinctPaperCount": 1,
+      "totalFileRefs": 1,
+      "observedFormats": [
+        15
+      ],
+      "latestMaxMarks": 15,
+      "topTopics": [
+        "Bootstrap Definition & Syntax",
+        "Bootstrap Grid System & Program",
+        "CSS Definition & Syntax",
+        "HTML Definition & Syntax"
+      ]
+    }
+  ],
+  "fileToPaper": {
+    "1kX1rP2dIhesOGC7fEDTDAp9_85hQbdSm": {
+      "solutionFileId": "1kX1rP2dIhesOGC7fEDTDAp9_85hQbdSm",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "End-Sem",
+      "code": "0707220102",
+      "maximumMarks": 30
+    },
+    "1IIuXRSnU8UBzxZx-NfaOGh4xyl6EOp-n": {
+      "solutionFileId": "1kX1rP2dIhesOGC7fEDTDAp9_85hQbdSm",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "End-Sem",
+      "code": "0707220102",
+      "maximumMarks": 30
+    },
+    "1AarPciRFAqDLbjJjk22mRBIEqe-cXetj": {
+      "solutionFileId": "1AarPciRFAqDLbjJjk22mRBIEqe-cXetj",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7694",
+      "maximumMarks": 10
+    },
+    "1AnnSs6vIA4esUJYzEAbPZRPQuUr_Ui2w": {
+      "solutionFileId": "1AnnSs6vIA4esUJYzEAbPZRPQuUr_Ui2w",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "Backlog",
+      "code": "0707210102",
+      "maximumMarks": 45
+    },
+    "1_5Tk4lVvhwhWxfYNaIoCaTZEFFTE46Ml": {
+      "solutionFileId": "1AnnSs6vIA4esUJYzEAbPZRPQuUr_Ui2w",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "Backlog",
+      "code": "0707240202",
+      "maximumMarks": 45
+    },
+    "1UVdkzT7BDi6Uzckv78vaVeQ0r0WmgZhv": {
+      "solutionFileId": "1UVdkzT7BDi6Uzckv78vaVeQ0r0WmgZhv",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "End-Sem",
+      "code": "0707250102",
+      "maximumMarks": 30
+    },
+    "1S1-Mplih-dKXu3cK-QASIxR-8iF7-5xX": {
+      "solutionFileId": "1S1-Mplih-dKXu3cK-QASIxR-8iF7-5xX",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "Backlog",
+      "code": "0707250102",
+      "maximumMarks": 30
+    },
+    "1oxV-HsmsB1FrSKxrseB5n01qgEIqO2W2": {
+      "solutionFileId": "1oxV-HsmsB1FrSKxrseB5n01qgEIqO2W2",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7545",
+      "maximumMarks": 10
+    },
+    "1kl0NM36GCEEG5IDm6TXk0EMPeTupdhKw": {
+      "solutionFileId": "1kl0NM36GCEEG5IDm6TXk0EMPeTupdhKw",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "Backlog",
+      "code": "0707220102",
+      "maximumMarks": 30
+    },
+    "1J3MNCNGG-GLOeipB2Tf3n6AO-sUEtFEQ": {
+      "solutionFileId": "1J3MNCNGG-GLOeipB2Tf3n6AO-sUEtFEQ",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "End-Sem",
+      "code": "0707240202",
+      "maximumMarks": 45
+    },
+    "1KtMpGgpXOpayuM_a6z_z9QJRggrOfoFn": {
+      "solutionFileId": "1KtMpGgpXOpayuM_a6z_z9QJRggrOfoFn",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7694",
+      "maximumMarks": 10
+    },
+    "1R6DPvEiAcUH_kj0yW4W86ZrvcmqTWVyK": {
+      "solutionFileId": "1R6DPvEiAcUH_kj0yW4W86ZrvcmqTWVyK",
+      "subjectSlug": "chemistry",
+      "subjectTitle": "Chemistry",
+      "examType": "Backlog",
+      "code": "0707240202",
+      "maximumMarks": 45
+    },
+    "1gmWBDg97ItcITBSHriMq7OSdYBuU1xE0": {
+      "solutionFileId": "1gmWBDg97ItcITBSHriMq7OSdYBuU1xE0",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "End-Sem",
+      "code": "0707220204",
+      "maximumMarks": 45
+    },
+    "12L-fYuTYsCrhyz4CvxE75nPpnnfsasqH": {
+      "solutionFileId": "1gmWBDg97ItcITBSHriMq7OSdYBuU1xE0",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "End-Sem",
+      "code": "0707210206",
+      "maximumMarks": 45
+    },
+    "19dAGuEUVRRw_P-NdkxTdSiaY32WYXTNN": {
+      "solutionFileId": "1gmWBDg97ItcITBSHriMq7OSdYBuU1xE0",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "End-Sem",
+      "code": "0707240206",
+      "maximumMarks": 45
+    },
+    "1-k0LRLtaXfJOF9Lq5aQMZrFc5NLfVvz0": {
+      "solutionFileId": "1-k0LRLtaXfJOF9Lq5aQMZrFc5NLfVvz0",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7288",
+      "maximumMarks": 10
+    },
+    "1D_oqQT1iEF-sifqI8OWt4hCjxykjwD0f": {
+      "solutionFileId": "1D_oqQT1iEF-sifqI8OWt4hCjxykjwD0f",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Backlog",
+      "code": "0707210206",
+      "maximumMarks": 45
+    },
+    "1vC4_8l9QYkCZGd_O20JGaqQ0ZWM70KZ-": {
+      "solutionFileId": "1vC4_8l9QYkCZGd_O20JGaqQ0ZWM70KZ-",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Backlog",
+      "code": "0707210206",
+      "maximumMarks": 45
+    },
+    "1yRE5n1PR2DrHcTQICuL_aF00POVUKFUG": {
+      "solutionFileId": "1yRE5n1PR2DrHcTQICuL_aF00POVUKFUG",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "End-Sem",
+      "code": "0707250105",
+      "maximumMarks": 45
+    },
+    "1-lgigPgBY7A4-2Yu-qxYCnOAtQTA4CNQ": {
+      "solutionFileId": "1-lgigPgBY7A4-2Yu-qxYCnOAtQTA4CNQ",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Backlog",
+      "code": "0707250105",
+      "maximumMarks": 45
+    },
+    "18o6xzLhNTDV4Au95mFCzzz-NARLk3viU": {
+      "solutionFileId": "1-lgigPgBY7A4-2Yu-qxYCnOAtQTA4CNQ",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Backlog",
+      "code": "0707240206",
+      "maximumMarks": 45
+    },
+    "16EySRMoqnXPPrOD9RI8jBT7RfoV-wv1n": {
+      "solutionFileId": "16EySRMoqnXPPrOD9RI8jBT7RfoV-wv1n",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7288",
+      "maximumMarks": 10
+    },
+    "1qtTmslcOf00-WaSRGAdYR8CquDPPZa_y": {
+      "solutionFileId": "1qtTmslcOf00-WaSRGAdYR8CquDPPZa_y",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Backlog",
+      "code": "0707220204",
+      "maximumMarks": 45
+    },
+    "1EHcZ6f6te_j_OBbzUruE34sPkhAFM_kp": {
+      "solutionFileId": "1EHcZ6f6te_j_OBbzUruE34sPkhAFM_kp",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707240206",
+      "maximumMarks": 10
+    },
+    "1q_jUAsyXjqg3qNZgEOwrn3l6okWuabFD": {
+      "solutionFileId": "1q_jUAsyXjqg3qNZgEOwrn3l6okWuabFD",
+      "subjectSlug": "programming-in-c",
+      "subjectTitle": "Programming in C",
+      "examType": "Backlog",
+      "code": "0707240206",
+      "maximumMarks": 45
+    },
+    "17-UrtKNjsbr2MFytIDamZb0LO3Ab3-vF": {
+      "solutionFileId": "17-UrtKNjsbr2MFytIDamZb0LO3Ab3-vF",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "End-Sem",
+      "code": "0707210101",
+      "maximumMarks": 45
+    },
+    "1dzxrhNmNm71KyjNG8MfIi6NNToLQ1eNQ": {
+      "solutionFileId": "1dzxrhNmNm71KyjNG8MfIi6NNToLQ1eNQ",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7680",
+      "maximumMarks": 10
+    },
+    "1E463YxnKlldWmOOBt2PYH0ZSDNXFHMRK": {
+      "solutionFileId": "1dzxrhNmNm71KyjNG8MfIi6NNToLQ1eNQ",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7680",
+      "maximumMarks": 10
+    },
+    "1FgalVYx69LpQXTIcnCFsQPWHYI_GO8wC": {
+      "solutionFileId": "1FgalVYx69LpQXTIcnCFsQPWHYI_GO8wC",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "Backlog",
+      "code": "0707210101",
+      "maximumMarks": 45
+    },
+    "1p1ZYgnv0okcCxRMt_uSej8qqaR7-Dcde": {
+      "solutionFileId": "1p1ZYgnv0okcCxRMt_uSej8qqaR7-Dcde",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "Backlog",
+      "code": "0707210101",
+      "maximumMarks": 45
+    },
+    "1L8zKGdG0Je7aKn3WaefHc1Ld2GAvj_kr": {
+      "solutionFileId": "1L8zKGdG0Je7aKn3WaefHc1Ld2GAvj_kr",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "Backlog",
+      "code": "0707210101",
+      "maximumMarks": 45
+    },
+    "1XWtXUkWjJMV-FIonE2bB_Ezmny781Ubt": {
+      "solutionFileId": "1XWtXUkWjJMV-FIonE2bB_Ezmny781Ubt",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "End-Sem",
+      "code": "0707240101",
+      "maximumMarks": 45
+    },
+    "1Sm2-s2ABlgEo_tqafLN5I9ZfsbtTUP6f": {
+      "solutionFileId": "1Sm2-s2ABlgEo_tqafLN5I9ZfsbtTUP6f",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "Backlog",
+      "code": "0707240101",
+      "maximumMarks": 45
+    },
+    "1z1t_4JQmKYqmb96aRgNaXTaQGPrP3CCw": {
+      "solutionFileId": "1z1t_4JQmKYqmb96aRgNaXTaQGPrP3CCw",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "Backlog",
+      "code": "0707240101",
+      "maximumMarks": 45
+    },
+    "1FQYMWljb14WujBTuIrE1M4rjau4h5gew": {
+      "solutionFileId": "1FQYMWljb14WujBTuIrE1M4rjau4h5gew",
+      "subjectSlug": "mathematics-i",
+      "subjectTitle": "Mathematics I",
+      "examType": "Backlog",
+      "code": "0707240101",
+      "maximumMarks": 45
+    },
+    "1zXLFNL9DO8iBKmW66isz2d5gFDWM_lBM": {
+      "solutionFileId": "1zXLFNL9DO8iBKmW66isz2d5gFDWM_lBM",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "End-Sem",
+      "code": "0707210104",
+      "maximumMarks": 45
+    },
+    "1H5cqGyipRBavmHH1087N0U26cHwU8k_8": {
+      "solutionFileId": "1zXLFNL9DO8iBKmW66isz2d5gFDWM_lBM",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "End-Sem",
+      "code": "0707220104",
+      "maximumMarks": 45
+    },
+    "10plqwYU9twQcHelKn2Y7KAGaQ0dABJQS": {
+      "solutionFileId": "10plqwYU9twQcHelKn2Y7KAGaQ0dABJQS",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7540",
+      "maximumMarks": 10
+    },
+    "1BXniy_xmR3U2QriNQhWbFpRvHS78MfA2": {
+      "solutionFileId": "10plqwYU9twQcHelKn2Y7KAGaQ0dABJQS",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7540",
+      "maximumMarks": 10
+    },
+    "1yGkBXOczGgqN4exnHK59BX8pDtfhFCLb": {
+      "solutionFileId": "1yGkBXOczGgqN4exnHK59BX8pDtfhFCLb",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Backlog",
+      "code": "0707210104",
+      "maximumMarks": 45
+    },
+    "1jF8ALtKHvkJhpz-pUPEXBT49GR2WA2Br": {
+      "solutionFileId": "1yGkBXOczGgqN4exnHK59BX8pDtfhFCLb",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Backlog",
+      "code": "0707240204",
+      "maximumMarks": 45
+    },
+    "16ZPzYJIW1M7iApwXcX5Byw6t5yZNQJku": {
+      "solutionFileId": "16ZPzYJIW1M7iApwXcX5Byw6t5yZNQJku",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Backlog",
+      "code": "0707210104",
+      "maximumMarks": 45
+    },
+    "1eDBOUWDjh7iy6zmkpUSXHG1LEQQcm3dK": {
+      "solutionFileId": "1eDBOUWDjh7iy6zmkpUSXHG1LEQQcm3dK",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Backlog",
+      "code": "0707210104",
+      "maximumMarks": 45
+    },
+    "1DBWAKHskra7ZqmAd0abnJz1i_VIapwRL": {
+      "solutionFileId": "1eDBOUWDjh7iy6zmkpUSXHG1LEQQcm3dK",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Backlog",
+      "code": "0707240204",
+      "maximumMarks": 45
+    },
+    "1UXco7UcGGhpabDce7osOTzGjjl1uInEO": {
+      "solutionFileId": "1UXco7UcGGhpabDce7osOTzGjjl1uInEO",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Backlog",
+      "code": "0707220104",
+      "maximumMarks": 45
+    },
+    "1zuUta0jb4R4cOtNluvSxjQlULekhc8Zy": {
+      "solutionFileId": "1zuUta0jb4R4cOtNluvSxjQlULekhc8Zy",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "End-Sem",
+      "code": "0707240204",
+      "maximumMarks": 45
+    },
+    "1sCpcoKlSdiZ9-XIMekI8oV18pTCINRoM": {
+      "solutionFileId": "1sCpcoKlSdiZ9-XIMekI8oV18pTCINRoM",
+      "subjectSlug": "beee",
+      "subjectTitle": "Basic Electrical & Electronics Engineering",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707240204",
+      "maximumMarks": 10
+    },
+    "14MQK7_2z_V8-nGzdqOK0ssm97ZcSj6El": {
+      "solutionFileId": "14MQK7_2z_V8-nGzdqOK0ssm97ZcSj6El",
+      "subjectSlug": "linear-algebra",
+      "subjectTitle": "Linear Algebra",
+      "examType": "End-Sem",
+      "code": "0707210201",
+      "maximumMarks": 45
+    },
+    "1PknWDN91T8wJ2Sv9tox3yNq5NEr8GwAV": {
+      "solutionFileId": "1PknWDN91T8wJ2Sv9tox3yNq5NEr8GwAV",
+      "subjectSlug": "linear-algebra",
+      "subjectTitle": "Linear Algebra",
+      "examType": "End-Sem",
+      "code": "0707250101",
+      "maximumMarks": 45
+    },
+    "1otoY7ydMbZfHd2Fn79Io9KuWBs916dPk": {
+      "solutionFileId": "1otoY7ydMbZfHd2Fn79Io9KuWBs916dPk",
+      "subjectSlug": "linear-algebra",
+      "subjectTitle": "Linear Algebra",
+      "examType": "Backlog",
+      "code": "0707250101",
+      "maximumMarks": 45
+    },
+    "1UMrF-dwRwoPiRApQFRprE6dSzYef8_bl": {
+      "solutionFileId": "1UMrF-dwRwoPiRApQFRprE6dSzYef8_bl",
+      "subjectSlug": "linear-algebra",
+      "subjectTitle": "Linear Algebra",
+      "examType": "End-Sem",
+      "code": "0707220101",
+      "maximumMarks": 45
+    },
+    "1R82veUC-bfjJskmApj9KUMeFmgajgnlo": {
+      "solutionFileId": "1R82veUC-bfjJskmApj9KUMeFmgajgnlo",
+      "subjectSlug": "linear-algebra",
+      "subjectTitle": "Linear Algebra",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7697",
+      "maximumMarks": 10
+    },
+    "1zbK6oFMUnSWgntIl8zUm0P4EFbh4nHIA": {
+      "solutionFileId": "1zbK6oFMUnSWgntIl8zUm0P4EFbh4nHIA",
+      "subjectSlug": "linear-algebra",
+      "subjectTitle": "Linear Algebra",
+      "examType": "Backlog",
+      "code": "0707220101",
+      "maximumMarks": 45
+    },
+    "1cvLsBYtDGAp_aQei-XpzlrKsUN30FuVr": {
+      "solutionFileId": "1cvLsBYtDGAp_aQei-XpzlrKsUN30FuVr",
+      "subjectSlug": "linear-algebra",
+      "subjectTitle": "Linear Algebra",
+      "examType": "Backlog",
+      "code": "0707220101",
+      "maximumMarks": 45
+    },
+    "1LGLMxvl_wn4WDjKAlS-y2U1tJ-iZfIE6": {
+      "solutionFileId": "1LGLMxvl_wn4WDjKAlS-y2U1tJ-iZfIE6",
+      "subjectSlug": "linear-algebra",
+      "subjectTitle": "Linear Algebra",
+      "examType": "Backlog",
+      "code": "0707220101",
+      "maximumMarks": 45
+    },
+    "1lCnD1E6GzAYdKxQH6gL6OPfR-lZCkY65": {
+      "solutionFileId": "1lCnD1E6GzAYdKxQH6gL6OPfR-lZCkY65",
+      "subjectSlug": "calculus",
+      "subjectTitle": "Calculus",
+      "examType": "End-Sem",
+      "code": "0707210101",
+      "maximumMarks": 60
+    },
+    "1YXFKdadqoGPDuTQidmvoqh6d_XlQL6kE": {
+      "solutionFileId": "1YXFKdadqoGPDuTQidmvoqh6d_XlQL6kE",
+      "subjectSlug": "calculus",
+      "subjectTitle": "Calculus",
+      "examType": "Backlog",
+      "code": "0707210101",
+      "maximumMarks": 60
+    },
+    "1BWlD8x7VP_xXmKgRsRpezD52VVTsTND1": {
+      "solutionFileId": "1BWlD8x7VP_xXmKgRsRpezD52VVTsTND1",
+      "subjectSlug": "calculus",
+      "subjectTitle": "Calculus",
+      "examType": "End-Sem",
+      "code": "0707250201",
+      "maximumMarks": 45
+    },
+    "1lrpvjyM_42jtLRZHTrUkex2Lp4DD7Ias": {
+      "solutionFileId": "1lrpvjyM_42jtLRZHTrUkex2Lp4DD7Ias",
+      "subjectSlug": "calculus",
+      "subjectTitle": "Calculus",
+      "examType": "End-Sem",
+      "code": "0707220201",
+      "maximumMarks": 45
+    },
+    "1esquQ_r9RGATbffOsaufR56vOONL7QWY": {
+      "solutionFileId": "1esquQ_r9RGATbffOsaufR56vOONL7QWY",
+      "subjectSlug": "calculus",
+      "subjectTitle": "Calculus",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220201",
+      "maximumMarks": 15
+    },
+    "1FXhHltdN-hp5hJlCLBygsQPorut4cj3r": {
+      "solutionFileId": "1FXhHltdN-hp5hJlCLBygsQPorut4cj3r",
+      "subjectSlug": "calculus",
+      "subjectTitle": "Calculus",
+      "examType": "Backlog",
+      "code": "0707220201",
+      "maximumMarks": 45
+    },
+    "1Dm3xeO7N-FoWzMi94T-YlZhUc3OwkRg4": {
+      "solutionFileId": "1Dm3xeO7N-FoWzMi94T-YlZhUc3OwkRg4",
+      "subjectSlug": "calculus",
+      "subjectTitle": "Calculus",
+      "examType": "Backlog",
+      "code": "0707220201",
+      "maximumMarks": 45
+    },
+    "1QfwdX_W1f7EYpkFVyBaNyHeveFcWwf13": {
+      "solutionFileId": "1QfwdX_W1f7EYpkFVyBaNyHeveFcWwf13",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "End-Sem",
+      "code": "0707220206",
+      "maximumMarks": 30
+    },
+    "1u_BHsLmpKpKcyaKqVcSbp9BoJ-7yls_b": {
+      "solutionFileId": "1QfwdX_W1f7EYpkFVyBaNyHeveFcWwf13",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "End-Sem",
+      "code": "0707210204",
+      "maximumMarks": 30
+    },
+    "1U5FMc3rvHpwG3REc_a1VIkb3evuRclBl": {
+      "solutionFileId": "1U5FMc3rvHpwG3REc_a1VIkb3evuRclBl",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7383",
+      "maximumMarks": 10
+    },
+    "1-mK0zn08XGtzFvRcPhrQzy6_Z3WetX79": {
+      "solutionFileId": "1U5FMc3rvHpwG3REc_a1VIkb3evuRclBl",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7383",
+      "maximumMarks": 10
+    },
+    "14hfMZEPf9pNn3FvRdAo487nHIO1dAQUx": {
+      "solutionFileId": "14hfMZEPf9pNn3FvRdAo487nHIO1dAQUx",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "End-Sem",
+      "code": "0707240104",
+      "maximumMarks": 30
+    },
+    "1K1mR_4rIzCTliRozQUFUNEx_q9rkfZEs": {
+      "solutionFileId": "1K1mR_4rIzCTliRozQUFUNEx_q9rkfZEs",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7383",
+      "maximumMarks": 10
+    },
+    "1i9tyM4KhkB9NgWlKYnU_yffypNt_jNB6": {
+      "solutionFileId": "1i9tyM4KhkB9NgWlKYnU_yffypNt_jNB6",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "Backlog",
+      "code": "0707240104",
+      "maximumMarks": 30
+    },
+    "1yYswsWRRebWHTJX4DhoRDj-P2MUE5vLq": {
+      "solutionFileId": "1yYswsWRRebWHTJX4DhoRDj-P2MUE5vLq",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "Backlog",
+      "code": "0707240104",
+      "maximumMarks": 30
+    },
+    "1LC_85EgjGhLg8AbkQPTp6OnflaptNHwx": {
+      "solutionFileId": "1LC_85EgjGhLg8AbkQPTp6OnflaptNHwx",
+      "subjectSlug": "communication-skills",
+      "subjectTitle": "Communication Skills",
+      "examType": "Backlog",
+      "code": "0707240104",
+      "maximumMarks": 30
+    },
+    "1flAR37cOV5U1Rggfl_XmbkX6sgDS4MHp": {
+      "solutionFileId": "1flAR37cOV5U1Rggfl_XmbkX6sgDS4MHp",
+      "subjectSlug": "intro-to-ai-and-python",
+      "subjectTitle": "Introduction to AI & Python Programming",
+      "examType": "End-Sem",
+      "code": "0707250205",
+      "maximumMarks": 45
+    },
+    "1AKEZpLignBnYJX4Ev8rq40CNsCJegBXc": {
+      "solutionFileId": "1AKEZpLignBnYJX4Ev8rq40CNsCJegBXc",
+      "subjectSlug": "intro-to-ai-and-python",
+      "subjectTitle": "Introduction to AI & Python Programming",
+      "examType": "End-Sem",
+      "code": "0707220106",
+      "maximumMarks": 45
+    },
+    "1BVy-LoXZjKcSqBfHV5v971QYBxyaOqOL": {
+      "solutionFileId": "1BVy-LoXZjKcSqBfHV5v971QYBxyaOqOL",
+      "subjectSlug": "intro-to-ai-and-python",
+      "subjectTitle": "Introduction to AI & Python Programming",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TEE7093",
+      "maximumMarks": 10
+    },
+    "1Hz9zb6lLCh5esWi8tHQ5QA5ZmGx5LabY": {
+      "solutionFileId": "1Hz9zb6lLCh5esWi8tHQ5QA5ZmGx5LabY",
+      "subjectSlug": "intro-to-ai-and-python",
+      "subjectTitle": "Introduction to AI & Python Programming",
+      "examType": "Backlog",
+      "code": "0707220106",
+      "maximumMarks": 45
+    },
+    "1nuCJOZ5WEj505v8iy9aKt91jJu-qM9I3": {
+      "solutionFileId": "1nuCJOZ5WEj505v8iy9aKt91jJu-qM9I3",
+      "subjectSlug": "intro-to-ai-and-python",
+      "subjectTitle": "Introduction to AI & Python Programming",
+      "examType": "Backlog",
+      "code": "0707220106",
+      "maximumMarks": 45
+    },
+    "1qko9SxLlWOaqCSuUrwtNEqA-YriwPjtA": {
+      "solutionFileId": "1qko9SxLlWOaqCSuUrwtNEqA-YriwPjtA",
+      "subjectSlug": "intro-to-ai-and-python",
+      "subjectTitle": "Introduction to AI & Python Programming",
+      "examType": "Backlog",
+      "code": "0707220106",
+      "maximumMarks": 45
+    },
+    "1_6yG8AlTP3vrQtCxc4GbLK-2gpDuBBkw": {
+      "solutionFileId": "1_6yG8AlTP3vrQtCxc4GbLK-2gpDuBBkw",
+      "subjectSlug": "mathematics-ii",
+      "subjectTitle": "Mathematics II",
+      "examType": "End-Sem",
+      "code": "0707210201",
+      "maximumMarks": 60
+    },
+    "1ahzyXQ4c4ibZkC9LHUHInE9-uAPSA0k0": {
+      "solutionFileId": "1_6yG8AlTP3vrQtCxc4GbLK-2gpDuBBkw",
+      "subjectSlug": "mathematics-ii",
+      "subjectTitle": "Mathematics II",
+      "examType": "End-Sem",
+      "code": "0707240201",
+      "maximumMarks": 60
+    },
+    "1Jue42yprKufx5lDZiZ5F3scfoKauH7IG": {
+      "solutionFileId": "1Jue42yprKufx5lDZiZ5F3scfoKauH7IG",
+      "subjectSlug": "mathematics-ii",
+      "subjectTitle": "Mathematics II",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210201",
+      "maximumMarks": 15
+    },
+    "14ZXjKXoY6ZApiZFk1o8quzJmyI2o_eeH": {
+      "solutionFileId": "1Jue42yprKufx5lDZiZ5F3scfoKauH7IG",
+      "subjectSlug": "mathematics-ii",
+      "subjectTitle": "Mathematics II",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707240201",
+      "maximumMarks": 15
+    },
+    "1-SoekMXAuZSo0G0aPPMYiywWVnk5wVEY": {
+      "solutionFileId": "1-SoekMXAuZSo0G0aPPMYiywWVnk5wVEY",
+      "subjectSlug": "mathematics-ii",
+      "subjectTitle": "Mathematics II",
+      "examType": "Backlog",
+      "code": "0707210201",
+      "maximumMarks": 60
+    },
+    "1-KlJd_32yeGbBvTtNFpyhOdb0VyOvs3_": {
+      "solutionFileId": "1-KlJd_32yeGbBvTtNFpyhOdb0VyOvs3_",
+      "subjectSlug": "mathematics-ii",
+      "subjectTitle": "Mathematics II",
+      "examType": "Backlog",
+      "code": "0707210201",
+      "maximumMarks": 60
+    },
+    "1LB4G9vcMvbZXcFXBDKRMuGlhW97kV2il": {
+      "solutionFileId": "1LB4G9vcMvbZXcFXBDKRMuGlhW97kV2il",
+      "subjectSlug": "mathematics-ii",
+      "subjectTitle": "Mathematics II",
+      "examType": "Backlog",
+      "code": "0707240201",
+      "maximumMarks": 60
+    },
+    "1dkngdQ3bJywGThRD8r9ZokE2qCk0esn-": {
+      "solutionFileId": "1dkngdQ3bJywGThRD8r9ZokE2qCk0esn-",
+      "subjectSlug": "mathematics-ii",
+      "subjectTitle": "Mathematics II",
+      "examType": "Backlog",
+      "code": "0707240201",
+      "maximumMarks": 60
+    },
+    "1HljrmyB5Lmn5my9k9cVnGFidIZjy24Tx": {
+      "solutionFileId": "1HljrmyB5Lmn5my9k9cVnGFidIZjy24Tx",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "End-Sem",
+      "code": "0707210202",
+      "maximumMarks": 45
+    },
+    "170FIzM9t3YUhzy2z_BUQHW1xNEcAdn6v": {
+      "solutionFileId": "170FIzM9t3YUhzy2z_BUQHW1xNEcAdn6v",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7684",
+      "maximumMarks": 10
+    },
+    "16p3uqeplUl42ukX0iPpqEC8NU0jxh8T5": {
+      "solutionFileId": "16p3uqeplUl42ukX0iPpqEC8NU0jxh8T5",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "Backlog",
+      "code": "0707210202",
+      "maximumMarks": 45
+    },
+    "1coRGoWmAn1TzspQiDMPEsrCSvQgaCnYy": {
+      "solutionFileId": "16p3uqeplUl42ukX0iPpqEC8NU0jxh8T5",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "Backlog",
+      "code": "0707240102",
+      "maximumMarks": 45
+    },
+    "1zkW00o8lz5j_1XXR1rIr9k5t1MKJUeeW": {
+      "solutionFileId": "1zkW00o8lz5j_1XXR1rIr9k5t1MKJUeeW",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "Backlog",
+      "code": "0707210202",
+      "maximumMarks": 45
+    },
+    "1HbhKN4MonSLKBnrLHBhhzWcInmA8KzxA": {
+      "solutionFileId": "1zkW00o8lz5j_1XXR1rIr9k5t1MKJUeeW",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "End-Sem",
+      "code": "0707250204",
+      "maximumMarks": 45
+    },
+    "1THDdxrv6OwYSeehFffSRgpcf75I0Fq8b": {
+      "solutionFileId": "1zkW00o8lz5j_1XXR1rIr9k5t1MKJUeeW",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "Backlog",
+      "code": "0707240102",
+      "maximumMarks": 45
+    },
+    "1G9Lkf00AiRjU7uBR_rdJCNL-4-Sb3oXz": {
+      "solutionFileId": "1G9Lkf00AiRjU7uBR_rdJCNL-4-Sb3oXz",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "End-Sem",
+      "code": "0707240102",
+      "maximumMarks": 45
+    },
+    "1h1quVx_p4pnLV1Xl6WfnRedymM3ahR9a": {
+      "solutionFileId": "1h1quVx_p4pnLV1Xl6WfnRedymM3ahR9a",
+      "subjectSlug": "physics-for-computer-engineers",
+      "subjectTitle": "Physics for Computer Engineers",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7684",
+      "maximumMarks": 10
+    },
+    "1qM7myQduSoANcSkoz8zquS4PTKHYLlYL": {
+      "solutionFileId": "1qM7myQduSoANcSkoz8zquS4PTKHYLlYL",
+      "subjectSlug": "computer-organization",
+      "subjectTitle": "Computer Organization",
+      "examType": "End-Sem",
+      "code": "0707210302",
+      "maximumMarks": 45
+    },
+    "1I_WQQeBi4LcVbsDs7Fd4vcOHmTSYOUMT": {
+      "solutionFileId": "1I_WQQeBi4LcVbsDs7Fd4vcOHmTSYOUMT",
+      "subjectSlug": "computer-organization",
+      "subjectTitle": "Computer Organization",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210302",
+      "maximumMarks": 15
+    },
+    "1X3hNj7sa8Sb7FQo6cq7dnS18g5f7Q5So": {
+      "solutionFileId": "1I_WQQeBi4LcVbsDs7Fd4vcOHmTSYOUMT",
+      "subjectSlug": "computer-organization",
+      "subjectTitle": "Computer Organization",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210302",
+      "maximumMarks": 15
+    },
+    "12dDxIymcOtVFWmn1Q2Xk9alxMJhMhDcO": {
+      "solutionFileId": "12dDxIymcOtVFWmn1Q2Xk9alxMJhMhDcO",
+      "subjectSlug": "computer-organization",
+      "subjectTitle": "Computer Organization",
+      "examType": "Backlog",
+      "code": "0707210302",
+      "maximumMarks": 45
+    },
+    "15l_mgXF-GAYm690jqa8zLMsTeuQUK7x4": {
+      "solutionFileId": "15l_mgXF-GAYm690jqa8zLMsTeuQUK7x4",
+      "subjectSlug": "computer-organization",
+      "subjectTitle": "Computer Organization",
+      "examType": "End-Sem",
+      "code": "0707240302",
+      "maximumMarks": 45
+    },
+    "1VGBfIl_cN9TgYvHz9ukQRlWIKz-M_ncf": {
+      "solutionFileId": "1VGBfIl_cN9TgYvHz9ukQRlWIKz-M_ncf",
+      "subjectSlug": "computer-organization",
+      "subjectTitle": "Computer Organization",
+      "examType": "Backlog",
+      "code": "0707240302",
+      "maximumMarks": 45
+    },
+    "1-80h4FeaH97apNU7jHVU9_urjai3Nyuc": {
+      "solutionFileId": "1-80h4FeaH97apNU7jHVU9_urjai3Nyuc",
+      "subjectSlug": "data-structures",
+      "subjectTitle": "Data Structures",
+      "examType": "End-Sem",
+      "code": "0707210303",
+      "maximumMarks": 45
+    },
+    "1MmC4Hpal7u4riT70bGDNxmFp7ZwRtR8o": {
+      "solutionFileId": "1MmC4Hpal7u4riT70bGDNxmFp7ZwRtR8o",
+      "subjectSlug": "data-structures",
+      "subjectTitle": "Data Structures",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7960",
+      "maximumMarks": 10
+    },
+    "1ont46SH2yAuSlXlKhGqQmpIGKr0OsKho": {
+      "solutionFileId": "1MmC4Hpal7u4riT70bGDNxmFp7ZwRtR8o",
+      "subjectSlug": "data-structures",
+      "subjectTitle": "Data Structures",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7960",
+      "maximumMarks": 10
+    },
+    "1cVRTeDXT2rFdKVjQ5HgswrZ9Xcn0gAMU": {
+      "solutionFileId": "1cVRTeDXT2rFdKVjQ5HgswrZ9Xcn0gAMU",
+      "subjectSlug": "data-structures",
+      "subjectTitle": "Data Structures",
+      "examType": "Backlog",
+      "code": "0707210303",
+      "maximumMarks": 45
+    },
+    "1p0dJg1ofJlY6ZDfWnZQxnQ2BN1zOu59f": {
+      "solutionFileId": "1cVRTeDXT2rFdKVjQ5HgswrZ9Xcn0gAMU",
+      "subjectSlug": "data-structures",
+      "subjectTitle": "Data Structures",
+      "examType": "Backlog",
+      "code": "0707240303",
+      "maximumMarks": 45
+    },
+    "1TwRmYCQvib5fKDOWr-zXu32owDg2fonU": {
+      "solutionFileId": "1TwRmYCQvib5fKDOWr-zXu32owDg2fonU",
+      "subjectSlug": "data-structures",
+      "subjectTitle": "Data Structures",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210304",
+      "maximumMarks": 12
+    },
+    "1bEEtmdoQV38wD3qylqyC4nGTGEdpyV3c": {
+      "solutionFileId": "1bEEtmdoQV38wD3qylqyC4nGTGEdpyV3c",
+      "subjectSlug": "data-structures",
+      "subjectTitle": "Data Structures",
+      "examType": "End-Sem",
+      "code": "0707240303",
+      "maximumMarks": 45
+    },
+    "1ofnFThdbclis59ePtns2CRJIrRtfiLCi": {
+      "solutionFileId": "1ofnFThdbclis59ePtns2CRJIrRtfiLCi",
+      "subjectSlug": "discrete-mathematics-and-graph-theory",
+      "subjectTitle": "Discrete Mathematics & Graph Theory",
+      "examType": "End-Sem",
+      "code": "0707210301",
+      "maximumMarks": 60
+    },
+    "1frt_us4ahO37xfZuIEfSZuFEQLEOlFAG": {
+      "solutionFileId": "1frt_us4ahO37xfZuIEfSZuFEQLEOlFAG",
+      "subjectSlug": "discrete-mathematics-and-graph-theory",
+      "subjectTitle": "Discrete Mathematics & Graph Theory",
+      "examType": "Backlog",
+      "code": "0707210301",
+      "maximumMarks": 60
+    },
+    "1YxFEWkl9UfXptwTKkmfgqPa_teWDpWkf": {
+      "solutionFileId": "1frt_us4ahO37xfZuIEfSZuFEQLEOlFAG",
+      "subjectSlug": "discrete-mathematics-and-graph-theory",
+      "subjectTitle": "Discrete Mathematics & Graph Theory",
+      "examType": "Backlog",
+      "code": "0707240301",
+      "maximumMarks": 60
+    },
+    "14Av4keO1UolDyjDzByK9N4c3c2csUxxb": {
+      "solutionFileId": "14Av4keO1UolDyjDzByK9N4c3c2csUxxb",
+      "subjectSlug": "discrete-mathematics-and-graph-theory",
+      "subjectTitle": "Discrete Mathematics & Graph Theory",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210301",
+      "maximumMarks": 15
+    },
+    "1otIzQy7LIv6t5T6taquhqh5gaJkm0AZL": {
+      "solutionFileId": "1otIzQy7LIv6t5T6taquhqh5gaJkm0AZL",
+      "subjectSlug": "discrete-mathematics-and-graph-theory",
+      "subjectTitle": "Discrete Mathematics & Graph Theory",
+      "examType": "End-Sem",
+      "code": "0707220409",
+      "maximumMarks": 45
+    },
+    "178Z5S84rtoTUDPhGgR__-1QGbDIIV08e": {
+      "solutionFileId": "178Z5S84rtoTUDPhGgR__-1QGbDIIV08e",
+      "subjectSlug": "discrete-mathematics-and-graph-theory",
+      "subjectTitle": "Discrete Mathematics & Graph Theory",
+      "examType": "End-Sem",
+      "code": "0707240301",
+      "maximumMarks": 60
+    },
+    "1ce51TmTHuCsYbx3afEiwVGiijMC7MZQP": {
+      "solutionFileId": "1ce51TmTHuCsYbx3afEiwVGiijMC7MZQP",
+      "subjectSlug": "programming-paradigms",
+      "subjectTitle": "Programming Paradigms",
+      "examType": "End-Sem",
+      "code": "0707210305",
+      "maximumMarks": 45
+    },
+    "1LUE4gNr2W_n96N1J-ClMXaYnCtRevqp-": {
+      "solutionFileId": "1LUE4gNr2W_n96N1J-ClMXaYnCtRevqp-",
+      "subjectSlug": "programming-paradigms",
+      "subjectTitle": "Programming Paradigms",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7512",
+      "maximumMarks": 10
+    },
+    "1a1wx06JIV2jcVswXP1hPfqPqN8fVBTfA": {
+      "solutionFileId": "1LUE4gNr2W_n96N1J-ClMXaYnCtRevqp-",
+      "subjectSlug": "programming-paradigms",
+      "subjectTitle": "Programming Paradigms",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7512",
+      "maximumMarks": 10
+    },
+    "1YJxoUbP0jAuGWPB8ewIsA4ZXlMdRVQeD": {
+      "solutionFileId": "1YJxoUbP0jAuGWPB8ewIsA4ZXlMdRVQeD",
+      "subjectSlug": "programming-paradigms",
+      "subjectTitle": "Programming Paradigms",
+      "examType": "Backlog",
+      "code": "0707210305",
+      "maximumMarks": 45
+    },
+    "1QXcrRMrft-PZANgF2z_ghA2Wg2ZUgmL6": {
+      "solutionFileId": "1YJxoUbP0jAuGWPB8ewIsA4ZXlMdRVQeD",
+      "subjectSlug": "programming-paradigms",
+      "subjectTitle": "Programming Paradigms",
+      "examType": "Backlog",
+      "code": "0707240305",
+      "maximumMarks": 45
+    },
+    "1kPyN4niXNFniu7fAxx5Bz3oNFprkcp2L": {
+      "solutionFileId": "1kPyN4niXNFniu7fAxx5Bz3oNFprkcp2L",
+      "subjectSlug": "programming-paradigms",
+      "subjectTitle": "Programming Paradigms",
+      "examType": "End-Sem",
+      "code": "0707240305",
+      "maximumMarks": 45
+    },
+    "1jYy73D6tSudi6FqCpPYR-1xVasRyVWhb": {
+      "solutionFileId": "1jYy73D6tSudi6FqCpPYR-1xVasRyVWhb",
+      "subjectSlug": "statistics-and-probability",
+      "subjectTitle": "Statistics and Probability",
+      "examType": "End-Sem",
+      "code": "0707210209",
+      "maximumMarks": 45
+    },
+    "18hLRBYD_vQF2_qP2loZeEK_YeEwqEQnG": {
+      "solutionFileId": "1jYy73D6tSudi6FqCpPYR-1xVasRyVWhb",
+      "subjectSlug": "statistics-and-probability",
+      "subjectTitle": "Statistics and Probability",
+      "examType": "End-Sem",
+      "code": "0707240209",
+      "maximumMarks": 45
+    },
+    "1uWLag7jFTiTburyJFBGQrkABcG0ySGiu": {
+      "solutionFileId": "1uWLag7jFTiTburyJFBGQrkABcG0ySGiu",
+      "subjectSlug": "statistics-and-probability",
+      "subjectTitle": "Statistics and Probability",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210209",
+      "maximumMarks": 10
+    },
+    "1J5HQVsVX-ldOHyhwKExf9_MeO8oP4w4K": {
+      "solutionFileId": "1uWLag7jFTiTburyJFBGQrkABcG0ySGiu",
+      "subjectSlug": "statistics-and-probability",
+      "subjectTitle": "Statistics and Probability",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707240209",
+      "maximumMarks": 10
+    },
+    "1mU9QFUPWjTkSbyPfBcVDXAgjPatj-STp": {
+      "solutionFileId": "1mU9QFUPWjTkSbyPfBcVDXAgjPatj-STp",
+      "subjectSlug": "statistics-and-probability",
+      "subjectTitle": "Statistics and Probability",
+      "examType": "Backlog",
+      "code": "0707210209",
+      "maximumMarks": 45
+    },
+    "1wjsriDezlfs15m21lPVtmjRvjBXi7Y75": {
+      "solutionFileId": "1mU9QFUPWjTkSbyPfBcVDXAgjPatj-STp",
+      "subjectSlug": "statistics-and-probability",
+      "subjectTitle": "Statistics and Probability",
+      "examType": "Backlog",
+      "code": "0707240209",
+      "maximumMarks": 45
+    },
+    "1Km1Rq648tMyXAml3QqjN9wUfYWJlw8sX": {
+      "solutionFileId": "1Km1Rq648tMyXAml3QqjN9wUfYWJlw8sX",
+      "subjectSlug": "statistics-and-probability",
+      "subjectTitle": "Statistics and Probability",
+      "examType": "Backlog",
+      "code": "0707240209",
+      "maximumMarks": 45
+    },
+    "1AIkeeohOhAm48IJS0jHbIllKUHzljWXq": {
+      "solutionFileId": "1AIkeeohOhAm48IJS0jHbIllKUHzljWXq",
+      "subjectSlug": "statistics-for-data-science",
+      "subjectTitle": "Statistics for Data Science",
+      "examType": "End-Sem",
+      "code": "0707250202",
+      "maximumMarks": 60
+    },
+    "1SbeNmtJ7bdZu2WnG7CDcI_sp7tIzdCXw": {
+      "solutionFileId": "1AIkeeohOhAm48IJS0jHbIllKUHzljWXq",
+      "subjectSlug": "statistics-for-data-science",
+      "subjectTitle": "Statistics for Data Science",
+      "examType": "Backlog",
+      "code": "0707220209",
+      "maximumMarks": 60
+    },
+    "1VcuGyFfegfY7zwndVwr-OIpBTRhc0eVE": {
+      "solutionFileId": "1VcuGyFfegfY7zwndVwr-OIpBTRhc0eVE",
+      "subjectSlug": "statistics-for-data-science",
+      "subjectTitle": "Statistics for Data Science",
+      "examType": "End-Sem",
+      "code": "0707220209",
+      "maximumMarks": 60
+    },
+    "1YYpWGwnjfP4iMjmhAV8QRIiuPFmlR_p5": {
+      "solutionFileId": "1YYpWGwnjfP4iMjmhAV8QRIiuPFmlR_p5",
+      "subjectSlug": "statistics-for-data-science",
+      "subjectTitle": "Statistics for Data Science",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220209",
+      "maximumMarks": 15
+    },
+    "1TciQOsNcyZrZKjhrMCIC72CFiSfr0L-j": {
+      "solutionFileId": "1TciQOsNcyZrZKjhrMCIC72CFiSfr0L-j",
+      "subjectSlug": "statistics-for-data-science",
+      "subjectTitle": "Statistics for Data Science",
+      "examType": "Backlog",
+      "code": "0707220209",
+      "maximumMarks": 60
+    },
+    "1bnO2x2pacyk8EuoxS7wMC2xQ24FpU3Pk": {
+      "solutionFileId": "1bnO2x2pacyk8EuoxS7wMC2xQ24FpU3Pk",
+      "subjectSlug": "creative-thinking",
+      "subjectTitle": "Creative Thinking",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T6873",
+      "maximumMarks": 10
+    },
+    "1EJ1CGbkqjH7XrLWM0WI7xJQbURGyIHBi": {
+      "solutionFileId": "1EJ1CGbkqjH7XrLWM0WI7xJQbURGyIHBi",
+      "subjectSlug": "creative-thinking",
+      "subjectTitle": "Creative Thinking",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T6873",
+      "maximumMarks": 10
+    },
+    "1llpB5Ugiq2otfqNelhzYDQLh_4Y7aFg9": {
+      "solutionFileId": "1llpB5Ugiq2otfqNelhzYDQLh_4Y7aFg9",
+      "subjectSlug": "creative-thinking",
+      "subjectTitle": "Creative Thinking",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707240208",
+      "maximumMarks": 10
+    },
+    "19uzBHhcS3PSIlO6gU1qoyiCVAUBuXv18": {
+      "solutionFileId": "19uzBHhcS3PSIlO6gU1qoyiCVAUBuXv18",
+      "subjectSlug": "data-structures-and-algorithms",
+      "subjectTitle": "Data Structures and Algorithms",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707250302",
+      "maximumMarks": 12
+    },
+    "1uYFwejRgmyR25HZzvt2dINKUtVdEB9M9": {
+      "solutionFileId": "1uYFwejRgmyR25HZzvt2dINKUtVdEB9M9",
+      "subjectSlug": "data-structures-and-algorithms",
+      "subjectTitle": "Data Structures and Algorithms",
+      "examType": "End-Sem",
+      "code": "0707220302",
+      "maximumMarks": 45
+    },
+    "1M6WgRiQZ1GDHVm13ailn8dpzH2GrBatN": {
+      "solutionFileId": "1M6WgRiQZ1GDHVm13ailn8dpzH2GrBatN",
+      "subjectSlug": "data-structures-and-algorithms",
+      "subjectTitle": "Data Structures and Algorithms",
+      "examType": "Backlog",
+      "code": "0707220302",
+      "maximumMarks": 45
+    },
+    "1hBarHGBix8_jmefEzm0JjGynRSojmCQ0": {
+      "solutionFileId": "1hBarHGBix8_jmefEzm0JjGynRSojmCQ0",
+      "subjectSlug": "database-management-systems",
+      "subjectTitle": "Database Management Systems",
+      "examType": "End-Sem",
+      "code": "0707210403",
+      "maximumMarks": 45
+    },
+    "1Cph6JDYgqyqu6wiEZHOVx8h-S8Ln9bGh": {
+      "solutionFileId": "1hBarHGBix8_jmefEzm0JjGynRSojmCQ0",
+      "subjectSlug": "database-management-systems",
+      "subjectTitle": "Database Management Systems",
+      "examType": "End-Sem",
+      "code": "0707240403",
+      "maximumMarks": 45
+    },
+    "1SxxQSB9X9qaC0TTOJuQuVmSbGEwBU3yl": {
+      "solutionFileId": "1SxxQSB9X9qaC0TTOJuQuVmSbGEwBU3yl",
+      "subjectSlug": "database-management-systems",
+      "subjectTitle": "Database Management Systems",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210303",
+      "maximumMarks": 16
+    },
+    "1dUAI5I2rcmxwEhd2lCDmIyvWiJXITKZQ": {
+      "solutionFileId": "1dUAI5I2rcmxwEhd2lCDmIyvWiJXITKZQ",
+      "subjectSlug": "database-management-systems",
+      "subjectTitle": "Database Management Systems",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707250304",
+      "maximumMarks": 20
+    },
+    "1kM886xbdQkuM9xJZ-KRXBmEyTByzP_55": {
+      "solutionFileId": "1kM886xbdQkuM9xJZ-KRXBmEyTByzP_55",
+      "subjectSlug": "deld",
+      "subjectTitle": "Digital Electronics & Logic Design",
+      "examType": "End-Sem",
+      "code": "0707210103",
+      "maximumMarks": 30
+    },
+    "15ahsteTYWLpN48yaI0zLqeSDx_1JWxqB": {
+      "solutionFileId": "1kM886xbdQkuM9xJZ-KRXBmEyTByzP_55",
+      "subjectSlug": "deld",
+      "subjectTitle": "Digital Electronics & Logic Design",
+      "examType": "End-Sem",
+      "code": "0707250104",
+      "maximumMarks": 30
+    },
+    "18m-cpavrGUIlyRBW1AutXq7_bUjAEz26": {
+      "solutionFileId": "18m-cpavrGUIlyRBW1AutXq7_bUjAEz26",
+      "subjectSlug": "deld",
+      "subjectTitle": "Digital Electronics & Logic Design",
+      "examType": "Backlog",
+      "code": "0707210103",
+      "maximumMarks": 30
+    },
+    "1VYMa_6aEIvRPy-ERck1vy_xz6vimKPhY": {
+      "solutionFileId": "18m-cpavrGUIlyRBW1AutXq7_bUjAEz26",
+      "subjectSlug": "deld",
+      "subjectTitle": "Digital Electronics & Logic Design",
+      "examType": "Backlog",
+      "code": "0707250104",
+      "maximumMarks": 30
+    },
+    "1r9bIX5WwtxrerNweMsrhovkEW5zTH78J": {
+      "solutionFileId": "1r9bIX5WwtxrerNweMsrhovkEW5zTH78J",
+      "subjectSlug": "deld",
+      "subjectTitle": "Digital Electronics & Logic Design",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220502",
+      "maximumMarks": 30
+    },
+    "1xyvBZdF-zGGxEswHqVrl705jbdOugRRm": {
+      "solutionFileId": "1xyvBZdF-zGGxEswHqVrl705jbdOugRRm",
+      "subjectSlug": "physics",
+      "subjectTitle": "Physics",
+      "examType": "End-Sem",
+      "code": "0707220202",
+      "maximumMarks": 30
+    },
+    "1eKwnbmYLKM96vVatI7DWxR_GmW2iGEw_": {
+      "solutionFileId": "1eKwnbmYLKM96vVatI7DWxR_GmW2iGEw_",
+      "subjectSlug": "physics",
+      "subjectTitle": "Physics",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7540",
+      "maximumMarks": 10
+    },
+    "1Esb9kS7oxHn_xUkIHNwTgxrR1DOKN3Ca": {
+      "solutionFileId": "1Esb9kS7oxHn_xUkIHNwTgxrR1DOKN3Ca",
+      "subjectSlug": "physics",
+      "subjectTitle": "Physics",
+      "examType": "Backlog",
+      "code": "0707220202",
+      "maximumMarks": 30
+    },
+    "1fhWm1VHxLFuN1zIXMj1Mcs4pT0F-nDi8": {
+      "solutionFileId": "1fhWm1VHxLFuN1zIXMj1Mcs4pT0F-nDi8",
+      "subjectSlug": "probability-and-random-processes",
+      "subjectTitle": "Probability and Random Processes",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707250301",
+      "maximumMarks": 12
+    },
+    "1wDYiRcKfGzexdfZZcEGGMMabVAv6Qwli": {
+      "solutionFileId": "1wDYiRcKfGzexdfZZcEGGMMabVAv6Qwli",
+      "subjectSlug": "probability-and-random-processes",
+      "subjectTitle": "Probability and Random Processes",
+      "examType": "End-Sem",
+      "code": "0707220301",
+      "maximumMarks": 45
+    },
+    "1sdK08XTex4lrJSpl6GEb_WWRNgA4J9_Q": {
+      "solutionFileId": "1sdK08XTex4lrJSpl6GEb_WWRNgA4J9_Q",
+      "subjectSlug": "probability-and-random-processes",
+      "subjectTitle": "Probability and Random Processes",
+      "examType": "Backlog",
+      "code": "0707220301",
+      "maximumMarks": 45
+    },
+    "1-1lPc1h3cTT2UgEc_GY1No0RAOvVuUcg": {
+      "solutionFileId": "1-1lPc1h3cTT2UgEc_GY1No0RAOvVuUcg",
+      "subjectSlug": "programming-and-problem-solving",
+      "subjectTitle": "Programming and Problem Solving",
+      "examType": "End-Sem",
+      "code": "0707210106",
+      "maximumMarks": 30
+    },
+    "1uEEm9bccK82y4HVAmCQ2HJpMaUxXa_ke": {
+      "solutionFileId": "1-1lPc1h3cTT2UgEc_GY1No0RAOvVuUcg",
+      "subjectSlug": "programming-and-problem-solving",
+      "subjectTitle": "Programming and Problem Solving",
+      "examType": "End-Sem",
+      "code": "0707240106",
+      "maximumMarks": 30
+    },
+    "1pcafGrKledJ8Kv1OHBSaUXgPxpQCeELz": {
+      "solutionFileId": "1pcafGrKledJ8Kv1OHBSaUXgPxpQCeELz",
+      "subjectSlug": "programming-and-problem-solving",
+      "subjectTitle": "Programming and Problem Solving",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7286",
+      "maximumMarks": 10
+    },
+    "1rSMOaHLst_iwMqKPTxUPvUrO-itybljP": {
+      "solutionFileId": "1pcafGrKledJ8Kv1OHBSaUXgPxpQCeELz",
+      "subjectSlug": "programming-and-problem-solving",
+      "subjectTitle": "Programming and Problem Solving",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7286",
+      "maximumMarks": 10
+    },
+    "1B0KF7a5BceXXflCFUq_6DmbeHShsqSm-": {
+      "solutionFileId": "1pcafGrKledJ8Kv1OHBSaUXgPxpQCeELz",
+      "subjectSlug": "programming-and-problem-solving",
+      "subjectTitle": "Programming and Problem Solving",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7286",
+      "maximumMarks": 10
+    },
+    "12o5xKX10Ye_q8aKyBJouXjIkltGVj-gJ": {
+      "solutionFileId": "12o5xKX10Ye_q8aKyBJouXjIkltGVj-gJ",
+      "subjectSlug": "programming-and-problem-solving",
+      "subjectTitle": "Programming and Problem Solving",
+      "examType": "Backlog",
+      "code": "0707240106",
+      "maximumMarks": 30
+    },
+    "1sMy0N_itkIHGFiXYvsr5hbm6uv7UmTyL": {
+      "solutionFileId": "1sMy0N_itkIHGFiXYvsr5hbm6uv7UmTyL",
+      "subjectSlug": "sensors-and-microcontrollers",
+      "subjectTitle": "Sensors and Microcontrollers",
+      "examType": "End-Sem",
+      "code": "0707210307",
+      "maximumMarks": 45
+    },
+    "1T_5Eez_6OnI9Iwa3HZ3vU_zJTID4RPLm": {
+      "solutionFileId": "1sMy0N_itkIHGFiXYvsr5hbm6uv7UmTyL",
+      "subjectSlug": "sensors-and-microcontrollers",
+      "subjectTitle": "Sensors and Microcontrollers",
+      "examType": "End-Sem",
+      "code": "0707240307",
+      "maximumMarks": 45
+    },
+    "1wxKEY6eLarg54A5SYnjVP5t_1PDaU5w5": {
+      "solutionFileId": "1wxKEY6eLarg54A5SYnjVP5t_1PDaU5w5",
+      "subjectSlug": "sensors-and-microcontrollers",
+      "subjectTitle": "Sensors and Microcontrollers",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7745",
+      "maximumMarks": 10
+    },
+    "1VktdgxsBNLNvTFuThGHQw63ZO_LeXiv0": {
+      "solutionFileId": "1wxKEY6eLarg54A5SYnjVP5t_1PDaU5w5",
+      "subjectSlug": "sensors-and-microcontrollers",
+      "subjectTitle": "Sensors and Microcontrollers",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "TE7745",
+      "maximumMarks": 10
+    },
+    "1f71UsMnH31Gwm1OY0gbuIeXAlNNRA40p": {
+      "solutionFileId": "1f71UsMnH31Gwm1OY0gbuIeXAlNNRA40p",
+      "subjectSlug": "sensors-and-microcontrollers",
+      "subjectTitle": "Sensors and Microcontrollers",
+      "examType": "Backlog",
+      "code": "0707210307",
+      "maximumMarks": 45
+    },
+    "1hOytOkoL-rIGzy6hHx7FqfXUUGhRSGEQ": {
+      "solutionFileId": "1f71UsMnH31Gwm1OY0gbuIeXAlNNRA40p",
+      "subjectSlug": "sensors-and-microcontrollers",
+      "subjectTitle": "Sensors and Microcontrollers",
+      "examType": "Backlog",
+      "code": "0707240307",
+      "maximumMarks": 45
+    },
+    "1LmOLuW7vmbckquL-PjR2sLNU4rpiFvTn": {
+      "solutionFileId": "1LmOLuW7vmbckquL-PjR2sLNU4rpiFvTn",
+      "subjectSlug": "computer-networks",
+      "subjectTitle": "Computer Networks",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210503",
+      "maximumMarks": 12
+    },
+    "1VmS6-yFJEvGDrxvW0tMXQKwSSH1xRmXj": {
+      "solutionFileId": "1VmS6-yFJEvGDrxvW0tMXQKwSSH1xRmXj",
+      "subjectSlug": "computer-networks",
+      "subjectTitle": "Computer Networks",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220510",
+      "maximumMarks": 12
+    },
+    "1RYs8HpLD92kYjcgp-HNBNpwCoxv8uGR4": {
+      "solutionFileId": "1RYs8HpLD92kYjcgp-HNBNpwCoxv8uGR4",
+      "subjectSlug": "database-concepts-for-data-science",
+      "subjectTitle": "Database Concepts for Data Science",
+      "examType": "End-Sem",
+      "code": "0707220305",
+      "maximumMarks": 30
+    },
+    "1lK_z2Nq9ZzNIVsVQw1maad3mApEyvvPE": {
+      "solutionFileId": "1lK_z2Nq9ZzNIVsVQw1maad3mApEyvvPE",
+      "subjectSlug": "database-concepts-for-data-science",
+      "subjectTitle": "Database Concepts for Data Science",
+      "examType": "Backlog",
+      "code": "0707220305",
+      "maximumMarks": 30
+    },
+    "1yWWavgRizTfQEy573NlmMnmEshKizE3H": {
+      "solutionFileId": "1yWWavgRizTfQEy573NlmMnmEshKizE3H",
+      "subjectSlug": "design-and-analysis-of-algorithms",
+      "subjectTitle": "Design and Analysis of Algorithms",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210505",
+      "maximumMarks": 15
+    },
+    "1UPm1oQlWa-6uIySnp6wXu-aNyikiRvUw": {
+      "solutionFileId": "1yWWavgRizTfQEy573NlmMnmEshKizE3H",
+      "subjectSlug": "design-and-analysis-of-algorithms",
+      "subjectTitle": "Design and Analysis of Algorithms",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210505",
+      "maximumMarks": 15
+    },
+    "13FZr8zJhyAvi10Afmv1mE3peQmzPNLIx": {
+      "solutionFileId": "13FZr8zJhyAvi10Afmv1mE3peQmzPNLIx",
+      "subjectSlug": "design-and-analysis-of-algorithms",
+      "subjectTitle": "Design and Analysis of Algorithms",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7909",
+      "maximumMarks": 10
+    },
+    "1F1oZaoq0jEOHI6ViYufMQ1Hn5EjW_vAD": {
+      "solutionFileId": "1F1oZaoq0jEOHI6ViYufMQ1Hn5EjW_vAD",
+      "subjectSlug": "fundamentals-of-quantum-physics",
+      "subjectTitle": "Fundamentals of Quantum Physics",
+      "examType": "End-Sem",
+      "code": "0707210102",
+      "maximumMarks": 45
+    },
+    "1eaaDYSjh9KmRU8Hs1Ar6A09kJiHphdbX": {
+      "solutionFileId": "1eaaDYSjh9KmRU8Hs1Ar6A09kJiHphdbX",
+      "subjectSlug": "fundamentals-of-quantum-physics",
+      "subjectTitle": "Fundamentals of Quantum Physics",
+      "examType": "Backlog",
+      "code": "0707210102",
+      "maximumMarks": 45
+    },
+    "1mU6dDxOtGSpmt9UO9POBcMY2OVifS1Hn": {
+      "solutionFileId": "1mU6dDxOtGSpmt9UO9POBcMY2OVifS1Hn",
+      "subjectSlug": "operating-systems",
+      "subjectTitle": "Operating Systems",
+      "examType": "End-Sem",
+      "code": "0707210405",
+      "maximumMarks": 45
+    },
+    "1HRGOl6_ANCsO6AgFiu7KSOsgfOcRh6nM": {
+      "solutionFileId": "1mU6dDxOtGSpmt9UO9POBcMY2OVifS1Hn",
+      "subjectSlug": "operating-systems",
+      "subjectTitle": "Operating Systems",
+      "examType": "End-Sem",
+      "code": "0707240405",
+      "maximumMarks": 45
+    },
+    "1SIOuXY-YNCeOG27vusIZrb96v11TkvEI": {
+      "solutionFileId": "1SIOuXY-YNCeOG27vusIZrb96v11TkvEI",
+      "subjectSlug": "operating-systems",
+      "subjectTitle": "Operating Systems",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210405",
+      "maximumMarks": 20
+    },
+    "1aVgkFGKtaFknF8gyauo0TlNmiYoJoaex": {
+      "solutionFileId": "1aVgkFGKtaFknF8gyauo0TlNmiYoJoaex",
+      "subjectSlug": "programming-paradigm-and-problem-solving",
+      "subjectTitle": "Programming Paradigm and Problem Solving",
+      "examType": "End-Sem",
+      "code": "0707210104",
+      "maximumMarks": 30
+    },
+    "1JQnlSTgnVA3xfEt1d6KetX7ElvhdFp7J": {
+      "solutionFileId": "1JQnlSTgnVA3xfEt1d6KetX7ElvhdFp7J",
+      "subjectSlug": "programming-paradigm-and-problem-solving",
+      "subjectTitle": "Programming Paradigm and Problem Solving",
+      "examType": "Backlog",
+      "code": "0707210104",
+      "maximumMarks": 30
+    },
+    "1xOxkoQlmJgF9FyAiL6sVmHfSFRX6jpjp": {
+      "solutionFileId": "1xOxkoQlmJgF9FyAiL6sVmHfSFRX6jpjp",
+      "subjectSlug": "ai-ethics",
+      "subjectTitle": "AI Ethics",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220509",
+      "maximumMarks": 15
+    },
+    "1PAS7rrmyHQZaCINP4TVvAqZfovsdcGY5": {
+      "solutionFileId": "1PAS7rrmyHQZaCINP4TVvAqZfovsdcGY5",
+      "subjectSlug": "computer-architecture-and-organisation",
+      "subjectTitle": "Computer Architecture & Organisation",
+      "examType": "End-Sem",
+      "code": "0707210205",
+      "maximumMarks": 30
+    },
+    "18KxCacaI5E5ltpLqDkFl15blNyuu3IUk": {
+      "solutionFileId": "18KxCacaI5E5ltpLqDkFl15blNyuu3IUk",
+      "subjectSlug": "critical-thinking",
+      "subjectTitle": "Critical Thinking",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T6732",
+      "maximumMarks": 10
+    },
+    "1K_6vdWYyCfac7d4DFIR1tnF9mCdEDRaT": {
+      "solutionFileId": "18KxCacaI5E5ltpLqDkFl15blNyuu3IUk",
+      "subjectSlug": "critical-thinking",
+      "subjectTitle": "Critical Thinking",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T6732",
+      "maximumMarks": 10
+    },
+    "1TWt_3c0-1Vj_EH73EaPi9Ub-bdzbVUDD": {
+      "solutionFileId": "18KxCacaI5E5ltpLqDkFl15blNyuu3IUk",
+      "subjectSlug": "critical-thinking",
+      "subjectTitle": "Critical Thinking",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T6732",
+      "maximumMarks": 10
+    },
+    "1gbP6JYeSdzH0gGWw0_D0DISLzAZDGG5_": {
+      "solutionFileId": "1gbP6JYeSdzH0gGWw0_D0DISLzAZDGG5_",
+      "subjectSlug": "cyber-security",
+      "subjectTitle": "Cyber Security",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707250307",
+      "maximumMarks": 20
+    },
+    "1_1VJeK8PI4aDuDZuSEEOb-oo1bMJDZ0R": {
+      "solutionFileId": "1_1VJeK8PI4aDuDZuSEEOb-oo1bMJDZ0R",
+      "subjectSlug": "deep-learning",
+      "subjectTitle": "Deep Learning",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220503",
+      "maximumMarks": 15
+    },
+    "1jf1fg830PS9M4VzdEGbO1jymm3vznffD": {
+      "solutionFileId": "1jf1fg830PS9M4VzdEGbO1jymm3vznffD",
+      "subjectSlug": "design-thinking",
+      "subjectTitle": "Design Thinking",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707250308",
+      "maximumMarks": 20
+    },
+    "13yGQCJ0sWEARVxNWCtWUDMJsqemxCD_h": {
+      "solutionFileId": "13yGQCJ0sWEARVxNWCtWUDMJsqemxCD_h",
+      "subjectSlug": "engineering-mathematics-iii",
+      "subjectTitle": "Engineering Mathematics III",
+      "examType": "End-Sem",
+      "code": "0707210401",
+      "maximumMarks": 45
+    },
+    "1dg0Cp4XFkUKlnqlliAQb7_FxxLnW0c5N": {
+      "solutionFileId": "13yGQCJ0sWEARVxNWCtWUDMJsqemxCD_h",
+      "subjectSlug": "engineering-mathematics-iii",
+      "subjectTitle": "Engineering Mathematics III",
+      "examType": "End-Sem",
+      "code": "0707240401",
+      "maximumMarks": 45
+    },
+    "1vTQnLB2jFpEtzeZxpdMTGMlHlnuYifTd": {
+      "solutionFileId": "1vTQnLB2jFpEtzeZxpdMTGMlHlnuYifTd",
+      "subjectSlug": "entrepreneurship-venture",
+      "subjectTitle": "Entrepreneurship Venture",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T2646",
+      "maximumMarks": 15
+    },
+    "1yIfuhesNzBl16g6mwMFeJkNI-7C9MsED": {
+      "solutionFileId": "1yIfuhesNzBl16g6mwMFeJkNI-7C9MsED",
+      "subjectSlug": "introduction-to-image-processing",
+      "subjectTitle": "Introduction to Image Processing",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210516",
+      "maximumMarks": 15
+    },
+    "1MPX1dfB8VO8LeBXXEza_UayO_2DLp1tl": {
+      "solutionFileId": "1yIfuhesNzBl16g6mwMFeJkNI-7C9MsED",
+      "subjectSlug": "introduction-to-image-processing",
+      "subjectTitle": "Introduction to Image Processing",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220518",
+      "maximumMarks": 15
+    },
+    "1YWJsad2TBT530J6wnCh8uYINYWpanLVe": {
+      "solutionFileId": "1yIfuhesNzBl16g6mwMFeJkNI-7C9MsED",
+      "subjectSlug": "introduction-to-image-processing",
+      "subjectTitle": "Introduction to Image Processing",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707240516",
+      "maximumMarks": 15
+    },
+    "10yBqDmCJTzzOhU1Cg_weOJELGRibiOqg": {
+      "solutionFileId": "10yBqDmCJTzzOhU1Cg_weOJELGRibiOqg",
+      "subjectSlug": "java",
+      "subjectTitle": "Java",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7499",
+      "maximumMarks": 10
+    },
+    "1xI--wSFS6YIfJW4OjrNVfz_qq50P85jd": {
+      "solutionFileId": "10yBqDmCJTzzOhU1Cg_weOJELGRibiOqg",
+      "subjectSlug": "java",
+      "subjectTitle": "Java",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "T7499",
+      "maximumMarks": 10
+    },
+    "1hSCHwnQojw_weTzxa9s9GHLUqKEnmsaI": {
+      "solutionFileId": "1hSCHwnQojw_weTzxa9s9GHLUqKEnmsaI",
+      "subjectSlug": "microcontrollers-and-sensors",
+      "subjectTitle": "Microcontrollers and Sensors",
+      "examType": "End-Sem",
+      "code": "0707210202",
+      "maximumMarks": 30
+    },
+    "1F8CN5QrW5DFqaMRm0aELaJag5qVd9zGw": {
+      "solutionFileId": "1F8CN5QrW5DFqaMRm0aELaJag5qVd9zGw",
+      "subjectSlug": "natural-language-processing",
+      "subjectTitle": "Natural Language Processing",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220505",
+      "maximumMarks": 12
+    },
+    "15Ler09WcIbysrsu3AHvlFc2q5fdnVjFL": {
+      "solutionFileId": "15Ler09WcIbysrsu3AHvlFc2q5fdnVjFL",
+      "subjectSlug": "python-programming",
+      "subjectTitle": "Python Programming",
+      "examType": "End-Sem",
+      "code": "0707210207",
+      "maximumMarks": 30
+    },
+    "1zU0-wiVN-7J4C28qWkEEvcmB0JaL_4Fh": {
+      "solutionFileId": "1zU0-wiVN-7J4C28qWkEEvcmB0JaL_4Fh",
+      "subjectSlug": "self-management-i",
+      "subjectTitle": "Self Management I",
+      "examType": "End-Sem",
+      "code": "0707250208",
+      "maximumMarks": 30
+    },
+    "1_IGNv1OkDknf51Ez9iiUpJ_r_0eKWBji": {
+      "solutionFileId": "1_IGNv1OkDknf51Ez9iiUpJ_r_0eKWBji",
+      "subjectSlug": "software-engineering",
+      "subjectTitle": "Software Engineering",
+      "examType": "End-Sem",
+      "code": "0707210206",
+      "maximumMarks": 30
+    },
+    "1fd34CBQ4PUjTtbv3R_nrwCws-8R8DCNr": {
+      "solutionFileId": "1fd34CBQ4PUjTtbv3R_nrwCws-8R8DCNr",
+      "subjectSlug": "supervised-machine-learning",
+      "subjectTitle": "Supervised Machine Learning",
+      "examType": "End-Sem",
+      "code": "0707220404",
+      "maximumMarks": 60
+    },
+    "1tT7TdNe4yu4l-DC3kyI7svA3oq5SPVtu": {
+      "solutionFileId": "1tT7TdNe4yu4l-DC3kyI7svA3oq5SPVtu",
+      "subjectSlug": "supervised-machine-learning-and-advances",
+      "subjectTitle": "Supervised Machine Learning and Advances",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210501",
+      "maximumMarks": 30
+    },
+    "1X6o2oP10O4FJaNdBUT3tZ1dAnJ6NZdla": {
+      "solutionFileId": "1tT7TdNe4yu4l-DC3kyI7svA3oq5SPVtu",
+      "subjectSlug": "supervised-machine-learning-and-advances",
+      "subjectTitle": "Supervised Machine Learning and Advances",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707240501",
+      "maximumMarks": 30
+    },
+    "1rnQG-z4eKfTm1-t29Ac65SVJMY6ZryYJ": {
+      "solutionFileId": "1rnQG-z4eKfTm1-t29Ac65SVJMY6ZryYJ",
+      "subjectSlug": "theory-of-computation",
+      "subjectTitle": "Theory of Computation",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707210507",
+      "maximumMarks": 24
+    },
+    "1uXP3TkSC-C2skWUbfhUS-KmyoXmfHJN1": {
+      "solutionFileId": "1rnQG-z4eKfTm1-t29Ac65SVJMY6ZryYJ",
+      "subjectSlug": "theory-of-computation",
+      "subjectTitle": "Theory of Computation",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707240507",
+      "maximumMarks": 24
+    },
+    "1UJRzJqOIZMjfSA_IOjkTaXjHpiJfW6EN": {
+      "solutionFileId": "1UJRzJqOIZMjfSA_IOjkTaXjHpiJfW6EN",
+      "subjectSlug": "unsupervised-learning",
+      "subjectTitle": "Unsupervised Learning",
+      "examType": "End-Sem",
+      "code": "0707220406",
+      "maximumMarks": 45
+    },
+    "1Z7ihYy2qI8ysmvrbwxVwf9M61BVLnL1g": {
+      "solutionFileId": "1Z7ihYy2qI8ysmvrbwxVwf9M61BVLnL1g",
+      "subjectSlug": "web-application-development",
+      "subjectTitle": "Web Application Development",
+      "examType": "Mid-Sem (Unit Tests)",
+      "code": "0707220516",
+      "maximumMarks": 15
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "driveId": "1sdK08XTex4lrJSpl6GEb_WWRNgA4J9_Q",
+  "clusterId": "probability-and-random-processes_c3",
+  "subjectSlug": "probability-and-random-processes",
+  "subjectTitle": "Probability and Random Processes",
+  "courseTitle": "Probability and Random Processes",
+  "courseCode": "0707220301",
+  "examType": "Backlog",
+  "examDate": "2026-06-11",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary. Use of calculators is allowed, however sharing of the calculators is not allowed during the exam.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Probability & Bayes' Theorem",
+      "topic": "Union and Complement of Events",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "From the past experience, a stockbroker believes that under the current conditions of the economy, an investor will invest in risk-free bonds with probability $0.6$, will invest in risky asset with a probability of $0.15$. Calculate the probability that an investor will invest\na. In either risk free bond or risky asset. (2 Marks)\nb. In neither risk free bonds nor risky asset. (2 Marks)",
+      "solutionMarkdown": "Let $A$ be the event of investing in risk-free bonds ($P(A) = 0.6$) and $B$ be the event of investing in risky assets ($P(B) = 0.15$).\n\n*(Note: The joint probability $P(A \\cap B)$ is not explicitly printed in the problem. Under the standard **mutually exclusive** interpretation where an investor chooses one asset class, $P(A \\cap B) = 0$.)*\n\n### a. Either risk-free bond or risky asset: $P(A \\cup B)$ (2 Marks)\n- **Assuming mutually exclusive events ($P(A \\cap B) = 0$):**\n  $$P(A \\cup B) = P(A) + P(B) = 0.6 + 0.15 = 0.75$$\n- *(Note: If $A$ and $B$ were treated as independent, $P(A \\cap B) = 0.6 \\times 0.15 = 0.09$, giving $P(A \\cup B) = 0.6 + 0.15 - 0.09 = 0.66$.)*\n\n### b. Neither risk-free bonds nor risky asset: $P((A \\cup B)^c)$ (2 Marks)\n- **Under mutually exclusive events:**\n  $$P((A \\cup B)^c) = 1 - P(A \\cup B) = 1 - 0.75 = 0.25$$\n- *(Under independence: $1 - 0.66 = 0.34$.)*\n\n**Final Answer:** Assuming mutually exclusive investments, a. $P(A \\cup B) = 0.75$ and b. $P((A \\cup B)^c) = 0.25$ (or $0.66$ and $0.34$ if treated as independent).",
+      "commonMistakes": "Explicitly state your assumption regarding P(A intersect B) when only marginals P(A) and P(B) are printed, and compute part (b) directly as 1 - P(A union B)."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Probability & Bayes' Theorem",
+      "topic": "Bayes' Theorem Accident Probability",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "There are $2000$ autos, $4000$ taxis, and $6000$ buses in a city. A person can choose any one of these to go from one place to other. The probabilities of an accident involving an auto, taxi, or bus are $0.01$, $0.03$, and $0.15$ respectively. Given that the person met with an accident, find the probability that he chose an auto?",
+      "solutionMarkdown": "Total vehicles $= 2000 + 4000 + 6000 = 12000$. Let $E_1, E_2, E_3$ be choosing an auto, taxi, or bus respectively, and $A$ be the event of meeting with an accident:\n- **Prior probabilities:**\n  $$P(E_1) = \\frac{2000}{12000} = \\frac{1}{6},\\quad P(E_2) = \\frac{4000}{12000} = \\frac{2}{6},\\quad P(E_3) = \\frac{6000}{12000} = \\frac{3}{6}$$\n- **Conditional accident probabilities:**\n  $$P(A \\mid E_1) = 0.01,\\quad P(A \\mid E_2) = 0.03,\\quad P(A \\mid E_3) = 0.15$$\n\n### 1. Total Probability of an Accident $P(A)$\n$$P(A) = \\frac{1}{6}(0.01) + \\frac{2}{6}(0.03) + \\frac{3}{6}(0.15) = \\frac{0.01 + 0.06 + 0.45}{6} = \\frac{0.52}{6}$$\n\n### 2. Bayes' Theorem for $P(E_1 \\mid A)$\n$$P(E_1 \\mid A) = \\frac{P(E_1)P(A \\mid E_1)}{P(A)} = \\frac{\\frac{1}{6}(0.01)}{\\frac{0.52}{6}} = \\frac{0.01}{0.52} = \\frac{1}{52} \\approx 0.01923$$\n\n**Final Answer:** $P(\\text{auto} \\mid \\text{accident}) = \\frac{1}{52} \\approx 0.01923$.",
+      "commonMistakes": "Weight each accident rate by the vehicle fleet share (1/6, 2/6, 3/6) rather than assuming equal 1/3 priors."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Probability Distributions",
+      "topic": "Normal Distribution Standardization",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "$X$ is a normal variate with mean $30$ and standard deviation $5$. Find the probabilities that\ni. $26 \\le X \\le 40$, (2 Marks)\nii. $X \\ge 45$ (2 Marks)\niii. $|X - 30| > 5$ (3 Marks)\nGiven that $P(Z \\le 0.8) = 0.7881$, $P(Z \\le 2) = 0.9772$, $P(Z \\le 3) = 0.9987$, $P(Z \\ge 1) = 0.1587$.",
+      "solutionMarkdown": "Given $X \\sim N(\\mu = 30,\\, \\sigma^2 = 5^2)$, standardize via $Z = \\frac{X - 30}{5}$:\n\n### i. $P(26 \\le X \\le 40)$ (2 Marks)\n$$z_1 = \\frac{26 - 30}{5} = -0.8,\\qquad z_2 = \\frac{40 - 30}{5} = 2$$\nUsing $P(Z < -0.8) = 1 - P(Z \\le 0.8) = 1 - 0.7881 = 0.2119$:\n$$P(-0.8 \\le Z \\le 2) = P(Z \\le 2) - P(Z < -0.8) = 0.9772 - 0.2119 = 0.7653$$\n\n### ii. $P(X \\ge 45)$ (2 Marks)\n$$z = \\frac{45 - 30}{5} = 3$$\n$$P(X \\ge 45) = P(Z \\ge 3) = 1 - P(Z \\le 3) = 1 - 0.9987 = 0.0013$$\n\n### iii. $P(|X - 30| > 5)$ (3 Marks)\n$$P(|X - 30| > 5) = P\\left(\\left|\\frac{X - 30}{5}\\right| > 1\\right) = P(|Z| > 1) = P(Z > 1) + P(Z < -1)$$\nBy symmetry of $Z \\sim N(0,1)$, $P(Z < -1) = P(Z \\ge 1) = 0.1587$:\n$$P(|X - 30| > 5) = 2 \\times 0.1587 = 0.3174$$\n\n**Final Answer:** i. $0.7653$, ii. $0.0013$, iii. $0.3174$.",
+      "commonMistakes": "In (iii), remember |X - 30| > 5 covers BOTH tails (X < 25 and X > 35), giving 2 * P(Z >= 1) = 0.3174."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Probability Distributions",
+      "topic": "Exponential Distribution Mean Variance CDF",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The interval, $X$ seconds, between cars passing a point on a motorway follows an exponential distribution with probability density function $$f(x) = \\begin{cases} 2e^{-2x}, & x \\ge 0 \\\\ 0, & \\text{otherwise} \\end{cases}$$ i. Evaluate the mean and variance of $X$. (1 Marks)\nii. Find the cumulative distribution function. (1 Marks)\niii. Calculate the probability that the interval until the next car passes is between $1$ and $2$ seconds. (2 Marks)",
+      "solutionMarkdown": "Comparing $f(x) = 2e^{-2x}\\ (x \\ge 0)$ with $\\text{Exp}(\\lambda)$ gives rate parameter $\\lambda = 2$.\n\n### i. Mean and Variance of $X$ (1 Mark)\n$$\\mathbb{E}[X] = \\int_0^{\\infty} x (2e^{-2x})\\,dx = \\frac{1}{\\lambda} = \\frac{1}{2} = 0.5\\text{ s}$$\n$$\\text{Var}(X) = \\frac{1}{\\lambda^2} = \\frac{1}{4} = 0.25\\text{ s}^2$$\n\n### ii. Cumulative Distribution Function $F(x)$ (1 Mark)\nFor $x \\ge 0$:\n$$F(x) = \\int_0^x 2e^{-2t}\\,dt = \\big[-e^{-2t}\\big]_0^x = 1 - e^{-2x}$$\nHence:\n$$F(x) = \\begin{cases} 1 - e^{-2x}, & x \\ge 0 \\\\ 0, & x < 0 \\end{cases}$$\n\n### iii. Probability $P(1 \\le X \\le 2)$ (2 Marks)\n$$P(1 \\le X \\le 2) = F(2) - F(1) = (1 - e^{-4}) - (1 - e^{-2}) = e^{-2} - e^{-4}$$\n$$\\approx 0.135335 - 0.018316 \\approx 0.1170$$\n\n**Final Answer:** i. $\\text{Mean} = 0.5\\text{ s}$, $\\text{Variance} = 0.25\\text{ s}^2$; ii. $F(x) = 1 - e^{-2x}\\ (x \\ge 0)$, $0\\ (x < 0)$; iii. $e^{-2} - e^{-4} \\approx 0.1170$.",
+      "commonMistakes": "Define the CDF F(x) piecewise (explicitly stating F(x) = 0 for x < 0) and do not forget the negative sign in the exponential integral."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "topic": "Continuous Joint PDF & Marginals",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Let the joint probability density function for $(X, Y)$ be $$f(x, y) = \\begin{cases} \\dfrac{x + y}{2}, & x > 0,\\, y > 0,\\, 3x + y < 3 \\\\ 0, & \\text{otherwise} \\end{cases}$$ Then find the marginal probability distribution functions of $X$ and $Y$.",
+      "solutionMarkdown": "The domain is the triangle $x > 0,\\ y > 0,\\ 3x + y < 3$ ($0 < x < 1$ and $0 < y < 3$).\n\n### 1. Marginal Distribution of $X$ ($0 < x < 1$)\nIntegrating over $0 < y < 3 - 3x$:\n$$f_X(x) = \\int_0^{3-3x} \\frac{x + y}{2}\\,dy = \\frac{1}{2}\\left[xy + \\frac{y^2}{2}\\right]_0^{3-3x} = \\frac{1}{4}\\big[2x(3-3x) + (3-3x)^2\\big]$$\n$$= \\frac{1}{4}\\big[6x - 6x^2 + 9 - 18x + 9x^2\\big] = \\frac{3}{4}(x^2 - 4x + 3)\\quad (0 < x < 1,\\ 0\\text{ otherwise})$$\nThe corresponding marginal CDF is:\n$$F_X(x) = \\int_0^x \\frac{3}{4}(t^2 - 4t + 3)\\,dt = \\frac{x^3 - 6x^2 + 9x}{4}\\quad (0 < x < 1;\\ 0\\text{ for }x\\le 0,\\ 1\\text{ for }x\\ge 1)$$\n\n### 2. Marginal Distribution of $Y$ ($0 < y < 3$)\nIntegrating over $0 < x < \\frac{3-y}{3}$:\n$$f_Y(y) = \\int_0^{(3-y)/3} \\frac{x + y}{2}\\,dx = \\frac{1}{2}\\left[\\frac{x^2}{2} + xy\\right]_0^{(3-y)/3} = \\frac{1}{4}\\left[\\frac{(3-y)^2}{9} + \\frac{2y(3-y)}{3}\\right]$$\n$$= \\frac{9 - 6y + y^2 + 18y - 6y^2}{36} = \\frac{9 + 12y - 5y^2}{36}\\quad (0 < y < 3,\\ 0\\text{ otherwise})$$\nThe corresponding marginal CDF is:\n$$F_Y(y) = \\int_0^y \\frac{9 + 12t - 5t^2}{36}\\,dt = \\frac{27y + 18y^2 - 5y^3}{108}\\quad (0 < y < 3;\\ 0\\text{ for }y\\le 0,\\ 1\\text{ for }y\\ge 3)$$\n\n**Final Answer:** $f_X(x) = \\frac{3}{4}(x^2 - 4x + 3)$ for $0<x<1$ ($F_X(x)=\\frac{x^3-6x^2+9x}{4}$) and $f_Y(y) = \\frac{9 + 12y - 5y^2}{36}$ for $0<y<3$ ($F_Y(y)=\\frac{27y+18y^2-5y^3}{108}$).",
+      "commonMistakes": "Check that both marginal PDFs integrate to 1 over their respective intervals [0,1] and [0,3] to catch algebraic errors."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "topic": "Discrete Joint PMF & Probability",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Let $X$ denote the number of times a photocopy machine will malfunction: $0, 1, 2,$ or $3$ times, on any given month. Let $Y$ denote the number of times a technician is called on an emergency call. The joint probability mass function $p(x, y)$ is presented in the table below. Calculate $P(Y > X)$, and marginal distributions of $X$ and $Y$.\n\n| $Y \\backslash X$ | $0$ | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: | :---: |\n| **$0$** | $0.15$ | $0.30$ | $0.05$ | $0$ |\n| **$1$** | $0.05$ | $0.15$ | $0.05$ | $0.05$ |\n| **$2$** | $0$ | $0.05$ | $0.10$ | $0.05$ |",
+      "solutionMarkdown": "### 1. Marginal Distributions of $X$ and $Y$\nSum each column for $p_X(x)$ and each row for $p_Y(y)$:\n\n| $Y \\backslash X$ | $0$ | $1$ | $2$ | $3$ | **$p_Y(y)$** |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| **$0$** | $0.15$ | $0.30$ | $0.05$ | $0$ | **$0.50$** |\n| **$1$** | $0.05$ | $0.15$ | $0.05$ | $0.05$ | **$0.30$** |\n| **$2$** | $0$ | $0.05$ | $0.10$ | $0.05$ | **$0.20$** |\n| **$p_X(x)$** | **$0.20$** | **$0.50$** | **$0.20$** | **$0.10$** | **$1.00$** |\n\n- **Marginal PMF of $X$:** $p_X(0)=0.20,\\ p_X(1)=0.50,\\ p_X(2)=0.20,\\ p_X(3)=0.10$.\n- **Marginal PMF of $Y$:** $p_Y(0)=0.50,\\ p_Y(1)=0.30,\\ p_Y(2)=0.20$.\n\n### 2. Compute $P(Y > X)$\nPairs $(x, y)$ satisfying $y > x$ are $(0,1),\\ (0,2),\\ (1,2)$:\n$$P(Y > X) = p(0, 1) + p(0, 2) + p(1, 2) = 0.05 + 0 + 0.05 = 0.10$$\n\n**Final Answer:** $p_X = \\{0.20, 0.50, 0.20, 0.10\\}$, $p_Y = \\{0.50, 0.30, 0.20\\}$, and $P(Y > X) = 0.10$.",
+      "commonMistakes": "Note carefully that X labels the columns (0 to 3) and Y labels the rows (0 to 2) in this table, and exclude Y = X diagonal cells from strict inequality Y > X."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 10,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Markov Chains & Random Processes",
+      "topic": "Absorbing Markov Chain Absorption Probability",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "For a Markov chain with $6$ states, the transition state probability is given as:\n\n| States | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| **$1$** | $1$ | $0$ | $0$ | $0$ | $0$ | $0$ |\n| **$2$** | $0$ | $1$ | $0$ | $0$ | $0$ | $0$ |\n| **$3$** | $0.05$ | $0.05$ | $0.90$ | $0$ | $0$ | $0$ |\n| **$4$** | $0.10$ | $0.05$ | $0$ | $0.80$ | $0.05$ | $0$ |\n| **$5$** | $0.20$ | $0.10$ | $0$ | $0.05$ | $0.06$ | $0.05$ |\n| **$6$** | $0.10$ | $0.20$ | $0$ | $0$ | $0$ | $0.70$ |\n\nIf a customer is in state $6$, calculate the probability of eventual absorption in state $2$.",
+      "solutionMarkdown": "### 1. Classification of States & Note on Row 5\n- **Absorbing states:** States $1$ and $2$ ($P_{11} = 1$, $P_{22} = 1$).\n- **Transient states:** States $\\{3, 4, 5, 6\\}$.\n- *(Note: Row 5 prints $P_{55} = 0.06$, giving row sum $0.46$; clearly a typographic transposition of $0.60$, which makes row 5 sum to $1.00$. Crucially, from state $6$ the transitions are exclusively $P_{61}=0.10$, $P_{62}=0.20$, and $P_{66}=0.70$, so state $6$ never reaches state $5$—the absorption probability starting from state $6$ is completely independent of row 5.)*\n\n### 2. Canonical Form & Fundamental Matrix $N = (I - Q)^{-1}$\nOrdering states as $\\{1, 2 \\mid 3, 4, 5, 6\\}$ gives $P = \\begin{pmatrix} I_2 & 0 \\\\ R & Q \\end{pmatrix}$ where (with corrected stochastic entry $P_{55} = 0.60$):\n$$Q = \\begin{pmatrix} 0.90 & 0 & 0 & 0 \\\\ 0 & 0.80 & 0.05 & 0 \\\\ 0 & 0.05 & 0.60 & 0.05 \\\\ 0 & 0 & 0 & 0.70 \\end{pmatrix}, \\qquad R = \\begin{pmatrix} 0.05 & 0.05 \\\\ 0.10 & 0.05 \\\\ 0.20 & 0.10 \\\\ 0.10 & 0.20 \\end{pmatrix}$$\nSince row $4$ of $I - Q$ (corresponding to state $6$) has only the diagonal entry $1 - 0.70 = 0.30$ and zeros elsewhere, $(I - Q)^{-1}$ has row $4$ equal to $(0, 0, 0, \\frac{1}{0.30}) = (0, 0, 0, \\frac{10}{3})$.\n\n### 3. Absorption Probability $h_6 = B_{6,2}$ (First-Step Analysis)\nLet $h_i = P(\\text{eventual absorption in state } 2 \\mid X_0 = i)$. By boundary conditions, $h_1 = 0$ and $h_2 = 1$.\nFor state $6$:\n$$h_6 = P_{61} h_1 + P_{62} h_2 + P_{66} h_6$$\n$$h_6 = (0.10)(0) + (0.20)(1) + (0.70) h_6$$\n$$0.30\\, h_6 = 0.20 \\implies h_6 = \\frac{0.20}{0.30} = \\frac{2}{3} \\approx 0.6667$$\n*(Confirming via $B = N R$: $B_{6,2} = \\frac{1}{0.30} \\times 0.20 = \\frac{2}{3}$.)*\n\n**Final Answer:** The probability of eventual absorption in state $2$ starting from state $6$ is $\\frac{2}{3} \\approx 0.6667$.",
+      "commonMistakes": "Do not invert the entire 4x4 matrix blindly without noticing that state 6 only communicates with {1, 2, 6}, which gives h6 directly in one linear equation."
+    }
+  ]
+}

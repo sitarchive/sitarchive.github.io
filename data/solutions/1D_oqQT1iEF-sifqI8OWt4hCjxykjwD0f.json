@@ -1,0 +1,172 @@
+{
+  "driveId": "1D_oqQT1iEF-sifqI8OWt4hCjxykjwD0f",
+  "clusterId": "programming-in-c_c3",
+  "subjectSlug": "programming-in-c",
+  "subjectTitle": "Programming in C",
+  "courseTitle": "Programming in C (Nov 2025)",
+  "courseCode": "0707210206",
+  "examType": "Backlog",
+  "examDate": "2025-11-26",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All Questions Carry Equal Marks (5 questions x 3 marks)",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section - B",
+      "rule": "Answer all 5 questions (6 marks each)",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Looping Constructs",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "List different types of loops in C.",
+      "solutionMarkdown": "C provides **three** standard loop statements for repetitive execution, categorized by when the loop condition is evaluated:\n\n1. **Entry-Controlled Loops** (condition tested *before* each iteration; minimum $0$ runs):\n   - **`for` loop:** Best when the iteration count is known beforehand.\n     ```c\n     for (int i = 0; i < 5; i++) { printf(\"%d \", i); }\n     ```\n   - **`while` loop:** Best when repetition depends on a condition whose iteration count is unknown beforehand.\n     ```c\n     int i = 0;\n     while (i < 5) { printf(\"%d \", i++); }\n     ```\n2. **Exit-Controlled Loop** (condition tested *after* each iteration; minimum $1$ run):\n   - **`do-while` loop:** Guarantees the loop body executes at least once before evaluating the condition.\n     ```c\n     int i = 0;\n     do { printf(\"%d \", i++); } while (i < 5);\n     ```\n\n**Final Answer:** The three types of loops in C are `for` (entry-controlled), `while` (entry-controlled), and `do-while` (exit-controlled).",
+      "commonMistakes": "Classify loops clearly into entry-controlled (for, while) and exit-controlled (do-while) with brief syntax."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "String I/O (gets vs scanf)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "How does the gets() function differ from scanf() when reading strings?",
+      "solutionMarkdown": "Both `gets()` and `scanf(\"%s\", str)` read strings from standard input (`stdin`), but they handle whitespace and buffer safety differently:\n\n| Feature | `scanf(\"%s\", str)` | `gets(str)` |\n| :--- | :--- | :--- |\n| **Whitespace Handling** | **Stops at the first whitespace** (`' '`, `'\\t'`, or `'\\n'`); reads only a single word | **Reads spaces too**; reads characters until `'\\n'` (newline) or `EOF` |\n| **Newline Behavior** | Leaves trailing `'\\n'` in `stdin` input buffer | Consumes `'\\n'` and replaces it with `'\\0'` |\n| **Buffer Overflow Safety** | Can specify width limit (`scanf(\"%49s\", str)`) | **Unsafe** — performs no bounds checking (removed in **C11**; use `fgets()` instead) |\n\n**Example Input:** `\"Symbiosis Hyderabad\"`\n- `scanf(\"%s\", s);` stores only `\"Symbiosis\"`.\n- `gets(s);` (legacy) / `fgets(s, sizeof(s), stdin);` (modern safe standard) stores `\"Symbiosis Hyderabad\"`.\n\n**Final Answer:** `scanf(\"%s\", str)` stops reading at the first whitespace (single word), whereas `gets(str)` reads an entire line including spaces until newline—though `gets()` lacks bounds checking and is replaced by `fgets()` in modern C.",
+      "commonMistakes": "Mention both whitespace handling (gets reads spaces; scanf(\"%s\") stops at whitespace) and that gets() is unsafe and removed in C11 in favor of fgets()."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions & Recursion",
+      "topic": "Recursion & Applications",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is recursion in C?",
+      "solutionMarkdown": "**Recursion** in C is a programming technique in which a function calls **itself** (directly or indirectly) to solve a larger problem by breaking it down into smaller subproblems of the same form.\n\nEvery valid recursive function requires two components:\n1. **Base Case:** The terminating condition where no further recursive call is made (prevents infinite recursion / stack overflow).\n2. **Recursive Case:** The step that reduces the input toward the base case and calls the function again.\n\n**Example (Factorial $n! = n \\times (n-1)!$ with $0! = 1$):**\n```c\nlong factorial(int n) {\n    if (n <= 1) return 1;            // Base case\n    return n * factorial(n - 1);     // Recursive case\n}\n```\n\n**Final Answer:** Recursion is the process of a function calling itself to solve smaller subproblems until a terminating base case is reached.",
+      "commonMistakes": "Always mention the mandatory base case alongside the self-calling recursive step."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Structures & Unions",
+      "topic": "Structures Fundamentals & Arrays",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the advantage of using structures in C?",
+      "solutionMarkdown": "A **structure** (`struct`) is a user-defined composite data type that binds logically related variables of different types into a single unit.\n\n**Key Advantages:**\n1. **Heterogeneous Grouping:** Combines diverse fields (e.g., `int id`, `char name[40]`, `float salary`) in one entity, unlike arrays which hold only a single type.\n2. **Real-World Modeling & Clean Code:** Represents real entities (`Student`, `Employee`, `Date`) naturally, avoiding parallel unrelated arrays and simplifying function signatures (pass one `struct` instead of $5$ separate variables).\n3. **Direct Value Copy & Nested Composition:** Supports direct assignment (`e2 = e1`), arrays of structures (`struct Employee emp[50]`), and nested structures.\n\n**Final Answer:** Structures group heterogeneous related data into a single logical record, improving code organization, real-world data modeling, and maintainability.",
+      "commonMistakes": "Contrast grouping heterogeneous fields in one struct against maintaining disconnected parallel arrays."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 5: Pointers & Dynamic Memory Allocation",
+      "topic": "Dynamic Memory Allocation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the difference between malloc() and calloc()?",
+      "solutionMarkdown": "Both `malloc()` and `calloc()` are dynamic memory allocation functions declared in `<stdlib.h>` that allocate heap memory and return a `void *` pointer (or `NULL` on failure).\n\n| Feature | `malloc()` (Memory Allocation) | `calloc()` (Contiguous Allocation) |\n| :--- | :--- | :--- |\n| **Syntax** | `void *malloc(size_t size);` | `void *calloc(size_t num, size_t size);` |\n| **Arguments** | **1 argument:** total bytes required | **2 arguments:** number of blocks `num` and size of each block `size` |\n| **Initial Content** | **Uninitialized** (contains garbage values) | **Zero-initialized** (every byte set to $0$) |\n| **Performance** | Slightly faster (skips zeroing memory) | Slightly slower due to zero-initialization |\n\n**Example:**\n```c\nint *a = (int *)malloc(5 * sizeof(int));   // 20 bytes with garbage values\nint *b = (int *)calloc(5, sizeof(int));    // 20 bytes all initialized to 0\n```\n\n**Final Answer:** `malloc(size)` takes a single total-byte argument and leaves memory uninitialized, whereas `calloc(num, size)` takes block count and element size and initializes all allocated bytes to zero.",
+      "commonMistakes": "Include both differences: parameter signature (1 vs 2 arguments) and memory initialization (garbage vs zero-initialized)."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Operators in C",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe various types of operators in C with examples.",
+      "solutionMarkdown": "An **operator** in C is a symbol that instructs the compiler to perform a specific mathematical, relational, logical, or bitwise operation on one or more operands.\n\n### Main Categories of Operators in C\n1. **Arithmetic Operators (`+`, `-`, `*`, `/`, `%`):** Perform mathematical calculations. Note that integer division truncates fractional parts, and `%` (modulus) applies only to integers.\n   ```c\n   int a = 10, b = 3;\n   printf(\"%d %d\\n\", a / b, a % b); // Output: 3 1\n   ```\n2. **Relational Operators (`==`, `!=`, `>`, `<`, `>=`, `<=`):** Compare two values and evaluate to `1` (true) or `0` (false).\n   ```c\n   printf(\"%d\\n\", 10 > 3); // Output: 1\n   ```\n3. **Logical Operators (`&&`, `||`, `!`):** Combine or negate boolean conditions using short-circuit evaluation.\n   ```c\n   if (a > 0 && b > 0) printf(\"Both positive\\n\");\n   ```\n4. **Assignment Operators (`=`, `+=`, `-=`, `*=`, `/=`, `%=`):** Assign and update variable values.\n   ```c\n   a += 5; // Equivalent to a = a + 5 (a becomes 15)\n   ```\n5. **Increment / Decrement Operators (`++`, `--`):** Increase or decrease an operand by $1$ (prefix `++x` updates before use; postfix `x++` updates after use).\n6. **Bitwise Operators (`&`, `|`, `^`, `~`, `<<`, `>>`):** Manipulate individual bits of integer operands (e.g., `5 & 3` $\\implies 1$).\n7. **Conditional (Ternary) Operator (`? :`):** Compact 3-operand `if-else`: `max = (a > b) ? a : b;`.\n8. **Special Operators (`sizeof`, `&`, `*`, `,`):** Return byte size, address-of, pointer dereference, and comma sequencing.\n\n**Final Answer:** C operators span arithmetic (`+`, `%`), relational (`==`, `>`), logical (`&&`, `||`, `!`), assignment (`=`, `+=`), increment/decrement (`++`, `--`), bitwise (`&`, `|`, `<<`), ternary (`?:`), and special operators (`sizeof`, `&`, `*`).",
+      "commonMistakes": "Cover at least 5-6 operator categories cleanly with concrete C expressions and expected results."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "String Manipulation Programs",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a program in C to check if a given string is a palindrome.",
+      "solutionMarkdown": "A string is a **palindrome** if it reads the same forwards and backwards (e.g., `\"madam\"`, `\"level\"`). Using a two-pointer index approach compares characters from both ends inward in $O(n)$ time and $O(1)$ extra space.\n\n### Algorithm\n1. Read the string into `str`.\n2. Compute length $n$ (strip any trailing `'\\n'` if using `fgets()`).\n3. Initialize `left = 0`, `right = n - 1`, `isPalindrome = 1`.\n4. While `left < right`:\n   - If `str[left] != str[right]`, set `isPalindrome = 0` and `break`.\n   - Increment `left`, decrement `right`.\n5. Print whether the string is a palindrome.\n\n### C Program\n```c\n#include <stdio.h>\n#include <string.h>\n\nint main(void) {\n    char str[100];\n    printf(\"Enter a string: \");\n    scanf(\"%99s\", str);\n\n    int left = 0;\n    int right = (int)strlen(str) - 1;\n    int isPalindrome = 1;\n\n    while (left < right) {\n        if (str[left] != str[right]) {\n            isPalindrome = 0;\n            break;\n        }\n        left++;\n        right--;\n    }\n\n    if (isPalindrome)\n        printf(\"\\\"%s\\\" is a palindrome.\\n\", str);\n    else\n        printf(\"\\\"%s\\\" is not a palindrome.\\n\", str);\n\n    return 0;\n}\n```\n\n**Trace (`\"madam\"`):** `str[0] == str[4]` (`'m'`), `str[1] == str[3]` (`'a'`), `left == right` ($2$) $\\implies$ Palindrome.\n\n**Final Answer:** Comparing characters symmetrically from `left = 0` and `right = strlen(str) - 1` toward the center checks palindrome strings cleanly in $O(n)$ time and $O(1)$ extra space.",
+      "commonMistakes": "Remember that right starts at strlen(str) - 1 (not strlen(str), which points to '\\0'), and watch for non-standard functions like strrev() which are unavailable on GCC/Linux."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions & Recursion",
+      "topic": "Recursion & Applications",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss the advantages and disadvantages of recursion.",
+      "solutionMarkdown": "**Recursion** solves a problem by having a function invoke itself on progressively smaller inputs until a base case is reached.\n\n### Advantages of Recursion\n1. **Clean, Expressive Code:** Problems naturally defined by recurrence relations—such as factorial ($n!$), Fibonacci, Tower of Hanoi, Binary Search, and Tree/Graph traversals—translate directly into short, readable code.\n2. **Eliminates Explicit Manual Stacks:** The runtime call stack automatically tracks intermediate states and return addresses (e.g., during DFS or Quicksort).\n3. **Divide-and-Conquer Alignment:** Simplifies breaking problems into independent subproblems.\n\n### Disadvantages of Recursion\n1. **Higher Memory Overhead:** Every active call pushes a new stack frame (parameters, local variables, return address), giving $O(d)$ space complexity for recursion depth $d$ and risking **stack overflow** if depth is too large or the base case is missing.\n2. **Function Call Overhead:** Repeated stack frame creation and parameter copying make recursion slower than an equivalent `for`/`while` loop.\n3. **Redundant Recomputation:** Naive recursion (e.g., recursive Fibonacci $F(n) = F(n-1) + F(n-2)$) recomputes identical subproblems exponentially ($O(2^n)$) unless memoized.\n4. **Harder Tracing & Debugging:** Deep call chains require tracing multiple stack frames simultaneously.\n\n| Criterion | Recursion | Iteration |\n| :--- | :--- | :--- |\n| Memory usage | $O(\\text{depth})$ stack frames | $O(1)$ extra space |\n| Speed | Slower (call overhead) | Faster (no frame allocation) |\n| Clarity on trees/divide-conquer | Very high | Often requires an explicit stack |\n\n**Final Answer:** Recursion offers concise, intuitive solutions for self-similar and divide-and-conquer problems, at the cost of extra call-stack memory, function-call overhead, potential stack overflow, and redundant work without memoization.",
+      "commonMistakes": "Balance readability on naturally recursive problems against stack-frame memory overhead and stack overflow risk."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Structures & Unions",
+      "topic": "Nested Structures",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a C program to demonstrate structure within a structure (nested structure).",
+      "solutionMarkdown": "A **nested structure** is a structure declared inside—or used as a member of—another structure. It models hierarchical real-world relationships cleanly (e.g., an `Employee` having a `Date` of joining or an `Address`).\n\n### Memory & Access Pattern\nOuter members use one dot (`emp.name`), while inner structure members chain dot operators (`emp.doj.day`, `emp.doj.month`, `emp.doj.year`).\n\n### C Program Demonstrating Nested Structure\n```c\n#include <stdio.h>\n\nstruct Date {\n    int day;\n    int month;\n    int year;\n};\n\nstruct Employee {\n    int empId;\n    char name[50];\n    struct Date doj; // Nested structure member\n};\n\nint main(void) {\n    struct Employee e;\n\n    printf(\"Enter Employee ID and Name: \");\n    scanf(\"%d %49s\", &e.empId, e.name);\n\n    printf(\"Enter Date of Joining (dd mm yyyy): \");\n    scanf(\"%d %d %d\", &e.doj.day, &e.doj.month, &e.doj.year);\n\n    printf(\"\\n--- Employee Details ---\\n\");\n    printf(\"ID   : %d\\n\", e.empId);\n    printf(\"Name : %s\\n\", e.name);\n    printf(\"DOJ  : %02d-%02d-%04d\\n\", e.doj.day, e.doj.month, e.doj.year);\n\n    return 0;\n}\n```\n\n**Final Answer:** Embedding `struct Date doj;` inside `struct Employee` forms a nested structure whose inner members are accessed by chaining the dot operator (`e.doj.day`).",
+      "commonMistakes": "Define the inner structure before using it inside the outer structure, and access nested members using chained dot operators (e.doj.year)."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 5: Pointers & Dynamic Memory Allocation",
+      "topic": "Dangling Pointers & Safety",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is a dangling pointer? How can it be avoided? Explain with an example.",
+      "solutionMarkdown": "A **dangling pointer** is a pointer that holds the address of a memory location that has already been freed or whose scope has ended. Dereferencing it triggers **undefined behavior** (crashes, corrupted data, or security bugs).\n\n### How Dangling Pointers Occur\n1. **After `free()`:** Heap memory is released, but the pointer still retains the old address.\n2. **Returning Address of a Local Variable:** A function's local stack frame is destroyed when the function returns.\n3. **Out-of-Scope Block Variable:** A pointer points to a variable declared inside `{ ... }` after the block finishes.\n\n### How to Avoid Dangling Pointers\n1. **Set pointer to `NULL` immediately after `free(p)`** (`free(p); p = NULL;`) and check `if (p != NULL)` before dereferencing.\n2. **Never return `&localVar`** from a function; allocate on the heap with `malloc()` or use `static` / caller-provided buffers instead.\n\n### C Example (Demonstrating Cause & Safe Fix)\n```c\n#include <stdio.h>\n#include <stdlib.h>\n\nint main(void) {\n    int *ptr = (int *)malloc(sizeof(int));\n    if (ptr == NULL) return 1;\n\n    *ptr = 100;\n    printf(\"Value before free: %d\\n\", *ptr);\n\n    free(ptr);\n    // At this point, ptr is a DANGLING POINTER!\n    // printf(\"%d\", *ptr); // <-- Undefined behavior!\n\n    ptr = NULL; // Avoidance: nullify immediately after free()\n    if (ptr != NULL) {\n        printf(\"%d\\n\", *ptr);\n    } else {\n        printf(\"Pointer is safely NULL; dangling access prevented.\\n\");\n    }\n    return 0;\n}\n```\n\n**Final Answer:** A dangling pointer references deallocated or out-of-scope memory; avoid it by setting `ptr = NULL` right after `free(ptr)` and never returning addresses of local stack variables.",
+      "commonMistakes": "Show both how freeing memory leaves a dangling pointer and the exact fix (p = NULL;) after free(p)."
+    }
+  ]
+}

@@ -1,0 +1,1524 @@
+{
+  "slug": "beee",
+  "title": "Basic Electrical & Electronics Engineering",
+  "branches": [
+    "AIML",
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210104",
+    "0707220104",
+    "0707240204",
+    "T7540"
+  ],
+  "distinctPaperCount": 8,
+  "totalFileRefs": 12,
+  "observedFormats": [
+    10,
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "SIT Hyderabad's BEEE curriculum spans four core outcome units: DC/AC circuit analysis (dependent-source loops, equivalent resistance, phasors, and $Z_{in}$), electrical machines and transformers, semiconductor devices (PN/Zener diodes, rectifiers, and BJT biasing), and digital logic (number conversions, Boolean algebra, and NAND/NOR universal gate design). Across 8 distinct End-Sem, Backlog, and Unit Test papers, all questions are compulsory with a strong emphasis on recurring numerical templates and diagram-supported short theory.",
+  "units": [
+    {
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "summary": "Covers classification of circuit elements (active/passive, bilateral/unilateral), series-parallel resistance reduction, KVL/KCL nodal and loop analysis with dependent sources, complex phasor arithmetic, and AC steady-state input impedance.",
+      "keyFormulas": [
+        "$V = IR,\\quad \\sum V_{\\text{loop}} = 0,\\quad \\sum I_{\\text{node}} = 0$",
+        "$R_{\\text{series}} = \\sum R_i,\\quad \\frac{1}{R_{\\text{parallel}}} = \\sum \\frac{1}{R_i}$",
+        "$Z_R = R,\\quad Z_L = j\\omega L,\\quad Z_C = \\frac{1}{j\\omega C} = \\frac{-j}{\\omega C}$",
+        "$r\\angle\\theta = r(\\cos\\theta + j\\sin\\theta),\\quad r = \\sqrt{x^2 + y^2},\\quad \\theta = \\tan^{-1}(y/x)$"
+      ]
+    },
+    {
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "summary": "Covers construction and operating principles of DC generators and DC motors (commutator and brush functions), single-phase and three-phase induction motors (rotating magnetic field and capacitor starting), and ideal single-phase transformers.",
+      "keyFormulas": [
+        "$\\text{Faraday EMF: } e = Blv\\sin\\theta,\\quad \\text{Lorentz Force: } F = BIl\\sin\\theta$",
+        "$\\text{Synchronous Speed: } N_s = \\frac{120f}{P},\\quad \\text{Slip: } s = \\frac{N_s - N_r}{N_s},\\quad f_r = sf$",
+        "$\\text{Ideal Transformer: } \\frac{V_1}{V_2} = \\frac{N_1}{N_2} = \\frac{I_2}{I_1}$"
+      ]
+    },
+    {
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "summary": "Covers extrinsic P-type and N-type semiconductors, PN junction forward biasing, Zener vs. Avalanche breakdown and voltage regulation, half-wave/full-wave/bridge rectifiers with average and RMS metrics, and BJT configurations and current gain relations.",
+      "keyFormulas": [
+        "$\\text{HWR: } V_{dc} = \\frac{V_m}{\\pi},\\; \\eta_{\\max} = 40.6\\%,\\; \\gamma = 1.21$",
+        "$\\text{FWR: } V_{dc} = \\frac{2V_m}{\\pi},\\; V_{\\text{rms}} = \\frac{V_m}{\\sqrt{2}},\\; \\eta_{\\max} = 81.2\\%,\\; \\gamma = 0.482$",
+        "$\\text{Zener Regulator: } I_S = \\frac{V_{\\text{in}} - V_Z}{R_s} = I_Z + I_L,\\quad P_Z = V_Z I_Z$",
+        "$\\text{BJT: } I_E = I_C + I_B,\\; I_C = \\beta I_B,\\; \\alpha = \\frac{I_C}{I_E} = \\frac{\\beta}{\\beta + 1},\\; \\beta = \\frac{\\alpha}{1 - \\alpha}$"
+      ]
+    },
+    {
+      "unit": "Unit 4: Digital Logic & Number Systems",
+      "summary": "Covers binary, octal, decimal, and hexadecimal number conversions with verification, Boolean algebra identities (associative, distributive, absorption, De Morgan's laws), and universal gate realizations using only NAND or NOR gates.",
+      "keyFormulas": [
+        "$\\text{Base-}r\\text{ Value} = \\sum d_i r^i \\quad (r \\in \\{2, 8, 10, 16\\})$",
+        "$\\text{Boolean Distributive: } A(B+C)=AB+AC,\\quad A+BC=(A+B)(A+C)$",
+        "$\\text{Absorption: } A + AB = A,\\quad \\text{De Morgan: } \\overline{A+B} = \\bar{A}\\bar{B},\\; \\overline{AB} = \\bar{A}+\\bar{B}$"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "DC Loop & Nodal Analysis with Dependent Sources",
+      "seenInCount": 7,
+      "outOfDistinct": 8,
+      "notes": "Appears in all 6 End-Sem/Backlog papers (finding $i_o$, $V_x$, or $i$) plus Unit Test 1 (beee_c2 Q1a nodal currents/voltages).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Transformer Turns Ratio & Ideal Voltage/Current Relations",
+      "seenInCount": 6,
+      "outOfDistinct": 8,
+      "notes": "Every 45-mark End-Sem/Backlog paper includes a 2–3 mark turns-ratio numerical ($V_2$ or $I_2$), plus transformer working principle in beee_c5.",
+      "tier": "short"
+    },
+    {
+      "concept": "BJT Current Gain Parameters (α, β, IB, IC, IE)",
+      "seenInCount": 6,
+      "outOfDistinct": 8,
+      "notes": "All 6 End-Sem/Backlog papers ask to find $I_B$, $I_C$, or $I_E$ given $\\alpha$ or $\\beta$, often paired with CB/CE/CC configurations or current-controlled explanation.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Number System Conversions (Binary, Octal, Hex, Decimal)",
+      "seenInCount": 6,
+      "outOfDistinct": 8,
+      "notes": "All 6 End-Sem/Backlog papers test converting $(2\\text{F})_{16}$, $(101011)_2$, or $(1011)_2$ across bases for 4–6 marks.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Universal Gate Implementation (NAND / NOR)",
+      "seenInCount": 6,
+      "outOfDistinct": 8,
+      "notes": "Every End-Sem/Backlog paper asks for 5–6 mark diagrams implementing NOT, AND, or OR using only NAND or only NOR gates.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Rectifiers (Half-Wave, Full-Wave, Bridge & Comparison)",
+      "seenInCount": 5,
+      "outOfDistinct": 8,
+      "notes": "Tested in beee_c1, c2 (bridge), c3, c5, and c7, focusing on working diagrams, waveforms, efficiency, and ripple factor comparisons.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Zener Diode Characteristics, Breakdown & Voltage Regulation",
+      "seenInCount": 5,
+      "outOfDistinct": 8,
+      "notes": "Covers Zener vs. Avalanche breakdown (c1, c5), Zener forward/reverse bias behavior (c4, c6), and Zener voltage regulator action (c8).",
+      "tier": "short"
+    },
+    {
+      "concept": "Complex Phasor Arithmetic (Polar & Rectangular Forms)",
+      "seenInCount": 4,
+      "outOfDistinct": 8,
+      "notes": "Tested in beee_c1, c4, c5, and c6 for 4–5 marks involving polar addition, division, and fractional roots.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Boolean Algebra Simplification & Laws",
+      "seenInCount": 4,
+      "outOfDistinct": 8,
+      "notes": "Short 2–3 mark CO4 questions in beee_c1, c4, c5, and c6 testing associative/distributive laws and absorption simplifications.",
+      "tier": "short"
+    },
+    {
+      "concept": "DC Generator & DC Motor Principles and Parts",
+      "seenInCount": 5,
+      "outOfDistinct": 8,
+      "notes": "End-Sem/Backlog CO2 theory staples covering Faraday induction, Lorentz force, commutator action, and brush purpose (c1, c3, c4, c6, c7).",
+      "tier": "medium"
+    },
+    {
+      "concept": "AC Steady-State Input Impedance (Zin at given ω)",
+      "seenInCount": 3,
+      "outOfDistinct": 8,
+      "notes": "Tested in beee_c3, c7, and c8 (Unit Test 2) using series-parallel RLC networks at $\\omega = 10$ or $50\\text{ rad/s}$.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Induction Motor Rotating Magnetic Field & Capacitor Start",
+      "seenInCount": 3,
+      "outOfDistinct": 8,
+      "notes": "Tested in beee_c3, c5 (3-phase RMF), and c7 (single-phase induction motor parts and starting capacitor significance).",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "beee_c1",
+      "representativeDriveId": "1zXLFNL9DO8iBKmW66isz2d5gFDWM_lBM",
+      "driveIds": [
+        "1zXLFNL9DO8iBKmW66isz2d5gFDWM_lBM",
+        "1H5cqGyipRBavmHH1087N0U26cHwU8k_8"
+      ],
+      "branchesCovered": [
+        "AIML",
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "End-Sem",
+      "courseTitle": "Basic Electrical and Electronics Engineering",
+      "courseCode": "0707210104",
+      "examDate": "2024-12-18",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use non-programmable scientific calculator only.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "DC Dependent Source Analysis",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Find $i_o$ for the following circuit diagram.",
+          "solutionMarkdown": "Let us analyze the single-loop circuit shown below:\n\n```text\n         i_o       4 Ω\n     +--->----[\\/\\/\\/]----+\n     |                    |\n   ( + )                 /+\\\n36 V |                  <   > 5 i_o\n   ( - )                 \\-/\n     |                    |\n     +--------------------+\n```\n\n**Step 1: Identify the loop current and dependent source**\n- A single closed loop carries the clockwise current $i_o$.\n- The independent voltage source provides $36\\text{ V}$ (rising from $-$ to $+$ in the clockwise direction).\n- The dependent voltage source has value $5i_o$ (with $+$ at the top and $-$ at the bottom, so traversing clockwise from top to bottom represents a voltage drop).\n\n**Step 2: Apply Kirchhoff's Voltage Law (KVL) clockwise around the loop**\n$$\\sum V = 0 \\implies +36 - 4 i_o - 5 i_o = 0$$\n\n**Step 3: Solve for $i_o$**\n$$36 - 9 i_o = 0$$\n$$9 i_o = 36 \\implies i_o = \\frac{36}{9} = 4\\text{ A}$$\n\n**Step 4: Power-Balance Check**\n- Power supplied by the $36\\text{ V}$ source: $P_{\\text{sup}} = 36 \\times 4 = 144\\text{ W}$\n- Power absorbed by the $4\\,\\Omega$ resistor: $P_R = i_o^2 R = 4^2 \\times 4 = 64\\text{ W}$\n- Power absorbed by the dependent source ($V_{\\text{dep}} = 5i_o = 20\\text{ V}$): $P_{\\text{dep}} = 20 \\times 4 = 80\\text{ W}$\n- Total absorbed $= 64 + 80 = 144\\text{ W}$ (balanced).\n\n**Final Answer:** $i_o = 4\\text{ A}$.",
+          "commonMistakes": "Do not treat the dependent source $5i_o$ as an open circuit or flip its polarity; moving from $+$ to $-$ clockwise is a $-5i_o$ voltage drop."
+        },
+        {
+          "qNo": "Q2",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Complex Phasor Arithmetic",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Calculate these complex numbers and express your results in rectangular form: $\\frac{15\\angle 45^\\circ}{3 - j4} + j2$",
+          "solutionMarkdown": "We need to evaluate $\\dfrac{15\\angle 45^\\circ}{3 - j4} + j2$ and express the result in rectangular form.\n\n**Step 1: Convert the denominator $3 - j4$ to polar form**\n$$|3 - j4| = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = 5$$\n$$\\theta = \\tan^{-1}\\left(\\frac{-4}{3}\\right) \\approx -53.1301^\\circ$$\nThus, $3 - j4 = 5\\angle -53.1301^\\circ$.\n\n**Step 2: Perform the division in polar form**\n$$\\frac{15\\angle 45^\\circ}{5\\angle -53.1301^\\circ} = \\frac{15}{5}\\angle\\big(45^\\circ - (-53.1301^\\circ)\\big) = 3\\angle 98.1301^\\circ$$\n\n**Step 3: Convert $3\\angle 98.1301^\\circ$ to rectangular form**\n$$3\\cos(98.1301^\\circ) + j3\\sin(98.1301^\\circ) = -0.4243 + j2.9698$$\n\n*(Algebraic check: $\\frac{15(0.7071+j0.7071)(3+j4)}{25} = \\frac{3}{5\\sqrt{2}}(-1+j7) = -0.4243 + j2.9698$.)*\n\n**Step 4: Add $j2$**\n$$(-0.4243 + j2.9698) + j2 = -0.4243 + j4.9698$$\n\n**Final Answer:** $-0.424 + j4.970$.",
+          "commonMistakes": "Divide in polar form first (subtracting the denominator angle $-53.13^\\circ$ turns it into $+53.13^\\circ$) before converting to rectangular form to add $j2$."
+        },
+        {
+          "qNo": "Q3",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "DC Motor Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is a DC Motor? Explain the basic working principle of a DC Motor",
+          "solutionMarkdown": "**Definition:**\nA **DC Motor** is an electrical machine that converts **direct current (DC) electrical energy** into **mechanical rotational energy**.\n\n**Basic Working Principle:**\nIt operates on the **Lorentz force principle**: whenever a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force:\n$$F = B I l \\sin\\theta$$\nThe direction of this force is given by **Fleming's Left-Hand Rule**.\n\n**Step-by-step Operation:**\n1. A DC supply feeds current through stationary **carbon brushes** into the rotating **split-ring commutator** and armature conductors.\n2. The field poles on the stator produce a constant magnetic field between the North and South poles.\n3. Conductors under the North pole carry current in one direction and experience a tangential force in one sense, while conductors under the South pole carry current in the opposite direction and experience a force in the opposite tangential sense, producing a continuous **electromagnetic torque** ($T \\propto \\Phi I_a$).\n4. Every half-revolution, the commutator reverses the current in each coil as it crosses the neutral axis, ensuring the force under each pole always acts in the same rotational direction.\n5. As the armature spins, a **back EMF** ($E_b = \\frac{\\Phi Z N P}{60 A}$) is induced, satisfying $V = E_b + I_a R_a$.\n\n**Final Answer:** A DC motor converts DC electrical energy to mechanical rotation via the Lorentz force ($F = BIl$, Fleming's Left-Hand Rule), using a commutator to maintain unidirectional torque.",
+          "commonMistakes": "Mention Fleming's Left-Hand Rule ($F = BIl$) and explain the commutator's role in reversing coil current so torque remains unidirectional."
+        },
+        {
+          "qNo": "Q4",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "DC Generator Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the main parts of a DC generator? Explain the role of the brush in a DC generator?",
+          "solutionMarkdown": "**Main Parts of a DC Generator:**\n1. **Yoke (Outer Frame):** Supports the poles mechanically and provides a return path for magnetic flux.\n2. **Field Poles & Field Winding:** Stationary electromagnets producing the main magnetic flux.\n3. **Armature Core & Winding:** Laminated cylindrical rotor carrying copper conductors in which EMF is induced.\n4. **Commutator:** Split copper segments insulated by mica that convert internal alternating EMF into unidirectional DC at the output.\n5. **Brushes & Brush Holders:** Stationary carbon/graphite blocks pressed against the commutator by springs.\n6. **Shaft & Bearings:** Mechanical drive shaft coupled to the prime mover.\n\n**Role of the Brush in a DC Generator:**\n- **Current Collection:** Brushes collect unidirectional DC current from the rotating commutator segments and deliver it to the stationary external load circuit without twisting leads.\n- **Low-Friction, Spark-Minimized Contact:** Made of carbon/graphite, brushes self-lubricate the commutator surface, reduce mechanical wear, and help suppress sparking during commutation.\n\n**Final Answer:** The main parts are the yoke, field poles/windings, armature core/windings, commutator, brushes, and shaft/bearings; brushes collect DC current from the rotating commutator and deliver it smoothly to the stationary external circuit.",
+          "commonMistakes": "Note that on the original paper this item was misprinted as Q7 between Q3 and Q5, and clearly distinguish the commutator (rectifies internal AC) from brushes (collect current from the rotating commutator)."
+        },
+        {
+          "qNo": "Q5",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Transformer Principles & Numericals",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "If the primary voltage of a transformer is $220\\text{ V}$ and the turns ratio is $10:1$, what is the secondary voltage?",
+          "solutionMarkdown": "**Given:**\n- Primary voltage, $V_1 = 220\\text{ V}$\n- Turns ratio, $N_1 : N_2 = 10 : 1 \\implies \\dfrac{N_1}{N_2} = 10$\n\n**Formula:**\nFor an ideal transformer:\n$$\\frac{V_1}{V_2} = \\frac{N_1}{N_2}$$\n\n**Calculation:**\n$$V_2 = V_1 \\times \\frac{N_2}{N_1} = 220 \\times \\frac{1}{10} = 22\\text{ V}$$\n\n**Final Answer:** The secondary voltage is $V_2 = 22\\text{ V}$.",
+          "commonMistakes": "Check carefully whether the turns ratio $10:1$ means $N_1:N_2 = 10:1$ (step-down giving $22\\text{ V}$), rather than accidentally multiplying by $10$."
+        },
+        {
+          "qNo": "Q6",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Zener Diode & Breakdown",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the difference between Avalanche breakdown and Zener breakdown",
+          "solutionMarkdown": "Both Zener breakdown and Avalanche breakdown occur in reverse-biased PN junction diodes when the reverse voltage reaches a critical threshold, causing a sharp rise in reverse current. Their differences are:\n\n| Parameter | Zener Breakdown | Avalanche Breakdown |\n| :--- | :--- | :--- |\n| **Doping Concentration** | Heavily doped PN junction | Lightly or moderately doped PN junction |\n| **Depletion Layer Width** | Very narrow depletion region | Wide depletion region |\n| **Physical Mechanism** | Intense electric field ($\\sim 10^7\\text{ V/m}$) directly ruptures covalent bonds (quantum tunneling) | Thermally generated carriers gain high kinetic energy and dislodge valence electrons via collisions (impact ionization / carrier multiplication) |\n| **Breakdown Voltage ($V_{BR}$)** | Low ($< 5\\text{ V}$, typically $2\\text{–}5\\text{ V}$) | High ($> 6\\text{ V}$, typically $6\\text{–}1000\\text{ V}$) |\n| **Temperature Coefficient** | Negative ($V_{BR}$ decreases as temperature increases) | Positive ($V_{BR}$ increases as temperature increases) |\n| **Reverse Knee Characteristic** | Gradual/softer knee | Very sharp knee |\n\n**Final Answer:** Zener breakdown occurs in heavily doped junctions below $\\sim 5\\text{–}6\\text{ V}$ via high-field tunneling (negative temperature coefficient), whereas Avalanche breakdown occurs in lightly doped junctions above $\\sim 6\\text{ V}$ via impact ionization (positive temperature coefficient).",
+          "commonMistakes": "Remember the temperature coefficient signs: Zener breakdown (<5–6 V) has a negative temperature coefficient, whereas Avalanche breakdown (>6 V) has a positive one."
+        },
+        {
+          "qNo": "Q7",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Rectifiers & AC Waveforms",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is the difference between a half-wave and a full-wave rectifier?",
+          "solutionMarkdown": "Comparison between a **Half-Wave Rectifier (HWR)** and a **Full-Wave Rectifier (FWR)**:\n\n| Feature | Half-Wave Rectifier (HWR) | Full-Wave Rectifier (FWR) |\n| :--- | :--- | :--- |\n| **Number of Diodes** | 1 diode | 2 diodes (center-tapped) or 4 diodes (bridge) |\n| **Conduction Period** | Conducts only during one half-cycle | Conducts during both positive and negative half-cycles |\n| **Transformer Requirement** | Standard two-winding transformer (or none) | Center-tapped transformer (2-diode) or standard transformer (bridge) |\n| **Average DC Output ($V_{dc}$)** | $\\dfrac{V_m}{\\pi} \\approx 0.318\\,V_m$ | $\\dfrac{2V_m}{\\pi} \\approx 0.636\\,V_m$ |\n| **RMS Output ($V_{rms}$)** | $\\dfrac{V_m}{2} = 0.5\\,V_m$ | $\\dfrac{V_m}{\\sqrt{2}} \\approx 0.707\\,V_m$ |\n| **Maximum Efficiency ($\\eta$)** | $40.6\\%$ | $81.2\\%$ |\n| **Ripple Factor ($\\gamma$)** | $1.21$ | $0.482$ |\n| **Output Ripple Frequency** | $f_{\\text{out}} = f_{\\text{in}}$ | $f_{\\text{out}} = 2f_{\\text{in}}$ |\n| **Peak Inverse Voltage (PIV)** | $V_m$ | $2V_m$ (center-tapped) or $V_m$ (bridge) |\n\n**Final Answer:** A half-wave rectifier uses 1 diode and rectifies only one half-cycle ($40.6\\%$ efficiency, $\\gamma = 1.21$, $V_{dc} = V_m/\\pi$), while a full-wave rectifier uses 2 or 4 diodes to rectify both half-cycles ($81.2\\%$ efficiency, $\\gamma = 0.482$, $V_{dc} = 2V_m/\\pi$).",
+          "commonMistakes": "Include quantitative figures like efficiency ($40.6\\%$ vs $81.2\\%$), ripple factor ($1.21$ vs $0.482$), and $V_{dc}$ ($V_m/\\pi$ vs $2V_m/\\pi$) for full marks."
+        },
+        {
+          "qNo": "Q8",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "BJT Configurations & Parameters",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "For a BJT with: $\\alpha = 0.99$, $I_C = 10\\text{ mA}$. Find the base current $I_B$",
+          "solutionMarkdown": "**Given:**\n- Common-base current gain, $\\alpha = 0.99$\n- Collector current, $I_C = 10\\text{ mA}$\n\n**Step 1: Find Emitter Current ($I_E$)**\n$$\\alpha = \\frac{I_C}{I_E} \\implies I_E = \\frac{I_C}{\\alpha} = \\frac{10\\text{ mA}}{0.99} \\approx 10.101\\text{ mA}$$\n\n**Step 2: Find Base Current ($I_B$)**\nUsing KCL for a BJT ($I_E = I_C + I_B$):\n$$I_B = I_E - I_C = 10.101\\text{ mA} - 10\\text{ mA} = 0.101\\text{ mA} = 101.01\\,\\mu\\text{A}$$\n\n*(Check via $\\beta$: $\\beta = \\frac{\\alpha}{1-\\alpha} = \\frac{0.99}{0.01} = 99$, so $I_B = \\frac{I_C}{\\beta} = \\frac{10\\text{ mA}}{99} \\approx 0.101\\text{ mA}$.)*\n\n**Final Answer:** $I_B \\approx 0.101\\text{ mA}$ ($101.01\\,\\mu\\text{A}$).",
+          "commonMistakes": "Do not confuse $\\alpha = I_C/I_E$ with $\\beta = I_C/I_B$; compute $I_E = I_C/\\alpha$ first or convert $\\beta = \\alpha/(1-\\alpha) = 99$."
+        },
+        {
+          "qNo": "Q9",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Number System Conversions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Convert the hexadecimal number 2F to binary and verify it.",
+          "solutionMarkdown": "**Step 1: Convert each hexadecimal digit of $(2\\text{F})_{16}$ to its 4-bit binary equivalent**\n- $(2)_{16} = (2)_{10} = (0010)_2$\n- $(\\text{F})_{16} = (15)_{10} = (1111)_2$\n\nCombine the 4-bit nibbles:\n$$(2\\text{F})_{16} = (0010\\,1111)_2 = (101111)_2$$\n\n**Step 2: Verify via Decimal Conversion**\n- From hexadecimal:\n  $$(2\\text{F})_{16} = (2 \\times 16^1) + (15 \\times 16^0) = 32 + 15 = (47)_{10}$$\n- From binary:\n  $$(101111)_2 = (1\\times 32) + (0\\times 16) + (1\\times 8) + (1\\times 4) + (1\\times 2) + (1\\times 1) = 47_{10}$$\n\nBoth give $(47)_{10}$, verifying the conversion.\n\n**Final Answer:** $(2\\text{F})_{16} = (0010\\,1111)_2 = (101111)_2$ (verified as $47_{10}$).",
+          "commonMistakes": "Always convert each hex digit to a full 4-bit nibble ($2 \\to 0010$, $\\text{F} \\to 1111$) and show decimal verification ($47_{10}$) to earn the verification marks."
+        },
+        {
+          "qNo": "Q10",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Universal Gate Implementation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "How can you implement an OR gate using only NOR gates? Show with the help of diagram",
+          "solutionMarkdown": "**Implementing an OR Gate Using Only NOR Gates:**\nA 2-input NOR gate performs $X = \\overline{A + B}$. Passing this output through a second NOR gate with its inputs tied together (acting as a NOT gate) inverts it to give $A + B$:\n$$Y = \\overline{(\\overline{A + B}) + (\\overline{A + B})} = \\overline{\\overline{A + B}} = A + B$$\n\n**Logic Diagram:**\n```text\n  A ----\\            \\\n         ) NOR o------+---\\\n  B ----/             |    ) NOR o---- Y = A + B\n                      +---/\n```\n\n**Truth Table Verification:**\n\n| $A$ | $B$ | Stage 1 ($\\overline{A+B}$) | Output $Y = A+B$ |\n| :---: | :---: | :---: | :---: |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 1 |\n| 1 | 1 | 0 | 1 |\n\n**Final Answer:** Connect two 2-input NOR gates in cascade: the first computes $\\overline{A+B}$ and the second (with tied inputs acting as a NOT gate) inverts it to $A+B$.",
+          "commonMistakes": "Tie both inputs of the second NOR gate together so it behaves as a NOT gate; do not leave the second input floating."
+        },
+        {
+          "qNo": "Q11",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Boolean Algebra Simplification",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "State Associative and Distributive property of Boolean algebra",
+          "solutionMarkdown": "**1. Associative Property of Boolean Algebra:**\nGrouping of variables in OR or AND operations does not change the result:\n- **Associative Law of Addition (OR):**\n  $$(A + B) + C = A + (B + C)$$\n- **Associative Law of Multiplication (AND):**\n  $$(A \\cdot B) \\cdot C = A \\cdot (B \\cdot C)$$\n\n**2. Distributive Property of Boolean Algebra:**\nAND distributes over OR, and (uniquely in Boolean algebra) OR also distributes over AND:\n- **AND over OR:**\n  $$A \\cdot (B + C) = (A \\cdot B) + (A \\cdot C)$$\n- **OR over AND:**\n  $$A + (B \\cdot C) = (A + B) \\cdot (A + C)$$\n\n**Truth Table Check of $A + BC = (A+B)(A+C)$:**\n\n| $A$ | $B$ | $C$ | $A + BC$ | $(A+B)(A+C)$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 1 | 1 |\n| 1 | 0 | 1 | 1 | 1 |\n\n*(Columns match for all 8 input combinations.)*\n\n**Final Answer:** Associative laws are $(A+B)+C=A+(B+C)$ and $(AB)C=A(BC)$; Distributive laws are $A(B+C)=AB+AC$ and $A+BC=(A+B)(A+C)$.",
+          "commonMistakes": "Be sure to include the second Boolean distributive law $A + BC = (A+B)(A+C)$, which does not hold in ordinary algebra."
+        }
+      ]
+    },
+    {
+      "clusterId": "beee_c2",
+      "representativeDriveId": "10plqwYU9twQcHelKn2Y7KAGaQ0dABJQS",
+      "driveIds": [
+        "10plqwYU9twQcHelKn2Y7KAGaQ0dABJQS",
+        "1BXniy_xmR3U2QriNQhWbFpRvHS78MfA2"
+      ],
+      "branchesCovered": [
+        "AIML",
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Basic Electrical and Electronics Engineering",
+      "courseCode": "T7540",
+      "examDate": "2024-10-16",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use of non-programmable calculators is allowed.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1a",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "DC Dependent Source Analysis",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Find currents and voltages in the circuit shown in Fig",
+          "solutionMarkdown": "Let us label the circuit carefully with the bottom wire as the reference node ($0\\text{ V}$):\n\n```text\n           i1  2 Ω       i3  4 Ω\n      +---->-[ + v1 - ]--+---->-[ + v3 - ]--+\n      |                  |                  |\n    ( + )               +|                ( - )\n 5 V  |             v2 [ ] 8 Ω  i2          | 3 V\n    ( - )               -|      v         ( + )\n      |                  |                  |\n      +------------------+------------------+\n                        GND (0 V)\n```\n\nNotice the polarity of the right $3\\text{ V}$ source: $-$ is on top and $+$ is on the bottom, so the top-right node is at $-3\\text{ V}$ relative to ground, while the top-left node is at $+5\\text{ V}$.\n\n**Step 1: Apply Nodal Analysis (KCL) at the top central node**\nThe central node voltage equals $v_2$. By KCL ($i_1 = i_2 + i_3$):\n$$\\frac{5 - v_2}{2} = \\frac{v_2}{8} + \\frac{v_2 - (-3)}{4}$$\n$$\\frac{5 - v_2}{2} = \\frac{v_2}{8} + \\frac{v_2 + 3}{4}$$\n\nMultiply both sides by $8$:\n$$4(5 - v_2) = v_2 + 2(v_2 + 3)$$\n$$20 - 4 v_2 = 3 v_2 + 6 \\implies 7 v_2 = 14 \\implies v_2 = 2\\text{ V}$$\n\n**Step 2: Calculate all branch voltages and currents**\n- $v_2 = 2\\text{ V}$\n- $i_2 = \\dfrac{v_2}{8} = \\dfrac{2}{8} = 0.25\\text{ A}$\n- $v_1 = 5 - v_2 = 5 - 2 = 3\\text{ V}$\n- $i_1 = \\dfrac{v_1}{2} = \\dfrac{3}{2} = 1.5\\text{ A}$\n- $v_3 = v_2 - (-3) = 2 + 3 = 5\\text{ V}$\n- $i_3 = \\dfrac{v_3}{4} = \\dfrac{5}{4} = 1.25\\text{ A}$\n\n**Verification:** $i_1 = 1.5\\text{ A} = 0.25\\text{ A} + 1.25\\text{ A} = i_2 + i_3$ (KCL satisfied).\n\n**Final Answer:** $v_1 = 3\\text{ V}$, $v_2 = 2\\text{ V}$, $v_3 = 5\\text{ V}$, $i_1 = 1.5\\text{ A}$, $i_2 = 0.25\\text{ A}$, and $i_3 = 1.25\\text{ A}$.",
+          "commonMistakes": "Look closely at the polarity of the right $3\\text{ V}$ source ($-$ on top, $+$ on bottom), so the right-hand top node is at $-3\\text{ V}$, not $+3\\text{ V}$."
+        },
+        {
+          "qNo": "1b",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Series-Parallel Equivalent Resistance",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Find $R_{eq}$ for the circuit shown",
+          "solutionMarkdown": "Let us reduce the resistor network from right to left:\n\n```text\n  o-----[ 4 Ω ]-----+-----[ 1 Ω ]-----+\n                    |                 |\n                   [ ] 2 Ω           [ ] 5 Ω\n                    |                 |\n   Req              +--------+        |\n   --->             |        |        |\n                   [ ] 6 Ω  [ ] 3 Ω   |\n                    |        |        |\n  o-----[ 8 Ω ]-----+--------+--------+\n```\n\n**Step 1: Parallel combination of $6\\,\\Omega$ and $3\\,\\Omega$**\n$$R_1 = 6\\,\\Omega \\parallel 3\\,\\Omega = \\frac{6 \\times 3}{6 + 3} = \\frac{18}{9} = 2\\,\\Omega$$\n\n**Step 2: Series combination with the $2\\,\\Omega$ vertical resistor**\n$$R_2 = 2\\,\\Omega + R_1 = 2 + 2 = 4\\,\\Omega$$\n\n**Step 3: Series combination of the far-right $1\\,\\Omega$ and $5\\,\\Omega$ resistors**\n$$R_3 = 1\\,\\Omega + 5\\,\\Omega = 6\\,\\Omega$$\n\n**Step 4: Parallel combination of $R_2 = 4\\,\\Omega$ and $R_3 = 6\\,\\Omega$**\n$$R_p = 4\\,\\Omega \\parallel 6\\,\\Omega = \\frac{4 \\times 6}{4 + 6} = \\frac{24}{10} = 2.4\\,\\Omega$$\n\n**Step 5: Total equivalent resistance in series with $4\\,\\Omega$ and $8\\,\\Omega$**\n$$R_{eq} = 4 + R_p + 8 = 4 + 2.4 + 8 = 14.4\\,\\Omega$$\n\n**Final Answer:** $R_{eq} = 14.4\\,\\Omega$.",
+          "commonMistakes": "Reduce inner parallel pairs ($6\\,\\Omega \\parallel 3\\,\\Omega = 2\\,\\Omega$) and series branches ($1 + 5 = 6\\,\\Omega$) step by step before adding the outer $4\\,\\Omega$ and $8\\,\\Omega$ resistors."
+        },
+        {
+          "qNo": "1c",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Circuit Elements Classification",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define Bilateral and Unilateral Element with examples.",
+          "solutionMarkdown": "Comparison between **Bilateral** and **Unilateral** circuit elements:\n\n| Feature | Bilateral Element | Unilateral Element |\n| :--- | :--- | :--- |\n| **Definition** | Has the **same V-I relationship** for current flowing in either direction (voltage polarity reversal does not change impedance). | Has **different V-I characteristics** depending on the direction of current or polarity of voltage. |\n| **V-I Curve Symmetry** | Symmetric with respect to the origin. | Asymmetric with respect to the origin. |\n| **Examples** | Resistor ($R$), Inductor ($L$), Capacitor ($C$). | PN junction diode, Zener diode, BJT, SCR. |\n\n**Final Answer:** Bilateral elements (resistors, inductors, capacitors) conduct symmetrically in both directions, whereas unilateral elements (diodes, BJTs, SCRs) conduct asymmetrically depending on polarity.",
+          "commonMistakes": "Give at least two concrete examples for each (e.g., $R, L, C$ for bilateral; diode, BJT for unilateral) to secure full marks."
+        },
+        {
+          "qNo": "1d",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Semiconductors & Diode Biasing",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Write the difference between P-Type and N-Type semiconductors",
+          "solutionMarkdown": "Comparison between **P-Type** and **N-Type** extrinsic semiconductors:\n\n| Feature | P-Type Semiconductor | N-Type Semiconductor |\n| :--- | :--- | :--- |\n| **Dopant Type** | Trivalent impurities (Group III / Acceptor atoms) | Pentavalent impurities (Group V / Donor atoms) |\n| **Examples of Dopants** | Boron (B), Gallium (Ga), Indium (In), Aluminum (Al) | Phosphorus (P), Arsenic (As), Antimony (Sb) |\n| **Majority Charge Carriers** | Holes ($h^+$) | Electrons ($e^-$) |\n| **Minority Charge Carriers** | Electrons ($e^-$) | Holes ($h^+$) |\n| **Fermi Level Position** | Closer to the **valence band** | Closer to the **conduction band** |\n| **Immobile Ions Created** | Negatively charged acceptor ions | Positively charged donor ions |\n| **Net Electrical Charge** | Electrically neutral | Electrically neutral |\n\n**Final Answer:** P-type semiconductors are doped with trivalent acceptor impurities making holes the majority carriers, whereas N-type semiconductors are doped with pentavalent donor impurities making electrons the majority carriers.",
+          "commonMistakes": "Remember that both P-type and N-type semiconductors are electrically neutral overall even though their majority charge carriers differ."
+        },
+        {
+          "qNo": "2a",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Rectifiers & AC Waveforms",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Draw and explain Bridge rectifier with the help of diagram",
+          "solutionMarkdown": "**Bridge Rectifier:**\nA bridge rectifier is a full-wave rectifier circuit that uses **four diodes ($D_1, D_2, D_3, D_4$)** arranged in a closed bridge without requiring a center-tapped transformer.\n\n**Circuit Diagram & Waveforms:**\n```text\n              +------[ D1 -> ]------+\n              |                     |\n  AC ~ -------+                     +-----( + )\n              |      +--[<- D4 ]----+          [ RL ] V_out\n              |      |              |     ( - )\n              +---[<- D3 ]---+      |       |\n                     |       +-[ D2 -> ]----+\n                     +----------------------+\n  (Simplified Bridge: D1 & D2 conduct on +ve half; D3 & D4 on -ve half)\n\n  Input Vin:    /\\      /\\        Output Vout:  /\\  /\\  /\\  /\\\n               /  \\    /  \\                    /  \\/  \\/  \\/  \\\n                   \\  /    \\  /               -----------------\n                    \\/      \\/\n```\n\n**Working Principle:**\n1. **Positive Half-Cycle ($V_{\\text{in}} > 0$):** Diodes $D_1$ and $D_2$ are forward biased and conduct current through load resistor $R_L$ from top to bottom, while $D_3$ and $D_4$ are reverse biased.\n2. **Negative Half-Cycle ($V_{\\text{in}} < 0$):** Diodes $D_3$ and $D_4$ become forward biased and conduct current through $R_L$ in the **same direction** (top to bottom), while $D_1$ and $D_2$ are reverse biased.\n\n**Key Performance Parameters:**\n- Average DC voltage: $V_{dc} = \\dfrac{2V_m}{\\pi} \\approx 0.636\\,V_m$ (neglecting diode drops)\n- Maximum efficiency: $\\eta_{\\max} = 81.2\\%$, Ripple factor: $\\gamma = 0.482$, $\\text{PIV} = V_m$.\n\n**Final Answer:** A bridge rectifier uses four diodes in a bridge network so diagonal pairs ($D_1, D_2$ and $D_3, D_4$) conduct alternately during opposite AC half-cycles, producing unidirectional pulsating DC across $R_L$ with $81.2\\%$ max efficiency.",
+          "commonMistakes": "Draw the diode orientations carefully so diagonal pairs ($D_1, D_2$ and $D_3, D_4$) send current through $R_L$ in the exact same direction."
+        },
+        {
+          "qNo": "2b",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Semiconductors & Diode Biasing",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain forward biasing of PN Junction diode with the help of appropriate diagrams.",
+          "solutionMarkdown": "**Forward Biasing of a PN Junction Diode:**\nA PN junction diode is **forward biased** when the **positive terminal** of an external DC source is connected to the **P-type** region (anode) and the **negative terminal** is connected to the **N-type** region (cathode).\n\n```text\n        +------[ R ]------+\n        |                 |\n      ( + )          [ P | N ]  (Narrow depletion layer)\n   V_DC |            ----> holes\n      ( - )          <---- electrons\n        |                 |\n        +-----------------+\n```\n\n**Step-by-step Physical Behavior:**\n1. **Reduction of Barrier Potential:** The applied voltage $V$ opposes the internal built-in barrier $V_0$ ($\\approx 0.7\\text{ V}$ for Si, $\\approx 0.3\\text{ V}$ for Ge), lowering the effective potential barrier to $(V_0 - V)$.\n2. **Narrowing of Depletion Region:** Majority carriers (holes in P, electrons in N) are pushed toward the junction, reducing the depletion width.\n3. **Exponential Current Rise:** Below the knee/cut-in voltage ($V_\\gamma \\approx 0.7\\text{ V}$ for Si), current is negligible. Once $V \\ge V_\\gamma$, majority-carrier diffusion increases sharply according to the Shockley diode equation:\n   $$I = I_0\\left(e^{V / \\eta V_T} - 1\\right)$$\n\n**Forward V-I Characteristic:**\n```text\n      I_F (mA)\n        ^        /  (Sharp rise beyond V_gamma ≈ 0.7 V for Si)\n        |       /\n        |     _/\n   -----+----/------------> V_F (V)\n        0   0.7 V\n```\n\n**Final Answer:** Connecting P to $+$ and N to $-$ forward biases the PN junction, narrowing the depletion region and lowering the barrier potential so large majority-carrier current flows above the cut-in voltage ($\\approx 0.7\\text{ V}$ for Si).",
+          "commonMistakes": "Include both the physical depletion-layer diagram and the forward V-I characteristic curve showing the $\\approx 0.7\\text{ V}$ silicon knee voltage."
+        }
+      ]
+    },
+    {
+      "clusterId": "beee_c3",
+      "representativeDriveId": "1yGkBXOczGgqN4exnHK59BX8pDtfhFCLb",
+      "driveIds": [
+        "1yGkBXOczGgqN4exnHK59BX8pDtfhFCLb",
+        "1jF8ALtKHvkJhpz-pUPEXBT49GR2WA2Br"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Basic Electrical and Electronics Engineering (Nov 2025)",
+      "courseCode": "0707210104",
+      "examDate": "2025-11-28",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section A",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 23
+        },
+        {
+          "name": "Section B",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 22
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Circuit Elements Classification",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Write the difference between Active and Passive Element with examples.",
+          "solutionMarkdown": "Comparison between **Active** and **Passive** circuit elements:\n\n| Feature | Active Element | Passive Element |\n| :--- | :--- | :--- |\n| **Definition** | An element capable of **supplying/generating energy** or providing **power amplification** to a circuit. | An element that **absorbs, dissipates, or stores energy** without supplying net average energy or power gain. |\n| **Power Flow** | Can deliver net positive average power ($P_{\\text{delivered}} > 0$). | Cannot supply net power over a full cycle. |\n| **Control / Gain** | Can control electron/current flow and amplify signals. | Cannot amplify signals on its own. |\n| **Examples** | Independent voltage/current sources, batteries, generators, BJTs, MOSFETs, Op-Amps. | Resistors ($R$), Inductors ($L$), Capacitors ($C$), Transformers. |\n\n**Final Answer:** Active elements (e.g., voltage sources, batteries, BJTs, Op-Amps) can supply or amplify electrical energy, whereas passive elements (e.g., resistors, inductors, capacitors) only dissipate or store energy.",
+          "commonMistakes": "State clearly that active elements can supply net energy or power gain while passive elements only absorb, store, or dissipate energy."
+        },
+        {
+          "qNo": "2",
+          "part": "Section A",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "AC Input Impedance Analysis",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Evaluate the expression $Z_{in}$ given $\\omega=50\\text{ rad/sec}$",
+          "solutionMarkdown": "We need to find the input impedance $Z_{\\text{in}}$ at $\\omega = 50\\text{ rad/s}$:\n\n```text\n          C1 = 2 mF          L = 0.2 H\n  o--------||---------+------UUUUUU------+\n                      |                  |\n   Z_in              [ ] 3 Ω            [ ] 8 Ω\n   --->               |                  |\n                     === C2 = 10 mF      |\n                      |                  |\n  o-------------------+------------------+\n```\n\n**Step 1: Convert every reactive element to impedance at $\\omega = 50\\text{ rad/s}$**\n- Series capacitor $C_1 = 2\\text{ mF} = 2 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C1} = \\frac{1}{j\\omega C_1} = \\frac{-j}{50 \\times 2 \\times 10^{-3}} = \\frac{-j}{0.1} = -j10\\,\\Omega$$\n- Middle capacitor $C_2 = 10\\text{ mF} = 10 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C2} = \\frac{1}{j\\omega C_2} = \\frac{-j}{50 \\times 10 \\times 10^{-3}} = \\frac{-j}{0.5} = -j2\\,\\Omega$$\n- Inductor $L = 0.2\\text{ H}$:\n  $$Z_L = j\\omega L = j(50)(0.2) = j10\\,\\Omega$$\n\n**Step 2: Write the impedances of the two parallel branches**\n- Middle vertical branch ($3\\,\\Omega$ in series with $C_2$):\n  $$Z_1 = 3 - j2\\,\\Omega$$\n- Right branch ($8\\,\\Omega$ in series with $L$):\n  $$Z_2 = 8 + j10\\,\\Omega$$\n\n**Step 3: Combine the parallel branches $Z_p = Z_1 \\parallel Z_2$**\n$$Z_p = \\frac{Z_1 Z_2}{Z_1 + Z_2} = \\frac{(3 - j2)(8 + j10)}{(3 - j2) + (8 + j10)}$$\n- Numerator: $(3)(8) + j30 - j16 - j^2(20) = 24 + 20 + j14 = 44 + j14$\n- Denominator: $11 + j8$\n\nRationalize using the complex conjugate $(11 - j8)$:\n$$Z_p = \\frac{(44 + j14)(11 - j8)}{11^2 + 8^2} = \\frac{484 - j352 + j154 + 112}{121 + 64} = \\frac{596 - j198}{185} \\approx 3.2216 - j1.0703\\,\\Omega$$\n\n**Step 4: Add the series capacitor $Z_{C1}$**\n$$Z_{\\text{in}} = Z_{C1} + Z_p = -j10 + (3.2216 - j1.0703) = 3.2216 - j11.0703\\,\\Omega$$\n\nIn polar form:\n$$|Z_{\\text{in}}| = \\sqrt{3.2216^2 + (-11.0703)^2} \\approx 11.53\\,\\Omega, \\quad \\theta = \\tan^{-1}\\left(\\frac{-11.0703}{3.2216}\\right) \\approx -73.77^\\circ$$\n\n**Final Answer:** $Z_{\\text{in}} = 3.22 - j11.07\\,\\Omega$ (or $11.53\\angle -73.77^\\circ\\,\\Omega$).",
+          "commonMistakes": "Convert $\\text{mF}$ to Farads ($10^{-3}\\text{ F}$) accurately and remember $Z_C = -j/(\\omega C)$ has a negative imaginary sign."
+        },
+        {
+          "qNo": "3",
+          "part": "Section A",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "DC Dependent Source Analysis",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Find $i_o$",
+          "solutionMarkdown": "Let us analyze the single-loop circuit shown below:\n\n```text\n         i_o       4 Ω\n     +--->----[\\/\\/\\/]----+\n     |                    |\n   ( + )                 /+\\\n36 V |                  <   > 5 i_o\n   ( - )                 \\-/\n     |                    |\n     +--------------------+\n```\n\n**Step 1: Identify the loop current and dependent source**\n- A single closed loop carries the clockwise current $i_o$.\n- The independent voltage source provides $36\\text{ V}$ (rising from $-$ to $+$ in the clockwise direction).\n- The dependent voltage source has value $5i_o$ (with $+$ at the top and $-$ at the bottom, so traversing clockwise from top to bottom represents a voltage drop).\n\n**Step 2: Apply Kirchhoff's Voltage Law (KVL) clockwise around the loop**\n$$\\sum V = 0 \\implies +36 - 4 i_o - 5 i_o = 0$$\n\n**Step 3: Solve for $i_o$**\n$$36 - 9 i_o = 0$$\n$$9 i_o = 36 \\implies i_o = \\frac{36}{9} = 4\\text{ A}$$\n\n**Step 4: Power-Balance Check**\n- Power supplied by the $36\\text{ V}$ source: $P_{\\text{sup}} = 36 \\times 4 = 144\\text{ W}$\n- Power absorbed by the $4\\,\\Omega$ resistor: $P_R = i_o^2 R = 4^2 \\times 4 = 64\\text{ W}$\n- Power absorbed by the dependent source ($V_{\\text{dep}} = 5i_o = 20\\text{ V}$): $P_{\\text{dep}} = 20 \\times 4 = 80\\text{ W}$\n- Total absorbed $= 64 + 80 = 144\\text{ W}$ (balanced).\n\n**Final Answer:** $i_o = 4\\text{ A}$.",
+          "commonMistakes": "Include the dependent voltage drop $-5i_o$ in your KVL equation rather than forgetting its contribution to the loop."
+        },
+        {
+          "qNo": "4",
+          "part": "Section A",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "DC Generator Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is a DC generator? Explain the basic working principle of a DC Generator",
+          "solutionMarkdown": "**Definition:**\nA **DC Generator** is an electromechanical machine that converts **mechanical energy** (supplied by a prime mover such as a steam turbine, diesel engine, or motor) into **direct current (DC) electrical energy**.\n\n**Basic Working Principle:**\nIt works on **Faraday's Law of Electromagnetic Induction**, which states that when an armature conductor moves through a magnetic field and cuts magnetic flux, a dynamically induced EMF is generated in the conductor:\n$$e = B l v \\sin\\theta \\quad \\text{or} \\quad e = -N\\frac{d\\Phi}{dt}$$\nThe direction of the induced EMF is determined by **Fleming's Right-Hand Rule**.\n\n**Step-by-step Operation & Commutation:**\n1. **Field Excitation:** Stationary stator field poles establish a steady magnetic flux $\\Phi$ from North to South.\n2. **Rotation & Internal AC Induction:** As the prime mover rotates the armature coil, each coil side alternately passes under North and South poles, so the EMF induced inside the armature winding is inherently alternating (AC).\n3. **Rectification via Split-Ring Commutator:** A **split-ring commutator** attached to the armature shaft reverses the external coil connections every half-revolution (at the magnetic neutral plane).\n4. **DC Output at Brushes:** Stationary **carbon brushes** press against the rotating commutator segments and deliver a continuous **unidirectional (DC) current** to the external load.\n\n```text\n  [Prime Mover] ---> (Rotating Armature in B-Field) ---> Internal AC EMF\n                                                               |\n                                                               v\n                     Unidirectional DC Output <--- [Brushes] <--- [Split-Ring Commutator]\n```\n\n**Final Answer:** A DC generator converts mechanical energy into DC electrical energy using Faraday's law of electromagnetic induction ($e = Blv\\sin\\theta$), with a split-ring commutator and stationary brushes rectifying the internal AC EMF into unidirectional DC.",
+          "commonMistakes": "Clearly explain that the induced EMF inside the armature coil is AC and the split-ring commutator converts it into DC at the terminals."
+        },
+        {
+          "qNo": "5",
+          "part": "Section A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Induction Motor & RMF",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the concept of \\\"rotating magnetic field\\\" in the context of induction motors.",
+          "solutionMarkdown": "**Rotating Magnetic Field (RMF) in an Induction Motor:**\nA **Rotating Magnetic Field (RMF)** is a magnetic field of constant resultant magnitude whose magnetic poles continuously revolve around the stator air gap at **synchronous speed ($N_s$)**.\n\n**How the RMF is Produced:**\n1. The stator has three identical windings ($R, Y, B$) placed **$120^\\circ$ electrical apart** in space.\n2. When connected to a balanced 3-phase AC supply, the currents are **$120^\\circ$ out of phase** in time:\n   $$i_R = I_m \\sin(\\omega t), \\quad i_Y = I_m \\sin(\\omega t - 120^\\circ), \\quad i_B = I_m \\sin(\\omega t - 240^\\circ)$$\n3. Each phase produces an alternating sinusoidal flux along its winding axis. At every instant $\\omega t$, the vector sum of the three fluxes has a **constant magnitude $1.5\\,\\Phi_m$** and rotates smoothly at synchronous speed:\n   $$N_s = \\frac{120 f}{P}\\text{ rpm}$$\n   where $f$ is supply frequency and $P$ is the number of poles.\n\n**How It Drives the Rotor:**\n- The rotating stator flux cuts the stationary rotor bars, inducing rotor EMF (Faraday's law) and rotor currents.\n- The interaction between rotor currents and the RMF creates electromagnetic torque (Lorentz force) in the direction of the RMF, accelerating the rotor to speed $N_r < N_s$.\n\n**Final Answer:** A balanced 3-phase supply applied to $120^\\circ$ displaced stator windings generates a resultant flux of constant amplitude $1.5\\,\\Phi_m$ rotating at $N_s = \\frac{120f}{P}$, which induces rotor currents and torque to rotate the motor.",
+          "commonMistakes": "State both $120^\\circ$ spatial displacement of stator windings and $120^\\circ$ time phase difference of the 3-phase currents along with $N_s = 120f/P$."
+        },
+        {
+          "qNo": "6",
+          "part": "Section A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Transformer Principles & Numericals",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "In a transformer, if the primary side has $1000$ turns and the secondary side has $500$ turns, calculate the secondary voltage when the primary voltage is $400\\text{ V}$.",
+          "solutionMarkdown": "**Given:**\n- Primary turns, $N_1 = 1000$\n- Secondary turns, $N_2 = 500$\n- Primary voltage, $V_1 = 400\\text{ V}$\n\n**Formula:**\nFor an ideal transformer, the voltage ratio equals the turns ratio:\n$$\\frac{V_2}{V_1} = \\frac{N_2}{N_1}$$\n\n**Calculation:**\n$$V_2 = V_1 \\times \\frac{N_2}{N_1} = 400 \\times \\frac{500}{1000} = 400 \\times 0.5 = 200\\text{ V}$$\n\nSince $N_2 < N_1$, it acts as a step-down transformer.\n\n**Final Answer:** The secondary voltage is $V_2 = 200\\text{ V}$.",
+          "commonMistakes": "Match $V_2/V_1 = N_2/N_1$ directly—do not invert the turns ratio."
+        },
+        {
+          "qNo": "7",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Rectifiers & AC Waveforms",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the working principle of a full-wave rectifier with the help of appropriate diagram and waveform. What is the difference between a half-wave and a full-wave rectifier?",
+          "solutionMarkdown": "**Working Principle of a Center-Tapped Full-Wave Rectifier:**\nA full-wave rectifier converts both the positive and negative half-cycles of an AC input signal into unidirectional pulsating DC output.\n\n**Circuit Diagram & Waveforms:**\n```text\n         Center-Tapped Transformer\n  AC     +----|>|---- D1 ----+\n  In  ===|                   +----[ RL ]----+---> V_out (+)\n      ===|----o (CT = GND) --|--------------+---> GND (-)\n         +----|>|---- D2 ----+\n\n  Input Vin:    /\\      /\\        Output Vout:  /\\  /\\  /\\  /\\\n               /  \\    /  \\                    /  \\/  \\/  \\/  \\\n                   \\  /    \\  /               -----------------\n                    \\/      \\/\n```\n\n**Operation:**\n1. **Positive Half-Cycle:** Top secondary terminal is positive and bottom terminal is negative relative to the center tap. Diode $D_1$ is forward biased and conducts through $R_L$; $D_2$ is reverse biased.\n2. **Negative Half-Cycle:** Polarities reverse (bottom terminal positive, top negative). Diode $D_2$ is forward biased and drives current through $R_L$ in the **same direction**, while $D_1$ is reverse biased.\n3. Thus, full-wave rectified output appears across $R_L$ with $V_{dc} = \\frac{2V_m}{\\pi}$ and ripple frequency $2f_{\\text{in}}$.\n\n**Difference between Half-Wave and Full-Wave Rectifier:**\n\n| Feature | Half-Wave Rectifier | Full-Wave Rectifier |\n| :--- | :--- | :--- |\n| **Diodes Needed** | 1 | 2 (center-tapped) or 4 (bridge) |\n| **Conduction** | One half-cycle only | Both half-cycles |\n| **DC Output ($V_{dc}$)** | $V_m / \\pi \\approx 0.318\\,V_m$ | $2V_m / \\pi \\approx 0.636\\,V_m$ |\n| **Max Efficiency ($\\eta$)** | $40.6\\%$ | $81.2\\%$ |\n| **Ripple Factor ($\\gamma$)** | $1.21$ | $0.482$ |\n| **Ripple Frequency** | $f_{\\text{in}}$ | $2 f_{\\text{in}}$ |\n\n**Final Answer:** A full-wave rectifier conducts on both AC half-cycles so current flows through $R_L$ in one direction continuously ($81.2\\%$ max efficiency, $\\gamma = 0.482$, $V_{dc} = 2V_m/\\pi$), doubling the output DC level and halving ripple compared to a half-wave rectifier.",
+          "commonMistakes": "Draw both the input AC and output DC waveforms clearly and include the key comparative metrics ($\\eta$, ripple factor, $V_{dc}$, PIV)."
+        },
+        {
+          "qNo": "8",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "BJT Configurations & Parameters",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the three basic configurations of a BJT amplifier? Show with the help of appropriate diagram. For a BJT with: $\\alpha=0.99$, $I_C=10\\text{ mA}$. Find the base current $I_B$",
+          "solutionMarkdown": "**Part 1: Three Basic Configurations of a BJT Amplifier**\nDepending on which terminal is common to both the input and output loops, a BJT has three configurations:\n\n```text\n  (a) Common Base (CB)      (b) Common Emitter (CE)    (c) Common Collector (CC)\n     In: E-B, Out: C-B         In: B-E, Out: C-E          In: B-C, Out: E-C\n      E --->|   |---> C               C                     C (V_CC)\n            | B |               B --->|                     |\n            +---+                     |---> E (GND)   B --->|---> E (Out)\n```\n\n| Property | Common Base (CB) | Common Emitter (CE) | Common Collector (CC / Emitter Follower) |\n| :--- | :--- | :--- | :--- |\n| **Input / Output** | Emitter / Collector | Base / Collector | Base / Emitter |\n| **Current Gain** | Low ($\\alpha < 1$) | High ($\\beta \\approx 50\\text{–}300$) | Highest ($\\gamma = \\beta + 1$) |\n| **Voltage Gain** | High | High | $\\approx 1$ (Unity) |\n| **Input Impedance** | Very low | Medium | Very high |\n| **Output Impedance** | Very high | High | Very low |\n| **Phase Shift** | $0^\\circ$ | $180^\\circ$ | $0^\\circ$ |\n| **Primary Application** | High-frequency / impedance buffer | General-purpose voltage & power amplifier | Impedance matching / buffer stage |\n\n**Part 2: Numerical Calculation**\nGiven $\\alpha = 0.99$ and $I_C = 10\\text{ mA}$:\n$$I_E = \\frac{I_C}{\\alpha} = \\frac{10\\text{ mA}}{0.99} \\approx 10.101\\text{ mA}$$\n$$I_B = I_E - I_C = 10.101\\text{ mA} - 10\\text{ mA} = 0.101\\text{ mA} = 101.01\\,\\mu\\text{A}$$\n\n**Final Answer:** The three BJT configurations are Common Base (CB), Common Emitter (CE), and Common Collector (CC); for $\\alpha = 0.99$ and $I_C = 10\\text{ mA}$, the base current is $I_B \\approx 0.101\\text{ mA}$ ($101.01\\,\\mu\\text{A}$).",
+          "commonMistakes": "Do not forget to solve the numerical sub-part ($I_B \\approx 0.101\\text{ mA}$) after drawing and explaining CB, CE, and CC configurations."
+        },
+        {
+          "qNo": "9",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Number System Conversions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Convert the binary number 101011 to decimal, octal and hexadecimal number system",
+          "solutionMarkdown": "Given binary number: $(101011)_2$.\n\n**1. Binary to Decimal:**\n$$(101011)_2 = (1 \\times 2^5) + (0 \\times 2^4) + (1 \\times 2^3) + (0 \\times 2^2) + (1 \\times 2^1) + (1 \\times 2^0)$$\n$$= 32 + 0 + 8 + 0 + 2 + 1 = (43)_{10}$$\n\n**2. Binary to Octal (group in 3 bits from right to left):**\n$$\\underbrace{101}_{5}\\;\\underbrace{011}_{3} \\implies (53)_8$$\n\n**3. Binary to Hexadecimal (group in 4 bits from right to left, pad leading zeros):**\n$$\\underbrace{0010}_{2}\\;\\underbrace{1011}_{11=\\text{B}} \\implies (2\\text{B})_{16}$$\n\n**Final Answer:** $(101011)_2 = (43)_{10} = (53)_8 = (2\\text{B})_{16}$.",
+          "commonMistakes": "Group binary digits from right to left (3 bits for octal, 4 bits for hexadecimal) and pad leading zeros on the left, not on the right."
+        },
+        {
+          "qNo": "10",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Universal Gate Implementation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Which gates are called Universal gate? Implement OR and AND gate using only NOR gates",
+          "solutionMarkdown": "**Universal Gates:**\n**NAND** and **NOR** gates are called **Universal Gates** because any basic logic gate (NOT, AND, OR) or any arbitrary Boolean function can be realized using only NAND gates or only NOR gates.\n\n**1. OR Gate using only NOR gates (2 NOR gates):**\n$$Y = \\overline{\\overline{A + B}} = A + B$$\n```text\n  A ----\\            \\\n         ) NOR o------+---\\\n  B ----/             |    ) NOR o---- Y = A + B\n                      +---/\n```\n\n**2. AND Gate using only NOR gates (3 NOR gates):**\nBy De Morgan's Law, $A \\cdot B = \\overline{\\overline{A} + \\overline{B}}$.\n- Invert $A$ and $B$ individually using NOR gates with tied inputs, then feed into a third NOR gate:\n```text\n  A ---+---\\\n       |    ) NOR o---\\\n       +---/           \\\n                        ) NOR o---- Y = A · B\n  B ---+---\\           /\n       |    ) NOR o---/\n       +---/\n```\n\n**Truth Table Verification:**\n\n| $A$ | $B$ | OR ($A+B$) | AND ($A\\cdot B$) |\n| :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 1 | 1 |\n\n**Final Answer:** NAND and NOR are universal gates; an OR gate uses 2 NOR gates ($Y = \\overline{\\overline{A+B}}$) and an AND gate uses 3 NOR gates ($Y = \\overline{\\overline{A}+\\overline{B}} = A\\cdot B$).",
+          "commonMistakes": "Name both NAND and NOR as universal gates, and double-check that AND using NOR requires 3 NOR gates while OR using NOR requires 2 NOR gates."
+        }
+      ]
+    },
+    {
+      "clusterId": "beee_c4",
+      "representativeDriveId": "16ZPzYJIW1M7iApwXcX5Byw6t5yZNQJku",
+      "driveIds": [
+        "16ZPzYJIW1M7iApwXcX5Byw6t5yZNQJku"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Basic Electrical and Electronics Engineering (May 2025)",
+      "courseCode": "0707210104",
+      "examDate": "2025-05-21",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use non-programmable scientific calculator only.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "DC Dependent Source Analysis",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Find $V_x$ for the given circuit",
+          "solutionMarkdown": "Let us analyze the single-loop circuit shown below:\n\n```text\n           1 Ω          +  -\n     +---[\\/\\/\\/]-----( 2 Vx )-----+\n     |                             |\n   ( + )                        +  |\n15 V |                         Vx [ ] 5 Ω\n   ( - )                        -  |\n     |            2 Ω              |\n     +----------[\\/\\/\\/]-----------+\n```\n\n**Step 1: Define the loop current and relate it to $V_x$**\nLet $I$ be the clockwise current flowing around the single closed loop.\nSince $I$ enters the $+$ terminal of the $5\\,\\Omega$ resistor, Ohm's law gives:\n$$V_x = 5 I \\implies I = \\frac{V_x}{5}$$\n\n**Step 2: Apply Kirchhoff's Voltage Law (KVL) clockwise**\nStarting from the bottom-left corner and moving clockwise:\n- Rise across the $15\\text{ V}$ source: $+15\\text{ V}$\n- Drop across the $1\\,\\Omega$ resistor: $-1 I$\n- Drop across the dependent source ($+$ on left to $-$ on right): $-2 V_x$\n- Drop across the $5\\,\\Omega$ resistor: $-5 I$\n- Drop across the $2\\,\\Omega$ resistor: $-2 I$\n\n$$15 - 1 I - 2 V_x - 5 I - 2 I = 0$$\n$$15 - 8 I - 2 V_x = 0$$\n\n**Step 3: Substitute $I = \\frac{V_x}{5}$ and solve for $V_x$**\n$$15 - 8\\left(\\frac{V_x}{5}\\right) - 2 V_x = 0$$\n$$15 - 1.6 V_x - 2 V_x = 0$$\n$$15 = 3.6 V_x \\implies V_x = \\frac{15}{3.6} = \\frac{25}{6} \\approx 4.17\\text{ V}$$\n\n**Step 4: Verification**\nWith $I = \\frac{V_x}{5} = \\frac{5}{6}\\text{ A}$: $15 - 8\\left(\\frac{5}{6}\\right) - 2\\left(\\frac{25}{6}\\right) = 15 - \\frac{40}{6} - \\frac{50}{6} = 0\\text{ V}$.\n\n**Final Answer:** $V_x = \\frac{25}{6}\\text{ V} \\approx 4.17\\text{ V}$.",
+          "commonMistakes": "Verify the polarity of $V_x$ across the $5\\,\\Omega$ resistor ($V_x = 5I$) and note the $+$ to $-$ drop across the $2V_x$ source."
+        },
+        {
+          "qNo": "Q2",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Complex Phasor Arithmetic",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Evaluate these complex numbers: $(40\\angle 50^\\circ + 20\\angle -30^\\circ)^{1/2}$",
+          "solutionMarkdown": "We need to evaluate $(40\\angle 50^\\circ + 20\\angle -30^\\circ)^{1/2}$.\n\n**Step 1: Convert both phasors from polar to rectangular form ($r\\angle\\theta = r\\cos\\theta + jr\\sin\\theta$)**\n- First term:\n  $$40\\angle 50^\\circ = 40(\\cos 50^\\circ + j\\sin 50^\\circ) = 40(0.6428 + j0.7660) = 25.7115 + j30.6418$$\n- Second term:\n  $$20\\angle -30^\\circ = 20(\\cos(-30^\\circ) + j\\sin(-30^\\circ)) = 20(0.8660 - j0.5000) = 17.3205 - j10.0000$$\n\n**Step 2: Add in rectangular form**\n$$Z = (25.7115 + 17.3205) + j(30.6418 - 10.0000) = 43.0320 + j20.6418$$\n\n**Step 3: Convert the sum $Z$ back to polar form**\n$$r = \\sqrt{43.0320^2 + 20.6418^2} = \\sqrt{1851.753 + 426.084} = \\sqrt{2277.837} \\approx 47.7267$$\n$$\\theta = \\tan^{-1}\\left(\\frac{20.6418}{43.0320}\\right) \\approx 25.6263^\\circ$$\nThus, $Z = 47.7267\\angle 25.6263^\\circ$.\n\n**Step 4: Compute the square root $Z^{1/2}$**\nUsing $Z^{1/2} = \\sqrt{r}\\angle\\left(\\frac{\\theta + 360^\\circ k}{2}\\right)$ for $k = 0, 1$:\n- Principal root ($k = 0$):\n  $$\\sqrt{47.7267}\\angle\\left(\\frac{25.6263^\\circ}{2}\\right) = 6.9085\\angle 12.8131^\\circ$$\n  In rectangular form:\n  $$6.9085(\\cos 12.8131^\\circ + j\\sin 12.8131^\\circ) = 6.7364 + j1.5321$$\n- Secondary root ($k = 1$): $6.9085\\angle -167.1869^\\circ = -6.7364 - j1.5321$.\n\n**Final Answer:** Principal root $= 6.91\\angle 12.81^\\circ$ (or $6.74 + j1.53$); both roots are $\\pm(6.74 + j1.53)$.",
+          "commonMistakes": "Never add complex numbers directly in polar form—convert to rectangular form to add, then convert back to polar before taking the square root."
+        },
+        {
+          "qNo": "Q3",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "DC Generator Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is a DC generator? Explain the basic working principle of a DC Generator",
+          "solutionMarkdown": "**Definition:**\nA **DC Generator** is an electromechanical machine that converts **mechanical energy** (supplied by a prime mover such as a steam turbine, diesel engine, or motor) into **direct current (DC) electrical energy**.\n\n**Basic Working Principle:**\nIt works on **Faraday's Law of Electromagnetic Induction**, which states that when an armature conductor moves through a magnetic field and cuts magnetic flux, a dynamically induced EMF is generated in the conductor:\n$$e = B l v \\sin\\theta \\quad \\text{or} \\quad e = -N\\frac{d\\Phi}{dt}$$\nThe direction of the induced EMF is determined by **Fleming's Right-Hand Rule**.\n\n**Step-by-step Operation & Commutation:**\n1. **Field Excitation:** Stationary stator field poles establish a steady magnetic flux $\\Phi$ from North to South.\n2. **Rotation & Internal AC Induction:** As the prime mover rotates the armature coil, each coil side alternately passes under North and South poles, so the EMF induced inside the armature winding is inherently alternating (AC).\n3. **Rectification via Split-Ring Commutator:** A **split-ring commutator** attached to the armature shaft reverses the external coil connections every half-revolution (at the magnetic neutral plane).\n4. **DC Output at Brushes:** Stationary **carbon brushes** press against the rotating commutator segments and deliver a continuous **unidirectional (DC) current** to the external load.\n\n```text\n  [Prime Mover] ---> (Rotating Armature in B-Field) ---> Internal AC EMF\n                                                               |\n                                                               v\n                     Unidirectional DC Output <--- [Brushes] <--- [Split-Ring Commutator]\n```\n\n**Final Answer:** A DC generator converts mechanical energy into DC electrical energy using Faraday's law of electromagnetic induction ($e = Blv\\sin\\theta$), with a split-ring commutator and stationary brushes rectifying the internal AC EMF into unidirectional DC.",
+          "commonMistakes": "Include Faraday's law, Fleming's Right-Hand Rule, and the commutator action converting internal AC into external DC."
+        },
+        {
+          "qNo": "Q4",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "DC Motor Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the main parts of a DC Motor? What is the purpose of brushes in a DC motor?",
+          "solutionMarkdown": "**Main Parts of a DC Motor:**\n1. **Yoke (Outer Frame):** Provides mechanical protection for internal components and serves as the low-reluctance return path for magnetic flux.\n2. **Field Poles & Field Winding:** Electromagnets mounted on the yoke that generate the main stationary magnetic flux.\n3. **Armature Core & Winding:** Laminated silicon-steel cylindrical rotor with slotted copper conductors where torque is produced.\n4. **Commutator:** Copper segments insulated by mica mounted on the shaft; reverses armature coil current every half-turn so torque remains unidirectional.\n5. **Brushes & Brush Holders:** Spring-loaded carbon or graphite blocks riding on the commutator.\n6. **Shaft & Bearings:** Transmits mechanical torque to the external load with minimal friction.\n\n**Purpose of Brushes in a DC Motor:**\n- **Sliding Electrical Contact:** Brushes bridge the stationary external DC power supply and the rotating commutator segments without twisting wires.\n- **Smooth Current Collection & Spark Reduction:** Carbon's self-lubricating property and moderate contact resistance minimize mechanical wear and reduce sparking during commutation.\n\n**Final Answer:** The main parts are the yoke, field poles/windings, armature core/windings, commutator, brushes, and shaft/bearings; brushes maintain a sliding electrical contact to feed DC current into the rotating commutator and armature.",
+          "commonMistakes": "Distinguish the role of the commutator (reverses coil current) from the brushes (maintain sliding contact from the stationary DC supply)."
+        },
+        {
+          "qNo": "Q5",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Transformer Principles & Numericals",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "In a transformer, if the primary side has $1000$ turns and the secondary side has $500$ turns, calculate the secondary voltage when the primary voltage is $400\\text{ V}$",
+          "solutionMarkdown": "**Given:**\n- Primary turns, $N_1 = 1000$\n- Secondary turns, $N_2 = 500$\n- Primary voltage, $V_1 = 400\\text{ V}$\n\n**Formula:**\nFor an ideal transformer, the voltage ratio equals the turns ratio:\n$$\\frac{V_2}{V_1} = \\frac{N_2}{N_1}$$\n\n**Calculation:**\n$$V_2 = V_1 \\times \\frac{N_2}{N_1} = 400 \\times \\frac{500}{1000} = 400 \\times 0.5 = 200\\text{ V}$$\n\nSince $N_2 < N_1$, it acts as a step-down transformer.\n\n**Final Answer:** The secondary voltage is $V_2 = 200\\text{ V}$.",
+          "commonMistakes": "Check that $N_2 < N_1$ implies a step-down transformer so $V_2$ must be less than $V_1$ ($200\\text{ V} < 400\\text{ V}$)."
+        },
+        {
+          "qNo": "Q6",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Rectifiers & AC Waveforms",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the difference between average voltage and RMS voltage.",
+          "solutionMarkdown": "Comparison between **Average Voltage ($V_{\\text{avg}}$)** and **RMS Voltage ($V_{\\text{rms}}$)** for AC waveforms:\n\n| Parameter | Average Voltage ($V_{\\text{avg}}$) | RMS (Root Mean Square) Voltage ($V_{\\text{rms}}$) |\n| :--- | :--- | :--- |\n| **Definition** | Arithmetic mean of all instantaneous voltage values over a half-cycle (for symmetric AC) or full cycle. | Equivalent steady DC voltage that delivers the **same average heating power** to a resistive load over one complete cycle. |\n| **Mathematical Formula** | $V_{\\text{avg}} = \\dfrac{1}{T/2}\\int_0^{T/2} v(t)\\,dt$ (half-cycle for AC) | $V_{\\text{rms}} = \\sqrt{\\dfrac{1}{T}\\int_0^T v^2(t)\\,dt}$ |\n| **For Sinusoid $V_m\\sin(\\omega t)$** | Half-cycle / FWR: $\\dfrac{2V_m}{\\pi} \\approx 0.637\\,V_m$ (Full-cycle average $= 0$) | $\\dfrac{V_m}{\\sqrt{2}} \\approx 0.707\\,V_m$ |\n| **Physical Significance** | Relates to average **charge transfer** and DC component (rectifier DC meter reading). | Relates to **power and energy** ($P = V_{\\text{rms}}^2 / R$); standard AC mains rating (e.g., $230\\text{ V}$). |\n| **Relationship** | Form Factor $K_f = \\dfrac{V_{\\text{rms}}}{V_{\\text{avg}}} = 1.11$ (for a sine wave) | Always $\\ge V_{\\text{avg}}$ for alternating/pulsating waveforms |\n\n**Final Answer:** Average voltage represents the mean charge-transfer value ($\\frac{2V_m}{\\pi} \\approx 0.637\\,V_m$ over a half-cycle, $0$ over a full sine cycle), whereas RMS voltage represents the effective heating equivalent ($\\frac{V_m}{\\sqrt{2}} \\approx 0.707\\,V_m$) used for AC power calculations.",
+          "commonMistakes": "Specify clearly that full-cycle average of a pure sinusoid is zero, while its half-cycle average is $2V_m/\\pi$ and its RMS value is $V_m/\\sqrt{2}$."
+        },
+        {
+          "qNo": "Q7",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Zener Diode & Breakdown",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "How Zener diode behaves under forward bias and reverses conditions?",
+          "solutionMarkdown": "**Behavior of a Zener Diode under Forward and Reverse Bias:**\n\n```text\n                I_F (mA)\n                  ^       /\n                  |      /\n   -V_Z           |     /\n   <----+---------+----/----> V\n        |        0|  0.7 V\n        |<-Knee   |\n        | (Flat regulation)\n        v  I_Z (mA)\n```\n\n**1. Forward Bias Condition (P connected to $+$, N connected to $-$):**\n- The Zener diode behaves **identically to a normal PN junction silicon diode**.\n- Below the cut-in voltage ($\\approx 0.7\\text{ V}$), negligible current flows; above $0.7\\text{ V}$, forward current increases exponentially with small forward voltage drop.\n\n**2. Reverse Bias Condition (P connected to $-$, N connected to $+$):**\n- **Before Breakdown ($0 < V_R < V_Z$):** Only a tiny, nearly constant reverse saturation leakage current ($I_0$ in $\\mu\\text{A}$) flows.\n- **At and Above Breakdown ($V_R \\ge V_Z$):** Because a Zener diode is heavily doped, Zener/Avalanche breakdown occurs sharply at the specified Zener voltage $V_Z$. Once in breakdown, the reverse current $I_Z$ can vary over a wide range while the voltage across the diode remains **nearly constant at $V_Z$** (safe so long as current stays within $I_{Z(\\min)} \\le I_Z \\le I_{Z(\\max)}$). This property enables **voltage regulation**.\n\n**Final Answer:** Under forward bias, a Zener diode conducts like a standard silicon diode above $\\sim 0.7\\text{ V}$; under reverse bias, it blocks current until $V_Z$ and then enters breakdown where it holds a nearly constant terminal voltage $V_Z$ across large reverse current changes.",
+          "commonMistakes": "Draw the V-I curve showing both quadrants—normal $\\sim 0.7\\text{ V}$ conduction in forward bias and flat constant-voltage regulation at $-V_Z$ in reverse bias."
+        },
+        {
+          "qNo": "Q8",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "BJT Configurations & Parameters",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "An NPN transistor has the following parameters: $\\beta=100$, $I_B=20\\,\\mu\\text{A}$. Find current $I_C$ and $I_E$",
+          "solutionMarkdown": "**Given:**\n- Common-emitter current gain, $\\beta = 100$\n- Base current, $I_B = 20\\,\\mu\\text{A} = 0.02\\text{ mA}$\n\n**Step 1: Calculate Collector Current ($I_C$)**\n$$I_C = \\beta I_B = 100 \\times 20\\,\\mu\\text{A} = 2000\\,\\mu\\text{A} = 2\\text{ mA}$$\n\n**Step 2: Calculate Emitter Current ($I_E$)**\n$$I_E = I_C + I_B = 2\\text{ mA} + 0.02\\text{ mA} = 2.02\\text{ mA}$$\n*(Equivalently, $I_E = (\\beta + 1)I_B = 101 \\times 20\\,\\mu\\text{A} = 2020\\,\\mu\\text{A} = 2.02\\text{ mA}$.)*\n\n**Final Answer:** $I_C = 2\\text{ mA}$ and $I_E = 2.02\\text{ mA}$.",
+          "commonMistakes": "Convert microamperes ($\\mu\\text{A}$) to milliamperes ($\\text{mA}$) consistently before computing $I_E = I_C + I_B$ ($2\\text{ mA} + 0.02\\text{ mA}$, not $2 + 20$)."
+        },
+        {
+          "qNo": "Q9",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Number System Conversions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Convert the binary number 101011 to decimal and verify it.",
+          "solutionMarkdown": "**Step 1: Convert binary $(101011)_2$ to decimal using positional weights**\n$$(101011)_2 = (1 \\times 2^5) + (0 \\times 2^4) + (1 \\times 2^3) + (0 \\times 2^2) + (1 \\times 2^1) + (1 \\times 2^0)$$\n$$= 32 + 0 + 8 + 0 + 2 + 1 = (43)_{10}$$\n\n**Step 2: Verification by repeated division by 2**\n| Division | Quotient | Remainder |\n| :--- | :---: | :---: |\n| $43 \\div 2$ | $21$ | $1$ (LSB) |\n| $21 \\div 2$ | $10$ | $1$ |\n| $10 \\div 2$ | $5$ | $0$ |\n| $5 \\div 2$ | $2$ | $1$ |\n| $2 \\div 2$ | $1$ | $0$ |\n| $1 \\div 2$ | $0$ | $1$ (MSB) |\n\nReading remainders from bottom (MSB) to top (LSB) yields $(101011)_2$, confirming the conversion.\n\n**Final Answer:** $(101011)_2 = (43)_{10}$ (verified by repeated division by $2$).",
+          "commonMistakes": "Show the reverse decimal-to-binary repeated division by 2 table to earn full marks for the verification part."
+        },
+        {
+          "qNo": "Q10",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Universal Gate Implementation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "How can you implement an AND gate using only NAND gates? Show with the help of diagram",
+          "solutionMarkdown": "**Implementing an AND Gate Using Only NAND Gates:**\nA NAND gate outputs $\\overline{A \\cdot B}$. Connecting a second NAND gate with its inputs tied together acts as an inverter (NOT gate), yielding $A \\cdot B$:\n$$Y = \\overline{(\\overline{A \\cdot B}) \\cdot (\\overline{A \\cdot B})} = \\overline{\\overline{A \\cdot B}} = A \\cdot B$$\n\n**Logic Diagram:**\n```text\n  A ----\\             \\\n         ) NAND o------+---\\\n  B ----/              |    ) NAND o---- Y = A · B\n                       +---/\n```\n\n**Truth Table:**\n\n| $A$ | $B$ | Stage 1 ($\\overline{A\\cdot B}$) | Output $Y = A\\cdot B$ |\n| :---: | :---: | :---: | :---: |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |\n\n**Final Answer:** Connect two 2-input NAND gates in series where the first produces $\\overline{A \\cdot B}$ and the second (with tied inputs) inverts it to $A \\cdot B$.",
+          "commonMistakes": "Show the tied-input second NAND gate explicitly acting as a NOT gate and verify with a truth table."
+        },
+        {
+          "qNo": "Q11",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Boolean Algebra Simplification",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Simplify the Boolean expression: $A + ABA + AB$.",
+          "solutionMarkdown": "Given Boolean expression:\n$$Y = A + ABA + AB$$\n\n**Step 1: Apply Idempotent Law ($A \\cdot A = A$) to $ABA$**\n$$ABA = (A \\cdot A)B = AB$$\nSo:\n$$Y = A + AB + AB$$\n\n**Step 2: Apply Idempotent Law ($X + X = X$) to $AB + AB$**\n$$Y = A + AB$$\n\n**Step 3: Apply Distributive Law and Dominance Law ($1 + B = 1$)**\n$$Y = A(1 + B) = A \\cdot 1 = A$$\n*(Alternatively, by the Absorption Law $A + AB = A$, the expression simplifies directly to $A$.)*\n\n**Final Answer:** $Y = A$.",
+          "commonMistakes": "Remember the Idempotent law ($A \\cdot A = A$) reduces $ABA$ to $AB$, and then Absorption ($A + AB = A$) reduces the entire expression to $A$."
+        }
+      ]
+    },
+    {
+      "clusterId": "beee_c5",
+      "representativeDriveId": "1eDBOUWDjh7iy6zmkpUSXHG1LEQQcm3dK",
+      "driveIds": [
+        "1eDBOUWDjh7iy6zmkpUSXHG1LEQQcm3dK",
+        "1DBWAKHskra7ZqmAd0abnJz1i_VIapwRL"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Basic Electrical and Electronics Engineering (June 2026)",
+      "courseCode": "0707210104",
+      "examDate": "2026-06-08",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section A",
+          "rule": "Answer all questions.",
+          "totalMarks": 31
+        },
+        {
+          "name": "Section B",
+          "rule": "Answer all questions.",
+          "totalMarks": 14
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section A",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "DC Dependent Source Analysis",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Find the current $i$.",
+          "solutionMarkdown": "Let us analyze the single-loop circuit shown below:\n\n```text\n          i       2 Ω         2 Ω\n     +--->----[\\/\\/\\/]-----[\\/\\/\\/]---+\n     |                                |\n   ( + )                             /+\\\n40 V |                              <   > 6 i\n   ( - )                             \\-/\n     |                                |\n     +--------------------------------+\n```\n\n**Step 1: Identify elements along the clockwise loop**\n- Independent voltage source: $40\\text{ V}$ (rising from $-$ to $+$ clockwise)\n- Two series resistors: $2\\,\\Omega$ and $2\\,\\Omega$ (total resistance $= 4\\,\\Omega$)\n- Dependent voltage source: $6i$ (with $+$ on top and $-$ on bottom, giving a drop of $6i$ clockwise)\n\n**Step 2: Apply Kirchhoff's Voltage Law (KVL) clockwise**\n$$+40 - 2i - 2i - 6i = 0$$\n$$40 - 10i = 0$$\n\n**Step 3: Solve for $i$**\n$$10i = 40 \\implies i = \\frac{40}{10} = 4\\text{ A}$$\n\n**Verification:** Power supplied $= 40 \\times 4 = 160\\text{ W}$; power absorbed $= 4^2(2+2) + (6\\times 4)(4) = 64 + 96 = 160\\text{ W}$.\n\n**Final Answer:** $i = 4\\text{ A}$.",
+          "commonMistakes": "Add both $2\\,\\Omega$ series resistors ($4\\,\\Omega$ total) before combining with the $6i$ dependent source in KVL."
+        },
+        {
+          "qNo": "2",
+          "part": "Section A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Complex Phasor Arithmetic",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Evaluate the following complex expression and express the result in rectangular form: $(25\\angle 40^\\circ + 15\\angle -30^\\circ)$",
+          "solutionMarkdown": "We need to evaluate $(25\\angle 40^\\circ + 15\\angle -30^\\circ)$ in rectangular form.\n\n**Step 1: Convert $25\\angle 40^\\circ$ to rectangular form**\n$$25\\angle 40^\\circ = 25(\\cos 40^\\circ + j\\sin 40^\\circ) = 25(0.76604 + j0.64279) = 19.1511 + j16.0697$$\n\n**Step 2: Convert $15\\angle -30^\\circ$ to rectangular form**\n$$15\\angle -30^\\circ = 15(\\cos(-30^\\circ) + j\\sin(-30^\\circ)) = 15(0.86603 - j0.50000) = 12.9904 - j7.5000$$\n\n**Step 3: Add real and imaginary parts**\n$$Z = (19.1511 + 12.9904) + j(16.0697 - 7.5000) = 32.1415 + j8.5697$$\n\n**Final Answer:** $32.14 + j8.57$.",
+          "commonMistakes": "Keep your calculator in Degree mode (not Radian mode) when computing $\\cos$ and $\\sin$ for $40^\\circ$ and $-30^\\circ$."
+        },
+        {
+          "qNo": "3",
+          "part": "Section A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Transformer Principles & Numericals",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is a transformer? Explain the working principle of a transformer with the help of suitable diagram.",
+          "solutionMarkdown": "**Definition:**\nA **Transformer** is a static electrical device that transfers AC electrical energy from one circuit to another at the **same frequency** through electromagnetic mutual induction, typically stepping voltage up or down.\n\n**Diagram:**\n```text\n        Laminated Silicon-Steel Core\n      +==============================+\n      |   ||   Mutual Flux Φ    ||   |\n  V1  |   ||  ==============>   ||   |  V2\n  AC ~+--(||) Primary    Sec.  (||)--+-- Load\n      |   ||  N1 turns  N2 turns||   |\n      |   ||                    ||   |\n      +==============================+\n```\n\n**Working Principle:**\n1. It operates on **Faraday's Law of Mutual Electromagnetic Induction**.\n2. When an alternating voltage $V_1$ is applied to the primary winding ($N_1$ turns), an alternating magnetizing current flows and establishes an alternating magnetic flux $\\Phi = \\Phi_m \\sin(\\omega t)$ in the laminated iron core.\n3. This alternating flux links both the primary and secondary ($N_2$ turns) windings, inducing EMFs in both:\n   $$E_1 = 4.44 f N_1 \\Phi_m, \\quad E_2 = 4.44 f N_2 \\Phi_m$$\n4. Dividing gives the transformation ratio:\n   $$\\frac{E_2}{E_1} = \\frac{V_2}{V_1} = \\frac{N_2}{N_1}$$\n   - If $N_2 > N_1$: **Step-up transformer** ($V_2 > V_1$)\n   - If $N_2 < N_1$: **Step-down transformer** ($V_2 < V_1$)\n\n**Final Answer:** A transformer is a static AC machine that transfers power between magnetically coupled circuits at constant frequency via mutual electromagnetic induction ($\\frac{V_2}{V_1} = \\frac{N_2}{N_1}$).",
+          "commonMistakes": "Emphasize mutual induction and constant frequency, and label the laminated core, primary ($N_1$), secondary ($N_2$), and mutual flux $\\Phi$ on the diagram."
+        },
+        {
+          "qNo": "4",
+          "part": "Section A",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Induction Motor & RMF",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the concept of rotating magnetic field in a three-phase induction motor.",
+          "solutionMarkdown": "**Rotating Magnetic Field (RMF) in an Induction Motor:**\nA **Rotating Magnetic Field (RMF)** is a magnetic field of constant resultant magnitude whose magnetic poles continuously revolve around the stator air gap at **synchronous speed ($N_s$)**.\n\n**How the RMF is Produced:**\n1. The stator has three identical windings ($R, Y, B$) placed **$120^\\circ$ electrical apart** in space.\n2. When connected to a balanced 3-phase AC supply, the currents are **$120^\\circ$ out of phase** in time:\n   $$i_R = I_m \\sin(\\omega t), \\quad i_Y = I_m \\sin(\\omega t - 120^\\circ), \\quad i_B = I_m \\sin(\\omega t - 240^\\circ)$$\n3. Each phase produces an alternating sinusoidal flux along its winding axis. At every instant $\\omega t$, the vector sum of the three fluxes has a **constant magnitude $1.5\\,\\Phi_m$** and rotates smoothly at synchronous speed:\n   $$N_s = \\frac{120 f}{P}\\text{ rpm}$$\n   where $f$ is supply frequency and $P$ is the number of poles.\n\n**How It Drives the Rotor:**\n- The rotating stator flux cuts the stationary rotor bars, inducing rotor EMF (Faraday's law) and rotor currents.\n- The interaction between rotor currents and the RMF creates electromagnetic torque (Lorentz force) in the direction of the RMF, accelerating the rotor to speed $N_r < N_s$.\n\n**Final Answer:** A balanced 3-phase supply applied to $120^\\circ$ displaced stator windings generates a resultant flux of constant amplitude $1.5\\,\\Phi_m$ rotating at $N_s = \\frac{120f}{P}$, which induces rotor currents and torque to rotate the motor.",
+          "commonMistakes": "Include the three $120^\\circ$ phase current equations and explain that the resultant flux maintains constant magnitude $1.5\\Phi_m$ while rotating at $N_s = 120f/P$."
+        },
+        {
+          "qNo": "5",
+          "part": "Section A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Transformer Principles & Numericals",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "In a transformer, the primary winding has $2400$ turns and the secondary winding has $600$ turns. If the primary voltage is $240\\text{ V}$, calculate the secondary voltage.",
+          "solutionMarkdown": "**Given:**\n- Primary turns, $N_1 = 2400$\n- Secondary turns, $N_2 = 600$\n- Primary voltage, $V_1 = 240\\text{ V}$\n\n**Formula:**\n$$\\frac{V_2}{V_1} = \\frac{N_2}{N_1}$$\n\n**Calculation:**\n$$V_2 = V_1 \\times \\frac{N_2}{N_1} = 240 \\times \\frac{600}{2400} = 240 \\times \\frac{1}{4} = 60\\text{ V}$$\n\n**Final Answer:** The secondary voltage is $V_2 = 60\\text{ V}$.",
+          "commonMistakes": "Verify ratio direction: $N_2/N_1 = 600/2400 = 1/4$, so $V_2 = 240/4 = 60\\text{ V}$."
+        },
+        {
+          "qNo": "6",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Zener Diode & Breakdown",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the difference between Zener breakdown and Avalanche breakdown.",
+          "solutionMarkdown": "Both Zener breakdown and Avalanche breakdown occur in reverse-biased PN junction diodes when the reverse voltage reaches a critical threshold, causing a sharp rise in reverse current. Their differences are:\n\n| Parameter | Zener Breakdown | Avalanche Breakdown |\n| :--- | :--- | :--- |\n| **Doping Concentration** | Heavily doped PN junction | Lightly or moderately doped PN junction |\n| **Depletion Layer Width** | Very narrow depletion region | Wide depletion region |\n| **Physical Mechanism** | Intense electric field ($\\sim 10^7\\text{ V/m}$) directly ruptures covalent bonds (quantum tunneling) | Thermally generated carriers gain high kinetic energy and dislodge valence electrons via collisions (impact ionization / carrier multiplication) |\n| **Breakdown Voltage ($V_{BR}$)** | Low ($< 5\\text{ V}$, typically $2\\text{–}5\\text{ V}$) | High ($> 6\\text{ V}$, typically $6\\text{–}1000\\text{ V}$) |\n| **Temperature Coefficient** | Negative ($V_{BR}$ decreases as temperature increases) | Positive ($V_{BR}$ increases as temperature increases) |\n| **Reverse Knee Characteristic** | Gradual/softer knee | Very sharp knee |\n\n**Final Answer:** Zener breakdown occurs in heavily doped junctions below $\\sim 5\\text{–}6\\text{ V}$ via high-field tunneling (negative temperature coefficient), whereas Avalanche breakdown occurs in lightly doped junctions above $\\sim 6\\text{ V}$ via impact ionization (positive temperature coefficient).",
+          "commonMistakes": "Contrast doping level, breakdown voltage range, physical mechanism (tunneling vs impact ionization), and temperature coefficient sign."
+        },
+        {
+          "qNo": "7",
+          "part": "Section A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Rectifiers & AC Waveforms",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Differentiate between Half-wave rectifier and Full-wave rectifier.",
+          "solutionMarkdown": "Comparison between a **Half-Wave Rectifier (HWR)** and a **Full-Wave Rectifier (FWR)**:\n\n| Feature | Half-Wave Rectifier (HWR) | Full-Wave Rectifier (FWR) |\n| :--- | :--- | :--- |\n| **Number of Diodes** | 1 diode | 2 diodes (center-tapped) or 4 diodes (bridge) |\n| **Conduction Period** | Conducts only during one half-cycle | Conducts during both positive and negative half-cycles |\n| **Transformer Requirement** | Standard two-winding transformer (or none) | Center-tapped transformer (2-diode) or standard transformer (bridge) |\n| **Average DC Output ($V_{dc}$)** | $\\dfrac{V_m}{\\pi} \\approx 0.318\\,V_m$ | $\\dfrac{2V_m}{\\pi} \\approx 0.636\\,V_m$ |\n| **RMS Output ($V_{rms}$)** | $\\dfrac{V_m}{2} = 0.5\\,V_m$ | $\\dfrac{V_m}{\\sqrt{2}} \\approx 0.707\\,V_m$ |\n| **Maximum Efficiency ($\\eta$)** | $40.6\\%$ | $81.2\\%$ |\n| **Ripple Factor ($\\gamma$)** | $1.21$ | $0.482$ |\n| **Output Ripple Frequency** | $f_{\\text{out}} = f_{\\text{in}}$ | $f_{\\text{out}} = 2f_{\\text{in}}$ |\n| **Peak Inverse Voltage (PIV)** | $V_m$ | $2V_m$ (center-tapped) or $V_m$ (bridge) |\n\n**Final Answer:** A half-wave rectifier uses 1 diode and rectifies only one half-cycle ($40.6\\%$ efficiency, $\\gamma = 1.21$, $V_{dc} = V_m/\\pi$), while a full-wave rectifier uses 2 or 4 diodes to rectify both half-cycles ($81.2\\%$ efficiency, $\\gamma = 0.482$, $V_{dc} = 2V_m/\\pi$).",
+          "commonMistakes": "Present differences in a structured table covering diode count, $V_{dc}$, efficiency, ripple factor, output frequency, and PIV."
+        },
+        {
+          "qNo": "8",
+          "part": "Section A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "BJT Configurations & Parameters",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "For an NPN transistor, $\\beta=80$ and $I_B=25\\,\\mu\\text{A}$. Find: 1. Collector current $I_C$ 2. Emitter current $I_E$",
+          "solutionMarkdown": "**Given:**\n- Common-emitter current gain, $\\beta = 80$\n- Base current, $I_B = 25\\,\\mu\\text{A} = 0.025\\text{ mA}$\n\n**1. Collector Current ($I_C$):**\n$$I_C = \\beta I_B = 80 \\times 25\\,\\mu\\text{A} = 2000\\,\\mu\\text{A} = 2\\text{ mA}$$\n\n**2. Emitter Current ($I_E$):**\n$$I_E = I_C + I_B = 2\\text{ mA} + 0.025\\text{ mA} = 2.025\\text{ mA}$$\n*(Verification: $I_E = (\\beta + 1)I_B = 81 \\times 25\\,\\mu\\text{A} = 2025\\,\\mu\\text{A} = 2.025\\text{ mA}$.)*\n\n**Final Answer:** $I_C = 2\\text{ mA}$ and $I_E = 2.025\\text{ mA}$.",
+          "commonMistakes": "Watch unit prefixes: $80 \\times 25\\,\\mu\\text{A} = 2000\\,\\mu\\text{A} = 2\\text{ mA}$, and convert $I_B = 0.025\\text{ mA}$ before adding to get $I_E$."
+        },
+        {
+          "qNo": "9",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Number System Conversions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Convert the given binary number, $1011$, to: (i) Decimal (ii) Octal",
+          "solutionMarkdown": "Given binary number: $(1011)_2$.\n\n**(i) Binary to Decimal:**\n$$(1011)_2 = (1 \\times 2^3) + (0 \\times 2^2) + (1 \\times 2^1) + (1 \\times 2^0) = 8 + 0 + 2 + 1 = (11)_{10}$$\n\n**(ii) Binary to Octal (group in 3 bits from right to left, pad leading zeros):**\n$$(1011)_2 = \\underbrace{001}_{1}\\;\\underbrace{011}_{3} = (13)_8$$\n\n**Final Answer:** $(1011)_2 = (11)_{10}$ and $(13)_8$.",
+          "commonMistakes": "Pad two leading zeros on the left (`001 011`) when grouping 4-bit binary into 3-bit octal groups."
+        },
+        {
+          "qNo": "10",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Universal Gate Implementation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Which gates are called Universal Gates? Implement the following using only NAND gates: 1. NOT gate 2. OR gate",
+          "solutionMarkdown": "**Universal Gates:**\n**NAND** and **NOR** gates are called **Universal Gates** because any basic logic gate (NOT, AND, OR) and any Boolean function can be implemented using only NAND gates or only NOR gates.\n\n**1. NOT Gate using only NAND gate (1 NAND gate):**\nTie both inputs of a 2-input NAND gate together:\n$$Y = \\overline{A \\cdot A} = \\overline{A}$$\n```text\n  A ---+---\\\n       |    ) NAND o---- Y = A'\n       +---/\n```\n\n**2. OR Gate using only NAND gates (3 NAND gates):**\nBy De Morgan's Law, $A + B = \\overline{\\overline{A} \\cdot \\overline{B}}$:\n```text\n  A ---+---\\\n       |    ) NAND o---\\\n       +---/            \\\n                         ) NAND o---- Y = A + B\n  B ---+---\\            /\n       |    ) NAND o---/\n       +---/\n```\n\n**Truth Table:**\n\n| $A$ | $B$ | NOT ($A'$) | OR ($A+B$) |\n| :---: | :---: | :---: | :---: |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 1 |\n| 1 | 1 | 0 | 1 |\n\n**Final Answer:** NAND and NOR are universal gates; a NOT gate uses 1 NAND gate ($Y = \\overline{A\\cdot A}$), and an OR gate uses 3 NAND gates ($Y = \\overline{\\overline{A}\\cdot\\overline{B}} = A+B$).",
+          "commonMistakes": "Show clearly that OR implementation requires 3 NAND gates using De Morgan's law ($A+B = \\overline{\\overline{A}\\cdot\\overline{B}}$)."
+        },
+        {
+          "qNo": "11",
+          "part": "Section B",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Boolean Algebra Simplification",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Simplify the Boolean expression using Boolean algebra laws: $A+AB+ABC$",
+          "solutionMarkdown": "Given Boolean expression:\n$$Y = A + AB + ABC$$\n\n**Step 1: Factor out $A$ using the Distributive Law**\n$$Y = A(1 + B + BC)$$\n\n**Step 2: Apply the Dominance/Annulment Law ($1 + X = 1$)**\nSince $1 + (B + BC) = 1$:\n$$Y = A \\cdot 1$$\n\n**Step 3: Apply the Identity Law ($A \\cdot 1 = A$)**\n$$Y = A$$\n\n**Final Answer:** $Y = A$.",
+          "commonMistakes": "State the named Boolean laws used at each step (Distributive, Dominance $1 + X = 1$, Identity) rather than skipping straight to $A$."
+        }
+      ]
+    },
+    {
+      "clusterId": "beee_c6",
+      "representativeDriveId": "1UXco7UcGGhpabDce7osOTzGjjl1uInEO",
+      "driveIds": [
+        "1UXco7UcGGhpabDce7osOTzGjjl1uInEO"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Basic Electrical and Electronics Engineering",
+      "courseCode": "0707220104",
+      "examDate": "2025-05-21",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use non-programmable scientific calculator only.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "DC Dependent Source Analysis",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Find $V_x$ for the given circuit",
+          "solutionMarkdown": "Let us analyze the single-loop circuit shown below:\n\n```text\n           1 Ω          +  -\n     +---[\\/\\/\\/]-----( 2 Vx )-----+\n     |                             |\n   ( + )                        +  |\n15 V |                         Vx [ ] 5 Ω\n   ( - )                        -  |\n     |            2 Ω              |\n     +----------[\\/\\/\\/]-----------+\n```\n\n**Step 1: Define the loop current and relate it to $V_x$**\nLet $I$ be the clockwise current flowing around the single closed loop.\nSince $I$ enters the $+$ terminal of the $5\\,\\Omega$ resistor, Ohm's law gives:\n$$V_x = 5 I \\implies I = \\frac{V_x}{5}$$\n\n**Step 2: Apply Kirchhoff's Voltage Law (KVL) clockwise**\nStarting from the bottom-left corner and moving clockwise:\n- Rise across the $15\\text{ V}$ source: $+15\\text{ V}$\n- Drop across the $1\\,\\Omega$ resistor: $-1 I$\n- Drop across the dependent source ($+$ on left to $-$ on right): $-2 V_x$\n- Drop across the $5\\,\\Omega$ resistor: $-5 I$\n- Drop across the $2\\,\\Omega$ resistor: $-2 I$\n\n$$15 - 1 I - 2 V_x - 5 I - 2 I = 0$$\n$$15 - 8 I - 2 V_x = 0$$\n\n**Step 3: Substitute $I = \\frac{V_x}{5}$ and solve for $V_x$**\n$$15 - 8\\left(\\frac{V_x}{5}\\right) - 2 V_x = 0$$\n$$15 - 1.6 V_x - 2 V_x = 0$$\n$$15 = 3.6 V_x \\implies V_x = \\frac{15}{3.6} = \\frac{25}{6} \\approx 4.17\\text{ V}$$\n\n**Step 4: Verification**\nWith $I = \\frac{V_x}{5} = \\frac{5}{6}\\text{ A}$: $15 - 8\\left(\\frac{5}{6}\\right) - 2\\left(\\frac{25}{6}\\right) = 15 - \\frac{40}{6} - \\frac{50}{6} = 0\\text{ V}$.\n\n**Final Answer:** $V_x = \\frac{25}{6}\\text{ V} \\approx 4.17\\text{ V}$.",
+          "commonMistakes": "Verify the polarity of $V_x$ across the $5\\,\\Omega$ resistor ($V_x = 5I$) and note the $+$ to $-$ drop across the $2V_x$ source."
+        },
+        {
+          "qNo": "Q2",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Complex Phasor Arithmetic",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Evaluate these complex numbers: $(40\\angle 50^\\circ + 20\\angle -30^\\circ)^{1/2}$",
+          "solutionMarkdown": "We need to evaluate $(40\\angle 50^\\circ + 20\\angle -30^\\circ)^{1/2}$.\n\n**Step 1: Convert both phasors from polar to rectangular form ($r\\angle\\theta = r\\cos\\theta + jr\\sin\\theta$)**\n- First term:\n  $$40\\angle 50^\\circ = 40(\\cos 50^\\circ + j\\sin 50^\\circ) = 40(0.6428 + j0.7660) = 25.7115 + j30.6418$$\n- Second term:\n  $$20\\angle -30^\\circ = 20(\\cos(-30^\\circ) + j\\sin(-30^\\circ)) = 20(0.8660 - j0.5000) = 17.3205 - j10.0000$$\n\n**Step 2: Add in rectangular form**\n$$Z = (25.7115 + 17.3205) + j(30.6418 - 10.0000) = 43.0320 + j20.6418$$\n\n**Step 3: Convert the sum $Z$ back to polar form**\n$$r = \\sqrt{43.0320^2 + 20.6418^2} = \\sqrt{1851.753 + 426.084} = \\sqrt{2277.837} \\approx 47.7267$$\n$$\\theta = \\tan^{-1}\\left(\\frac{20.6418}{43.0320}\\right) \\approx 25.6263^\\circ$$\nThus, $Z = 47.7267\\angle 25.6263^\\circ$.\n\n**Step 4: Compute the square root $Z^{1/2}$**\nUsing $Z^{1/2} = \\sqrt{r}\\angle\\left(\\frac{\\theta + 360^\\circ k}{2}\\right)$ for $k = 0, 1$:\n- Principal root ($k = 0$):\n  $$\\sqrt{47.7267}\\angle\\left(\\frac{25.6263^\\circ}{2}\\right) = 6.9085\\angle 12.8131^\\circ$$\n  In rectangular form:\n  $$6.9085(\\cos 12.8131^\\circ + j\\sin 12.8131^\\circ) = 6.7364 + j1.5321$$\n- Secondary root ($k = 1$): $6.9085\\angle -167.1869^\\circ = -6.7364 - j1.5321$.\n\n**Final Answer:** Principal root $= 6.91\\angle 12.81^\\circ$ (or $6.74 + j1.53$); both roots are $\\pm(6.74 + j1.53)$.",
+          "commonMistakes": "Never add complex numbers directly in polar form—convert to rectangular form to add, then convert back to polar before taking the square root."
+        },
+        {
+          "qNo": "Q3",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "DC Generator Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is a DC generator? Explain the basic working principle of a DC Generator",
+          "solutionMarkdown": "**Definition:**\nA **DC Generator** is an electromechanical machine that converts **mechanical energy** (supplied by a prime mover such as a steam turbine, diesel engine, or motor) into **direct current (DC) electrical energy**.\n\n**Basic Working Principle:**\nIt works on **Faraday's Law of Electromagnetic Induction**, which states that when an armature conductor moves through a magnetic field and cuts magnetic flux, a dynamically induced EMF is generated in the conductor:\n$$e = B l v \\sin\\theta \\quad \\text{or} \\quad e = -N\\frac{d\\Phi}{dt}$$\nThe direction of the induced EMF is determined by **Fleming's Right-Hand Rule**.\n\n**Step-by-step Operation & Commutation:**\n1. **Field Excitation:** Stationary stator field poles establish a steady magnetic flux $\\Phi$ from North to South.\n2. **Rotation & Internal AC Induction:** As the prime mover rotates the armature coil, each coil side alternately passes under North and South poles, so the EMF induced inside the armature winding is inherently alternating (AC).\n3. **Rectification via Split-Ring Commutator:** A **split-ring commutator** attached to the armature shaft reverses the external coil connections every half-revolution (at the magnetic neutral plane).\n4. **DC Output at Brushes:** Stationary **carbon brushes** press against the rotating commutator segments and deliver a continuous **unidirectional (DC) current** to the external load.\n\n```text\n  [Prime Mover] ---> (Rotating Armature in B-Field) ---> Internal AC EMF\n                                                               |\n                                                               v\n                     Unidirectional DC Output <--- [Brushes] <--- [Split-Ring Commutator]\n```\n\n**Final Answer:** A DC generator converts mechanical energy into DC electrical energy using Faraday's law of electromagnetic induction ($e = Blv\\sin\\theta$), with a split-ring commutator and stationary brushes rectifying the internal AC EMF into unidirectional DC.",
+          "commonMistakes": "Include Faraday's law, Fleming's Right-Hand Rule, and the commutator action converting internal AC into external DC."
+        },
+        {
+          "qNo": "Q4",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "DC Motor Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the main parts of a DC Motor? What is the purpose of brushes in a DC motor?",
+          "solutionMarkdown": "**Main Parts of a DC Motor:**\n1. **Yoke (Outer Frame):** Provides mechanical protection for internal components and serves as the low-reluctance return path for magnetic flux.\n2. **Field Poles & Field Winding:** Electromagnets mounted on the yoke that generate the main stationary magnetic flux.\n3. **Armature Core & Winding:** Laminated silicon-steel cylindrical rotor with slotted copper conductors where torque is produced.\n4. **Commutator:** Copper segments insulated by mica mounted on the shaft; reverses armature coil current every half-turn so torque remains unidirectional.\n5. **Brushes & Brush Holders:** Spring-loaded carbon or graphite blocks riding on the commutator.\n6. **Shaft & Bearings:** Transmits mechanical torque to the external load with minimal friction.\n\n**Purpose of Brushes in a DC Motor:**\n- **Sliding Electrical Contact:** Brushes bridge the stationary external DC power supply and the rotating commutator segments without twisting wires.\n- **Smooth Current Collection & Spark Reduction:** Carbon's self-lubricating property and moderate contact resistance minimize mechanical wear and reduce sparking during commutation.\n\n**Final Answer:** The main parts are the yoke, field poles/windings, armature core/windings, commutator, brushes, and shaft/bearings; brushes maintain a sliding electrical contact to feed DC current into the rotating commutator and armature.",
+          "commonMistakes": "Distinguish the role of the commutator (reverses coil current) from the brushes (maintain sliding contact from the stationary DC supply)."
+        },
+        {
+          "qNo": "Q5",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Transformer Principles & Numericals",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "In a transformer, if the primary side has $1000$ turns and the secondary side has $500$ turns, calculate the secondary voltage when the primary voltage is $400\\text{ V}$",
+          "solutionMarkdown": "**Given:**\n- Primary turns, $N_1 = 1000$\n- Secondary turns, $N_2 = 500$\n- Primary voltage, $V_1 = 400\\text{ V}$\n\n**Formula:**\nFor an ideal transformer, the voltage ratio equals the turns ratio:\n$$\\frac{V_2}{V_1} = \\frac{N_2}{N_1}$$\n\n**Calculation:**\n$$V_2 = V_1 \\times \\frac{N_2}{N_1} = 400 \\times \\frac{500}{1000} = 400 \\times 0.5 = 200\\text{ V}$$\n\nSince $N_2 < N_1$, it acts as a step-down transformer.\n\n**Final Answer:** The secondary voltage is $V_2 = 200\\text{ V}$.",
+          "commonMistakes": "Check that $N_2 < N_1$ implies a step-down transformer so $V_2$ must be less than $V_1$ ($200\\text{ V} < 400\\text{ V}$)."
+        },
+        {
+          "qNo": "Q6",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Rectifiers & AC Waveforms",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the difference between average voltage and RMS voltage.",
+          "solutionMarkdown": "Comparison between **Average Voltage ($V_{\\text{avg}}$)** and **RMS Voltage ($V_{\\text{rms}}$)** for AC waveforms:\n\n| Parameter | Average Voltage ($V_{\\text{avg}}$) | RMS (Root Mean Square) Voltage ($V_{\\text{rms}}$) |\n| :--- | :--- | :--- |\n| **Definition** | Arithmetic mean of all instantaneous voltage values over a half-cycle (for symmetric AC) or full cycle. | Equivalent steady DC voltage that delivers the **same average heating power** to a resistive load over one complete cycle. |\n| **Mathematical Formula** | $V_{\\text{avg}} = \\dfrac{1}{T/2}\\int_0^{T/2} v(t)\\,dt$ (half-cycle for AC) | $V_{\\text{rms}} = \\sqrt{\\dfrac{1}{T}\\int_0^T v^2(t)\\,dt}$ |\n| **For Sinusoid $V_m\\sin(\\omega t)$** | Half-cycle / FWR: $\\dfrac{2V_m}{\\pi} \\approx 0.637\\,V_m$ (Full-cycle average $= 0$) | $\\dfrac{V_m}{\\sqrt{2}} \\approx 0.707\\,V_m$ |\n| **Physical Significance** | Relates to average **charge transfer** and DC component (rectifier DC meter reading). | Relates to **power and energy** ($P = V_{\\text{rms}}^2 / R$); standard AC mains rating (e.g., $230\\text{ V}$). |\n| **Relationship** | Form Factor $K_f = \\dfrac{V_{\\text{rms}}}{V_{\\text{avg}}} = 1.11$ (for a sine wave) | Always $\\ge V_{\\text{avg}}$ for alternating/pulsating waveforms |\n\n**Final Answer:** Average voltage represents the mean charge-transfer value ($\\frac{2V_m}{\\pi} \\approx 0.637\\,V_m$ over a half-cycle, $0$ over a full sine cycle), whereas RMS voltage represents the effective heating equivalent ($\\frac{V_m}{\\sqrt{2}} \\approx 0.707\\,V_m$) used for AC power calculations.",
+          "commonMistakes": "Specify clearly that full-cycle average of a pure sinusoid is zero, while its half-cycle average is $2V_m/\\pi$ and its RMS value is $V_m/\\sqrt{2}$."
+        },
+        {
+          "qNo": "Q7",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Zener Diode & Breakdown",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "How Zener diode behaves under forward bias and reverses conditions?",
+          "solutionMarkdown": "**Behavior of a Zener Diode under Forward and Reverse Bias:**\n\n```text\n                I_F (mA)\n                  ^       /\n                  |      /\n   -V_Z           |     /\n   <----+---------+----/----> V\n        |        0|  0.7 V\n        |<-Knee   |\n        | (Flat regulation)\n        v  I_Z (mA)\n```\n\n**1. Forward Bias Condition (P connected to $+$, N connected to $-$):**\n- The Zener diode behaves **identically to a normal PN junction silicon diode**.\n- Below the cut-in voltage ($\\approx 0.7\\text{ V}$), negligible current flows; above $0.7\\text{ V}$, forward current increases exponentially with small forward voltage drop.\n\n**2. Reverse Bias Condition (P connected to $-$, N connected to $+$):**\n- **Before Breakdown ($0 < V_R < V_Z$):** Only a tiny, nearly constant reverse saturation leakage current ($I_0$ in $\\mu\\text{A}$) flows.\n- **At and Above Breakdown ($V_R \\ge V_Z$):** Because a Zener diode is heavily doped, Zener/Avalanche breakdown occurs sharply at the specified Zener voltage $V_Z$. Once in breakdown, the reverse current $I_Z$ can vary over a wide range while the voltage across the diode remains **nearly constant at $V_Z$** (safe so long as current stays within $I_{Z(\\min)} \\le I_Z \\le I_{Z(\\max)}$). This property enables **voltage regulation**.\n\n**Final Answer:** Under forward bias, a Zener diode conducts like a standard silicon diode above $\\sim 0.7\\text{ V}$; under reverse bias, it blocks current until $V_Z$ and then enters breakdown where it holds a nearly constant terminal voltage $V_Z$ across large reverse current changes.",
+          "commonMistakes": "Draw the V-I curve showing both quadrants—normal $\\sim 0.7\\text{ V}$ conduction in forward bias and flat constant-voltage regulation at $-V_Z$ in reverse bias."
+        },
+        {
+          "qNo": "Q8",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "BJT Configurations & Parameters",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "An NPN transistor has the following parameters: $\\beta=100$, $I_B=20\\,\\mu\\text{A}$. Find current $I_C$ and $I_E$",
+          "solutionMarkdown": "**Given:**\n- Common-emitter current gain, $\\beta = 100$\n- Base current, $I_B = 20\\,\\mu\\text{A} = 0.02\\text{ mA}$\n\n**Step 1: Calculate Collector Current ($I_C$)**\n$$I_C = \\beta I_B = 100 \\times 20\\,\\mu\\text{A} = 2000\\,\\mu\\text{A} = 2\\text{ mA}$$\n\n**Step 2: Calculate Emitter Current ($I_E$)**\n$$I_E = I_C + I_B = 2\\text{ mA} + 0.02\\text{ mA} = 2.02\\text{ mA}$$\n*(Equivalently, $I_E = (\\beta + 1)I_B = 101 \\times 20\\,\\mu\\text{A} = 2020\\,\\mu\\text{A} = 2.02\\text{ mA}$.)*\n\n**Final Answer:** $I_C = 2\\text{ mA}$ and $I_E = 2.02\\text{ mA}$.",
+          "commonMistakes": "Convert microamperes ($\\mu\\text{A}$) to milliamperes ($\\text{mA}$) consistently before computing $I_E = I_C + I_B$ ($2\\text{ mA} + 0.02\\text{ mA}$, not $2 + 20$)."
+        },
+        {
+          "qNo": "Q9",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Number System Conversions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Convert the binary number 101011 to decimal and verify it.",
+          "solutionMarkdown": "**Step 1: Convert binary $(101011)_2$ to decimal using positional weights**\n$$(101011)_2 = (1 \\times 2^5) + (0 \\times 2^4) + (1 \\times 2^3) + (0 \\times 2^2) + (1 \\times 2^1) + (1 \\times 2^0)$$\n$$= 32 + 0 + 8 + 0 + 2 + 1 = (43)_{10}$$\n\n**Step 2: Verification by repeated division by 2**\n| Division | Quotient | Remainder |\n| :--- | :---: | :---: |\n| $43 \\div 2$ | $21$ | $1$ (LSB) |\n| $21 \\div 2$ | $10$ | $1$ |\n| $10 \\div 2$ | $5$ | $0$ |\n| $5 \\div 2$ | $2$ | $1$ |\n| $2 \\div 2$ | $1$ | $0$ |\n| $1 \\div 2$ | $0$ | $1$ (MSB) |\n\nReading remainders from bottom (MSB) to top (LSB) yields $(101011)_2$, confirming the conversion.\n\n**Final Answer:** $(101011)_2 = (43)_{10}$ (verified by repeated division by $2$).",
+          "commonMistakes": "Show the reverse decimal-to-binary repeated division by 2 table to earn full marks for the verification part."
+        },
+        {
+          "qNo": "Q10",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Universal Gate Implementation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "How can you implement an AND gate using only NAND gates? Show with the help of diagram",
+          "solutionMarkdown": "**Implementing an AND Gate Using Only NAND Gates:**\nA NAND gate outputs $\\overline{A \\cdot B}$. Connecting a second NAND gate with its inputs tied together acts as an inverter (NOT gate), yielding $A \\cdot B$:\n$$Y = \\overline{(\\overline{A \\cdot B}) \\cdot (\\overline{A \\cdot B})} = \\overline{\\overline{A \\cdot B}} = A \\cdot B$$\n\n**Logic Diagram:**\n```text\n  A ----\\             \\\n         ) NAND o------+---\\\n  B ----/              |    ) NAND o---- Y = A · B\n                       +---/\n```\n\n**Truth Table:**\n\n| $A$ | $B$ | Stage 1 ($\\overline{A\\cdot B}$) | Output $Y = A\\cdot B$ |\n| :---: | :---: | :---: | :---: |\n| 0 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 0 |\n| 1 | 1 | 0 | 1 |\n\n**Final Answer:** Connect two 2-input NAND gates in series where the first produces $\\overline{A \\cdot B}$ and the second (with tied inputs) inverts it to $A \\cdot B$.",
+          "commonMistakes": "Show the tied-input second NAND gate explicitly acting as a NOT gate and verify with a truth table."
+        },
+        {
+          "qNo": "Q11",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Boolean Algebra Simplification",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Simplify the Boolean expression: $A + ABA + AB$.",
+          "solutionMarkdown": "Given Boolean expression:\n$$Y = A + ABA + AB$$\n\n**Step 1: Apply Idempotent Law ($A \\cdot A = A$) to $ABA$**\n$$ABA = (A \\cdot A)B = AB$$\nSo:\n$$Y = A + AB + AB$$\n\n**Step 2: Apply Idempotent Law ($X + X = X$) to $AB + AB$**\n$$Y = A + AB$$\n\n**Step 3: Apply Distributive Law and Dominance Law ($1 + B = 1$)**\n$$Y = A(1 + B) = A \\cdot 1 = A$$\n*(Alternatively, by the Absorption Law $A + AB = A$, the expression simplifies directly to $A$.)*\n\n**Final Answer:** $Y = A$.",
+          "commonMistakes": "Remember the Idempotent law ($A \\cdot A = A$) reduces $ABA$ to $AB$, and then Absorption ($A + AB = A$) reduces the entire expression to $A$."
+        }
+      ]
+    },
+    {
+      "clusterId": "beee_c7",
+      "representativeDriveId": "1zuUta0jb4R4cOtNluvSxjQlULekhc8Zy",
+      "driveIds": [
+        "1zuUta0jb4R4cOtNluvSxjQlULekhc8Zy"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Basic Electrical and Electronics Engineering",
+      "courseCode": "0707240204",
+      "examDate": "2025-05-22",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section A",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 23
+        },
+        {
+          "name": "Section B",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 22
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Circuit Elements Classification",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Write the difference between Bilateral and Unilateral Element with examples.",
+          "solutionMarkdown": "Comparison between **Bilateral** and **Unilateral** circuit elements:\n\n| Feature | Bilateral Element | Unilateral Element |\n| :--- | :--- | :--- |\n| **Definition** | Has the **same V-I relationship** for current flowing in either direction (voltage polarity reversal does not change impedance). | Has **different V-I characteristics** depending on the direction of current or polarity of voltage. |\n| **V-I Curve Symmetry** | Symmetric with respect to the origin. | Asymmetric with respect to the origin. |\n| **Examples** | Resistor ($R$), Inductor ($L$), Capacitor ($C$). | PN junction diode, Zener diode, BJT, SCR. |\n\n**Final Answer:** Bilateral elements (resistors, inductors, capacitors) conduct symmetrically in both directions, whereas unilateral elements (diodes, BJTs, SCRs) conduct asymmetrically depending on polarity.",
+          "commonMistakes": "Clearly tie the definition to current direction/voltage polarity symmetry and give standard examples ($R,L,C$ vs diode, BJT)."
+        },
+        {
+          "qNo": "2",
+          "part": "Section A",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "AC Input Impedance Analysis",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Evaluate the expression $Z_{in}$ given $\\omega=10\\text{ rad/sec}$",
+          "solutionMarkdown": "We need to evaluate $Z_{\\text{in}}$ at $\\omega = 10\\text{ rad/s}$:\n\n```text\n          C1 = 0.5 mF   R1 = 80 Ω          L = 8 H\n  o---------||----------[\\/\\/\\/]-----+------UUUUUU------+\n                                     |                  |\n   Z_in                             === C2 = 1 mF      [ ] R2 = 200 Ω\n   --->                              |                  |\n  o----------------------------------+------------------+\n```\n\n**Step 1: Compute individual element impedances at $\\omega = 10\\text{ rad/s}$**\n- Series capacitor $C_1 = 0.5\\text{ mF} = 0.5 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C1} = \\frac{1}{j\\omega C_1} = \\frac{-j}{10 \\times 0.5 \\times 10^{-3}} = \\frac{-j}{0.005} = -j200\\,\\Omega$$\n- Parallel capacitor $C_2 = 1\\text{ mF} = 10^{-3}\\text{ F}$:\n  $$Z_{C2} = \\frac{1}{j\\omega C_2} = \\frac{-j}{10 \\times 10^{-3}} = \\frac{-j}{0.01} = -j100\\,\\Omega$$\n- Inductor $L = 8\\text{ H}$:\n  $$Z_L = j\\omega L = j(10)(8) = j80\\,\\Omega$$\n\n**Step 2: Combine the right branch and parallel capacitor**\n- Right series branch: $Z_R = 200 + j80\\,\\Omega$\n- Parallel combination $Z_p = Z_{C2} \\parallel Z_R$:\n  $$Z_p = \\frac{(-j100)(200 + j80)}{-j100 + 200 + j80} = \\frac{8000 - j20000}{200 - j20} = \\frac{400 - j1000}{10 - j1}$$\n\nRationalize by multiplying numerator and denominator by $(10 + j1)$:\n$$Z_p = \\frac{(400 - j1000)(10 + j1)}{10^2 + 1^2} = \\frac{4000 + j400 - j10000 + 1000}{101} = \\frac{5000 - j9600}{101} \\approx 49.5050 - j95.0495\\,\\Omega$$\n\n**Step 3: Add the left series branch ($80 - j200\\,\\Omega$)**\n$$Z_{\\text{in}} = (80 - j200) + (49.5050 - j95.0495) = 129.5050 - j295.0495\\,\\Omega$$\n\nIn polar form:\n$$|Z_{\\text{in}}| = \\sqrt{129.5050^2 + (-295.0495)^2} \\approx 322.22\\,\\Omega, \\quad \\theta = \\tan^{-1}\\left(\\frac{-295.0495}{129.5050}\\right) \\approx -66.30^\\circ$$\n\n**Final Answer:** $Z_{\\text{in}} = 129.50 - j295.05\\,\\Omega$ (or $322.22\\angle -66.30^\\circ\\,\\Omega$).",
+          "commonMistakes": "Compute $Z_{C1} = -j200\\,\\Omega$ and $Z_{C2} = -j100\\,\\Omega$ carefully from $\\text{mF}$ ($10^{-3}\\text{ F}$) before forming the parallel combination."
+        },
+        {
+          "qNo": "3",
+          "part": "Section A",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "DC Dependent Source Analysis",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Find $V_x$",
+          "solutionMarkdown": "Let us analyze the single-loop circuit shown below:\n\n```text\n           1 Ω          +  -\n     +---[\\/\\/\\/]-----( 2 Vx )-----+\n     |                             |\n   ( + )                        +  |\n15 V |                         Vx [ ] 5 Ω\n   ( - )                        -  |\n     |            2 Ω              |\n     +----------[\\/\\/\\/]-----------+\n```\n\n**Step 1: Define the loop current and relate it to $V_x$**\nLet $I$ be the clockwise current flowing around the single closed loop.\nSince $I$ enters the $+$ terminal of the $5\\,\\Omega$ resistor, Ohm's law gives:\n$$V_x = 5 I \\implies I = \\frac{V_x}{5}$$\n\n**Step 2: Apply Kirchhoff's Voltage Law (KVL) clockwise**\nStarting from the bottom-left corner and moving clockwise:\n- Rise across the $15\\text{ V}$ source: $+15\\text{ V}$\n- Drop across the $1\\,\\Omega$ resistor: $-1 I$\n- Drop across the dependent source ($+$ on left to $-$ on right): $-2 V_x$\n- Drop across the $5\\,\\Omega$ resistor: $-5 I$\n- Drop across the $2\\,\\Omega$ resistor: $-2 I$\n\n$$15 - 1 I - 2 V_x - 5 I - 2 I = 0$$\n$$15 - 8 I - 2 V_x = 0$$\n\n**Step 3: Substitute $I = \\frac{V_x}{5}$ and solve for $V_x$**\n$$15 - 8\\left(\\frac{V_x}{5}\\right) - 2 V_x = 0$$\n$$15 - 1.6 V_x - 2 V_x = 0$$\n$$15 = 3.6 V_x \\implies V_x = \\frac{15}{3.6} = \\frac{25}{6} \\approx 4.17\\text{ V}$$\n\n**Step 4: Verification**\nWith $I = \\frac{V_x}{5} = \\frac{5}{6}\\text{ A}$: $15 - 8\\left(\\frac{5}{6}\\right) - 2\\left(\\frac{25}{6}\\right) = 15 - \\frac{40}{6} - \\frac{50}{6} = 0\\text{ V}$.\n\n**Final Answer:** $V_x = \\frac{25}{6}\\text{ V} \\approx 4.17\\text{ V}$.",
+          "commonMistakes": "Express the loop current as $I = V_x/5$ first so the KVL equation reduces cleanly to a single variable $V_x$."
+        },
+        {
+          "qNo": "4",
+          "part": "Section A",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "DC Motor Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is a DC Motor? Explain the basic working principle of a DC Motor",
+          "solutionMarkdown": "**Definition:**\nA **DC Motor** is an electrical machine that converts **direct current (DC) electrical energy** into **mechanical rotational energy**.\n\n**Basic Working Principle:**\nIt operates on the **Lorentz force principle**: whenever a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force:\n$$F = B I l \\sin\\theta$$\nThe direction of this force is given by **Fleming's Left-Hand Rule**.\n\n**Step-by-step Operation:**\n1. A DC supply feeds current through stationary **carbon brushes** into the rotating **split-ring commutator** and armature conductors.\n2. The field poles on the stator produce a constant magnetic field between the North and South poles.\n3. Conductors under the North pole carry current in one direction and experience a tangential force in one sense, while conductors under the South pole carry current in the opposite direction and experience a force in the opposite tangential sense, producing a continuous **electromagnetic torque** ($T \\propto \\Phi I_a$).\n4. Every half-revolution, the commutator reverses the current in each coil as it crosses the neutral axis, ensuring the force under each pole always acts in the same rotational direction.\n5. As the armature spins, a **back EMF** ($E_b = \\frac{\\Phi Z N P}{60 A}$) is induced, satisfying $V = E_b + I_a R_a$.\n\n**Final Answer:** A DC motor converts DC electrical energy to mechanical rotation via the Lorentz force ($F = BIl$, Fleming's Left-Hand Rule), using a commutator to maintain unidirectional torque.",
+          "commonMistakes": "Include Fleming's Left-Hand Rule, the torque force equation $F = BIl$, and commutator reversal every half-cycle."
+        },
+        {
+          "qNo": "5",
+          "part": "Section A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Induction Motor & RMF",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the main parts of a single-phase induction motor? What is the significance of the capacitor in a single-phase induction motor?",
+          "solutionMarkdown": "**Main Parts of a Single-Phase Induction Motor:**\n1. **Stator:** Laminated silicon-steel core slotted to house **two windings** displaced by $90^\\circ$ electrical:\n   - **Main (Running) Winding** (low resistance, high inductance)\n   - **Auxiliary (Starting) Winding** (high resistance, connected in series with a starting capacitor)\n2. **Squirrel-Cage Rotor:** Laminated cylindrical core with aluminum or copper rotor bars shorted at both ends by end rings.\n3. **Capacitor:** Connected in series with the auxiliary winding.\n4. **Centrifugal Switch:** (In capacitor-start motors) disconnects the auxiliary winding + capacitor at $\\sim 75\\text{–}80\\%$ of synchronous speed.\n5. **Frame, End Shields & Bearings:** Provide structural housing and rotor alignment.\n\n**Significance of the Capacitor:**\n- A single-phase AC winding by itself produces only a **pulsating magnetic field** (two equal oppositely rotating fields), which creates **zero starting torque** ($T_{\\text{start}} = 0$)—so the motor is not self-starting.\n- Placing a **capacitor** in series with the auxiliary winding causes the auxiliary winding current $I_a$ to **lead** the main winding current $I_m$ by nearly **$90^\\circ$ electrical**.\n- Two windings separated by $90^\\circ$ in space carrying currents $\\approx 90^\\circ$ apart in time create a **rotating magnetic field**, making the motor **self-starting with high starting torque** (and improving power factor and efficiency in permanent capacitor-run motors).\n\n**Final Answer:** Main parts are the stator (main + auxiliary windings), squirrel-cage rotor, capacitor, centrifugal switch (for capacitor-start), and frame/bearings; the capacitor creates a $\\sim 90^\\circ$ phase split between the two windings to produce a rotating magnetic field so the motor is self-starting with strong starting torque.",
+          "commonMistakes": "Explain why a single-phase winding alone has zero starting torque (pulsating field) and how the capacitor provides a $\\sim 90^\\circ$ phase split."
+        },
+        {
+          "qNo": "6",
+          "part": "Section A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Electrical Machines & Transformers",
+          "topic": "Transformer Principles & Numericals",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "A transformer has a primary voltage of $230\\text{ V}$ and a secondary voltage of $115\\text{ V}$. If the primary current is $5\\text{ A}$, calculate the secondary current assuming ideal conditions.",
+          "solutionMarkdown": "**Given:**\n- Primary voltage, $V_1 = 230\\text{ V}$\n- Secondary voltage, $V_2 = 115\\text{ V}$\n- Primary current, $I_1 = 5\\text{ A}$\n\n**Formula:**\nFor an ideal transformer (zero losses), input apparent power equals output apparent power:\n$$V_1 I_1 = V_2 I_2 \\implies \\frac{I_2}{I_1} = \\frac{V_1}{V_2}$$\n\n**Calculation:**\n$$I_2 = I_1 \\times \\frac{V_1}{V_2} = 5 \\times \\frac{230}{115} = 5 \\times 2 = 10\\text{ A}$$\n\n**Final Answer:** The secondary current is $I_2 = 10\\text{ A}$.",
+          "commonMistakes": "Remember current ratio is inverse to voltage ratio ($I_2/I_1 = V_1/V_2$): stepping voltage down by 2 steps current up by 2."
+        },
+        {
+          "qNo": "7",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Rectifiers & AC Waveforms",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the working principle of a half-wave rectifier with the help of appropriate diagram and waveform. What is the difference between a half-wave and a full-wave rectifier?",
+          "solutionMarkdown": "**Working Principle of a Half-Wave Rectifier:**\nA half-wave rectifier uses a **single PN junction diode** to convert alternating current (AC) into pulsating direct current (DC) by allowing current to pass during only one half-cycle.\n\n**Circuit Diagram & Waveforms:**\n```text\n   AC Input     D1 (Diode)\n  o----+-------|>|-------+-----> (+)\n       |                 |\n      ~Vin              [RL]  V_out\n       |                 |\n  o----+-----------------+-----> (-)\n\n  Input Vin:    /\\      /\\        Output Vout:  /\\      /\\\n               /  \\    /  \\                    /  \\    /  \\\n                   \\  /    \\  /               -----    -----\n                    \\/      \\/\n```\n\n**Operation:**\n1. **Positive Half-Cycle:** The anode becomes positive with respect to the cathode, so diode $D_1$ is **forward biased** and conducts current through $R_L$, producing $v_{\\text{out}} \\approx v_{\\text{in}}$.\n2. **Negative Half-Cycle:** Polarity reverses, making $D_1$ **reverse biased** (open switch), so no current flows and $v_{\\text{out}} = 0$.\n\n**Differences between Half-Wave and Full-Wave Rectifiers:**\n\n| Feature | Half-Wave Rectifier | Full-Wave Rectifier |\n| :--- | :--- | :--- |\n| **Number of Diodes** | 1 | 2 (center-tapped) or 4 (bridge) |\n| **Conduction** | Positive (or negative) half-cycle only | Both half-cycles |\n| **Average DC Output ($V_{dc}$)** | $V_m / \\pi \\approx 0.318\\,V_m$ | $2V_m / \\pi \\approx 0.636\\,V_m$ |\n| **Max Efficiency ($\\eta$)** | $40.6\\%$ | $81.2\\%$ |\n| **Ripple Factor ($\\gamma$)** | $1.21$ | $0.482$ |\n| **Ripple Frequency** | $f_{\\text{in}}$ | $2 f_{\\text{in}}$ |\n\n**Final Answer:** A half-wave rectifier conducts only during one AC half-cycle via a single diode ($40.6\\%$ max efficiency, $\\gamma = 1.21$, $V_{dc} = V_m/\\pi$), whereas a full-wave rectifier rectifies both half-cycles ($81.2\\%$ max efficiency, $\\gamma = 0.482$, $V_{dc} = 2V_m/\\pi$).",
+          "commonMistakes": "Show both input and output waveforms aligned in time and list numerical efficiency and ripple factor comparisons."
+        },
+        {
+          "qNo": "8",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "BJT Configurations & Parameters",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Why is a BJT called a \\\"current-controlled\\\" device? An NPN transistor has the following parameters: $\\beta=100$, $I_B=20\\,\\mu\\text{A}$. Find current $I_C$ and $I_E$",
+          "solutionMarkdown": "**Part 1: Why a BJT is Called a \"Current-Controlled\" Device**\nIn a Bipolar Junction Transistor (BJT) operating in the active region, the large output collector current ($I_C$) is directly controlled by the small input base current ($I_B$) according to:\n$$I_C = \\beta I_B$$\nBecause the output current depends directly on the input **base current** (unlike a MOSFET/FET, whose output drain current is controlled by input gate *voltage*), a BJT is classified as a **current-controlled device**.\n\n**Part 2: Numerical Calculation**\nGiven $\\beta = 100$ and $I_B = 20\\,\\mu\\text{A} = 0.02\\text{ mA}$:\n- **Collector current:**\n  $$I_C = \\beta I_B = 100 \\times 20\\,\\mu\\text{A} = 2000\\,\\mu\\text{A} = 2\\text{ mA}$$\n- **Emitter current:**\n  $$I_E = I_C + I_B = 2\\text{ mA} + 0.02\\text{ mA} = 2.02\\text{ mA}$$\n\n**Final Answer:** A BJT is current-controlled because $I_C = \\beta I_B$ is governed by base current $I_B$; here $I_C = 2\\text{ mA}$ and $I_E = 2.02\\text{ mA}$.",
+          "commonMistakes": "Answer the conceptual part ($I_C = \\beta I_B$ depends on base current) before substituting $\\beta = 100$ and $I_B = 20\\,\\mu\\text{A}$."
+        },
+        {
+          "qNo": "9",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Number System Conversions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Convert the hexadecimal number 2F to binary, octal and decimal number system",
+          "solutionMarkdown": "Given hexadecimal number: $(2\\text{F})_{16}$.\n\n**1. Hexadecimal to Binary (convert each hex digit to 4 bits):**\n- $(2)_{16} = (0010)_2$, $(\\text{F})_{16} = (15)_{10} = (1111)_2$\n$$(2\\text{F})_{16} = (0010\\,1111)_2 = (101111)_2$$\n\n**2. Binary to Octal (group in 3 bits from right to left):**\n$$\\underbrace{101}_{5}\\;\\underbrace{111}_{7} \\implies (57)_8$$\n\n**3. Hexadecimal to Decimal:**\n$$(2\\text{F})_{16} = (2 \\times 16^1) + (15 \\times 16^0) = 32 + 15 = (47)_{10}$$\n\n**Final Answer:** $(2\\text{F})_{16} = (101111)_2 = (57)_8 = (47)_{10}$.",
+          "commonMistakes": "Convert hex to 4-bit binary first (`0010 1111`), then regroup into 3-bit chunks (`101 111`) for octal `(57)_8`."
+        },
+        {
+          "qNo": "10",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Digital Logic & Number Systems",
+          "topic": "Universal Gate Implementation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are universal gate? Implement OR and AND gate using only NAND gates",
+          "solutionMarkdown": "**Universal Gates:**\n**NAND** and **NOR** gates are called **Universal Gates** because every basic logic gate (NOT, AND, OR) and any combinational Boolean function can be realized using only NAND gates or only NOR gates.\n\n**1. AND Gate using only NAND gates (2 NAND gates):**\n$$Y = \\overline{\\overline{A \\cdot B}} = A \\cdot B$$\n```text\n  A ----\\            \\\n         ) NAND o-----+---\\\n  B ----/             |    ) NAND o---- Y = A · B\n                      +---/\n```\n\n**2. OR Gate using only NAND gates (3 NAND gates):**\nBy De Morgan's Law, $A + B = \\overline{\\overline{A} \\cdot \\overline{B}}$.\n- Invert $A$ and $B$ separately with two NAND-as-NOT gates, then feed both outputs into a third NAND gate:\n```text\n  A ---+---\\\n       |    ) NAND o---\\\n       +---/            \\\n                         ) NAND o---- Y = A + B\n  B ---+---\\            /\n       |    ) NAND o---/\n       +---/\n```\n\n**Truth Table Verification:**\n\n| $A$ | $B$ | AND ($A\\cdot B$) | OR ($A+B$) |\n| :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 1 |\n| 1 | 1 | 1 | 1 |\n\n**Final Answer:** NAND and NOR are universal gates; an AND gate uses 2 NAND gates ($Y = \\overline{\\overline{A\\cdot B}}$), and an OR gate uses 3 NAND gates ($Y = \\overline{\\overline{A}\\cdot\\overline{B}} = A+B$).",
+          "commonMistakes": "Do not confuse NAND-based OR (3 gates) with NAND-based AND (2 gates); verify both expressions using De Morgan's theorem."
+        }
+      ]
+    },
+    {
+      "clusterId": "beee_c8",
+      "representativeDriveId": "1sCpcoKlSdiZ9-XIMekI8oV18pTCINRoM",
+      "driveIds": [
+        "1sCpcoKlSdiZ9-XIMekI8oV18pTCINRoM"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Basic Electrical and Electronics Engineering",
+      "courseCode": "0707240204",
+      "examDate": "2025-03-20",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use of non-programmable calculators is allowed.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1a",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "AC Input Impedance Analysis",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Evaluate the expression $Z_{in}$ given $\\omega=50\\text{ rad/sec}$",
+          "solutionMarkdown": "We need to find the input impedance $Z_{\\text{in}}$ at $\\omega = 50\\text{ rad/s}$:\n\n```text\n          C1 = 2 mF          L = 0.2 H\n  o--------||---------+------UUUUUU------+\n                      |                  |\n   Z_in              [ ] 3 Ω            [ ] 8 Ω\n   --->               |                  |\n                     === C2 = 10 mF      |\n                      |                  |\n  o-------------------+------------------+\n```\n\n**Step 1: Convert every reactive element to impedance at $\\omega = 50\\text{ rad/s}$**\n- Series capacitor $C_1 = 2\\text{ mF} = 2 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C1} = \\frac{1}{j\\omega C_1} = \\frac{-j}{50 \\times 2 \\times 10^{-3}} = \\frac{-j}{0.1} = -j10\\,\\Omega$$\n- Middle capacitor $C_2 = 10\\text{ mF} = 10 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C2} = \\frac{1}{j\\omega C_2} = \\frac{-j}{50 \\times 10 \\times 10^{-3}} = \\frac{-j}{0.5} = -j2\\,\\Omega$$\n- Inductor $L = 0.2\\text{ H}$:\n  $$Z_L = j\\omega L = j(50)(0.2) = j10\\,\\Omega$$\n\n**Step 2: Write the impedances of the two parallel branches**\n- Middle vertical branch ($3\\,\\Omega$ in series with $C_2$):\n  $$Z_1 = 3 - j2\\,\\Omega$$\n- Right branch ($8\\,\\Omega$ in series with $L$):\n  $$Z_2 = 8 + j10\\,\\Omega$$\n\n**Step 3: Combine the parallel branches $Z_p = Z_1 \\parallel Z_2$**\n$$Z_p = \\frac{Z_1 Z_2}{Z_1 + Z_2} = \\frac{(3 - j2)(8 + j10)}{(3 - j2) + (8 + j10)}$$\n- Numerator: $(3)(8) + j30 - j16 - j^2(20) = 24 + 20 + j14 = 44 + j14$\n- Denominator: $11 + j8$\n\nRationalize using the complex conjugate $(11 - j8)$:\n$$Z_p = \\frac{(44 + j14)(11 - j8)}{11^2 + 8^2} = \\frac{484 - j352 + j154 + 112}{121 + 64} = \\frac{596 - j198}{185} \\approx 3.2216 - j1.0703\\,\\Omega$$\n\n**Step 4: Add the series capacitor $Z_{C1}$**\n$$Z_{\\text{in}} = Z_{C1} + Z_p = -j10 + (3.2216 - j1.0703) = 3.2216 - j11.0703\\,\\Omega$$\n\nIn polar form:\n$$|Z_{\\text{in}}| = \\sqrt{3.2216^2 + (-11.0703)^2} \\approx 11.53\\,\\Omega, \\quad \\theta = \\tan^{-1}\\left(\\frac{-11.0703}{3.2216}\\right) \\approx -73.77^\\circ$$\n\n**Final Answer:** $Z_{\\text{in}} = 3.22 - j11.07\\,\\Omega$ (or $11.53\\angle -73.77^\\circ\\,\\Omega$).",
+          "commonMistakes": "Keep $\\omega = 50\\text{ rad/s}$ and $10^{-3}\\text{ F}$ consistent when computing $X_C = 1/(\\omega C)$ and $X_L = \\omega L$."
+        },
+        {
+          "qNo": "1b",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DC & AC Circuit Analysis",
+          "topic": "Series-Parallel Equivalent Resistance",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Find $R_{eq}$ for the circuit shown",
+          "solutionMarkdown": "Let us trace the nodes and reduce the resistor network systematically:\n\n```text\n          8 Ω        20 Ω\n  a o---[\\/\\/\\/]--C--+---[\\/\\/\\/]---+--D\n                  |  |              |  |\n                  |  +---[\\/\\/\\/]---+  |\n               18 Ω\\       5 Ω        [ ] 1 Ω\n                /   \\ 20 Ω             |\n               /    |9 Ω  \\            |\n  b o---------+-----+------+--[\\/\\/\\/]-+--E\n                                2 Ω\n```\n\nNotice the node connectivity:\n- Node **C** is to the right of the $8\\,\\Omega$ resistor.\n- Between **C** and **D**, the $20\\,\\Omega$ (top) and $5\\,\\Omega$ (middle) resistors are in **parallel**.\n- From **D** to **E**, there is a $1\\,\\Omega$ vertical resistor.\n- Between **C** and **E**, the diagonal $20\\,\\Omega$ resistor goes directly in parallel with the (C–D–E) path.\n- From **E** back to the bottom wire (terminal **b**), there is a $2\\,\\Omega$ resistor.\n- Between **C** and **b**, the vertical $9\\,\\Omega$ and diagonal $18\\,\\Omega$ resistors connect directly in parallel.\n\n**Step 1: Parallel combination between C and D ($20\\,\\Omega \\parallel 5\\,\\Omega$)**\n$$R_{CD} = \\frac{20 \\times 5}{20 + 5} = \\frac{100}{25} = 4\\,\\Omega$$\n\n**Step 2: Series with $1\\,\\Omega$ to reach E, then parallel with the diagonal $20\\,\\Omega$**\n$$R_{CDE} = R_{CD} + 1 = 4 + 1 = 5\\,\\Omega$$\n$$R_{CE} = R_{CDE} \\parallel 20\\,\\Omega = \\frac{5 \\times 20}{5 + 20} = \\frac{100}{25} = 4\\,\\Omega$$\n\n**Step 3: Series with the bottom $2\\,\\Omega$ resistor to reach terminal b**\n$$R_{CEb} = R_{CE} + 2 = 4 + 2 = 6\\,\\Omega$$\n\n**Step 4: Combine $R_{CEb} = 6\\,\\Omega$, $9\\,\\Omega$, and $18\\,\\Omega$ in parallel between C and b**\n$$\\frac{1}{R_{Cb}} = \\frac{1}{6} + \\frac{1}{9} + \\frac{1}{18} = \\frac{3 + 2 + 1}{18} = \\frac{6}{18} = \\frac{1}{3} \\implies R_{Cb} = 3\\,\\Omega$$\n\n**Step 5: Add the input $8\\,\\Omega$ series resistor**\n$$R_{ab} = 8 + R_{Cb} = 8 + 3 = 11\\,\\Omega$$\n\n**Final Answer:** $R_{ab} = 11\\,\\Omega$.",
+          "commonMistakes": "Look closely at the node connections: the rightmost $20\\,\\Omega$ and $5\\,\\Omega$ are in parallel, and the diagonal $20\\,\\Omega$ bridges directly across $(20\\parallel 5)+1$."
+        },
+        {
+          "qNo": "2a",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Zener Diode & Breakdown",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain how a Zener diode can be used as voltage regulator.",
+          "solutionMarkdown": "**Zener Diode as a Shunt Voltage Regulator:**\nA Zener diode regulates DC voltage by operating in its **reverse breakdown region**, where its terminal voltage remains nearly constant at $V_Z$ despite wide variations in input voltage or load current.\n\n**Circuit Diagram:**\n```text\n           Rs          Is     Iz         IL\n  +-----[\\/\\/\\/]--------+---------+------o (+)\n  |                     |         |\n( + )                  ---        |\n V_in                 / ^ \\ Dz   [ ] RL   V_out = V_Z\n( - )                 -----       |\n  |                     |         |\n  +---------------------+---------+------o (-)\n```\n\n**Working Principle:**\nThe series current-limiting resistor $R_s$ absorbs the excess input voltage $(V_{\\text{in}} - V_Z)$, while KCL at the output node gives:\n$$I_S = \\frac{V_{\\text{in}} - V_Z}{R_s} = I_Z + I_L$$\n\n1. **Line Regulation (Varying $V_{\\text{in}}$, constant $R_L$):**\n   - If $V_{\\text{in}}$ increases, $I_S$ increases. Since $V_L = V_Z$ holds $I_L = V_Z / R_L$ constant, the excess current flows through the Zener diode ($I_Z$ rises), dropping the extra voltage across $R_s$ and keeping $V_{\\text{out}} = V_Z$ steady.\n   - If $V_{\\text{in}}$ decreases (while staying above threshold), $I_Z$ decreases correspondingly to keep $V_{\\text{out}} = V_Z$.\n\n2. **Load Regulation (Varying $R_L$, constant $V_{\\text{in}}$):**\n   - Since $V_{\\text{in}}$ and $V_Z$ are constant, $I_S = (V_{\\text{in}} - V_Z)/R_s$ remains constant.\n   - If load resistance $R_L$ decreases ($I_L$ increases), $I_Z$ decreases by the same amount ($I_Z = I_S - I_L$), keeping $V_{\\text{out}} = V_Z$ constant as long as $I_Z \\ge I_{Z(\\min)}$.\n\n**Final Answer:** Connected in reverse bias parallel to the load with a series resistor $R_s$, the Zener diode maintains $V_{\\text{out}} = V_Z$ by absorbing changes in supply or load current ($I_Z = I_S - I_L$) within its breakdown region.",
+          "commonMistakes": "Draw the Zener diode reverse-biased in parallel with $R_L$ and explain both line regulation and load regulation via $I_S = I_Z + I_L$."
+        },
+        {
+          "qNo": "2b",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+          "topic": "Semiconductors & Diode Biasing",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain forward biasing of PN Junction diode with the help of appropriate diagrams.",
+          "solutionMarkdown": "**Forward Biasing of a PN Junction Diode:**\nA PN junction diode is **forward biased** when the **positive terminal** of an external DC source is connected to the **P-type** region (anode) and the **negative terminal** is connected to the **N-type** region (cathode).\n\n```text\n        +------[ R ]------+\n        |                 |\n      ( + )          [ P | N ]  (Narrow depletion layer)\n   V_DC |            ----> holes\n      ( - )          <---- electrons\n        |                 |\n        +-----------------+\n```\n\n**Step-by-step Physical Behavior:**\n1. **Reduction of Barrier Potential:** The applied voltage $V$ opposes the internal built-in barrier $V_0$ ($\\approx 0.7\\text{ V}$ for Si, $\\approx 0.3\\text{ V}$ for Ge), lowering the effective potential barrier to $(V_0 - V)$.\n2. **Narrowing of Depletion Region:** Majority carriers (holes in P, electrons in N) are pushed toward the junction, reducing the depletion width.\n3. **Exponential Current Rise:** Below the knee/cut-in voltage ($V_\\gamma \\approx 0.7\\text{ V}$ for Si), current is negligible. Once $V \\ge V_\\gamma$, majority-carrier diffusion increases sharply according to the Shockley diode equation:\n   $$I = I_0\\left(e^{V / \\eta V_T} - 1\\right)$$\n\n**Forward V-I Characteristic:**\n```text\n      I_F (mA)\n        ^        /  (Sharp rise beyond V_gamma ≈ 0.7 V for Si)\n        |       /\n        |     _/\n   -----+----/------------> V_F (V)\n        0   0.7 V\n```\n\n**Final Answer:** Connecting P to $+$ and N to $-$ forward biases the PN junction, narrowing the depletion region and lowering the barrier potential so large majority-carrier current flows above the cut-in voltage ($\\approx 0.7\\text{ V}$ for Si).",
+          "commonMistakes": "Label P-side connected to $+$, N-side to $-$, narrowed depletion layer, and the $\\sim 0.7\\text{ V}$ threshold on the V-I curve."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "beee_v1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "Complex Phasor Arithmetic",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Evaluate the complex expression $Z = \\frac{20\\angle 60^\\circ}{4 + j3} + 5\\angle -30^\\circ$ and express the final result in both rectangular and polar forms.",
+      "solutionMarkdown": "**Step 1: Convert $4 + j3$ to polar form**\n$$|4 + j3| = \\sqrt{4^2 + 3^2} = 5, \\quad \\theta = \\tan^{-1}\\left(\\frac{3}{4}\\right) \\approx 36.87^\\circ$$\n$$4 + j3 = 5\\angle 36.87^\\circ$$\n\n**Step 2: Perform the division**\n$$\\frac{20\\angle 60^\\circ}{5\\angle 36.87^\\circ} = 4\\angle (60^\\circ - 36.87^\\circ) = 4\\angle 23.13^\\circ$$\nConvert to rectangular form:\n$$4(\\cos 23.13^\\circ + j\\sin 23.13^\\circ) = 3.6784 + j1.5712$$\n\n**Step 3: Convert $5\\angle -30^\\circ$ to rectangular form and add**\n$$5\\angle -30^\\circ = 5(\\cos(-30^\\circ) + j\\sin(-30^\\circ)) = 4.3301 - j2.5000$$\n$$Z = (3.6784 + 4.3301) + j(1.5712 - 2.5000) = 8.0085 - j0.9288$$\n\n**Step 4: Convert $Z$ to polar form**\n$$|Z| = \\sqrt{8.0085^2 + (-0.9288)^2} \\approx 8.0622$$\n$$\\angle Z = \\tan^{-1}\\left(\\frac{-0.9288}{8.0085}\\right) \\approx -6.62^\\circ$$\n\n**Final Answer:** $Z = 8.01 - j0.93$ (rectangular) or $8.06\\angle -6.62^\\circ$ (polar).",
+      "commonMistakes": "Always keep the minus sign when evaluating $\\sin(-30^\\circ) = -0.5$ and convert polar numbers to rectangular form before adding."
+    },
+    {
+      "id": "beee_v2",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "DC Dependent Source Analysis",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "In the circuit below, a $24\\text{ V}$ independent source feeds a $2\\,\\Omega$ resistor into node $A$, from which a $4\\,\\Omega$ resistor goes downward to ground (carrying downward current $i_x$) and a $2\\,\\Omega$ resistor goes right to a dependent voltage source $2i_x$ ($+$ at top, $-$ at bottom). Find node voltage $V_A$ and current $i_x$.",
+      "solutionMarkdown": "Let us draw the circuit with the bottom wire chosen as ground ($0\\text{ V}$):\n\n```text\n          2 Ω        VA        2 Ω\n     +---[\\/\\/\\/]----+-------[\\/\\/\\/]---+\n     |               |                  |\n   ( + )             | ix              /+\\\n24 V |              [ ] 4 Ω           <   > 2 ix\n   ( - )             v                 \\-/\n     |               |                  |\n     +---------------+------------------+\n                    GND (0 V)\n```\n\n**Step 1: Express the controlling variable $i_x$ in terms of $V_A$**\nSince $i_x$ flows downward through the $4\\,\\Omega$ resistor to ground:\n$$i_x = \\frac{V_A}{4}$$\n\n**Step 2: Apply KCL at node $A$**\nThe sum of currents leaving node $A$ equals zero:\n$$\\frac{V_A - 24}{2} + \\frac{V_A}{4} + \\frac{V_A - 2i_x}{2} = 0$$\n\n**Step 3: Substitute $2i_x = 2\\left(\\frac{V_A}{4}\\right) = \\frac{V_A}{2}$**\n$$\\frac{V_A - 24}{2} + \\frac{V_A}{4} + \\frac{V_A - 0.5V_A}{2} = 0$$\n$$\\frac{V_A - 24}{2} + \\frac{V_A}{4} + \\frac{V_A}{4} = 0$$\n$$\\frac{V_A - 24}{2} + \\frac{V_A}{2} = 0 \\implies 2V_A - 24 = 0 \\implies V_A = 12\\text{ V}$$\n\n**Step 4: Find $i_x$ and verify KCL**\n$$i_x = \\frac{V_A}{4} = \\frac{12}{4} = 3\\text{ A}$$\n- Left branch current entering $A$: $(24 - 12)/2 = 6\\text{ A}$\n- Right branch current leaving $A$: $(12 - 2(3))/2 = 6/2 = 3\\text{ A}$\n- Sum leaving $A$: $3 + 3 = 6\\text{ A}$ (verified).\n\n**Final Answer:** $V_A = 12\\text{ V}$ and $i_x = 3\\text{ A}$.",
+      "commonMistakes": "Express the dependent source controlling current $i_x = V_A/4$ in terms of the node voltage before solving the KCL equation."
+    },
+    {
+      "id": "beee_v3",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "AC Input Impedance Analysis",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "An AC source $V_s = 120\\angle 0^\\circ\\text{ V}_{\\text{rms}}$ at $\\omega = 100\\text{ rad/s}$ drives a series branch of $R_1 = 4\\,\\Omega$ and $L_1 = 0.18\\text{ H}$, followed by two parallel branches to ground: Branch 1 has $R_2 = 20\\,\\Omega$ in series with $C = 500\\,\\mu\\text{F}$, and Branch 2 has $R_3 = 20\\,\\Omega$ in series with $L_2 = 0.2\\text{ H}$. Calculate: (a) total input impedance $Z_{\\text{in}}$, (b) supply current phasor $I_s$, and (c) power factor and total real power absorbed.",
+      "solutionMarkdown": "Let us sketch the AC network:\n\n```text\n          4 Ω      0.18 H\n  o-----[\\/\\/\\/]---UUUUUU---+-------------------+\n                            |                   |\n  Vs                       [ ] 20 Ω            [ ] 20 Ω\n  120∠0° V                  |                   |\n  ω=100 rad/s              === 500 µF           ) 0.2 H\n                            |                   )\n  o-------------------------+-------------------+\n```\n\n**Part (a): Total Input Impedance $Z_{\\text{in}}$ at $\\omega = 100\\text{ rad/s}$**\n1. Reactances:\n   - $Z_{L1} = j\\omega L_1 = j(100)(0.18) = j18\\,\\Omega$\n   - $Z_C = \\dfrac{-j}{\\omega C} = \\dfrac{-j}{100 \\times 500 \\times 10^{-6}} = \\dfrac{-j}{0.05} = -j20\\,\\Omega$\n   - $Z_{L2} = j\\omega L_2 = j(100)(0.2) = j20\\,\\Omega$\n2. Parallel branch impedances:\n   - $Z_1 = 20 - j20\\,\\Omega$, $Z_2 = 20 + j20\\,\\Omega$\n   - Parallel combination:\n     $$Z_p = \\frac{(20 - j20)(20 + j20)}{(20 - j20) + (20 + j20)} = \\frac{400 + 400}{40} = \\frac{800}{40} = 20\\,\\Omega$$\n     *(Conjugate branches cancel reactive parts at this frequency!)*\n3. Total input impedance:\n   $$Z_{\\text{in}} = (4 + j18) + 20 = 24 + j18\\,\\Omega$$\n   In polar form:\n   $$|Z_{\\text{in}}| = \\sqrt{24^2 + 18^2} = \\sqrt{576 + 324} = \\sqrt{900} = 30\\,\\Omega, \\quad \\theta = \\tan^{-1}\\left(\\frac{18}{24}\\right) = 36.87^\\circ$$\n   $$Z_{\\text{in}} = 30\\angle 36.87^\\circ\\,\\Omega$$\n\n**Part (b): Supply Current Phasor $I_s$**\n$$I_s = \\frac{V_s}{Z_{\\text{in}}} = \\frac{120\\angle 0^\\circ}{30\\angle 36.87^\\circ} = 4\\angle -36.87^\\circ\\text{ A}_{\\text{rms}}$$\n\n**Part (c): Power Factor and Real Power**\n- Since current lags voltage by $36.87^\\circ$ (net inductive impedance $+j18\\,\\Omega$):\n  $$\\text{pf} = \\cos(36.87^\\circ) = \\frac{24}{30} = 0.8\\text{ lagging}$$\n- Real power absorbed:\n  $$P = V_{\\text{rms}} I_{\\text{rms}} \\cos\\theta = 120 \\times 4 \\times 0.8 = 384\\text{ W}$$\n  *(Check: $P = I_{\\text{rms}}^2 R_{\\text{eq}} = 4^2 \\times 24 = 384\\text{ W}$.)*\n\n**Final Answer:** (a) $Z_{\\text{in}} = 24 + j18\\,\\Omega = 30\\angle 36.87^\\circ\\,\\Omega$, (b) $I_s = 4\\angle -36.87^\\circ\\text{ A}_{\\text{rms}}$, (c) $\\text{pf} = 0.8\\text{ lagging}$ and $P = 384\\text{ W}$.",
+      "commonMistakes": "Remember to convert microfarads ($10^{-6}\\text{ F}$) properly and specify whether the power factor is lagging (positive impedance angle) or leading (negative impedance angle)."
+    },
+    {
+      "id": "beee_v4",
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "topic": "Transformer Principles & Numericals",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "A $10\\text{ kVA}$, $2000\\text{ V}/400\\text{ V}$, $50\\text{ Hz}$ single-phase ideal transformer supplies full load at $0.8$ lagging power factor. (a) Calculate the turns ratio $N_1/N_2$, full-load primary current $I_1$, and full-load secondary current $I_2$. (b) Why are transformer cores laminated?",
+      "solutionMarkdown": "**Part (a): Turns Ratio and Full-Load Currents**\nGiven:\n- Apparent power rating, $S = 10\\text{ kVA} = 10{,}000\\text{ VA}$\n- Primary voltage, $V_1 = 2000\\text{ V}$\n- Secondary voltage, $V_2 = 400\\text{ V}$\n\n1. **Turns ratio:**\n   $$\\frac{N_1}{N_2} = \\frac{V_1}{V_2} = \\frac{2000}{400} = 5:1$$\n2. **Full-load primary current ($I_1$):**\n   $$I_1 = \\frac{S}{V_1} = \\frac{10{,}000}{2000} = 5\\text{ A}$$\n3. **Full-load secondary current ($I_2$):**\n   $$I_2 = \\frac{S}{V_2} = \\frac{10{,}000}{400} = 25\\text{ A}$$\n   *(Note: Apparent power rating $S = V I$ sets the full-load current regardless of power factor; real output power is $P = S\\cos\\phi = 10{,}000 \\times 0.8 = 8\\text{ kW}$.)*\n\n**Part (b): Why Transformer Cores Are Laminated**\n- Alternating core flux induces circulating **eddy currents** inside the solid iron core, causing $I^2R$ heating (eddy-current core loss).\n- Building the core from thin **silicon-steel laminations** insulated from each other by varnish/oxide breaks up eddy-current paths, drastically increasing electrical resistance perpendicular to the flux and reducing eddy-current losses ($P_e \\propto t^2$, where $t$ is lamination thickness).\n\n**Final Answer:** (a) $N_1/N_2 = 5:1$, $I_1 = 5\\text{ A}$, $I_2 = 25\\text{ A}$; (b) Cores are laminated to increase path resistance and minimize eddy-current core losses.",
+      "commonMistakes": "Do not divide real power $S \\cos\\phi$ by voltage when computing rated current—transformer full-load currents depend on kVA rating $S = VI$, not kW."
+    },
+    {
+      "id": "beee_v5",
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "topic": "Induction Motor & RMF",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "(a) Explain why a 3-phase induction motor cannot run at synchronous speed $N_s$. (b) A $4$-pole, $50\\text{ Hz}$ 3-phase induction motor runs at $1440\\text{ rpm}$ at full load. Calculate its synchronous speed $N_s$, percentage slip $s$, and rotor current frequency $f_r$. (c) State two differences between a DC motor and a 3-phase induction motor.",
+      "solutionMarkdown": "**Part (a): Why a 3-Phase Induction Motor Cannot Reach Synchronous Speed**\n- Torque in an induction motor arises from the interaction between the stator's Rotating Magnetic Field (RMF) and currents induced in the rotor bars.\n- If the rotor ever reached synchronous speed ($N_r = N_s$), there would be **zero relative speed** between the RMF and the rotor conductors.\n- Consequently, no flux would be cut, induced rotor EMF and current would drop to zero ($e_r = 0 \\implies I_r = 0$), and electromagnetic torque would vanish ($T = 0$). Friction and load would immediately slow the rotor down below $N_s$. Thus, $N_r < N_s$ always.\n\n**Part (b): Speed, Slip, and Rotor Frequency Calculation**\nGiven: Poles $P = 4$, supply frequency $f = 50\\text{ Hz}$, rotor speed $N_r = 1440\\text{ rpm}$.\n1. **Synchronous speed:**\n   $$N_s = \\frac{120 f}{P} = \\frac{120 \\times 50}{4} = 1500\\text{ rpm}$$\n2. **Fractional and percentage slip:**\n   $$s = \\frac{N_s - N_r}{N_s} = \\frac{1500 - 1440}{1500} = \\frac{60}{1500} = 0.04 \\implies \\%s = 4\\%$$\n3. **Rotor current frequency:**\n   $$f_r = s \\cdot f = 0.04 \\times 50 = 2\\text{ Hz}$$\n\n**Part (c): DC Motor vs 3-Phase Induction Motor**\n\n| Feature | DC Motor | 3-Phase Induction Motor |\n| :--- | :--- | :--- |\n| **Supply Type** | DC supply | 3-phase AC supply |\n| **Commutator & Brushes** | Required (higher maintenance & sparking) | Not required in squirrel-cage rotor (rugged, low maintenance) |\n| **Speed Control** | Simple and wide-range (armature voltage / field control) | Requires VFD (frequency/pole control) for wide speed control |\n\n**Final Answer:** (a) Zero relative speed at $N_s$ produces zero induced rotor current and zero torque; (b) $N_s = 1500\\text{ rpm}$, $\\%s = 4\\%$, $f_r = 2\\text{ Hz}$; (c) DC motors use DC supply with a commutator/brushes for easy speed control, whereas 3-phase induction motors use AC without commutators.",
+      "commonMistakes": "Remember rotor frequency is $f_r = s f$ using fractional slip ($0.04$), not percentage slip ($4$), which would wrongly give $200\\text{ Hz}$."
+    },
+    {
+      "id": "beee_v6",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "Zener Diode & Breakdown",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "In a Zener diode voltage regulator circuit, the unregulated input voltage is $V_{\\text{in}} = 24\\text{ V}$, series resistor $R_s = 200\\,\\Omega$, Zener breakdown voltage $V_Z = 12\\text{ V}$, and load resistor $R_L = 600\\,\\Omega$. Verify that the Zener diode is in breakdown and calculate $I_S$, $I_L$, $I_Z$, and the power dissipated in the Zener diode ($P_Z$).",
+      "solutionMarkdown": "```text\n           Rs = 200 Ω     Is     Iz         IL\n  +--------[\\/\\/\\/]-------+---------+------o (+)\n  |                       |         |\n( + )                    ---        |\n 24 V                   / ^ \\ Vz   [ ] RL = 600 Ω\n( - )                   ----- 12 V  |\n  |                       |         |\n  +-----------------------+---------+------o (-)\n```\n\n**Step 1: Verify Zener Breakdown Condition (Open-Circuit Voltage Check)**\nTemporarily remove the Zener diode and compute the voltage across $R_L$ using voltage division:\n$$V_{th} = V_{\\text{in}} \\cdot \\frac{R_L}{R_s + R_L} = 24 \\times \\frac{600}{200 + 600} = 24 \\times \\frac{600}{800} = 18\\text{ V}$$\nSince $V_{th} = 18\\text{ V} > V_Z = 12\\text{ V}$, the Zener diode is **ON (in reverse breakdown)** and clamps $V_L = V_Z = 12\\text{ V}$.\n\n**Step 2: Calculate Series Current ($I_S$)**\n$$I_S = \\frac{V_{\\text{in}} - V_Z}{R_s} = \\frac{24 - 12}{200} = \\frac{12}{200} = 0.06\\text{ A} = 60\\text{ mA}$$\n\n**Step 3: Calculate Load Current ($I_L$)**\n$$I_L = \\frac{V_Z}{R_L} = \\frac{12}{600} = 0.02\\text{ A} = 20\\text{ mA}$$\n\n**Step 4: Calculate Zener Current ($I_Z$) and Power Dissipation ($P_Z$)**\n$$I_Z = I_S - I_L = 60\\text{ mA} - 20\\text{ mA} = 40\\text{ mA}$$\n$$P_Z = V_Z \\cdot I_Z = 12\\text{ V} \\times 0.04\\text{ A} = 0.48\\text{ W} = 480\\text{ mW}$$\n\n**Final Answer:** Zener is ON ($V_{th} = 18\\text{ V} > 12\\text{ V}$); $I_S = 60\\text{ mA}$, $I_L = 20\\text{ mA}$, $I_Z = 40\\text{ mA}$, and $P_Z = 0.48\\text{ W}$.",
+      "commonMistakes": "Always perform the Thevenin voltage check $V_{th} > V_Z$ before assuming $V_L = V_Z$; otherwise the Zener acts as an open circuit."
+    },
+    {
+      "id": "beee_v7",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "BJT Configurations & Parameters",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "An NPN transistor in Common-Emitter mode has $\\beta = 120$ and an emitter current $I_E = 6.05\\text{ mA}$. Calculate $\\alpha$, the base current $I_B$, and the collector current $I_C$.",
+      "solutionMarkdown": "**Given:**\n- $\\beta = 120$\n- $I_E = 6.05\\text{ mA}$\n\n**Step 1: Compute Common-Base Current Gain ($\\alpha$)**\n$$\\alpha = \\frac{\\beta}{\\beta + 1} = \\frac{120}{121} \\approx 0.9917$$\n\n**Step 2: Compute Base Current ($I_B$)**\nUsing $I_E = I_C + I_B = \\beta I_B + I_B = (\\beta + 1)I_B$:\n$$I_B = \\frac{I_E}{\\beta + 1} = \\frac{6.05\\text{ mA}}{121} = 0.05\\text{ mA} = 50\\,\\mu\\text{A}$$\n\n**Step 3: Compute Collector Current ($I_C$)**\n$$I_C = \\beta I_B = 120 \\times 0.05\\text{ mA} = 6.00\\text{ mA}$$\n*(Check: $I_C + I_B = 6.00 + 0.05 = 6.05\\text{ mA} = I_E$.)*\n\n**Final Answer:** $\\alpha \\approx 0.9917$, $I_B = 50\\,\\mu\\text{A}$ ($0.05\\text{ mA}$), and $I_C = 6\\text{ mA}$.",
+      "commonMistakes": "Do not divide $I_E$ by $\\beta$ instead of $(\\beta + 1)$; $I_E = (\\beta + 1)I_B$ whereas $I_C = \\beta I_B$."
+    },
+    {
+      "id": "beee_v8",
+      "unit": "Unit 4: Digital Logic & Number Systems",
+      "topic": "Universal Gate Implementation",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "(a) Convert the hexadecimal number $(3\\text{D})_{16}$ to binary, octal, and decimal. (b) Simplify the Boolean expression $Y = A + \\bar{A}B + AB$ using Boolean algebra laws and implement the simplified expression using only 2-input NOR gates.",
+      "solutionMarkdown": "**Part (a): Number System Conversions for $(3\\text{D})_{16}$**\n1. **To Binary (each hex digit $\\to$ 4 bits):**\n   - $(3)_{16} = (0011)_2$, $(\\text{D})_{16} = (13)_{10} = (1101)_2$\n   $$(3\\text{D})_{16} = (0011\\,1101)_2 = (111101)_2$$\n2. **To Octal (group binary into 3 bits from right):**\n   $$\\underbrace{111}_{7}\\;\\underbrace{101}_{5} \\implies (75)_8$$\n3. **To Decimal:**\n   $$(3\\text{D})_{16} = (3 \\times 16^1) + (13 \\times 16^0) = 48 + 13 = (61)_{10}$$\n\n**Part (b): Boolean Simplification and NOR Implementation**\n$$Y = A + \\bar{A}B + AB$$\nFactor $B$ from the last two terms (Distributive Law):\n$$Y = A + (\\bar{A} + A)B$$\nBy the Complement Law ($\\bar{A} + A = 1$) and Identity Law ($1 \\cdot B = B$):\n$$Y = A + 1\\cdot B = A + B$$\n\n**Implementation of $Y = A + B$ using 2 NOR gates:**\n```text\n  A ----\\            \\\n         ) NOR o------+---\\\n  B ----/             |    ) NOR o---- Y = A + B\n                      +---/\n```\n\n**Final Answer:** (a) $(3\\text{D})_{16} = (111101)_2 = (75)_8 = (61)_{10}$; (b) $Y = A + B$, implemented using two 2-input NOR gates in cascade.",
+      "commonMistakes": "Remember hexadecimal D equals $13_{10}$ ($1101_2$), not $14_{10}$, and always double-check complement simplification $\\bar{A} + A = 1$."
+    }
+  ]
+}

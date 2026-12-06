@@ -1,0 +1,172 @@
+{
+  "driveId": "1lCnD1E6GzAYdKxQH6gL6OPfR-lZCkY65",
+  "clusterId": "calculus_c1",
+  "subjectSlug": "calculus",
+  "subjectTitle": "Calculus",
+  "courseTitle": "Calculus",
+  "courseCode": "0707210101",
+  "examType": "End-Sem",
+  "examDate": "2025-12-22",
+  "batch": "2025-29",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 60,
+  "durationMinutes": 150,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Short answer type questions. All questions are compulsory. (5 x 4 = 20 Marks)",
+      "totalMarks": 20
+    },
+    {
+      "name": "Section - B",
+      "rule": "Long answer type questions. All questions are compulsory. (5 x 8 = 40 Marks)",
+      "totalMarks": 40
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Single-Variable Differential Calculus",
+      "topic": "Successive Differentiation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the value of $y_n$, if $y = \\frac{x^4}{(x-1)(x-2)}$, where $y_n$ represents the $n$th derivative of $y$.",
+      "solutionMarkdown": "**Step 1: Perform polynomial long division**\nSince $\\deg(\\text{numerator}) = 4 \\ge \\deg(\\text{denominator}) = 2$, divide $x^4$ by $(x-1)(x-2) = x^2 - 3x + 2$:\n$$x^4 = (x^2 + 3x + 7)(x^2 - 3x + 2) + (15x - 14)$$\n$$y = x^2 + 3x + 7 + \\frac{15x - 14}{(x-1)(x-2)}$$\n\n**Step 2: Resolve the proper fraction into partial fractions**\nLet $\\frac{15x - 14}{(x-1)(x-2)} = \\frac{A}{x - 1} + \\frac{B}{x - 2}$:\n- Setting $x = 1$: $A = \\frac{15(1) - 14}{1 - 2} = -1$\n- Setting $x = 2$: $B = \\frac{15(2) - 14}{2 - 1} = 16$\nThus:\n$$y = x^2 + 3x + 7 - \\frac{1}{x - 1} + \\frac{16}{x - 2}$$\n\n**Step 3: Apply the standard $n$th derivative formula**\nRecall $\\frac{d^n}{dx^n}(x - a)^{-1} = \\frac{(-1)^n n!}{(x - a)^{n+1}}$.\nFor the polynomial part $P(x) = x^2 + 3x + 7$: $P'(x) = 2x + 3$, $P''(x) = 2$, and $P^{(n)}(x) = 0$ for all $n \\ge 3$.\n\n- For $n = 1$: $y_1 = 2x + 3 + \\frac{1}{(x-1)^2} - \\frac{16}{(x-2)^2}$\n- For $n = 2$: $y_2 = 2 - \\frac{2}{(x-1)^3} + \\frac{32}{(x-2)^3}$\n- For $n \\ge 3$:\n$$y_n = (-1)^n n! \\left[\\frac{16}{(x - 2)^{n+1}} - \\frac{1}{(x - 1)^{n+1}}\\right]$$\n\n**Final Answer:** For $n \\ge 3$, $y_n = (-1)^n n! \\left[\\frac{16}{(x - 2)^{n+1}} - \\frac{1}{(x - 1)^{n+1}}\\right]$ (with $+2x+3$ for $n=1$ and $+2$ for $n=2$).",
+      "commonMistakes": "Never apply partial fractions directly to an improper rational function without first performing polynomial long division."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Partial Derivatives & Heat Equation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "If $z = c t^{-\\frac{1}{2}} e^{-\\frac{x^2}{4a^2 t}}$, then prove that $\\frac{\\partial z}{\\partial t} = a^2 \\frac{\\partial^2 z}{\\partial x^2}$.",
+      "solutionMarkdown": "**Step 1: Compute $\\frac{\\partial z}{\\partial t}$ using the product and chain rules**\nGiven $z = c t^{-1/2} e^{-x^2 / (4a^2 t)}$:\n$$\\frac{\\partial z}{\\partial t} = c\\left(-\\frac{1}{2}t^{-3/2}\\right)e^{-\\frac{x^2}{4a^2 t}} + c t^{-1/2} e^{-\\frac{x^2}{4a^2 t}} \\left(\\frac{x^2}{4a^2 t^2}\\right)$$\n$$\\frac{\\partial z}{\\partial t} = z\\left(-\\frac{1}{2t} + \\frac{x^2}{4a^2 t^2}\\right)$$\n\n**Step 2: Compute $\\frac{\\partial z}{\\partial x}$ and $\\frac{\\partial^2 z}{\\partial x^2}$**\n$$\\frac{\\partial z}{\\partial x} = z \\cdot \\left(-\\frac{2x}{4a^2 t}\\right) = -\\frac{x}{2a^2 t}z$$\nDifferentiating again with respect to $x$:\n$$\\frac{\\partial^2 z}{\\partial x^2} = -\\frac{1}{2a^2 t}z - \\frac{x}{2a^2 t}\\frac{\\partial z}{\\partial x} = -\\frac{1}{2a^2 t}z - \\frac{x}{2a^2 t}\\left(-\\frac{x}{2a^2 t}z\\right) = z\\left(-\\frac{1}{2a^2 t} + \\frac{x^2}{4a^4 t^2}\\right)$$\n\n**Step 3: Multiply by $a^2$ and compare**\n$$a^2 \\frac{\\partial^2 z}{\\partial x^2} = z\\left(-\\frac{1}{2t} + \\frac{x^2}{4a^2 t^2}\\right) = \\frac{\\partial z}{\\partial t}$$\n\n**Final Answer:** $\\frac{\\partial z}{\\partial t} = a^2 \\frac{\\partial^2 z}{\\partial x^2}$ (hence proved).",
+      "commonMistakes": "When differentiating $t^{-1/2} e^{-x^2/(4a^2 t)}$ wrt $t$, do not forget the product rule or drop the negative sign in $\\frac{d}{dt}(-t^{-1}) = +t^{-2}$."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Arc Length of Curves",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the length of the arc of the curve $y = e^x$ from the point $(0, 1)$ to $(1, e)$.",
+      "solutionMarkdown": "**Step 1: Recall the Cartesian arc length formula**\nFor a smooth curve $y = f(x)$ from $x = a$ to $x = b$:\n$$s = \\int_a^b \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}\\,dx$$\n\n**Step 2: Compute $\\frac{dy}{dx}$ and set up the integral**\nGiven $y = e^x$ from $(0, 1)$ to $(1, e)$, the limits are $x = 0$ to $x = 1$ and $\\frac{dy}{dx} = e^x$. Thus:\n$$s = \\int_0^1 \\sqrt{1 + e^{2x}}\\,dx$$\n\n**Step 3: Substitute $u = \\sqrt{1 + e^{2x}}$**\nSquaring both sides gives $u^2 = 1 + e^{2x}$, so $e^{2x} = u^2 - 1$. Differentiating gives:\n$$2u\\,du = 2e^{2x}\\,dx \\implies dx = \\frac{u\\,du}{e^{2x}} = \\frac{u\\,du}{u^2 - 1}$$\nChanging limits:\n- When $x = 0$: $u = \\sqrt{1 + e^0} = \\sqrt{2}$\n- When $x = 1$: $u = \\sqrt{1 + e^2}$\n\n**Step 4: Evaluate the transformed integral**\n$$s = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\frac{u^2}{u^2 - 1}\\,du = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\left(1 + \\frac{1}{u^2 - 1}\\right)du$$\n$$s = \\left[u + \\frac{1}{2}\\ln\\left|\\frac{u - 1}{u + 1}\\right|\\right]_{\\sqrt{2}}^{\\sqrt{1+e^2}}$$\nEvaluating at the limits:\n$$s = \\left(\\sqrt{1+e^2} - \\sqrt{2}\\right) + \\frac{1}{2}\\ln\\left(\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} \\cdot \\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\right)$$\nRationalizing denominators ($\\frac{\\sqrt{u^2}-1}{\\sqrt{u^2}+1} = \\frac{(\\sqrt{u^2}-1)^2}{u^2-1}$):\n$$\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} = \\frac{(\\sqrt{1+e^2}-1)^2}{e^2}, \\qquad \\frac{\\sqrt{2}+1}{\\sqrt{2}-1} = (\\sqrt{2}+1)^2$$\nTaking the half-logarithm simplifies the expression cleanly:\n$$s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right) \\approx 2.0035$$\n\n**Final Answer:** $s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right)$ (approx. $2.0035$ units).",
+      "commonMistakes": "Use $u = \\sqrt{1 + e^{2x}}$ so $dx = \\frac{u\\,du}{u^2 - 1}$, rather than forgetting the Jacobian factor $e^{2x}$ when substituting."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Cauchy-Euler Differential Equations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve $(x^3 D^3 + x^2 D^2 - 2)y = x + \\frac{1}{x^3}$",
+      "solutionMarkdown": "**Step 1: Apply the Cauchy-Euler substitution $x = e^t$**\nLet $x = e^t$ ($t = \\ln x$ for $x > 0$) and $\\theta = \\frac{d}{dt}$. Then:\n$$xD = \\theta, \\qquad x^2 D^2 = \\theta(\\theta - 1), \\qquad x^3 D^3 = \\theta(\\theta - 1)(\\theta - 2)$$\nThe operator becomes:\n$$\\theta(\\theta - 1)(\\theta - 2) + \\theta(\\theta - 1) - 2 = \\theta(\\theta - 1)^2 - 2 = \\theta^3 - 2\\theta^2 + \\theta - 2 = (\\theta - 2)(\\theta^2 + 1)$$\nAnd the RHS is $e^t + e^{-3t}$.\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $(m - 2)(m^2 + 1) = 0 \\implies m = 2, \\; \\pm i$.\n$$y_c = C_1 e^{2t} + C_2 \\cos t + C_3 \\sin t = C_1 x^2 + C_2 \\cos(\\ln x) + C_3 \\sin(\\ln x)$$\n\n**Step 3: Find the Particular Integral ($y_p$)**\n- For $e^t$ ($a = 1$): $\\frac{1}{(1 - 2)(1^2 + 1)}e^t = -\\frac{1}{2}e^t = -\\frac{x}{2}$\n- For $e^{-3t}$ ($a = -3$): $\\frac{1}{(-3 - 2)((-3)^2 + 1)}e^{-3t} = -\\frac{1}{50}e^{-3t} = -\\frac{1}{50x^3}$\n\n**Step 4: Write the General Solution**\n$$y = C_1 x^2 + C_2 \\cos(\\ln x) + C_3 \\sin(\\ln x) - \\frac{x}{2} - \\frac{1}{50x^3}$$\n\n**Final Answer:** $y = C_1 x^2 + C_2 \\cos(\\ln x) + C_3 \\sin(\\ln x) - \\frac{x}{2} - \\frac{1}{50x^3}$.",
+      "commonMistakes": "Do not replace $x^3 D^3$ with $\\theta^3$; always use $\\theta(\\theta - 1)(\\theta - 2)$."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Complex Differentiation & Contour Integration",
+      "topic": "Complex Contour Integration",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int (z - a)^n\\,dz$ over the circle $C$ with centre $a$ and radius $r$. Also discuss the case when $n = -1$.",
+      "solutionMarkdown": "**Step 1: Parameterize the circle $C$**\nThe positively oriented circle $C: |z - a| = r$ is parameterized by:\n$$z - a = r e^{i\\theta}, \\qquad dz = i r e^{i\\theta}\\,d\\theta, \\qquad 0 \\le \\theta \\le 2\\pi$$\n\n**Step 2: Evaluate the integral for integer $n \\neq -1$**\n$$\\oint_C (z - a)^n\\,dz = \\int_0^{2\\pi} (r e^{i\\theta})^n (i r e^{i\\theta}\\,d\\theta) = i r^{n+1} \\int_0^{2\\pi} e^{i(n+1)\\theta}\\,d\\theta$$\n$$= i r^{n+1} \\left[\\frac{e^{i(n+1)\\theta}}{i(n+1)}\\right]_0^{2\\pi} = \\frac{r^{n+1}}{n+1}\\left(e^{2\\pi i(n+1)} - 1\\right) = 0$$\n*(Note: For $n \\ge 0$, $(z - a)^n$ is analytic inside and on $C$, so the result also follows immediately from Cauchy's Theorem.)*\n\n**Step 3: Discuss the special case $n = -1$**\nWhen $n = -1$, the denominator $n + 1 = 0$ invalidates the antiderivative above, and $(z - a)^{-1}$ has a simple pole at $z = a$ inside $C$:\n$$\\oint_C \\frac{dz}{z - a} = \\int_0^{2\\pi} \\frac{i r e^{i\\theta}}{r e^{i\\theta}}\\,d\\theta = \\int_0^{2\\pi} i\\,d\\theta = 2\\pi i$$\n\n**Final Answer:** $\\oint_C (z - a)^n\\,dz = 0$ for all integers $n \\neq -1$, and $\\oint_C (z - a)^{-1}\\,dz = 2\\pi i$ when $n = -1$.",
+      "commonMistakes": "Do not treat $\\oint_C (z-a)^{-1}\\,dz$ as zero by Cauchy's Theorem—the integrand is not analytic at the center $z = a$ inside $C$."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Single-Variable Differential Calculus",
+      "topic": "Taylor Series Expansion",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Expand $\\tan^{-1}(x + h)$ in powers of $h$ and hence find the value of $\\tan^{-1}(1.003)$ up to 5 places of decimal.",
+      "solutionMarkdown": "**Step 1: Recall Taylor's theorem for $f(x + h)$**\n$$f(x + h) = f(x) + h f'(x) + \\frac{h^2}{2!}f''(x) + \\frac{h^3}{3!}f'''(x) + \\frac{h^4}{4!}f^{(4)}(x) + \\cdots$$\n\n**Step 2: Compute derivatives of $f(x) = \\tan^{-1} x$**\n- $f'(x) = \\frac{1}{1 + x^2}$\n- $f''(x) = \\frac{-2x}{(1 + x^2)^2}$\n- $f'''(x) = \\frac{-2(1+x^2)^2 + 2x \\cdot 2(1+x^2)(2x)}{(1+x^2)^4} = \\frac{2(3x^2 - 1)}{(1 + x^2)^3}$\n- $f^{(4)}(x) = \\frac{2(6x)(1+x^2) - 2(3x^2-1)\\cdot 6x}{(1+x^2)^4} = \\frac{24x(1 - x^2)}{(1 + x^2)^4}$\n\nTherefore, the Taylor expansion in powers of $h$ is:\n$$\\tan^{-1}(x + h) = \\tan^{-1} x + \\frac{h}{1 + x^2} - \\frac{x h^2}{(1 + x^2)^2} + \\frac{(3x^2 - 1)h^3}{3(1 + x^2)^3} + \\frac{x(1 - x^2)h^4}{(1 + x^2)^4} + \\cdots$$\n\n**Step 3: Substitute $x = 1$ and $h = 0.003$**\nAt $x = 1$: $\\tan^{-1}(1) = \\frac{\\pi}{4} \\approx 0.78539816$, $1 + x^2 = 2$, $3x^2 - 1 = 2$, $1 - x^2 = 0$:\n$$\\tan^{-1}(1 + h) = \\frac{\\pi}{4} + \\frac{h}{2} - \\frac{h^2}{4} + \\frac{h^3}{12} + \\mathcal{O}(h^5)$$\nEvaluating each term for $h = 0.003$:\n- $\\frac{\\pi}{4} \\approx 0.78539816$\n- $+\\frac{0.003}{2} = +0.00150000$\n- $-\\frac{(0.003)^2}{4} = -0.00000225$\n- $+\\frac{(0.003)^3}{12} = +0.00000000225$\n\nSumming:\n$$\\tan^{-1}(1.003) \\approx 0.78689591 \\approx 0.78690 \\text{ (to 5 decimal places)}$$\n\n**Final Answer:** $\\tan^{-1}(x + h) = \\tan^{-1} x + \\frac{h}{1+x^2} - \\frac{xh^2}{(1+x^2)^2} + \\frac{(3x^2-1)h^3}{3(1+x^2)^3} + \\cdots$, and $\\tan^{-1}(1.003) \\approx 0.78690$.",
+      "commonMistakes": "Use $\\frac{\\pi}{4} \\approx 0.785398$ in radians (not $45^\\circ$) and round $0.7868959$ up to $0.78690$, not $0.78689$."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Maxima and Minima (Two Variables)",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Examine the function $u = x^3 y^2 (12 - 3x - 4y)$ for extreme values",
+      "solutionMarkdown": "**Step 1: Expand $u$ and find $u_x$ and $u_y$**\n$$u = 12x^3 y^2 - 3x^4 y^2 - 4x^3 y^3$$\n$$p = \\frac{\\partial u}{\\partial x} = 36x^2 y^2 - 12x^3 y^2 - 12x^2 y^3 = 12x^2 y^2 (3 - x - y)$$\n$$q = \\frac{\\partial u}{\\partial y} = 24x^3 y - 6x^4 y - 12x^3 y^2 = 6x^3 y (4 - x - 2y)$$\n\n**Step 2: Locate stationary points ($p = 0, q = 0$)**\nFor interior points with $x \\neq 0, y \\neq 0$:\n$$x + y = 3, \\qquad x + 2y = 4 \\implies y = 1, \\; x = 2$$\nThus $(2, 1)$ is the unique interior stationary point. (Boundary lines $x = 0$ and $y = 0$ also make $p = q = 0$.)\n\n**Step 3: Compute second-order partial derivatives**\n$$r = u_{xx} = 72xy^2 - 36x^2 y^2 - 24xy^3$$\n$$s = u_{xy} = 72x^2 y - 24x^3 y - 36x^2 y^2$$\n$$t = u_{yy} = 24x^3 - 6x^4 - 24x^3 y$$\n\nEvaluate at $(2, 1)$:\n- $r = 72(2)(1) - 36(4)(1) - 24(2)(1) = 144 - 144 - 48 = -48$\n- $s = 72(4)(1) - 24(8)(1) - 36(4)(1) = 288 - 192 - 144 = -48$\n- $t = 24(8) - 6(16) - 24(8)(1) = 192 - 96 - 192 = -96$\n\n**Step 4: Apply the second-derivative test**\n- At $(2, 1)$: $rt - s^2 = (-48)(-96) - (-48)^2 = 4608 - 2304 = 2304 > 0$, and $r = -48 < 0$. Hence $(2, 1)$ is a **local maximum**, with:\n$$u(2, 1) = 2^3 \\cdot 1^2 (12 - 6 - 4) = 16$$\n- Along $x = 0$ or $y = 0$: $rt - s^2 = 0$ (test inconclusive). By sign analysis, $u$ changes sign across $x = 0$ (since $x^3$ is odd), so points on $x = 0$ are not extrema; along $y = 0$, $u = 0$ is a local minimum for $x \\in (0, 4)$ and a local maximum for $x \\in (-\\infty, 0) \\cup (4, \\infty)$.\n\n**Final Answer:** Local maximum at $(2, 1)$ with $u_{\\max} = 16$ (and degenerate boundary behavior along $x=0$ and $y=0$).",
+      "commonMistakes": "Factor $u_x$ and $u_y$ cleanly before solving $u_x = u_y = 0$, and do not overlook the sign check when $rt - s^2 = 0$ along $x = 0$ or $y = 0$."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Volume of Solid of Revolution",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the volume of the solid generated by revolving the region bounded by the curve $y = \\log x$ and $x = 2$ about the $x$-axis.",
+      "solutionMarkdown": "**Step 1: Determine the region and limits of integration**\nThe curve $y = \\ln x$ intersects the $x$-axis ($y = 0$) at $x = 1$ (since $\\ln 1 = 0$). Between $x = 1$ and $x = 2$, $\\ln x \\ge 0$. Revolving the region bounded by $y = \\ln x$, the $x$-axis, and $x = 2$ about the $x$-axis gives:\n$$V = \\pi \\int_1^2 y^2\\,dx = \\pi \\int_1^2 (\\ln x)^2\\,dx$$\n\n**Step 2: Integrate $\\int (\\ln x)^2\\,dx$ by parts twice**\nLet $u = (\\ln x)^2$, $dv = dx \\implies du = \\frac{2\\ln x}{x}\\,dx$, $v = x$:\n$$\\int (\\ln x)^2\\,dx = x(\\ln x)^2 - 2\\int \\ln x\\,dx$$\nSince $\\int \\ln x\\,dx = x\\ln x - x$:\n$$\\int (\\ln x)^2\\,dx = x(\\ln x)^2 - 2x\\ln x + 2x$$\n\n**Step 3: Evaluate from $x = 1$ to $x = 2$**\n$$V = \\pi\\left[x(\\ln x)^2 - 2x\\ln x + 2x\\right]_1^2$$\n$$V = \\pi\\left[(2(\\ln 2)^2 - 4\\ln 2 + 4) - (0 - 0 + 2)\\right]$$\n$$V = \\pi\\left[2(\\ln 2)^2 - 4\\ln 2 + 2\\right] = 2\\pi(\\ln 2 - 1)^2$$\n\n**Final Answer:** $V = 2\\pi(\\ln 2 - 1)^2$ cubic units (approx. $0.5916$).",
+      "commonMistakes": "Recognize that revolution about the $x$-axis uses the $x$-axis ($y = 0$) as the implicit lower boundary, making the lower limit $x = 1$ (where $\\log x = 0$), not $x = 0$."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Method of Variation of Parameters",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Solve $(D^2 - 1)y = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$ by using method of variation of parameters.",
+      "solutionMarkdown": "**Step 1: Find the Complementary Function ($y_c$)**\nThe homogeneous equation is $(D^2 - 1)y = 0$. Its auxiliary equation is:\n$$m^2 - 1 = 0 \\implies m = 1, -1$$\nHence:\n$$y_c = C_1 e^x + C_2 e^{-x}$$\nTake $y_1 = e^x$, $y_2 = e^{-x}$, and $R(x) = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$.\n\n**Step 2: Compute the Wronskian $W$**\n$$W = \\begin{vmatrix} y_1 & y_2 \\\\ y_1' & y_2' \\end{vmatrix} = \\begin{vmatrix} e^x & e^{-x} \\\\ e^x & -e^{-x} \\end{vmatrix} = -1 - 1 = -2$$\n\n**Step 3: Set up Particular Integral $y_p = u y_1 + v y_2$**\nBy Variation of Parameters, $u = -\\int \\frac{y_2 R(x)}{W}\\,dx$ and $v = \\int \\frac{y_1 R(x)}{W}\\,dx$.\n\n**Step 4: Evaluate $u$**\n$$u = -\\int \\frac{e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\,dx = \\frac{1}{2}\\int e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]dx$$\nLet $t = e^{-x}$, so $dt = -e^{-x}\\,dx$ (i.e., $e^{-x}\\,dx = -dt$):\n$$u = -\\frac{1}{2}\\int (t\\sin t + \\cos t)\\,dt$$\nUsing integration by parts on $\\int t\\sin t\\,dt = -t\\cos t + \\sin t$:\n$$u = -\\frac{1}{2}\\left(-t\\cos t + \\sin t + \\sin t\\right) = \\frac{1}{2}t\\cos t - \\sin t = \\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})$$\n\n**Step 5: Evaluate $v$**\n$$v = \\int \\frac{e^x\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\,dx = -\\frac{1}{2}\\int \\left[\\sin(e^{-x}) + e^x\\cos(e^{-x})\\right]dx$$\nObserve the exact derivative $\\frac{d}{dx}\\left[e^x \\cos(e^{-x})\\right] = e^x\\cos(e^{-x}) + e^x(-\\sin(e^{-x}))(-e^{-x}) = e^x\\cos(e^{-x}) + \\sin(e^{-x})$. Therefore:\n$$v = -\\frac{1}{2}e^x\\cos(e^{-x})$$\n\n**Step 6: Combine $y_p$ and write the General Solution**\n$$y_p = u e^x + v e^{-x} = \\left[\\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})\\right]e^x - \\frac{1}{2}e^x\\cos(e^{-x})e^{-x}$$\n$$y_p = \\frac{1}{2}\\cos(e^{-x}) - e^x\\sin(e^{-x}) - \\frac{1}{2}\\cos(e^{-x}) = -e^x\\sin(e^{-x})$$\nGeneral solution $y = y_c + y_p$:\n$$y = C_1 e^x + C_2 e^{-x} - e^x\\sin(e^{-x})$$\n\n**Final Answer:** $y = C_1 e^x + C_2 e^{-x} - e^x\\sin(e^{-x})$.",
+      "commonMistakes": "Notice $\\frac{d}{dx}[e^x \\cos(e^{-x})] = e^x\\cos(e^{-x}) + \\sin(e^{-x})$ when integrating $v$; without spotting this, students get stuck integrating $e^x\\cos(e^{-x})$ separately."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Complex Differentiation & Contour Integration",
+      "topic": "Harmonic Functions & Conjugates",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Prove that $u = x^2 - y^2$ and $v = \\frac{y}{x^2+y^2}$ are harmonic functions of $(x, y)$, but are not harmonic conjugates.",
+      "solutionMarkdown": "**Step 1: Verify that $u = x^2 - y^2$ satisfies Laplace's equation**\n$$u_x = 2x \\implies u_{xx} = 2$$\n$$u_y = -2y \\implies u_{yy} = -2$$\n$$u_{xx} + u_{yy} = 2 + (-2) = 0$$\nHence $u$ is harmonic on $\\mathbb{R}^2$.\n\n**Step 2: Verify that $v = \\frac{y}{x^2 + y^2}$ satisfies Laplace's equation for $(x, y) \\neq (0, 0)$**\n$$v_x = \\frac{-2xy}{(x^2 + y^2)^2}$$\n$$v_{xx} = \\frac{-2y(x^2 + y^2)^2 - (-2xy)\\cdot 2(x^2+y^2)(2x)}{(x^2 + y^2)^4} = \\frac{-2y(x^2+y^2) + 8x^2 y}{(x^2+y^2)^3} = \\frac{6x^2 y - 2y^3}{(x^2+y^2)^3}$$\n$$v_y = \\frac{(x^2 + y^2) - y(2y)}{(x^2 + y^2)^2} = \\frac{x^2 - y^2}{(x^2 + y^2)^2}$$\n$$v_{yy} = \\frac{-2y(x^2 + y^2)^2 - (x^2 - y^2)\\cdot 2(x^2+y^2)(2y)}{(x^2 + y^2)^4} = \\frac{-2y(x^2+y^2) - 4y(x^2-y^2)}{(x^2+y^2)^3} = \\frac{-6x^2 y + 2y^3}{(x^2+y^2)^3}$$\nAdding both:\n$$v_{xx} + v_{yy} = \\frac{6x^2 y - 2y^3 - 6x^2 y + 2y^3}{(x^2+y^2)^3} = 0$$\nHence $v$ is also harmonic wherever $(x, y) \\neq (0, 0)$.\n\n**Step 3: Test Cauchy-Riemann (CR) equations for harmonic conjugacy**\nFor $v$ to be a harmonic conjugate of $u$, we must have $u_x = v_y$ and $u_y = -v_x$ (or for $u$ to be conjugate of $v$: $v_x = u_y, v_y = -u_x$). Here:\n$$u_x = 2x \\neq \\frac{x^2 - y^2}{(x^2 + y^2)^2} = v_y$$\n$$u_y = -2y \\neq \\frac{2xy}{(x^2 + y^2)^2} = -v_x$$\nNeither pair of CR equations holds.\n\n**Final Answer:** Both $u$ and $v$ satisfy $f_{xx} + f_{yy} = 0$ and are harmonic, but they fail the Cauchy-Riemann equations and therefore are not harmonic conjugates.",
+      "commonMistakes": "Satisfying Laplace's equation individually ($u_{xx}+u_{yy}=0$ and $v_{xx}+v_{yy}=0$) is not enough for $u + iv$ to be analytic; you must also check $u_x = v_y$ and $u_y = -v_x$."
+    }
+  ]
+}

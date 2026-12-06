@@ -1,0 +1,650 @@
+{
+  "slug": "deld",
+  "title": "Digital Electronics & Logic Design",
+  "branches": [
+    "AIML",
+    "CSE",
+    "CSE-AIML"
+  ],
+  "codes": [
+    "0707210103",
+    "0707220502",
+    "0707250104"
+  ],
+  "distinctPaperCount": 3,
+  "totalFileRefs": 5,
+  "observedFormats": [
+    30
+  ],
+  "defaultTargetMarks": 30,
+  "overview": "Digital Electronics & Logic Design at SIT Hyderabad spans number system conversions and binary codes (BCD/Gray/complements), Boolean algebra theorems and 3/4-variable K-map simplification (SOP/POS with don't-cares), combinational blocks (Full Adder, 4:1 MUX), synchronous/asynchronous T flip-flop counters (MOD-6, MOD-10), and semiconductor memories (RAM/ROM, SRAM/DRAM). Across the End-Sem, Backlog, and AIML Mid-Term papers, 4-variable K-map minimization and base conversions appear in 100% of papers, while MOD-N T-FF counters carry the highest single-question weightage (8/30 marks).",
+  "units": [
+    {
+      "unit": "Unit 1: Number Systems & Binary Codes",
+      "summary": "Covers radix conversions among decimal, binary, octal, hexadecimal, and base-4 systems, radix/diminished-radix complements (16's complement, 2's complement subtraction), and weighted/non-weighted codes (8421 BCD and Gray code).",
+      "keyFormulas": [
+        "N = \\sum_{i} d_i \\, r^i \\quad (\\text{positional base-}r\\text{ expansion})",
+        "\\text{8421 BCD}: \\text{each decimal digit} \\rightarrow 4\\text{-bit binary nibble}",
+        "\\text{Gray Code: } G_{n-1} = B_{n-1},\\quad G_i = B_{i+1} \\oplus B_i",
+        "\\text{16's Complement} = (16^n - N) = (\\text{15's Complement}) + 1",
+        "A - B = A + (\\text{2's complement of } B)"
+      ]
+    },
+    {
+      "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+      "summary": "Covers Boolean algebra laws and theorems (DeMorgan's, Distributive, Duality, Consensus), algebraic minimization, and 3-variable and 4-variable Karnaugh Map (K-map) minimization in SOP and POS forms with and without don't-care conditions.",
+      "keyFormulas": [
+        "\\overline{A + B} = \\bar{A}\\cdot\\bar{B},\\quad \\overline{A\\cdot B} = \\bar{A} + \\bar{B}\\quad (\\text{DeMorgan's Laws})",
+        "A(B+C) = AB + AC,\\quad A + BC = (A+B)(A+C)\\quad (\\text{Distributive Laws})",
+        "AB + \\bar{A}C + BC = AB + \\bar{A}C\\quad (\\text{Consensus Theorem})",
+        "n\\text{-variable K-map cells} = 2^n,\\quad \\text{group size } 2^k \\text{ eliminates } k \\text{ literals}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Combinational Logic Circuits",
+      "summary": "Covers systematic design of combinational logic circuits from specification and truth tables to Boolean expressions and gate-level schematics, including arithmetic adders/subtractors and multiplexers.",
+      "keyFormulas": [
+        "\\text{Full Adder: } S = A \\oplus B \\oplus C_{\\text{in}},\\quad C_{\\text{out}} = AB + C_{\\text{in}}(A \\oplus B)",
+        "\\text{4:1 MUX: } Y = \\bar{S}_1\\bar{S}_0 I_0 + \\bar{S}_1 S_0 I_1 + S_1\\bar{S}_0 I_2 + S_1 S_0 I_3"
+      ]
+    },
+    {
+      "unit": "Unit 4: Sequential Logic & Counters",
+      "summary": "Covers sequential counter design using T flip-flops, flip-flop excitation tables, next-state K-map synthesis, and modulus truncation for MOD-6 and MOD-10 (decade) counters.",
+      "keyFormulas": [
+        "\\text{T Flip-Flop Characteristic: } Q_{n+1} = T \\oplus Q_n,\\quad \\text{Excitation: } T = Q_n \\oplus Q_{n+1}",
+        "2^{n-1} < N \\le 2^n \\quad (n = \\text{minimum flip-flops for MOD-}N\\text{ counter})",
+        "\\text{MOD-10 (Synchronous T-FF): } T_0=1,\\ T_1=\\bar{Q}_3 Q_0,\\ T_2=Q_1 Q_0,\\ T_3=Q_2 Q_1 Q_0 + Q_3 Q_0",
+        "\\text{MOD-6 (Synchronous T-FF): } T_0=1,\\ T_1=\\bar{Q}_2 Q_0,\\ T_2=Q_0(Q_2+Q_1)"
+      ]
+    },
+    {
+      "unit": "Unit 5: Semiconductor Memories",
+      "summary": "Covers architecture, cell structure, volatility, speed, refresh behavior, and system applications of semiconductor memories, comparing RAM vs. ROM and SRAM vs. DRAM.",
+      "keyFormulas": [
+        "\\text{Memory Capacity} = 2^k\\text{ locations} \\times m\\text{ bits/location}",
+        "\\text{SRAM: 6-transistor bistable latch (no refresh)};\\quad \\text{DRAM: 1T1C capacitor cell (periodic refresh)}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "4-Variable K-Map Minimization (SOP/POS & Don't-Cares)",
+      "seenInCount": 3,
+      "outOfDistinct": 3,
+      "notes": "Appears in 100% of papers (7M in End-Sem and Backlog; five dedicated 2M problems in Mid-Term). Includes standard SOP minterms as well as POS maxterms with don't-care states.",
+      "tier": "long"
+    },
+    {
+      "concept": "Number Base Conversions (Decimal, Binary, Octal, Hex, Base-4)",
+      "seenInCount": 3,
+      "outOfDistinct": 3,
+      "notes": "Tested in every paper (3M in End-Sem/Backlog; Q.1 & Q.4 in Mid-Term). End-Sem/Backlog ask decimal-to-all-three conversions while Mid-Term tests hex-to-decimal and octal-to-base-4.",
+      "tier": "short"
+    },
+    {
+      "concept": "BCD and Gray Code Representation",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Asked as a compulsory 3M CO1 question in both End-Sem and Backlog papers (43 and 53 respectively).",
+      "tier": "short"
+    },
+    {
+      "concept": "MOD-N Counter Design Using T Flip-Flops",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Highest-weightage question (8M) in both End-Sem (MOD-10) and Backlog (MOD-6) papers, requiring excitation tables, K-map flip-flop input derivation, and logic diagram.",
+      "tier": "long"
+    },
+    {
+      "concept": "Combinational Circuit Design (Full Adder / 4:1 MUX)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested as a 6M CO3 question in both End-Sem (Full Adder) and Backlog (4:1 Multiplexer) papers, requiring truth table, Boolean equation, and gate circuit.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Semiconductor Memory Comparisons (RAM vs ROM / SRAM vs DRAM)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Appears as a 3M CO5 differentiating table question in both End-Sem (RAM vs ROM) and Backlog (SRAM vs DRAM).",
+      "tier": "short"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "deld_c1",
+      "representativeDriveId": "1kM886xbdQkuM9xJZ-KRXBmEyTByzP_55",
+      "driveIds": [
+        "1kM886xbdQkuM9xJZ-KRXBmEyTByzP_55",
+        "15ahsteTYWLpN48yaI0zLqeSDx_1JWxqB"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CSE-AIML"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 1",
+      "examType": "End-Sem",
+      "courseTitle": "Digital Electronics and Logic Design",
+      "courseCode": "0707210103",
+      "examDate": "2025-12-24",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All Questions are compulsory.",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Number Systems & Binary Codes",
+          "topic": "Decimal to Binary Octal Hex",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Convert the decimal number $63$ to binary, octal and hexadecimal number system.",
+          "solutionMarkdown": "### 1. Decimal to Binary (Repeated Division by 2)\n- $63 \\div 2 = 31$, remainder $1$ (LSB)\n- $31 \\div 2 = 15$, remainder $1$\n- $15 \\div 2 = 7$, remainder $1$\n- $7 \\div 2 = 3$, remainder $1$\n- $3 \\div 2 = 1$, remainder $1$\n- $1 \\div 2 = 0$, remainder $1$ (MSB)\n\nReading remainders bottom to top:\n$$(63)_{10} = (111111)_2$$\n\n### 2. Decimal to Octal (Repeated Division by 8)\n- $63 \\div 8 = 7$, remainder $7$\n- $7 \\div 8 = 0$, remainder $7$\n$$(63)_{10} = (77)_8$$\n*(Check via 3-bit grouping: $111\\,111_2 = 77_8$.)*\n\n### 3. Decimal to Hexadecimal (Repeated Division by 16)\n- $63 \\div 16 = 3$, remainder $15$ ($\\text{F}_{16}$)\n- $3 \\div 16 = 0$, remainder $3$\n$$(63)_{10} = (3\\text{F})_{16}$$\n*(Check via 4-bit grouping: $0011\\,1111_2 = 3\\text{F}_{16}$.)*\n\n**Final Answer:** $(63)_{10} = (111111)_2 = (77)_8 = (3\\text{F})_{16}$.",
+          "commonMistakes": "Remember to represent remainder 15 in hexadecimal as F (not 15) and read remainders from the last division upward."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Number Systems & Binary Codes",
+          "topic": "BCD and Gray Code",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Represent $43$ in BCD code and Gray code.",
+          "solutionMarkdown": "### 1. 8421 BCD Representation of $43$\nConvert each decimal digit independently into its 4-bit binary nibble:\n- $4_{10} \\rightarrow 0100$\n- $3_{10} \\rightarrow 0011$\n\n$$(43)_{10} = (0100\\,0011)_{\\text{BCD}}$$\n\n### 2. Gray Code Representation of $43$\nFirst express $(43)_{10}$ in pure binary ($43 = 32 + 8 + 2 + 1$):\n$$(43)_{10} = (101011)_2$$\n\nApply Binary-to-Gray conversion ($G_{n-1} = B_{n-1}$ and $G_i = B_{i+1} \\oplus B_i$):\n- $G_5 = B_5 = 1$\n- $G_4 = B_5 \\oplus B_4 = 1 \\oplus 0 = 1$\n- $G_3 = B_4 \\oplus B_3 = 0 \\oplus 1 = 1$\n- $G_2 = B_3 \\oplus B_2 = 1 \\oplus 0 = 1$\n- $G_1 = B_2 \\oplus B_1 = 0 \\oplus 1 = 1$\n- $G_0 = B_1 \\oplus B_0 = 1 \\oplus 1 = 0$\n\n$$(43)_{10} = (111110)_{\\text{Gray}}$$\n\n**Final Answer:** $\\text{BCD} = (0100\\,0011)_{\\text{BCD}}$ and $\\text{Gray} = (111110)_{\\text{Gray}}$.",
+          "commonMistakes": "Never compute Gray code directly from the BCD nibbles; convert 43 to pure binary (101011) first before XORing adjacent bits."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "4-Variable K-Map Minimization",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Minimize the following boolean function using K-Map: $F(A, B, C, D) = \\Sigma m(0, 1, 2, 5, 7, 8, 9, 10, 13, 15)$.",
+          "solutionMarkdown": "### 1. 4-Variable K-Map Representation\n| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $1$ ($m_0$) | $1$ ($m_1$) | $0$ ($m_3$) | $1$ ($m_2$) |\n| **$\\bar{A}B$ (01)** | $0$ ($m_4$) | $1$ ($m_5$) | $1$ ($m_7$) | $0$ ($m_6$) |\n| **$AB$ (11)** | $0$ ($m_{12}$) | $1$ ($m_{13}$) | $1$ ($m_{15}$) | $0$ ($m_{14}$) |\n| **$A\\bar{B}$ (10)** | $1$ ($m_8$) | $1$ ($m_9$) | $0$ ($m_{11}$) | $1$ ($m_{10}$) |\n\n### 2. Identifying Essential & Covering Prime Implicants\n1. **Quad $\\{5, 7, 13, 15\\}$ (Essential):** Covers $m_7$ and $m_{15}$ uniquely. Variables $B=1, D=1$ stay constant $\\implies BD$.\n2. **Quad $\\{0, 2, 8, 10\\}$ (Essential):** Four corners of rows $\\bar{A}\\bar{B}$ and $A\\bar{B}$ cover $m_2$ and $m_{10}$ uniquely. Constants $B=0, D=0 \\implies \\bar{B}\\bar{D}$.\n3. **Covering Remaining Minterms $\\{1, 9\\}$:** Two equivalent quad choices cover $\\{m_1, m_9\\}$:\n   - **Option A — Quad $\\{0, 1, 8, 9\\}$:** Constants $B=0, C=0 \\implies \\bar{B}\\bar{C}$.\n   - **Option B — Quad $\\{1, 5, 9, 13\\}$:** Constants $C=0, D=1 \\implies \\bar{C}D$.\n\nBoth give the minimal 3-term, 6-literal SOP form covering all 10 minterms:\n$$F(A,B,C,D) = BD + \\bar{B}\\bar{D} + \\bar{B}\\bar{C} \\quad \\text{or} \\quad F(A,B,C,D) = BD + \\bar{B}\\bar{D} + \\bar{C}D$$\n\n**Final Answer:** $F(A,B,C,D) = BD + \\bar{B}\\bar{D} + \\bar{B}\\bar{C}$ (equivalently $BD + \\bar{B}\\bar{D} + \\bar{C}D$).",
+          "commonMistakes": "Do not forget wrap-around corner adjacency {0, 2, 8, 10} for B'D', and check that m1 and m9 can be merged into a quad rather than left as a 2-cell pair."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Combinational Logic Circuits",
+          "topic": "Full Adder Design",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Design a full adder circuit with the help of necessary truth table.",
+          "solutionMarkdown": "### 1. Definition & Truth Table\nA **Full Adder** adds three 1-bit binary inputs ($A, B$, and carry-in $C_{\\text{in}}$) to produce a 1-bit **Sum ($S$)** and **Carry-out ($C_{\\text{out}}$)**.\n\n| $A$ | $B$ | $C_{\\text{in}}$ | Sum ($S$) | Carry-out ($C_{\\text{out}}$) |\n| :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 | 0 |\n| 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 1 | 0 |\n| 1 | 0 | 1 | 0 | 1 |\n| 1 | 1 | 0 | 0 | 1 |\n| 1 | 1 | 1 | 1 | 1 |\n\n### 2. K-Map Simplification\n- **For Sum ($S = \\Sigma m(1, 2, 4, 7)$):** No adjacent 1s can be grouped (checkerboard pattern):\n  $$S = \\bar{A}\\bar{B}C_{\\text{in}} + \\bar{A}B\\bar{C}_{\\text{in}} + A\\bar{B}\\bar{C}_{\\text{in}} + ABC_{\\text{in}} = A \\oplus B \\oplus C_{\\text{in}}$$\n- **For Carry-out ($C_{\\text{out}} = \\Sigma m(3, 5, 6, 7)$):**\n  - Pair $\\{3, 7\\} \\to B C_{\\text{in}}$\n  - Pair $\\{5, 7\\} \\to A C_{\\text{in}}$\n  - Pair $\\{6, 7\\} \\to A B$\n  $$C_{\\text{out}} = AB + BC_{\\text{in}} + AC_{\\text{in}} = AB + C_{\\text{in}}(A \\oplus B)$$\n\n### 3. Logic Circuit Diagram (Using Two Half Adders + OR Gate)\n```text\nA ---+---[XOR]---+---[XOR]----------------------> S = A (+) B (+) Cin\n     |   (HA1)   |   (HA2)\nB ---|---+-------|---+\n     |   |       |   |\n     |   |       +---|--[AND]---+\n     |   |           |  (HA2)   +--[OR]---------> Cout = AB + Cin(A (+) B)\nCin -|---|-----------+          |\n     +---|--[AND]---------------+\n         +-- (HA1)\n```\n\n**Final Answer:** A Full Adder is realized by $S = A \\oplus B \\oplus C_{\\text{in}}$ and $C_{\\text{out}} = AB + C_{\\text{in}}(A \\oplus B)$ using two XOR gates, two AND gates, and one OR gate.",
+          "commonMistakes": "Write both the SOP K-map form (AB + BCin + ACin) and the XOR factored form Cin(A (+) B) + AB used in the two-half-adder circuit."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Sequential Logic & Counters",
+          "topic": "MOD-10 Counter Using T-FF",
+          "tier": "long",
+          "hasDiagram": true,
+          "questionText": "Design a MOD 10 counter with the help of T flip flop.",
+          "solutionMarkdown": "### 1. Flip-Flop Count & T Flip-Flop Excitation Table\nA MOD-10 (decade BCD) counter sequences through 10 states ($0000$ to $1001$, i.e., $0$ to $9$). Since $2^3 < 10 \\le 2^4$, **$4$ T flip-flops** ($Q_3, Q_2, Q_1, Q_0$, where $Q_3$ is MSB) are required. Unused states $1010$ through $1111$ ($10$–$15$) are don't-cares (`X`).\n\n| $Q_n$ | $Q_{n+1}$ | $T = Q_n \\oplus Q_{n+1}$ |\n| :---: | :---: | :---: |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |\n\n### 2. Present-to-Next State Excitation Table\n| Decimal | $Q_3 Q_2 Q_1 Q_0$ | $Q_3^+ Q_2^+ Q_1^+ Q_0^+$ | $T_3$ | $T_2$ | $T_1$ | $T_0$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 0 0 0 | 0 0 0 1 | 0 | 0 | 0 | 1 |\n| 1 | 0 0 0 1 | 0 0 1 0 | 0 | 0 | 1 | 1 |\n| 2 | 0 0 1 0 | 0 0 1 1 | 0 | 0 | 0 | 1 |\n| 3 | 0 0 1 1 | 0 1 0 0 | 0 | 1 | 1 | 1 |\n| 4 | 0 1 0 0 | 0 1 0 1 | 0 | 0 | 0 | 1 |\n| 5 | 0 1 0 1 | 0 1 1 0 | 0 | 0 | 1 | 1 |\n| 6 | 0 1 1 0 | 0 1 1 1 | 0 | 0 | 0 | 1 |\n| 7 | 0 1 1 1 | 1 0 0 0 | 1 | 1 | 1 | 1 |\n| 8 | 1 0 0 0 | 1 0 0 1 | 0 | 0 | 0 | 1 |\n| 9 | 1 0 0 1 | 0 0 0 0 | 1 | 0 | 0 | 1 |\n| 10–15 | 1010–1111 | X X X X | X | X | X | X |\n\n### 3. 4-Variable K-Map Simplifications\n- **$T_0$:** Equals $1$ for all valid states $0\\text{--}9$ and $X$ for $10\\text{--}15$:\n  $$T_0 = 1$$\n- **$T_1 = \\Sigma m(1,3,5,7) + \\Sigma d(10\\text{--}15)$:** Quad $\\{1,3,5,7\\}$ gives:\n  $$T_1 = \\bar{Q}_3 Q_0$$\n- **$T_2 = \\Sigma m(3,7) + \\Sigma d(10\\text{--}15)$:** Quad $\\{3,7,11,15\\}$ gives:\n  $$T_2 = Q_1 Q_0$$\n- **$T_3 = \\Sigma m(7,9) + \\Sigma d(10\\text{--}15)$:** Pair $\\{7,15\\}$ + Quad $\\{9,11,13,15\\}$ gives:\n  $$T_3 = Q_2 Q_1 Q_0 + Q_3 Q_0$$\n\n### 4. Synchronous Logic Diagram\n```text\nLogic '1' ---> T0 (FF0) ---> Q0\n                     |\nQ3' & Q0 ---[AND]---> T1 (FF1) ---> Q1\n                     |\nQ1 & Q0 ----[AND]---> T2 (FF2) ---> Q2\n                     |\n(Q2Q1Q0) ---[AND]-+\n                  +--[OR]--> T3 (FF3) ---> Q3\n(Q3 & Q0) --[AND]-+\n(All four T flip-flops share the common Clock pulse; asynchronous CLEAR resets at power-on.)\n```\n*(Note: In an asynchronous/ripple implementation, $T_0=T_1=T_2=T_3=1$ with negative-edge clocking from each preceding $Q$ and an active-low NAND reset $\\overline{Q_3 Q_1}$ clears state $1010_2$ back to $0000_2$.)*\n\n**Final Answer:** A synchronous MOD-10 counter requires $4$ T flip-flops with excitation equations $T_0 = 1$, $T_1 = \\bar{Q}_3 Q_0$, $T_2 = Q_1 Q_0$, and $T_3 = Q_2 Q_1 Q_0 + Q_3 Q_0$.",
+          "commonMistakes": "Do not omit state 9 (1001 -> 0000) when deriving T3 and T1; forgetting Q3' in T1 causes state 9 to advance incorrectly to 1010."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Semiconductor Memories",
+          "topic": "RAM vs ROM Comparison",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between RAM and ROM.",
+          "solutionMarkdown": "| Parameter | RAM (Random Access Memory) | ROM (Read-Only Memory) |\n| :--- | :--- | :--- |\n| **Volatility** | **Volatile** — loses stored data when power is switched off | **Non-volatile** — retains stored data even without power |\n| **Read / Write Operations** | Both fast read and write operations are supported during normal operation | Primarily read-only during normal operation (factory-programmed or special programming/erasing in PROM/EPROM/EEPROM) |\n| **Speed** | Very high access speed (nanoseconds) | Slower write/erase speed compared to RAM |\n| **Cost per Bit** | Higher cost per byte | Lower cost per byte |\n| **Types** | SRAM, DRAM | Masked ROM, PROM, EPROM, EEPROM / Flash |\n| **Primary Use** | Temporary workspace for OS, active programs, and runtime variables | Permanent firmware, BIOS/UEFI, bootstrap loader, embedded control tables |\n\n**Final Answer:** RAM is volatile, read/write working memory used for active programs and data, whereas ROM is non-volatile memory used for permanent firmware and boot instructions.",
+          "commonMistakes": "Include at least 5 clear comparison dimensions (volatility, R/W capability, speed, types, and application) in a structured table."
+        }
+      ]
+    },
+    {
+      "clusterId": "deld_c2",
+      "representativeDriveId": "18m-cpavrGUIlyRBW1AutXq7_bUjAEz26",
+      "driveIds": [
+        "18m-cpavrGUIlyRBW1AutXq7_bUjAEz26",
+        "1VYMa_6aEIvRPy-ERck1vy_xz6vimKPhY"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CSE-AIML"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Digital Electronics and Logic Design",
+      "courseCode": "0707210103",
+      "examDate": "2026-06-09",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All Questions are compulsory.",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Number Systems & Binary Codes",
+          "topic": "Decimal to Binary Octal Hex",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Convert the decimal number $43$ to binary, octal and hexadecimal number system.",
+          "solutionMarkdown": "### 1. Decimal to Binary (Repeated Division by 2)\n- $43 \\div 2 = 21$, rem $1$ (LSB)\n- $21 \\div 2 = 10$, rem $1$\n- $10 \\div 2 = 5$, rem $0$\n- $5 \\div 2 = 2$, rem $1$\n- $2 \\div 2 = 1$, rem $0$\n- $1 \\div 2 = 0$, rem $1$ (MSB)\n\n$$(43)_{10} = (101011)_2$$\n\n### 2. Decimal to Octal (Repeated Division by 8)\n- $43 \\div 8 = 5$, rem $3$\n- $5 \\div 8 = 0$, rem $5$\n$$(43)_{10} = (53)_8$$\n*(Check: $101\\,011_2 = 53_8$.)*\n\n### 3. Decimal to Hexadecimal (Repeated Division by 16)\n- $43 \\div 16 = 2$, rem $11$ ($\\text{B}_{16}$)\n- $2 \\div 16 = 0$, rem $2$\n$$(43)_{10} = (2\\text{B})_{16}$$\n*(Check: $0010\\,1011_2 = 2\\text{B}_{16}$.)*\n\n**Final Answer:** $(43)_{10} = (101011)_2 = (53)_8 = (2\\text{B})_{16}$.",
+          "commonMistakes": "Do not write remainder 11 as '11' in hexadecimal; convert 11 to hex digit B (giving 2B)."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Number Systems & Binary Codes",
+          "topic": "BCD and Gray Code",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Represent $53$ in BCD code and Gray code.",
+          "solutionMarkdown": "### 1. 8421 BCD Representation of $53$\nConvert each decimal digit separately into 4 bits ($5 \\to 0101$, $3 \\to 0011$):\n$$(53)_{10} = (0101\\,0011)_{\\text{BCD}}$$\n\n### 2. Gray Code Representation of $53$\nFirst convert $(53)_{10}$ into binary ($53 = 32 + 16 + 4 + 1$):\n$$(53)_{10} = (110101)_2$$\n\nApply Binary-to-Gray conversion ($G_{n-1} = B_{n-1}$, $G_i = B_{i+1} \\oplus B_i$):\n- $G_5 = B_5 = 1$\n- $G_4 = 1 \\oplus 1 = 0$\n- $G_3 = 1 \\oplus 0 = 1$\n- $G_2 = 0 \\oplus 1 = 1$\n- $G_1 = 1 \\oplus 0 = 1$\n- $G_0 = 0 \\oplus 1 = 1$\n\n$$(53)_{10} = (101111)_{\\text{Gray}}$$\n\n**Final Answer:** $\\text{BCD} = (0101\\,0011)_{\\text{BCD}}$ and $\\text{Gray} = (101111)_{\\text{Gray}}$.",
+          "commonMistakes": "Convert 53 to pure binary (110101) before computing Gray code rather than XORing the 8-bit BCD pattern."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "4-Variable K-Map Minimization",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Minimize the following boolean function using K-Map: $F(A, B, C, D) = \\Sigma m(0, 1, 3, 5, 7, 8, 9, 11, 13, 15)$.",
+          "solutionMarkdown": "### 1. 4-Variable K-Map Representation\n| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $1$ ($m_0$) | $1$ ($m_1$) | $1$ ($m_3$) | $0$ ($m_2$) |\n| **$\\bar{A}B$ (01)** | $0$ ($m_4$) | $1$ ($m_5$) | $1$ ($m_7$) | $0$ ($m_6$) |\n| **$AB$ (11)** | $0$ ($m_{12}$) | $1$ ($m_{13}$) | $1$ ($m_{15}$) | $0$ ($m_{14}$) |\n| **$A\\bar{B}$ (10)** | $1$ ($m_8$) | $1$ ($m_9$) | $1$ ($m_{11}$) | $0$ ($m_{10}$) |\n\n### 2. Identifying Essential Prime Implicants\n1. **Octet $\\{1, 3, 5, 7, 9, 11, 13, 15\\}$ (Essential):** Covers the middle two columns completely; only $D=1$ stays constant $\\implies D$.\n2. **Quad $\\{0, 1, 8, 9\\}$ (Essential):** Top and bottom rows wrap around in columns $\\bar{C}\\bar{D}$ and $\\bar{C}D$, covering $m_0$ and $m_8$ uniquely. Constants $B=0, C=0 \\implies \\bar{B}\\bar{C}$.\n\nAll 10 minterms are covered with minimum literals:\n$$F(A,B,C,D) = D + \\bar{B}\\bar{C}$$\n\n**Final Answer:** $F(A, B, C, D) = D + \\bar{B}\\bar{C}$.",
+          "commonMistakes": "Recognize the 8-cell octet across columns 01 and 11 (giving single literal D) instead of breaking it into two separate quads."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Combinational Logic Circuits",
+          "topic": "4:1 Multiplexer Design",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Design a $4:1$ MUX. Make the necessary Truth Table and also draw the circuit.",
+          "solutionMarkdown": "### 1. Principle & Truth Table\nA **$4:1$ Multiplexer (MUX)** selects one of $4$ data inputs ($I_0, I_1, I_2, I_3$) and routes it to the single output $Y$ based on $2$ select lines ($S_1, S_0$).\n\n| Select $S_1$ | Select $S_0$ | Output $Y$ |\n| :---: | :---: | :---: |\n| 0 | 0 | $I_0$ |\n| 0 | 1 | $I_1$ |\n| 1 | 0 | $I_2$ |\n| 1 | 1 | $I_3$ |\n\n### 2. Boolean Output Expression\n$$Y = \\bar{S}_1\\bar{S}_0 I_0 + \\bar{S}_1 S_0 I_1 + S_1\\bar{S}_0 I_2 + S_1 S_0 I_3$$\n\n### 3. Gate-Level Logic Circuit Diagram\n```text\nS1 ---+---|>o---+---------------------------+\n      |         |                           |\nS0 ---|---+---|>o---+                       |\n      |   |     |   |                       |\nI0 ---|---|-----|---|---[AND]---+           |\n      |   |     |   |           |           |\nI1 ---|---|-----o---|---[AND]---+---[OR]---> Y\n      |   |         |           |\nI2 ---o---|---------o---[AND]---+\n      |   |                     |\nI3 ---o---o-------------[AND]---+\n```\n*(Explicitly: AND1 receives $\\bar{S}_1, \\bar{S}_0, I_0$; AND2 receives $\\bar{S}_1, S_0, I_1$; AND3 receives $S_1, \\bar{S}_0, I_2$; AND4 receives $S_1, S_0, I_3$; all 4 AND outputs feed a 4-input OR gate.)*\n\n**Final Answer:** A $4:1$ MUX implements $Y = \\bar{S}_1\\bar{S}_0 I_0 + \\bar{S}_1 S_0 I_1 + S_1\\bar{S}_0 I_2 + S_1 S_0 I_3$ using 2 NOT gates, 4 three-input AND gates, and 1 four-input OR gate.",
+          "commonMistakes": "Include the data inputs I0–I3 inside each 3-input AND gate rather than drawing only a 2-to-4 decoder."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Sequential Logic & Counters",
+          "topic": "MOD-6 Counter Using T-FF",
+          "tier": "long",
+          "hasDiagram": true,
+          "questionText": "Design a MOD 6 counter with the help of T flip flop.",
+          "solutionMarkdown": "### 1. Flip-Flop Count & T Flip-Flop Excitation Table\nA MOD-6 counter cycles through 6 states ($000$ to $101$, i.e., $0$ to $5$). Since $2^2 < 6 \\le 2^3$, **$3$ T flip-flops** ($Q_2$ MSB, $Q_1, Q_0$ LSB) are required, and unused states $110, 111$ are don't-cares (`X`).\n\n| $Q_n$ | $Q_{n+1}$ | $T = Q_n \\oplus Q_{n+1}$ |\n| :---: | :---: | :---: |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |\n\n### 2. State Transition & Excitation Table\n| Present State ($Q_2 Q_1 Q_0$) | Next State ($Q_2^+ Q_1^+ Q_0^+$) | $T_2$ | $T_1$ | $T_0$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 0 0 0 (0) | 0 0 1 (1) | 0 | 0 | 1 |\n| 0 0 1 (1) | 0 1 0 (2) | 0 | 1 | 1 |\n| 0 1 0 (2) | 0 1 1 (3) | 0 | 0 | 1 |\n| 0 1 1 (3) | 1 0 0 (4) | 1 | 1 | 1 |\n| 1 0 0 (4) | 1 0 1 (5) | 0 | 0 | 1 |\n| 1 0 1 (5) | 0 0 0 (0) | 1 | 0 | 1 |\n| 1 1 0, 1 1 1 | X X X | X | X | X |\n\n### 3. 3-Variable K-Map Derivations\n- **$T_0$:** Equals $1$ for all states $0\\text{--}5$ and $X$ for $6, 7$:\n  $$T_0 = 1$$\n- **$T_1 = \\Sigma m(1, 3) + \\Sigma d(6, 7)$:** Pair $\\{1, 3\\}$ gives:\n  $$T_1 = \\bar{Q}_2 Q_0$$\n- **$T_2 = \\Sigma m(3, 5) + \\Sigma d(6, 7)$:** Pair $\\{3, 7\\}$ ($Q_1 Q_0$) + Pair $\\{5, 7\\}$ ($Q_2 Q_0$) gives:\n  $$T_2 = Q_1 Q_0 + Q_2 Q_0 = Q_0(Q_2 + Q_1)$$\n\n### 4. Synchronous Logic Diagram\n```text\nLogic '1' -----------------> T0 (FF0) ---> Q0\n                                    |\nQ2' & Q0 ----------[AND]---> T1 (FF1) ---> Q1\n                                    |\n(Q2 + Q1) ---[OR]--[AND]---> T2 (FF2) ---> Q2 (MSB)\n                     ^\n                     +------ Q0\n(Common CLK applied to all 3 T flip-flops.)\n```\n*(Alternatively, in a ripple MOD-6 counter, all $T=1$, clocked sequentially, with an active-low NAND gate $\\overline{Q_2 Q_1}$ connected to asynchronous CLEAR so state $110_2$ immediately resets to $000_2$.)*\n\n**Final Answer:** A synchronous MOD-6 counter uses $3$ T flip-flops with inputs $T_0 = 1$, $T_1 = \\bar{Q}_2 Q_0$, and $T_2 = Q_0(Q_2 + Q_1)$.",
+          "commonMistakes": "Ensure state 5 (101) transitions back to 000 rather than 110 by including the Q2' factor in T1 and the Q2Q0 term in T2."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Semiconductor Memories",
+          "topic": "SRAM vs DRAM Comparison",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between SRAM and DRAM.",
+          "solutionMarkdown": "| Parameter | SRAM (Static RAM) | DRAM (Dynamic RAM) |\n| :--- | :--- | :--- |\n| **Storage Element** | Cross-coupled inverter latch (**6 transistors** per cell) | **1 transistor + 1 capacitor** (1T1C) storing charge |\n| **Data Refresh** | **Not required** (retains bits as long as power is on) | **Periodic refresh required** every few milliseconds to replenish capacitor leakage |\n| **Access Speed** | **Faster** ($\\sim 1\\text{--}10\\text{ ns}$) | **Slower** ($\\sim 30\\text{--}60\\text{ ns}$) |\n| **Storage Density** | Low density (larger silicon area per bit) | High density (compact 1T1C cell) |\n| **Cost & Power** | Higher cost per bit; higher static power | Lower cost per bit; lower static standby power |\n| **Typical Application** | CPU Cache memory (L1, L2, L3), high-speed registers | Main system RAM (DDR4/DDR5 modules) |\n\n**Final Answer:** SRAM stores bits in 6T flip-flops (faster, no refresh, low density, used in CPU cache), whereas DRAM stores bits as charge on a 1T1C capacitor (high density, cheaper, requires periodic refresh, used for main memory).",
+          "commonMistakes": "Explicitly state the cell hardware difference (6-transistor latch vs. 1-transistor-1-capacitor) and refresh requirement rather than only stating speed differences."
+        }
+      ]
+    },
+    {
+      "clusterId": "deld_c3",
+      "representativeDriveId": "1r9bIX5WwtxrerNweMsrhovkEW5zTH78J",
+      "driveIds": [
+        "1r9bIX5WwtxrerNweMsrhovkEW5zTH78J"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 5",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Digital Electronics and Logic Design",
+      "courseCode": "0707220502",
+      "examDate": "2026-09-21",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Each Question carries 2 marks. The use of non-programmable calculators is allowed.",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Number Systems & Binary Codes",
+          "topic": "Hexadecimal to Decimal Conversion",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Convert the hexadecimal number $(\\text{BAD})_{16}$ to its equivalent decimal number.",
+          "solutionMarkdown": "Using positional weights of base $16$ (with $\\text{B}=11$, $\\text{A}=10$, $\\text{D}=13$):\n$$(\\text{BAD})_{16} = 11 \\times 16^2 + 10 \\times 16^1 + 13 \\times 16^0$$\n$$= 11 \\times 256 + 10 \\times 16 + 13 \\times 1 = 2816 + 160 + 13 = 2989$$\n\n**Final Answer:** $(\\text{BAD})_{16} = (2989)_{10}$.",
+          "commonMistakes": "Map hex letters accurately (A=10, B=11, C=12, D=13, E=14, F=15) before multiplying by powers of 16."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Number Systems & Binary Codes",
+          "topic": "16's Complement Calculation",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Determine the $16$'s complement of $(9623)_{16}$.",
+          "solutionMarkdown": "1. **Find the 15's Complement:** Subtract each hex digit from $\\text{F}_{16} = 15$:\n   - $\\text{F} - 9 = 15 - 9 = 6$\n   - $\\text{F} - 6 = 15 - 6 = 9$\n   - $\\text{F} - 2 = 15 - 2 = 13 = \\text{D}$\n   - $\\text{F} - 3 = 15 - 3 = 12 = \\text{C}$\n   $$\\text{15's complement} = (69\\text{DC})_{16}$$\n2. **Add $1$ to get the 16's Complement:**\n   $$(69\\text{DC})_{16} + 1 = (69\\text{DD})_{16}$$\n*(Check: $9623_{16} + 69\\text{DD}_{16} = 10000_{16}$.)*\n\n**Final Answer:** $(69\\text{DD})_{16}$.",
+          "commonMistakes": "Do not stop at the 15's complement (69DC); remember to add 1 to obtain the 16's complement."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Number Systems & Binary Codes",
+          "topic": "2's Complement Subtraction",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Perform $2$'s complement subtraction: $(1101)_2 - (1010)_2$.",
+          "solutionMarkdown": "1. **Find the 2's complement of subtrahend $(1010)_2$:**\n   - 1's complement of $1010_2 = 0101_2$\n   - 2's complement $= 0101_2 + 1 = (0110)_2$\n2. **Add to minuend $(1101)_2$:**\n   $$\\begin{array}{r} 1101 \\\\ +\\; 0110 \\\\ \\hline \\mathbf{1}\\,0011 \\end{array}$$\n3. **Discard the end-around carry ($1$):** Since a carry out is generated, the result is positive: $(0011)_2 = (+3)_{10}$.\n*(Check: $13_{10} - 10_{10} = 3_{10}$.)*\n\n**Final Answer:** $(0011)_2$ (i.e., $+3_{10}$).",
+          "commonMistakes": "Discard the carry-out bit in 2's complement subtraction (unlike 1's complement where you add the end-around carry back)."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Number Systems & Binary Codes",
+          "topic": "Octal to Base-4 Conversion",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Find the equivalent number: $(47)_8 = (\\quad)_4$.",
+          "solutionMarkdown": "### Method 1: Via Binary Grouping (Fastest)\n1. Convert each octal digit to 3 binary bits:\n   - $4_8 = 100_2$, $7_8 = 111_2 \\implies (47)_8 = (100111)_2$\n2. Regroup the binary bits into 2-bit pairs from the right (base $4 = 2^2$):\n   $$(10\\;\\;01\\;\\;11)_2 \\rightarrow 2,\\; 1,\\; 3 \\implies (213)_4$$\n\n### Method 2: Via Decimal\n$$(47)_8 = 4\\times 8 + 7 = (39)_{10}$$\n$39 \\div 4 = 9$ rem $3$; $9 \\div 4 = 2$ rem $1$; $2 \\div 4 = 0$ rem $2 \\implies (213)_4$.\n\n**Final Answer:** $(47)_8 = (213)_4$.",
+          "commonMistakes": "Group binary digits in pairs (2 bits each) rather than triples when converting from binary to base 4."
+        },
+        {
+          "qNo": "Q.5",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "DeMorgan's Laws",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Write DeMorgan's laws.",
+          "solutionMarkdown": "**DeMorgan's Laws** relate the complement of logical OR and AND operations:\n\n1. **First Law (Complement of a Sum = Product of Complements):**\n   $$\\overline{A + B} = \\bar{A} \\cdot \\bar{B}$$\n   *(A NOR gate is equivalent to a bubbled-input AND gate.)*\n\n2. **Second Law (Complement of a Product = Sum of Complements):**\n   $$\\overline{A \\cdot B} = \\bar{A} + \\bar{B}$$\n   *(A NAND gate is equivalent to a bubbled-input OR gate.)*\n\n| $A$ | $B$ | $\\overline{A+B}$ | $\\bar{A}\\cdot\\bar{B}$ | $\\overline{A\\cdot B}$ | $\\bar{A}+\\bar{B}$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 1 | 1 | 1 | 1 |\n| 0 | 1 | 0 | 0 | 1 | 1 |\n| 1 | 0 | 0 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 0 | 0 | 0 |\n\n**Final Answer:** $\\overline{A + B} = \\bar{A}\\cdot\\bar{B}$ and $\\overline{A \\cdot B} = \\bar{A} + \\bar{B}$.",
+          "commonMistakes": "Always change the operator (+ to · and · to +) simultaneously when breaking the complement bar across variables."
+        },
+        {
+          "qNo": "Q.6",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "Distributive Laws of Boolean Algebra",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Write the distributive laws of Boolean algebra.",
+          "solutionMarkdown": "In Boolean algebra, **both** AND distributes over OR, and OR distributes over AND:\n\n1. **AND over OR (Standard Algebraic Form):**\n   $$A \\cdot (B + C) = A \\cdot B + A \\cdot C$$\n\n2. **OR over AND (Dual Form, unique to Boolean Algebra):**\n   $$A + (B \\cdot C) = (A + B) \\cdot (A + C)$$\n\n*(Proof of Law 2: $(A+B)(A+C) = AA + AC + AB + BC = A + A(B+C) + BC = A(1 + B + C) + BC = A + BC$.)*\n\n**Final Answer:** $A(B + C) = AB + AC$ and $A + BC = (A + B)(A + C)$.",
+          "commonMistakes": "Include BOTH distributive laws—especially the second law A + BC = (A + B)(A + C), which does not hold in ordinary arithmetic."
+        },
+        {
+          "qNo": "Q.7",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "Duality Theorem",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the Duality Theorem.",
+          "solutionMarkdown": "**Duality Theorem (Principle of Duality):** Every valid Boolean algebraic identity remains valid if we form its **dual** by simultaneously interchanging:\n- Logical OR ($+$) $\\leftrightarrow$ Logical AND ($\\cdot$)\n- Identity elements $0 \\leftrightarrow 1$\n- While keeping all literals ($A, \\bar{A}, B, \\dots$) **unchanged** (preserving operator precedence with parentheses).\n\n**Examples:**\n- $A + 0 = A \\xrightarrow{\\text{Dual}} A \\cdot 1 = A$\n- $A + \\bar{A} = 1 \\xrightarrow{\\text{Dual}} A \\cdot \\bar{A} = 0$\n- $A(B + C) = AB + AC \\xrightarrow{\\text{Dual}} A + BC = (A + B)(A + C)$\n\n**Final Answer:** The Duality Theorem states that any Boolean theorem stays true when $+$ and $\\cdot$, and $0$ and $1$, are swapped everywhere while keeping variables uncomplemented.",
+          "commonMistakes": "Do NOT complement the variable literals when taking a dual—complementing variables produces the complement of the function, not its dual."
+        },
+        {
+          "qNo": "Q.8",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "Consensus Theorem",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the Consensus Theorem.",
+          "solutionMarkdown": "**Consensus Theorem:** If a Boolean expression contains three terms where one variable appears uncomplemented in one term ($A$), complemented in a second term ($\\bar{A}$), and the remaining literals form a third \"consensus\" term ($BC$), the consensus term is redundant:\n\n- **SOP Form:**\n  $$AB + \\bar{A}C + BC = AB + \\bar{A}C$$\n- **POS Dual Form:**\n  $$(A + B)(\\bar{A} + C)(B + C) = (A + B)(\\bar{A} + C)$$\n\n**Brief Proof:**\n$$AB + \\bar{A}C + BC = AB + \\bar{A}C + BC(A + \\bar{A}) = AB + ABC + \\bar{A}C + \\bar{A}BC = AB(1 + C) + \\bar{A}C(1 + B) = AB + \\bar{A}C$$\n\n**Final Answer:** The Consensus Theorem states that $AB + \\bar{A}C + BC = AB + \\bar{A}C$ (and dually $(A+B)(\\bar{A}+C)(B+C) = (A+B)(\\bar{A}+C)$), eliminating the redundant consensus term.",
+          "commonMistakes": "Check that the two primary terms actually share a complemented pair of the SAME variable (A and A') before dropping the third product term."
+        },
+        {
+          "qNo": "Q.9",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "3-Variable K-Map Structure",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain a $3$-variable K-map using minterms and maxterms.",
+          "solutionMarkdown": "A **$3$-variable K-map** has $2^3 = 8$ cells arranged in a $2 \\times 4$ grid with **Gray-code** column ordering ($00, 01, 11, 10$) so adjacent cells differ in only one bit.\n\n| $A \\backslash BC$ | $00$ | $01$ | $11$ | $10$ |\n| :---: | :---: | :---: | :---: | :---: |\n| **$0$** | $m_0 = \\bar{A}\\bar{B}\\bar{C}$ / $M_0 = A+B+C$ | $m_1 = \\bar{A}\\bar{B}C$ / $M_1 = A+B+\\bar{C}$ | $m_3 = \\bar{A}BC$ / $M_3 = A+\\bar{B}+\\bar{C}$ | $m_2 = \\bar{A}B\\bar{C}$ / $M_2 = A+\\bar{B}+C$ |\n| **$1$** | $m_4 = A\\bar{B}\\bar{C}$ / $M_4 = \\bar{A}+B+C$ | $m_5 = A\\bar{B}C$ / $M_5 = \\bar{A}+B+\\bar{C}$ | $m_7 = ABC$ / $M_7 = \\bar{A}+\\bar{B}+\\bar{C}$ | $m_6 = AB\\bar{C}$ / $M_6 = \\bar{A}+\\bar{B}+C$ |\n\n- **Minterm (SOP) convention:** Cell entry $= 1$; uncomplemented literal $= 1$, complemented literal $= 0$ (e.g., $m_5 = A\\bar{B}C$). Group $1$s in sizes $2, 4, 8$.\n- **Maxterm (POS) convention:** Cell entry $= 0$; uncomplemented literal $= 0$, complemented literal $= 1$ (e.g., $M_5 = \\bar{A}+B+\\bar{C}$). Group $0$s in sizes $2, 4, 8$.\n\n**Final Answer:** A $3$-variable K-map is an 8-cell Gray-ordered grid representing minterms $m_0\\text{--}m_7$ (grouping $1$s for SOP) or maxterms $M_0\\text{--}M_7$ (grouping $0$s for POS).",
+          "commonMistakes": "Order the two-variable axis in Gray code (00, 01, 11, 10), NOT binary order (00, 01, 10, 11), and keep minterm/maxterm literal polarity opposite."
+        },
+        {
+          "qNo": "Q.10",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "Boolean Algebraic Minimization",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Minimize: $Y = A + BC + \\bar{B}C + \\bar{A}C + ABC$.",
+          "solutionMarkdown": "Step-by-step algebraic reduction:\n$$Y = A + BC + \\bar{B}C + \\bar{A}C + ABC$$\n\n1. Factor $C$ from $BC + \\bar{B}C$ using the Distributive Law:\n   $$BC + \\bar{B}C = C(B + \\bar{B}) = C \\cdot 1 = C$$\n   Thus:\n   $$Y = A + C + \\bar{A}C + ABC$$\n2. Apply Absorption Law ($A + ABC = A(1 + BC) = A$ and $C + \\bar{A}C = C(1 + \\bar{A}) = C$):\n   $$Y = A + C$$\n\n**Final Answer:** $Y = A + C$.",
+          "commonMistakes": "Look for complementary pairs like BC + B'C = C before expanding terms unnecessarily."
+        },
+        {
+          "qNo": "Q.11",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "4-Variable K-Map Minimization",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Simplify using a $4$-variable K-map: $f(A,B,C,D) = \\Sigma m(2,4,5,9,10,12,13)$.",
+          "solutionMarkdown": "| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $0$ ($0$) | $0$ ($1$) | $0$ ($3$) | $1$ ($2$) |\n| **$\\bar{A}B$ (01)** | $1$ ($4$) | $1$ ($5$) | $0$ ($7$) | $0$ ($6$) |\n| **$AB$ (11)** | $1$ ($12$) | $1$ ($13$) | $0$ ($15$) | $0$ ($14$) |\n| **$A\\bar{B}$ (10)** | $0$ ($8$) | $1$ ($9$) | $0$ ($11$) | $1$ ($10$) |\n\n**Prime Implicants:**\n- **Quad $\\{4, 5, 12, 13\\}$:** $B\\bar{C}$ (essential, covers $4, 5, 12$).\n- **Pair $\\{2, 10\\}$:** $\\bar{B}C\\bar{D}$ (essential, covers $2, 10$ via top-bottom wrap).\n- **Pair $\\{9, 13\\}$:** $A\\bar{C}D$ (essential, covers $9$).\n\n**Final Answer:** $f(A,B,C,D) = B\\bar{C} + \\bar{B}C\\bar{D} + A\\bar{C}D$.",
+          "commonMistakes": "Notice top-bottom wrap-around adjacency between m2 (0010) and m10 (1010) giving B'CD'."
+        },
+        {
+          "qNo": "Q.12",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "4-Variable K-Map Minimization",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Simplify using a $4$-variable K-map: $f(W,X,Y,Z) = \\Sigma m(1,3,5,7,8,9,10,11,12,14)$.",
+          "solutionMarkdown": "| $WX \\backslash YZ$ | $\\bar{Y}\\bar{Z}$ (00) | $\\bar{Y}Z$ (01) | $YZ$ (11) | $Y\\bar{Z}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{W}\\bar{X}$ (00)** | $0$ ($0$) | $1$ ($1$) | $1$ ($3$) | $0$ ($2$) |\n| **$\\bar{W}X$ (01)** | $0$ ($4$) | $1$ ($5$) | $1$ ($7$) | $0$ ($6$) |\n| **$WX$ (11)** | $1$ ($12$) | $0$ ($13$) | $0$ ($15$) | $1$ ($14$) |\n| **$W\\bar{X}$ (10)** | $1$ ($8$) | $1$ ($9$) | $1$ ($11$) | $1$ ($10$) |\n\n**Prime Implicants:**\n- **Quad $\\{1, 3, 5, 7\\}$ (Essential):** $\\bar{W}Z$ (uniquely covers $m_5, m_7$).\n- **Quad $\\{8, 10, 12, 14\\}$ (Essential):** $W\\bar{Z}$ (uniquely covers $m_{12}, m_{14}$).\n- **Remaining $\\{9, 11\\}$:** Covered by either **Quad $\\{8, 9, 10, 11\\} \\to W\\bar{X}$** or **Quad $\\{1, 3, 9, 11\\} \\to \\bar{X}Z$**.\n\n**Final Answer:** $f(W,X,Y,Z) = \\bar{W}Z + W\\bar{Z} + W\\bar{X}$ (equivalently $\\bar{W}Z + W\\bar{Z} + \\bar{X}Z$).",
+          "commonMistakes": "Use the variables W, X, Y, Z specified in the problem instead of defaulting to A, B, C, D."
+        },
+        {
+          "qNo": "Q.13",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "4-Variable K-Map Minimization",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Simplify using a $4$-variable K-map: $f(A,B,C,D) = \\Sigma m(0,1,2,3,4,5,7,8,9,10,11,13,15)$.",
+          "solutionMarkdown": "| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $1$ ($0$) | $1$ ($1$) | $1$ ($3$) | $1$ ($2$) |\n| **$\\bar{A}B$ (01)** | $1$ ($4$) | $1$ ($5$) | $1$ ($7$) | $0$ ($6$) |\n| **$AB$ (11)** | $0$ ($12$) | $1$ ($13$) | $1$ ($15$) | $0$ ($14$) |\n| **$A\\bar{B}$ (10)** | $1$ ($8$) | $1$ ($9$) | $1$ ($11$) | $1$ ($10$) |\n\n**Prime Implicants:**\n- **Octet $\\{0,1,2,3,8,9,10,11\\}$ (Essential):** Top and bottom rows wrap around $\\implies \\bar{B}$.\n- **Octet $\\{1,3,5,7,9,11,13,15\\}$ (Essential):** Middle two columns $\\implies D$.\n- **Quad $\\{0,1,4,5\\}$ (Essential):** Covers $m_4$ uniquely $\\implies \\bar{A}\\bar{C}$.\n\n**Final Answer:** $f(A,B,C,D) = \\bar{B} + D + \\bar{A}\\bar{C}$.",
+          "commonMistakes": "Look for 8-cell octets first (rows 00 & 10 give B'; columns 01 & 11 give D) before forming smaller quads."
+        },
+        {
+          "qNo": "Q.14",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "4-Variable K-Map with Don't-Cares",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Simplify using a $4$-variable K-map with don't-care conditions: $f(A,B,C,D) = \\Sigma m(0,5,7,8,10,14) + \\Sigma d(2,6,13)$.",
+          "solutionMarkdown": "| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $1$ ($0$) | $0$ ($1$) | $0$ ($3$) | $X$ ($2$) |\n| **$\\bar{A}B$ (01)** | $0$ ($4$) | $1$ ($5$) | $1$ ($7$) | $X$ ($6$) |\n| **$AB$ (11)** | $0$ ($12$) | $X$ ($13$) | $0$ ($15$) | $1$ ($14$) |\n| **$A\\bar{B}$ (10)** | $1$ ($8$) | $0$ ($9$) | $0$ ($11$) | $1$ ($10$) |\n\n**Prime Implicants:**\n- **Quad $\\{2(X), 6(X), 14, 10\\}$:** Last column $\\implies C\\bar{D}$ (covers $m_{10}, m_{14}$).\n- **Quad $\\{0, 2(X), 8, 10\\}$:** Corners of $\\bar{B}$ rows $\\implies \\bar{B}\\bar{D}$ (covers $m_0, m_8, m_{10}$).\n- **Pair $\\{5, 7\\}$:** $\\bar{A}BD$ (covers $m_5, m_7$ with fewest total terms).\n\n**Final Answer:** $f(A,B,C,D) = C\\bar{D} + \\bar{B}\\bar{D} + \\bar{A}BD$.",
+          "commonMistakes": "Note that cell 15 is 0, so {5,7,13,15} cannot be grouped as a quad; {5,7} is the optimal pair alongside quads CD' and B'D'."
+        },
+        {
+          "qNo": "Q.15",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+          "topic": "4-Variable K-Map POS Don't-Cares",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Simplify using a $4$-variable K-map with don't-care conditions: $f(A,B,C,D) = \\Pi M(0,4,7,10,14) + \\Pi d(3,11,13,15)$.",
+          "solutionMarkdown": "Plot **$0$s** at maxterms $\\{0,4,7,10,14\\}$ and **$X$s** at don't-cares $\\{3,11,13,15\\}$:\n\n| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $0$ ($0$) | $1$ ($1$) | $X$ ($3$) | $1$ ($2$) |\n| **$\\bar{A}B$ (01)** | $0$ ($4$) | $1$ ($5$) | $0$ ($7$) | $1$ ($6$) |\n| **$AB$ (11)** | $1$ ($12$) | $X$ ($13$) | $X$ ($15$) | $0$ ($14$) |\n| **$A\\bar{B}$ (10)** | $1$ ($8$) | $1$ ($9$) | $X$ ($11$) | $0$ ($10$) |\n\n**Grouping $0$s (with $X$s) for POS:**\n- **Quad of $0$s $\\{3(X), 7, 11(X), 15(X)\\}$:** $C=1, D=1 \\implies (\\bar{C} + \\bar{D})$.\n- **Quad of $0$s $\\{10, 11(X), 14, 15(X)\\}$:** $A=1, C=1 \\implies (\\bar{A} + \\bar{C})$.\n- **Pair of $0$s $\\{0, 4\\}$:** $A=0, C=0, D=0 \\implies (A + C + D)$.\n\n**Final Answer:** $f(A,B,C,D) = (\\bar{C} + \\bar{D})(\\bar{A} + \\bar{C})(A + C + D)$.",
+          "commonMistakes": "For maxterm (ΠM) POS K-maps, group the 0s (not 1s) and complement any variable whose bit value is 1 inside each sum factor."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "deld_var_1",
+      "unit": "Unit 1: Number Systems & Binary Codes",
+      "topic": "Hex Conversion & 16's Complement",
+      "tier": "short",
+      "baseMarks": 2,
+      "difficulty": "Easy",
+      "questionText": "a) Convert $(2\\text{C}9)_{16}$ into its binary and octal equivalents. (1 Mark)\nb) Determine the 16's complement of $(4\\text{A}7\\text{F})_{16}$. (1 Mark)",
+      "solutionMarkdown": "### a) Hexadecimal to Binary and Octal\nExpand each hexadecimal digit into 4 binary bits:\n- $2_{16} = 0010_2$\n- $\\text{C}_{16} = (12)_{10} = 1100_2$\n- $9_{16} = 1001_2$\n\n$$(2\\text{C}9)_{16} = (0010\\,1100\\,1001)_2 = (1011001001)_2$$\n\nGroup binary bits into 3-bit chunks from the right for octal:\n$$(001\\;\\;011\\;\\;001\\;\\;001)_2 = (1311)_8$$\n\n### b) 16's Complement of $(4\\text{A}7\\text{F})_{16}$\n1. **15's Complement:** Subtract each digit from $\\text{F}_{16} = 15_{10}$:\n   $$(\\text{FFFF})_{16} - (4\\text{A}7\\text{F})_{16} = (\\text{B}580)_{16}$$\n2. **16's Complement:** Add $1$ to the 15's complement:\n   $$(\\text{B}580)_{16} + 1 = (\\text{B}581)_{16}$$\n\n**Final Answer:** $(2\\text{C}9)_{16} = (1011001001)_2 = (1311)_8$; 16's complement of $(4\\text{A}7\\text{F})_{16}$ is $(\\text{B}581)_{16}$.",
+      "commonMistakes": "Group binary bits from the right (LSB) in 3-bit triples when converting from hex-derived binary to octal, and always add 1 to the 15's complement to get the 16's complement."
+    },
+    {
+      "id": "deld_var_2",
+      "unit": "Unit 1: Number Systems & Binary Codes",
+      "topic": "BCD, Gray Code & 2's Complement Subtraction",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "a) Represent $(67)_{10}$ in 8421 BCD and Gray code. (2 Marks)\nb) Perform $(10110)_2 - (11001)_2$ using 5-bit 2's complement subtraction. (1 Mark)",
+      "solutionMarkdown": "### a) 8421 BCD and Gray Code of $(67)_{10}$\n- **8421 BCD:** Encode each decimal digit separately in 4 bits ($6 \\to 0110$, $7 \\to 0111$):\n  $$(67)_{10} = (0110\\,0111)_{\\text{BCD}}$$\n- **Gray Code:** First convert $67_{10}$ to binary:\n  $$67 = 64 + 2 + 1 = (1000011)_2$$\n  Using $G_6 = B_6$ and $G_i = B_{i+1} \\oplus B_i$:\n  - $G_6 = 1$\n  - $G_5 = 1 \\oplus 0 = 1$\n  - $G_4 = 0 \\oplus 0 = 0$\n  - $G_3 = 0 \\oplus 0 = 0$\n  - $G_2 = 0 \\oplus 0 = 0$\n  - $G_1 = 0 \\oplus 1 = 1$\n  - $G_0 = 1 \\oplus 1 = 0$\n  $$(67)_{10} = (1100010)_{\\text{Gray}}$$\n\n### b) 5-Bit 2's Complement Subtraction: $(10110)_2 - (11001)_2$\n1. Find the 2's complement of the subtrahend $(11001)_2$:\n   - 1's complement: $(00110)_2$\n   - 2's complement: $(00110)_2 + 1 = (00111)_2$\n2. Add to minuend $(10110)_2$:\n   $$10110_2 + 00111_2 = 11101_2 \\quad (\\text{no end-around carry})$$\n3. Since there is no carry out (and MSB $= 1$), the result is negative and in 2's complement form. Its magnitude is the 2's complement of $11101_2$:\n   $$\\overline{11101} + 1 = 00010 + 1 = (00011)_2 = 3_{10}$$\n   Check: $22 - 25 = -3$.\n\n**Final Answer:** BCD $= (0110\\,0111)_{\\text{BCD}}$, Gray $= (1100010)_{\\text{Gray}}$; $(10110)_2 - (11001)_2 = -(00011)_2$ (represented as $11101_2$ in 5-bit 2's complement).",
+      "commonMistakes": "Do not convert the BCD bit pattern into Gray code; convert decimal to pure binary first and then apply bit-wise XOR to obtain Gray code."
+    },
+    {
+      "id": "deld_var_3",
+      "unit": "Unit 2: Boolean Algebra & K-Map Simplification",
+      "topic": "4-Variable K-Map with Don't-Cares",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Simplify the Boolean function $F(A,B,C,D) = \\Sigma m(1,2,4,6,8,9,10,13) + \\Sigma d(0,5,14)$ using a 4-variable K-map and draw the simplified logic gate circuit.",
+      "solutionMarkdown": "### 1. 4-Variable K-Map Setup\nPlotting minterms ($1$) at $\\{1,2,4,6,8,9,10,13\\}$ and don't-cares ($X$) at $\\{0,5,14\\}$:\n\n| $AB \\backslash CD$ | $\\bar{C}\\bar{D}$ (00) | $\\bar{C}D$ (01) | $CD$ (11) | $C\\bar{D}$ (10) |\n| :---: | :---: | :---: | :---: | :---: |\n| **$\\bar{A}\\bar{B}$ (00)** | $X$ ($m_0$) | $1$ ($m_1$) | $0$ ($m_3$) | $1$ ($m_2$) |\n| **$\\bar{A}B$ (01)** | $1$ ($m_4$) | $X$ ($m_5$) | $0$ ($m_7$) | $1$ ($m_6$) |\n| **$AB$ (11)** | $0$ ($m_{12}$) | $1$ ($m_{13}$) | $0$ ($m_{15}$) | $X$ ($m_{14}$) |\n| **$A\\bar{B}$ (10)** | $1$ ($m_8$) | $1$ ($m_9$) | $0$ ($m_{11}$) | $1$ ($m_{10}$) |\n\n### 2. Prime Implicant Grouping\n- **Quad 1 $\\{1, 5(X), 9, 13\\}$:** Vertical column $\\bar{C}D \\implies \\bar{C}D$ (essential to cover $m_{13}$).\n- **Quad 2 $\\{0(X), 2, 4, 6\\}$:** Top two rows, outer columns ($D=0$ with $A=0$) $\\implies \\bar{A}\\bar{D}$ (essential to cover $m_4$).\n- **Quad 3 $\\{0(X), 2, 8, 10\\}$:** Four corners of the $\\bar{B}$ rows ($B=0, D=0$) $\\implies \\bar{B}\\bar{D}$ (essential to cover $m_8, m_{10}$).\n\nVerification: $\\bar{C}D$ covers $\\{1, 9, 13\\}$; $\\bar{A}\\bar{D}$ covers $\\{2, 4, 6\\}$; $\\bar{B}\\bar{D}$ covers $\\{2, 8, 10\\}$. All minterms are covered and no $0$-cell is covered.\n\n### 3. Simplified Expression & Gate Realization\n$$F(A,B,C,D) = \\bar{C}D + \\bar{A}\\bar{D} + \\bar{B}\\bar{D}$$\n\n```text\nC --|>o--+\n         |---[AND]---+\nD -------+           |\n                     |\nA --|>o--+           +---[OR]---> F\n         |---[AND]---+\nD --|>o--+           |\n                     |\nB --|>o--+           |\n         |---[AND]---+\nD --|>o--+\n```\n\n**Final Answer:** $F(A,B,C,D) = \\bar{C}D + \\bar{A}\\bar{D} + \\bar{B}\\bar{D}$.",
+      "commonMistakes": "Only include don't-care cells (X) when they enlarge a group of actual 1s; never form a group containing solely X cells."
+    },
+    {
+      "id": "deld_var_4",
+      "unit": "Unit 3: Combinational Logic Circuits",
+      "topic": "Full Subtractor Design",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Design a Full Subtractor circuit. Write its complete truth table, derive simplified Boolean expressions for Difference ($D$) and Borrow-out ($B_{\\text{out}}$), and draw the logic diagram.",
+      "solutionMarkdown": "### 1. Truth Table of Full Subtractor ($A - B - B_{\\text{in}}$)\n| $A$ | $B$ | $B_{\\text{in}}$ | Difference ($D$) | Borrow-out ($B_{\\text{out}}$) |\n| :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 | 1 |\n| 0 | 1 | 0 | 1 | 1 |\n| 0 | 1 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 1 | 0 |\n| 1 | 0 | 1 | 0 | 0 |\n| 1 | 1 | 0 | 0 | 0 |\n| 1 | 1 | 1 | 1 | 1 |\n\n### 2. Boolean Expressions & Minimization\n- **Difference ($D$):** Minterms $\\Sigma m(1, 2, 4, 7)$:\n  $$D = \\bar{A}\\bar{B}B_{\\text{in}} + \\bar{A}B\\bar{B}_{\\text{in}} + A\\bar{B}\\bar{B}_{\\text{in}} + ABB_{\\text{in}} = A \\oplus B \\oplus B_{\\text{in}}$$\n- **Borrow-out ($B_{\\text{out}}$):** Minterms $\\Sigma m(1, 2, 3, 7)$:\n  - Pair $\\{1, 3\\} \\to \\bar{A}B_{\\text{in}}$\n  - Pair $\\{2, 3\\} \\to \\bar{A}B$\n  - Pair $\\{3, 7\\} \\to B B_{\\text{in}}$\n  $$B_{\\text{out}} = \\bar{A}B + \\bar{A}B_{\\text{in}} + B B_{\\text{in}} = \\bar{A}B + B_{\\text{in}}(\\overline{A \\oplus B})$$\n\n### 3. Logic Circuit Diagram (Using Two Half Subtractors)\n```text\nA ---+---[XOR]---+---[XOR]--------------------> D = A (+) B (+) Bin\n     |   (HS1)   |   (HS2)\nB ---|-----------|---+\n     |           |   |\n     +--|>o-[AND]|---|---+\n            (HS1)|   |   |\n                 +---|o--[AND]---+--[OR]------> Bout = A'B + Bin(A (+) B)'\nBin -----------------+-----------+\n```\n\n**Final Answer:** $D = A \\oplus B \\oplus B_{\\text{in}}$ and $B_{\\text{out}} = \\bar{A}B + \\bar{A}B_{\\text{in}} + BB_{\\text{in}} = \\bar{A}B + B_{\\text{in}}(\\overline{A \\oplus B})$.",
+      "commonMistakes": "Remember that in the Full Subtractor, A is inverted (not complemented in both inputs) in the Borrow-out terms A'B and A'(A (+) B)', unlike the Full Adder carry."
+    },
+    {
+      "id": "deld_var_5",
+      "unit": "Unit 4: Sequential Logic & Counters",
+      "topic": "MOD-5 Synchronous T-FF Counter",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Design a synchronous MOD-5 counter ($000 \\rightarrow 001 \\rightarrow 010 \\rightarrow 011 \\rightarrow 100 \\rightarrow 000$) using T flip-flops. Show the excitation table, K-map derivations for $T_2, T_1, T_0$, unused-state recovery check, and circuit schematic.",
+      "solutionMarkdown": "### 1. Number of Flip-Flops & T Flip-Flop Excitation Table\nSince $2^2 < 5 \\le 2^3$, we need **$3$ T flip-flops** ($Q_2$ MSB, $Q_1$, $Q_0$ LSB). Unused states are $101, 110, 111$ (treated as don't-cares `X`).\n\n| $Q_n$ | $Q_{n+1}$ | $T = Q_n \\oplus Q_{n+1}$ |\n| :---: | :---: | :---: |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |\n\n### 2. State Transition & Excitation Table\n| Present State ($Q_2 Q_1 Q_0$) | Next State ($Q_2^+ Q_1^+ Q_0^+$) | $T_2$ | $T_1$ | $T_0$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 0 0 0 (0) | 0 0 1 (1) | 0 | 0 | 1 |\n| 0 0 1 (1) | 0 1 0 (2) | 0 | 1 | 1 |\n| 0 1 0 (2) | 0 1 1 (3) | 0 | 0 | 1 |\n| 0 1 1 (3) | 1 0 0 (4) | 1 | 1 | 1 |\n| 1 0 0 (4) | 0 0 0 (0) | 1 | 0 | 0 |\n| 101, 110, 111 | X X X | X | X | X |\n\n### 3. 3-Variable K-Map Simplification\n- **$T_0 = \\Sigma m(0,1,2,3) + \\Sigma d(5,6,7)$:** Quad $\\{0,1,2,3\\}$ gives:\n  $$T_0 = \\bar{Q}_2$$\n- **$T_1 = \\Sigma m(1,3) + \\Sigma d(5,6,7)$:** Quad $\\{1,3,5,7\\}$ gives:\n  $$T_1 = Q_0$$\n- **$T_2 = \\Sigma m(3,4) + \\Sigma d(5,6,7)$:** Quad $\\{4,5,6,7\\}$ + Pair $\\{3,7\\}$ gives:\n  $$T_2 = Q_2 + Q_1 Q_0$$\n\n### 4. Unused-State Self-Correction Check\n- From $101$: $(T_2,T_1,T_0)=(1,1,0) \\implies 011$ (valid state).\n- From $110$: $(T_2,T_1,T_0)=(1,0,0) \\implies 010$ (valid state).\n- From $111$: $(T_2,T_1,T_0)=(1,1,0) \\implies 001$ (valid state).\nHence the counter has **no lock-up states**.\n\n### 5. Logic Diagram\n```text\n          +---------+         +---------+         +---------+\nQ2' ----->| T0  Q0  |--+----->| T1  Q1  |--+      |         |\n          |         |  |      |         |  |--[AND]|         |\nCLK --+-->|>    Q0' |  |  +-->|>    Q1' |  |   +-->| T2  Q2  |---> Q2 (MSB)\n      |   +---------+  |  |   +---------+  |   |   |         |\n      |                +--|----------------+   +--[OR]  Q2'  |--+--> (to T0)\n      |                   |                    ^   +---------+  |\n      +-------------------+--------------------+--<|            |\n                          (common CLK to all 3 T-FFs)\n```\n\n**Final Answer:** The synchronous MOD-5 T-FF counter equations are $T_0 = \\bar{Q}_2$, $T_1 = Q_0$, and $T_2 = Q_2 + Q_1 Q_0$, which self-corrects from all unused states.",
+      "commonMistakes": "Always treat unused binary states (5, 6, 7 for MOD-5) as don't-cares in the K-maps and verify that none of them form an isolated lock-up loop."
+    },
+    {
+      "id": "deld_var_6",
+      "unit": "Unit 5: Semiconductor Memories",
+      "topic": "SRAM vs DRAM vs ROM Comparison",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Medium",
+      "questionText": "Compare SRAM, DRAM, and ROM across storage cell structure, volatility, refresh requirement, access speed, and primary system application.",
+      "solutionMarkdown": "| Parameter | SRAM (Static RAM) | DRAM (Dynamic RAM) | ROM (Read-Only Memory) |\n| :--- | :--- | :--- | :--- |\n| **Cell Structure** | 6-transistor (6T) cross-coupled flip-flop latch | 1 transistor + 1 capacitor (1T1C) | Hardwired diode/MOSFET matrix or floating-gate cell |\n| **Volatility** | Volatile (retains data while powered) | Volatile | Non-volatile (retains data without power) |\n| **Refresh Requirement** | Not required | Periodic refresh every few milliseconds | Not required |\n| **Access Speed** | Fastest ($\\sim 1\\text{--}10\\text{ ns}$) | Moderate ($\\sim 30\\text{--}60\\text{ ns}$) | Slowest for writes (read-only / flash) |\n| **Density & Cost/Bit** | Low density, highest cost | High density, low cost | High density, low cost |\n| **System Role** | CPU L1/L2/L3 cache memory | Main system memory (RAM modules) | BIOS/UEFI firmware & bootloaders |\n\n**Final Answer:** SRAM uses 6T latches (fastest, no refresh, CPU cache), DRAM uses 1T1C capacitors (dense, needs refresh, main memory), and ROM is non-volatile memory storing permanent firmware.",
+      "commonMistakes": "Do not confuse SRAM's 'static' (no refresh needed while powered) with 'non-volatile'—both SRAM and DRAM lose data when power is removed."
+    }
+  ]
+}

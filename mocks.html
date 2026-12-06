@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="google-site-verification" content="pqrRZfNIo3wltKeK-tW2wa7Z10wKYTNkgXjlwxeW7rc" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <title>Mock Papers & Solutions (Beta) - SIT Archive</title>
+    <meta name="description" content="Practice mock papers, normalized unit weightage, and step-by-step worked solutions built from SIT Archive previous years' question papers.">
+    <link rel="canonical" href="https://sitarchive.github.io/mocks.html" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="css/animations.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#C8102E",
+                        "primary-hover": "#A60D26",
+                        "bg-light": "#FFFFFF",
+                        "bg-light-secondary": "#F8F6F6",
+                        "bg-light-tertiary": "#F0EEEE",
+                        "text-light": "#181112",
+                        "text-light-muted": "#6B7280",
+                        "border-light": "#E5E7EB",
+                        "bg-dark": "#0D0D0D",
+                        "bg-dark-secondary": "#161616",
+                        "bg-dark-tertiary": "#1A1A1A",
+                        "text-dark": "#FFFFFF",
+                        "text-dark-muted": "#A1A1AA",
+                        "border-dark": "#2A2A2A",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    boxShadow: {
+                        'glow': '0 0 40px -10px rgba(200, 16, 46, 0.3)',
+                        'glow-sm': '0 0 20px -5px rgba(200, 16, 46, 0.2)',
+                    }
+                },
+            },
+        }
+    </script>
+
+    <script src="js/theme.js?v=2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+
+    <style>
+        body { font-family: 'Lexend', sans-serif; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        .dark ::-webkit-scrollbar-track { background: #0D0D0D; }
+        ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
+        .dark ::-webkit-scrollbar-thumb { background: #2A2A2A; }
+
+        .katex-display {
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+            padding-bottom: 4px;
+            -webkit-overflow-scrolling: touch;
+        }
+        #mock-sheet-wrap, .mock-q-card {
+            min-width: 0;
+        }
+        #mock-sheet-wrap pre, #mock-sheet-wrap table {
+            max-width: 100%;
+        }
+
+        @media print {
+            #rename-banner, #visitor-bar, nav, footer, #catalog-view, #workbench-header, #mock-toolbar, #mock-options-drawer, #pattern-panel, .no-print, .scroll-progress, .ambient-cursor {
+                display: none !important;
+            }
+            body {
+                background: #FFFFFF !important;
+                color: #111111 !important;
+                opacity: 1 !important;
+            }
+            #workbench-view {
+                display: block !important;
+                padding: 0 !important;
+            }
+            #mock-sheet-wrap {
+                border: none !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+            }
+            body.print-questions-only .mock-sol-block {
+                display: none !important;
+            }
+            .mock-sol-block {
+                display: block !important;
+                border-color: #D4D4D8 !important;
+            }
+            .mock-q-card {
+                break-inside: avoid;
+                border-color: #D4D4D8 !important;
+                background: #FFFFFF !important;
+            }
+        }
+    </style>
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body class="bg-bg-light dark:bg-bg-dark text-text-light dark:text-text-dark font-display antialiased min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden">
+
+    <!-- Announcement Banner -->
+    <div id="rename-banner" class="w-full bg-primary text-white py-2 pl-4 pr-10 relative z-[100] text-center text-sm transition-all duration-300">
+        <a href="https://forms.gle/xu6izfSjESVAnkVi6" target="_blank" rel="noopener noreferrer" class="hover:underline font-semibold block sm:inline">
+            Help us rename SIT Archive! Click here to suggest a new name.
+        </a>
+        <button onclick="dismissRenameBanner()" class="absolute right-2 top-1/2 -translate-y-1/2 p-1 hover:bg-white/20 rounded-full transition-colors flex items-center justify-center" aria-label="Dismiss announcement">
+            <span class="material-symbols-outlined text-[16px]">close</span>
+        </button>
+    </div>
+    <script>
+        function dismissRenameBanner() {
+            const banner = document.getElementById('rename-banner');
+            if (banner) banner.style.display = 'none';
+        }
+    </script>
+
+    <!-- Visitor Counter Bar -->
+    <div id="visitor-bar" class="w-full bg-bg-light-secondary dark:bg-bg-dark-secondary border-b border-border-light dark:border-border-dark py-1.5 px-3">
+        <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs text-text-light-muted dark:text-text-dark-muted">
+            <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-primary" style="font-size:14px;">people</span>
+                <span>Total Visitors: <span id="visitor-count" class="font-semibold text-primary">—</span></span>
+            </span>
+            <span class="hidden sm:inline text-border-light dark:text-border-dark">&bull;</span>
+            <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-primary" style="font-size:14px;">visibility</span>
+                <span>Page Visitors: <span id="page-visitor-count" class="font-semibold text-primary">—</span></span>
+            </span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 w-full border-b border-border-light dark:border-border-dark bg-bg-light/95 dark:bg-bg-dark/95 backdrop-blur-md">
+        <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-3 sm:px-6 lg:px-8">
+            <a class="flex items-center gap-2 sm:gap-3 group shrink-0" href="index.html">
+                <div class="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                    <span class="material-symbols-outlined text-[22px] sm:text-[24px]">school</span>
+                </div>
+                <span class="text-lg sm:text-xl font-bold tracking-tight">SIT Archive</span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-5 xl:gap-8">
+                <div class="flex items-center gap-4 xl:gap-6 whitespace-nowrap">
+                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="index.html">Home</a>
+                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="browse.html">Browse Papers</a>
+                    <a class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary" href="mocks.html"><span>Mocks</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
+                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="submit.html">Submit Papers</a>
+                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="changelog.html">Changelog</a>
+                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="donate.html">Donate</a>
+                    <div class="relative" id="more-dropdown-wrap">
+                        <button type="button" id="more-dropdown-btn" onclick="toggleMoreDropdown()" class="flex items-center gap-1 text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors">
+                            More
+                            <span class="material-symbols-outlined text-[18px]">expand_more</span>
+                        </button>
+                        <div id="more-dropdown-menu" class="hidden absolute right-0 mt-2 w-48 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary shadow-lg py-2 z-50">
+                            <a href="contributors.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Contributors</a>
+                            <a href="collaborate.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Collaborate</a>
+                            <a href="about.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">About Us</a>
+                            <a href="faq.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">FAQ</a>
+                            <a href="docs.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Docs</a>
+                            <a href="feedback.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Feedback</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <div id="nav-auth-slot"></div>
+                    <button onclick="toggleTheme()" class="flex items-center justify-center w-10 h-10 rounded-lg bg-bg-light-secondary dark:bg-bg-dark-secondary hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary border border-border-light dark:border-border-dark transition-colors" aria-label="Toggle theme">
+                        <span id="theme-icon" class="material-symbols-outlined text-[20px]">dark_mode</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="lg:hidden flex items-center gap-2 sm:gap-3 ml-auto">
+                <button onclick="toggleTheme()" class="flex items-center justify-center w-10 h-10 rounded-lg bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark" aria-label="Toggle theme">
+                    <span id="theme-icon-mobile" class="material-symbols-outlined text-[20px]">dark_mode</span>
+                </button>
+                <div id="nav-auth-slot-mobile-icon" class="flex items-center"></div>
+                <button class="flex items-center justify-center w-10 h-10 rounded-lg bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark text-text-light dark:text-text-dark" id="mobile-menu-btn" aria-label="Open menu">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
+            <div class="px-4 py-4 space-y-3">
+                <div id="nav-auth-slot-mobile" class="pb-2 border-b border-border-light dark:border-border-dark"></div>
+                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="index.html">Home</a>
+                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="browse.html">Browse Papers</a>
+                <a class="flex items-center gap-2 text-sm font-semibold text-primary py-2" href="mocks.html"><span>Mocks &amp; Solutions</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
+                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="submit.html">Submit Papers</a>
+                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="changelog.html">Changelog</a>
+                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="donate.html">Donate</a>
+                <div class="pt-2 mt-2 border-t border-border-light dark:border-border-dark">
+                    <p class="px-0 pb-1 text-xs font-bold uppercase tracking-wider text-text-light-muted dark:text-text-dark-muted">More</p>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="collaborate.html">Collaborate</a>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="about.html">About Us</a>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="faq.html">FAQ</a>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="docs.html">Docs</a>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="feedback.html">Feedback</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+
+        <!-- ═══════════ VIEW 1: SUBJECT CATALOG ═══════════ -->
+        <div id="catalog-view" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+            <!-- Header -->
+            <div class="mb-7">
+                <div class="flex flex-wrap items-center gap-2.5 mb-2">
+                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">Mock Papers &amp; Solutions</h1>
+                    <span class="px-2 py-0.5 rounded-md text-xs font-bold uppercase tracking-wider bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 border border-amber-300/60 dark:border-amber-700/50">Beta</span>
+                </div>
+                <p class="text-sm sm:text-base text-text-light-muted dark:text-text-dark-muted max-w-2xl">
+                    Select a subject to generate pattern-based mock papers for any mark total (30M, 45M, 60M), see unit weightage across past exams, or read worked PYQ solutions.
+                </p>
+                <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-text-light-muted dark:text-text-dark-muted">
+                    <p class="inline-flex items-center gap-1.5">
+                        <span class="material-symbols-outlined text-[15px] text-amber-600 dark:text-amber-400">info</span>
+                        <span>Beta notice: Solutions &amp; practice variants are AI-drafted from archived PDFs — double-check steps for exams.</span>
+                    </p>
+                    <span id="catalog-summary-text" class="font-medium">Loading subjects...</span>
+                </div>
+            </div>
+
+            <!-- Search & Filters -->
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-6">
+                <div class="relative flex-1 max-w-md">
+                    <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-light-muted dark:text-text-dark-muted text-[20px]">search</span>
+                    <input id="subject-search" type="text" placeholder="Search subject name or course code..."
+                        class="w-full h-11 pl-11 pr-4 rounded-xl border border-border-light dark:border-border-dark bg-bg-light-secondary dark:bg-bg-dark-secondary text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary" />
+                </div>
+                <div class="flex flex-col sm:flex-row sm:items-center gap-2">
+                    <div id="branch-chips" class="flex flex-wrap gap-1.5">
+                        <button type="button" data-branch="ALL" class="branch-chip px-3 py-1.5 rounded-lg text-xs font-bold bg-primary text-white">All</button>
+                        <button type="button" data-branch="CSE" class="branch-chip px-3 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50">CSE</button>
+                        <button type="button" data-branch="AIML" class="branch-chip px-3 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50">AIML</button>
+                        <button type="button" data-branch="CSE-AIML" class="branch-chip px-3 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50">CSE-AIML</button>
+                        <button type="button" data-branch="CST" class="branch-chip px-3 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50">CST</button>
+                    </div>
+                    <select id="subject-sort" class="w-full sm:w-auto h-9 px-3 rounded-lg border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary text-xs font-semibold">
+                        <option value="papers">Most Past Papers</option>
+                        <option value="practiced">Most Practiced</option>
+                        <option value="alpha">A – Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Subject Cards -->
+            <div id="subject-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </div>
+
+        <!-- ═══════════ VIEW 2: SUBJECT WORKSPACE ═══════════ -->
+        <div id="workbench-view" class="hidden mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+            <!-- Header & Breadcrumb (no boxed card clutter) -->
+            <div id="workbench-header" class="no-print mb-6 pb-5 border-b border-border-light dark:border-border-dark">
+                <div class="flex items-center gap-1.5 text-xs sm:text-sm mb-3 text-text-light-muted dark:text-text-dark-muted">
+                    <button type="button" onclick="backToCatalog()" class="inline-flex items-center gap-1 text-primary font-semibold hover:underline shrink-0">
+                        <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+                        All Subjects
+                    </button>
+                    <span class="material-symbols-outlined text-[16px] shrink-0">chevron_right</span>
+                    <span id="wb-breadcrumb-name" class="truncate text-text-light dark:text-text-dark font-medium"></span>
+                </div>
+
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div class="min-w-0">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <h1 id="wb-title" class="text-2xl sm:text-3xl font-bold tracking-tight break-words"></h1>
+                            <span class="px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 border border-amber-300/60 dark:border-amber-700/50">Beta</span>
+                        </div>
+                        <p id="wb-subtitle" class="text-xs sm:text-sm text-text-light-muted dark:text-text-dark-muted mt-1"></p>
+                    </div>
+
+                    <!-- Segmented 2-Tab Switcher -->
+                    <div class="grid grid-cols-2 w-full md:w-auto md:inline-flex p-1 rounded-xl border border-border-light dark:border-border-dark bg-bg-light-secondary dark:bg-bg-dark-secondary shrink-0">
+                        <button type="button" id="tab-btn-mock" onclick="switchWorkbenchTab('mock')" class="px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-bg-light dark:bg-bg-dark text-text-light dark:text-text-dark shadow-sm transition-all inline-flex items-center justify-center gap-1.5 whitespace-nowrap">
+                            <span class="material-symbols-outlined text-[16px] text-primary">edit_document</span>
+                            Practice Mock
+                        </button>
+                        <button type="button" id="tab-btn-patterns" onclick="switchWorkbenchTab('patterns')" class="px-3 py-2 rounded-lg text-xs sm:text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-all inline-flex items-center justify-center gap-1.5 whitespace-nowrap">
+                            <span class="material-symbols-outlined text-[16px]">folder_copy</span>
+                            Past Papers &amp; Topics
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── TAB 1: PRACTICE MOCK ── -->
+            <div id="mock-panel" class="space-y-4">
+
+                <!-- Compact Essential Toolbar -->
+                <div id="mock-toolbar" class="no-print p-3.5 sm:px-4 rounded-xl border border-border-light dark:border-border-dark bg-bg-light-secondary dark:bg-bg-dark-secondary flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                    <!-- Target Marks -->
+                    <div class="w-full lg:w-auto flex flex-wrap items-center gap-2">
+                        <span class="text-xs font-semibold text-text-light-muted dark:text-text-dark-muted">Marks:</span>
+                        <div class="flex flex-wrap items-center gap-1">
+                            <button type="button" onclick="setTargetMarks(30)" class="marks-preset px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark hover:border-primary/50">30M</button>
+                            <button type="button" onclick="setTargetMarks(45)" class="marks-preset px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark hover:border-primary/50">45M</button>
+                            <button type="button" onclick="setTargetMarks(60)" class="marks-preset px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark hover:border-primary/50">60M</button>
+                            <input id="custom-marks-input" type="number" min="10" max="120" value="45" title="Custom total marks (10–120)" onchange="generateCurrentMock(true)"
+                                class="w-16 h-8 px-2 rounded-lg border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark text-xs font-semibold text-center" />
+                        </div>
+
+                        <span class="hidden sm:inline h-5 w-px bg-border-light dark:bg-border-dark mx-1"></span>
+
+                        <!-- Study / Timed Exam Toggle -->
+                        <div class="inline-flex rounded-lg border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark p-0.5">
+                            <button type="button" id="mode-study-btn" onclick="setSimulatorMode('study')" class="px-2.5 py-1 rounded-md text-xs font-semibold bg-primary text-white">Study</button>
+                            <button type="button" id="mode-exam-btn" onclick="setSimulatorMode('exam')" class="px-2.5 py-1 rounded-md text-xs font-medium text-text-light-muted dark:text-text-dark-muted">Timed Exam</button>
+                        </div>
+
+                        <!-- Live Timer & Self-Score (only shown in Timed Exam mode) -->
+                        <div id="timer-widget" class="hidden inline-flex flex-wrap items-center gap-2 px-2.5 py-1 rounded-lg bg-bg-light dark:bg-bg-dark border border-border-light dark:border-border-dark text-xs font-mono font-bold">
+                            <span id="timer-display">01:30:00</span>
+                            <button type="button" id="timer-toggle-btn" onclick="toggleExamTimer()" class="text-primary hover:underline font-sans font-semibold">Start</button>
+                            <button type="button" onclick="finishExamEarly()" class="px-2 py-0.5 rounded bg-green-600 text-white font-sans font-semibold">Finish</button>
+                        </div>
+                        <div id="exam-score-pill" class="hidden px-2.5 py-1 rounded-lg bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 text-xs font-semibold">
+                            Score: <span id="self-score-val">0 / 45</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Actions -->
+                    <div class="w-full lg:w-auto flex flex-wrap items-center gap-2">
+                        <button type="button" onclick="shuffleMock()" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-semibold transition-colors">
+                            <span class="material-symbols-outlined text-[15px]">shuffle</span>
+                            New Set
+                        </button>
+                        <button type="button" onclick="toggleOptionsDrawer()" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark hover:border-primary/50 text-xs font-semibold transition-colors">
+                            <span class="material-symbols-outlined text-[15px]">tune</span>
+                            <span>Options</span>
+                            <span id="options-chevron" class="material-symbols-outlined text-[15px] transition-transform">expand_more</span>
+                        </button>
+                        <div class="relative ml-auto sm:ml-0" id="print-menu-wrap">
+                            <button type="button" onclick="togglePrintMenu()" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark hover:border-primary/50 text-xs font-semibold transition-colors">
+                                <span class="material-symbols-outlined text-[15px]">print</span>
+                                Print
+                            </button>
+                            <div id="print-menu" class="hidden absolute right-0 mt-1.5 w-44 max-w-[calc(100vw-2rem)] rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary shadow-lg py-1 z-40 text-xs">
+                                <button type="button" onclick="printMock(true); togglePrintMenu();" class="w-full text-left px-3.5 py-2 hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary font-medium">Questions Only</button>
+                                <button type="button" onclick="printMock(false); togglePrintMenu();" class="w-full text-left px-3.5 py-2 hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary font-medium">With Solutions</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collapsible Advanced Options (Progressive Disclosure — Hidden by Default) -->
+                <div id="mock-options-drawer" class="hidden no-print p-4 sm:p-5 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-text-light-muted dark:text-text-dark-muted mb-1">Preset Blueprint</label>
+                            <div class="flex flex-wrap gap-1.5">
+                                <button type="button" onclick="applyPresetMock(1)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark hover:border-primary/50">High-Yield</button>
+                                <button type="button" onclick="applyPresetMock(2)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark hover:border-primary/50">Full Syllabus</button>
+                                <button type="button" onclick="applyPresetMock(3)" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark hover:border-primary/50">Hard / Applied</button>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="mock-source-mode" class="block text-xs font-semibold text-text-light-muted dark:text-text-dark-muted mb-1">Question Source</label>
+                            <select id="mock-source-mode" onchange="generateCurrentMock(true)" class="w-full h-9 px-3 rounded-lg border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark text-xs font-medium">
+                                <option value="hybrid">Mix (Practice Variants + PYQs)</option>
+                                <option value="variants-only">Practice Variants First</option>
+                                <option value="pyqs-only">Archived PYQs First</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="mock-difficulty" class="block text-xs font-semibold text-text-light-muted dark:text-text-dark-muted mb-1">Topic Emphasis</label>
+                            <select id="mock-difficulty" onchange="generateCurrentMock(true)" class="w-full h-9 px-3 rounded-lg border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark text-xs font-medium">
+                                <option value="balanced">Balanced Coverage</option>
+                                <option value="high-yield">Most Repeated Topics</option>
+                                <option value="hard">Harder / Numerical Heavy</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="pt-3 border-t border-border-light dark:border-border-dark">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-semibold text-text-light-muted dark:text-text-dark-muted">Filter Syllabus Units</span>
+                            <button type="button" onclick="toggleAllUnits()" class="text-xs text-primary font-semibold hover:underline">Select All</button>
+                        </div>
+                        <div id="unit-filter-chips" class="flex flex-wrap gap-1.5"></div>
+                    </div>
+                </div>
+
+                <!-- Clean Question Paper Sheet -->
+                <div id="mock-sheet-wrap" class="p-4 sm:p-8 rounded-2xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary overflow-hidden"></div>
+            </div>
+
+            <!-- ── TAB 2: PAST PAPERS & TOPIC WEIGHTAGE ── -->
+            <div id="pattern-panel" class="hidden space-y-5 sm:space-y-6">
+                <!-- Archived Papers & Worked Solutions -->
+                <div class="p-4 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary">
+                    <div class="mb-4">
+                        <h2 class="text-lg font-bold">Solved Past Question Papers</h2>
+                        <p class="text-xs text-text-light-muted dark:text-text-dark-muted">Step-by-step worked answers for every archived paper in this subject</p>
+                    </div>
+                    <div id="pattern-papers-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+                </div>
+
+                <!-- Normalized Unit Weightage & High-Yield Concepts -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6">
+                    <div class="lg:col-span-2 p-4 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                            <div>
+                                <h2 class="text-lg font-bold">Unit Weightage Breakdown</h2>
+                                <p class="text-xs text-text-light-muted dark:text-text-dark-muted">Normalized by percentage mark share across all observed exam formats</p>
+                            </div>
+                            <label class="inline-flex items-center gap-2 text-xs font-medium cursor-pointer">
+                                <input id="pattern-include-backlogs" type="checkbox" checked onchange="renderPatternsTab()" class="rounded text-primary focus:ring-primary" />
+                                Include Backlog papers
+                            </label>
+                        </div>
+                        <div id="pattern-units-bars" class="space-y-3"></div>
+                    </div>
+
+                    <div class="p-4 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary">
+                        <h2 class="text-lg font-bold mb-1">Frequently Asked</h2>
+                        <p class="text-xs text-text-light-muted dark:text-text-dark-muted mb-4">Concepts repeated across past exams</p>
+                        <div id="pattern-repeated-list" class="divide-y divide-border-light dark:divide-border-dark"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-border-light dark:border-border-dark bg-bg-light-secondary dark:bg-bg-dark-secondary mt-auto">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="md:col-span-2">
+                    <a class="flex items-center gap-3 mb-4" href="index.html">
+                        <div class="flex size-8 items-center justify-center rounded-md bg-primary/10 text-primary">
+                            <span class="material-symbols-outlined text-[20px]">school</span>
+                        </div>
+                        <span class="text-lg font-bold tracking-tight">SIT Archive</span>
+                    </a>
+                    <p class="text-sm text-text-light-muted dark:text-text-dark-muted leading-relaxed max-w-sm">
+                        Your central hub for previous years' question papers, mock practice sets, and solutions.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="browse.html">Browse Papers</a></li>
+                        <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="mocks.html">Mocks &amp; Solutions (Beta)</a></li>
+                        <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="about.html">About Us</a></li>
+                        <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="faq.html">FAQ</a></li>
+                        <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="donate.html">Donate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider mb-4">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="privacy.html">Privacy Policy</a></li>
+                        <li><a class="text-sm text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-border-light dark:border-border-dark pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p class="text-xs text-text-light-muted dark:text-text-dark-muted">&copy; 2026 SIT Archive. All rights reserved.</p>
+                <div class="flex items-center gap-2">
+                    <span class="live-dot"></span>
+                    <span class="text-xs text-text-light-muted dark:text-text-dark-muted">System Operational</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/study-hub.js?v=4"></script>
+    <script>
+        let catalog = null;
+        let mockStatsMap = {};
+        let currentBranch = 'ALL';
+        let activeSubject = null;
+        let currentMock = null;
+        let currentSeed = 101;
+        let simulatorMode = 'study';
+        let examFinished = false;
+        let timerInterval = null;
+        let remainingSec = 5400;
+        let timerRunning = false;
+        let selectedUnits = new Set();
+
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        function toggleMoreDropdown() {
+            const menu = document.getElementById('more-dropdown-menu');
+            if (menu) menu.classList.toggle('hidden');
+        }
+        function togglePrintMenu() {
+            const menu = document.getElementById('print-menu');
+            if (menu) menu.classList.toggle('hidden');
+        }
+        function toggleOptionsDrawer() {
+            const drawer = document.getElementById('mock-options-drawer');
+            const chev = document.getElementById('options-chevron');
+            if (!drawer) return;
+            const isHidden = drawer.classList.toggle('hidden');
+            if (chev) chev.style.transform = isHidden ? '' : 'rotate(180deg)';
+        }
+        document.addEventListener('click', (e) => {
+            const wrap = document.getElementById('more-dropdown-wrap');
+            const menu = document.getElementById('more-dropdown-menu');
+            if (wrap && menu && !wrap.contains(e.target)) menu.classList.add('hidden');
+            const pWrap = document.getElementById('print-menu-wrap');
+            const pMenu = document.getElementById('print-menu');
+            if (pWrap && pMenu && !pWrap.contains(e.target)) pMenu.classList.add('hidden');
+        });
+
+        async function initMocksPage() {
+            try {
+                [catalog, mockStatsMap] = await Promise.all([
+                    StudyHub.loadCatalog(),
+                    StudyHub.fetchAllMockStats(),
+                ]);
+                renderSummaryText();
+                renderSubjectGrid();
+
+                const params = new URLSearchParams(window.location.search);
+                const subParam = params.get('subject');
+                if (subParam && catalog.subjects.some((s) => s.slug === subParam)) {
+                    await openSubjectWorkbench(subParam);
+                }
+            } catch (err) {
+                document.getElementById('subject-grid').innerHTML = `<div class="col-span-full p-8 text-center text-sm text-red-500">Failed to load mocks catalog: ${StudyHub.escapeHtml(err.message)}</div>`;
+            }
+        }
+
+        function renderSummaryText() {
+            const totalSubs = (catalog.subjects || []).length;
+            const totalPapers = (catalog.subjects || []).reduce((s, x) => s + (x.distinctPaperCount || 0), 0);
+            const totalPyqs = catalog.totalPyqQuestions || 0;
+            document.getElementById('catalog-summary-text').textContent = `${totalSubs} subjects • ${totalPapers} past papers${totalPyqs ? ` • ${totalPyqs.toLocaleString()} solved questions` : ''}`;
+        }
+
+        function renderSubjectGrid() {
+            const q = document.getElementById('subject-search').value.trim().toLowerCase();
+            const sortBy = document.getElementById('subject-sort').value;
+            let list = [...(catalog.subjects || [])];
+
+            if (currentBranch !== 'ALL') {
+                list = list.filter((s) => (s.branches || []).includes(currentBranch));
+            }
+            if (q) {
+                list = list.filter((s) =>
+                    s.title.toLowerCase().includes(q) ||
+                    s.slug.includes(q) ||
+                    (s.codes || []).some((c) => c.toLowerCase().includes(q)) ||
+                    (s.topTopics || []).some((t) => t.toLowerCase().includes(q))
+                );
+            }
+
+            list.sort((a, b) => {
+                if (sortBy === 'alpha') return a.title.localeCompare(b.title);
+                if (sortBy === 'practiced') {
+                    const pa = (mockStatsMap[a.slug]?.generated_count || 0) + (mockStatsMap[a.slug]?.completed_count || 0);
+                    const pb = (mockStatsMap[b.slug]?.generated_count || 0) + (mockStatsMap[b.slug]?.completed_count || 0);
+                    return pb - pa || b.distinctPaperCount - a.distinctPaperCount;
+                }
+                return b.distinctPaperCount - a.distinctPaperCount || a.title.localeCompare(b.title);
+            });
+
+            const grid = document.getElementById('subject-grid');
+            if (list.length === 0) {
+                grid.innerHTML = `<div class="col-span-full p-12 text-center text-sm text-text-light-muted dark:text-text-dark-muted">No matching subjects found. Try clearing your filter.</div>`;
+                return;
+            }
+
+            grid.innerHTML = list.map((s) => {
+                const st = mockStatsMap[s.slug] || { generated_count: 0, completed_count: 0 };
+                const practiced = (st.generated_count || 0) + (st.completed_count || 0);
+                const formatsStr = (s.observedFormats || [s.latestMaxMarks]).filter(Boolean).map((m) => `${m}M`).join(' / ') || 'Standard';
+
+                return `
+                <button type="button" onclick="openSubjectWorkbench('${StudyHub.escapeHtml(s.slug)}')"
+                    class="folder-card h-full text-left p-5 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50 hover:shadow-glow-sm transition-all flex flex-col group">
+                    <div class="flex-1 mb-4">
+                        <h3 class="text-base font-bold group-hover:text-primary transition-colors mb-1">${StudyHub.escapeHtml(s.title)}</h3>
+                        <p class="text-xs text-text-light-muted dark:text-text-dark-muted">
+                            ${(s.branches || []).join(', ')}${s.codes?.length ? ` &bull; ${StudyHub.escapeHtml(s.codes.slice(0, 2).join(', '))}` : ''}
+                        </p>
+                    </div>
+                    <div class="mt-auto space-y-2.5">
+                        <div class="px-2.5 py-1.5 rounded-lg bg-bg-light-tertiary dark:bg-bg-dark-tertiary text-[11px] text-text-light-muted dark:text-text-dark-muted flex items-center justify-between gap-2">
+                            <span>${s.distinctPaperCount} past ${s.distinctPaperCount === 1 ? 'paper' : 'papers'}</span>
+                            <span class="font-mono">${StudyHub.escapeHtml(formatsStr)}</span>
+                        </div>
+                        <div class="flex items-center justify-between text-xs pt-0.5">
+                            <span class="text-text-light-muted dark:text-text-dark-muted">${practiced > 0 ? `${practiced} practiced` : 'Mocks &amp; PYQ solutions'}</span>
+                            <span class="font-semibold text-primary inline-flex items-center gap-1">Open <span class="material-symbols-outlined text-[15px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span></span>
+                        </div>
+                    </div>
+                </button>`;
+            }).join('');
+        }
+
+        document.getElementById('subject-search').addEventListener('input', renderSubjectGrid);
+        document.getElementById('subject-sort').addEventListener('change', renderSubjectGrid);
+        document.getElementById('branch-chips').addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-branch]');
+            if (!btn) return;
+            currentBranch = btn.dataset.branch;
+            document.querySelectorAll('.branch-chip').forEach((c) => {
+                const active = c === btn;
+                c.className = active
+                    ? 'branch-chip px-3 py-1.5 rounded-lg text-xs font-bold bg-primary text-white'
+                    : 'branch-chip px-3 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50';
+            });
+            renderSubjectGrid();
+        });
+
+        function backToCatalog() {
+            stopTimer();
+            document.getElementById('workbench-view').classList.add('hidden');
+            document.getElementById('catalog-view').classList.remove('hidden');
+            const url = new URL(window.location.href);
+            url.searchParams.delete('subject');
+            history.replaceState(null, '', url.toString());
+        }
+
+        async function openSubjectWorkbench(slug) {
+            document.getElementById('catalog-view').classList.add('hidden');
+            document.getElementById('workbench-view').classList.remove('hidden');
+
+            const url = new URL(window.location.href);
+            url.searchParams.set('subject', slug);
+            history.replaceState(null, '', url.toString());
+
+            document.getElementById('wb-title').textContent = 'Loading...';
+            document.getElementById('wb-breadcrumb-name').textContent = '...';
+            document.getElementById('mock-sheet-wrap').innerHTML = `<div class="py-12 text-center text-sm text-text-light-muted dark:text-text-dark-muted">Loading subject questions...</div>`;
+
+            await StudyHub.ensureKatex();
+            activeSubject = await StudyHub.loadSubjectData(slug);
+
+            document.getElementById('wb-title').textContent = activeSubject.title;
+            document.getElementById('wb-breadcrumb-name').textContent = activeSubject.title;
+            const formatsText = (activeSubject.observedFormats || []).map((m) => `${m}M`).join(', ');
+            document.getElementById('wb-subtitle').textContent = `${activeSubject.distinctPaperCount} past ${activeSubject.distinctPaperCount === 1 ? 'paper' : 'papers'} analyzed (${formatsText || 'Standard'}) • ${(activeSubject.branches || []).join(', ')}`;
+
+            const norm = StudyHub.computeNormalizedTopicWeights(activeSubject, { includeBacklogs: true });
+            selectedUnits = new Set(norm.units.map((u) => u.unit));
+            renderUnitChips(norm.units);
+
+            const defaultMarks = activeSubject.defaultTargetMarks || Math.max(...(activeSubject.observedFormats || [45])) || 45;
+            document.getElementById('custom-marks-input').value = defaultMarks;
+            highlightMarksPreset(defaultMarks);
+
+            switchWorkbenchTab('mock');
+            renderPatternsTab();
+            generateCurrentMock(false);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderUnitChips(units) {
+            const wrap = document.getElementById('unit-filter-chips');
+            wrap.innerHTML = units.map((u) => {
+                const active = selectedUnits.has(u.unit);
+                return `<button type="button" data-unit="${StudyHub.escapeHtml(u.unit)}" onclick="toggleUnitChip(this)"
+                    class="px-2.5 py-1 rounded-lg text-xs font-medium border transition-colors ${active ? 'border-primary bg-primary/10 text-primary font-semibold' : 'border-border-light dark:border-border-dark text-text-light-muted dark:text-text-dark-muted'}">
+                    ${StudyHub.escapeHtml(u.unit)} (${u.weightPct}%)
+                </button>`;
+            }).join('');
+        }
+
+        function toggleUnitChip(btn) {
+            const unit = btn.dataset.unit;
+            if (selectedUnits.has(unit)) {
+                if (selectedUnits.size === 1) return;
+                selectedUnits.delete(unit);
+            } else {
+                selectedUnits.add(unit);
+            }
+            const norm = StudyHub.computeNormalizedTopicWeights(activeSubject, { includeBacklogs: true });
+            renderUnitChips(norm.units);
+            generateCurrentMock(true);
+        }
+
+        function toggleAllUnits() {
+            const norm = StudyHub.computeNormalizedTopicWeights(activeSubject, { includeBacklogs: true });
+            selectedUnits = new Set(norm.units.map((u) => u.unit));
+            renderUnitChips(norm.units);
+            generateCurrentMock(true);
+        }
+
+        function switchWorkbenchTab(tab) {
+            const isMock = tab === 'mock';
+            document.getElementById('mock-panel').classList.toggle('hidden', !isMock);
+            document.getElementById('pattern-panel').classList.toggle('hidden', isMock);
+
+            document.getElementById('tab-btn-mock').className = isMock
+                ? 'px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-bg-light dark:bg-bg-dark text-text-light dark:text-text-dark shadow-sm transition-all inline-flex items-center justify-center gap-1.5 whitespace-nowrap'
+                : 'px-3 py-2 rounded-lg text-xs sm:text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-all inline-flex items-center justify-center gap-1.5 whitespace-nowrap';
+            document.getElementById('tab-btn-patterns').className = !isMock
+                ? 'px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-bg-light dark:bg-bg-dark text-text-light dark:text-text-dark shadow-sm transition-all inline-flex items-center justify-center gap-1.5 whitespace-nowrap'
+                : 'px-3 py-2 rounded-lg text-xs sm:text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-all inline-flex items-center justify-center gap-1.5 whitespace-nowrap';
+        }
+
+        function renderPatternsTab() {
+            if (!activeSubject) return;
+            const includeBacklogs = document.getElementById('pattern-include-backlogs').checked;
+            const norm = StudyHub.computeNormalizedTopicWeights(activeSubject, { includeBacklogs });
+
+            document.getElementById('pattern-units-bars').innerHTML = norm.units.map((u) => `
+                <div>
+                    <div class="flex items-start justify-between text-xs mb-1 gap-2">
+                        <span class="font-semibold min-w-0 break-words">${StudyHub.escapeHtml(u.unit)}</span>
+                        <span class="text-text-light-muted dark:text-text-dark-muted shrink-0">${u.weightPct}% &bull; ${u.appearances}/${u.totalPapers} exams</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-bg-light-tertiary dark:bg-bg-dark-tertiary overflow-hidden">
+                        <div class="h-full rounded-full bg-primary" style="width:${Math.min(100, Math.max(6, u.weightPct))}%"></div>
+                    </div>
+                </div>
+            `).join('') || '<p class="text-xs text-text-light-muted">No unit data available for this filter.</p>';
+
+            const repeated = (activeSubject.repeatedConcepts && activeSubject.repeatedConcepts.length)
+                ? activeSubject.repeatedConcepts
+                : norm.topics.slice(0, 6).map((t) => ({ concept: t.topic, seenInCount: t.appearances, outOfDistinct: t.totalPapers, notes: `${t.weightPct}% share` }));
+
+            document.getElementById('pattern-repeated-list').innerHTML = repeated.slice(0, 8).map((r) => `
+                <div class="py-2.5 first:pt-0 last:pb-0">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-semibold text-text-light dark:text-text-dark">${StudyHub.escapeHtml(r.concept)}</span>
+                        <span class="text-[11px] font-mono text-primary font-semibold shrink-0">${r.seenInCount}/${r.outOfDistinct || norm.analyzedCount}</span>
+                    </div>
+                    ${r.notes ? `<p class="text-[11px] text-text-light-muted dark:text-text-dark-muted mt-0.5">${StudyHub.escapeHtml(r.notes)}</p>` : ''}
+                </div>
+            `).join('');
+
+            document.getElementById('pattern-papers-list').innerHTML = (activeSubject.papers || []).map((p) => {
+                const paperMailto = buildPastPaperReportMailto(p);
+                return `
+                <div class="p-4 rounded-xl border border-border-light dark:border-border-dark bg-bg-light-secondary/50 dark:bg-bg-dark flex flex-col justify-between gap-3">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 text-xs mb-1">
+                            <span class="font-semibold text-primary">${StudyHub.escapeHtml(p.examType)}</span>
+                            <span class="text-text-light-muted dark:text-text-dark-muted font-mono">${p.maximumMarks}M ${p.durationMinutes ? `• ${p.durationMinutes}m` : ''}</span>
+                        </div>
+                        <h3 class="text-sm font-bold break-words">${StudyHub.escapeHtml(p.courseTitle || activeSubject.title)}</h3>
+                        <p class="text-xs text-text-light-muted dark:text-text-dark-muted mt-0.5 break-words">
+                            ${StudyHub.escapeHtml((p.branchesCovered || [p.branch]).join(', '))} &bull; ${StudyHub.escapeHtml(p.examDate || p.batch || '')} &bull; ${p.questions?.length || 0} Qs
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-2 pt-2 border-t border-border-light dark:border-border-dark">
+                        <button type="button"
+                            data-solution-file="${StudyHub.escapeHtml(p.representativeDriveId)}"
+                            data-solution-title="${StudyHub.escapeHtml(p.courseTitle || activeSubject.title)}"
+                            data-solution-code="${StudyHub.escapeHtml(p.courseCode || '')}"
+                            class="flex-1 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-semibold inline-flex items-center justify-center gap-1 transition-colors">
+                            <span class="material-symbols-outlined text-[15px]">psychology</span>
+                            View Solutions
+                        </button>
+                        <a href="https://drive.google.com/file/d/${StudyHub.escapeHtml(p.representativeDriveId)}/view" target="_blank" rel="noopener noreferrer"
+                            class="px-2.5 sm:px-3 py-1.5 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 text-xs font-semibold inline-flex items-center gap-1">
+                            <span class="material-symbols-outlined text-[15px]">open_in_new</span>
+                            PDF
+                        </a>
+                        <a href="${paperMailto}" title="Report an issue with this paper"
+                            class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-red-500/50 hover:text-red-500 text-text-light-muted dark:text-text-dark-muted transition-colors shrink-0">
+                            <span class="material-symbols-outlined text-[16px]">flag</span>
+                        </a>
+                    </div>
+                </div>
+            `;
+            }).join('');
+        }
+
+        function highlightMarksPreset(m) {
+            document.querySelectorAll('.marks-preset').forEach((b) => {
+                const active = b.textContent.trim() === `${m}M`;
+                b.className = active
+                    ? 'marks-preset px-2.5 py-1.5 rounded-lg text-xs font-bold border border-primary bg-primary text-white'
+                    : 'marks-preset px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-border-light dark:border-border-dark hover:border-primary/50';
+            });
+        }
+
+        function setTargetMarks(m) {
+            document.getElementById('custom-marks-input').value = m;
+            highlightMarksPreset(m);
+            generateCurrentMock(true);
+        }
+
+        function applyPresetMock(setNum) {
+            const highestObs = Math.max(...(activeSubject.observedFormats || [45]));
+            if (setNum === 1) {
+                document.getElementById('custom-marks-input').value = highestObs;
+                document.getElementById('mock-source-mode').value = 'hybrid';
+                document.getElementById('mock-difficulty').value = 'high-yield';
+                currentSeed = 101;
+            } else if (setNum === 2) {
+                document.getElementById('custom-marks-input').value = highestObs;
+                document.getElementById('mock-source-mode').value = 'hybrid';
+                document.getElementById('mock-difficulty').value = 'balanced';
+                currentSeed = 202;
+            } else {
+                const target = highestObs <= 45 ? 60 : highestObs;
+                document.getElementById('custom-marks-input').value = target;
+                document.getElementById('mock-source-mode').value = 'variants-only';
+                document.getElementById('mock-difficulty').value = 'hard';
+                currentSeed = 303;
+            }
+            highlightMarksPreset(Number(document.getElementById('custom-marks-input').value));
+            generateCurrentMock(true, `Set ${setNum}`);
+        }
+
+        function shuffleMock() {
+            currentSeed = Math.floor(Math.random() * 100000) + 1;
+            generateCurrentMock(true);
+        }
+
+        function generateCurrentMock(trackTelemetry = false, setName = null) {
+            if (!activeSubject) return;
+            const targetMarks = Number(document.getElementById('custom-marks-input').value) || 45;
+            highlightMarksPreset(targetMarks);
+            const sourceMode = document.getElementById('mock-source-mode').value;
+            const difficulty = document.getElementById('mock-difficulty').value;
+
+            examFinished = false;
+            currentMock = StudyHub.assembleAdaptiveMock(activeSubject, {
+                targetMarks,
+                selectedUnits: [...selectedUnits],
+                sourceMode,
+                difficulty,
+                includeBacklogs: true,
+                seed: currentSeed,
+                setTitle: setName ? `${activeSubject.title} — ${setName} (${targetMarks} Marks)` : null,
+            });
+
+            remainingSec = (currentMock.durationMinutes || 90) * 60;
+            stopTimer();
+            updateTimerDisplay();
+            renderMockSheet();
+
+            if (trackTelemetry) {
+                StudyHub.recordMockActivity(activeSubject.slug, 'generate');
+            }
+        }
+
+        function renderMockSheet() {
+            const wrap = document.getElementById('mock-sheet-wrap');
+            if (!currentMock || !currentMock.questions.length) {
+                wrap.innerHTML = `<div class="p-8 text-center text-sm text-text-light-muted">Not enough questions available for this filter combination. Try selecting more syllabus units under Options.</div>`;
+                return;
+            }
+
+            const isExam = simulatorMode === 'exam';
+            const hideAnswers = isExam && !examFinished;
+            const solKey = `mock:${currentMock.subjectSlug}:${currentMock.maximumMarks}`;
+            const obs = activeSubject.observedFormats || [];
+            const scalingNote = (obs.length > 0 && !obs.includes(currentMock.maximumMarks))
+                ? `Normalized by % weightage from ${obs.map((x) => `${x}M`).join(' / ')} archived papers to match ${currentMock.maximumMarks}M.`
+                : `Normalized across ${currentMock.analyzedPapers} historical papers (${obs.map((x) => `${x}M`).join(' / ') || `${currentMock.maximumMarks}M`}).`;
+
+            const sectionsSummary = currentMock.sections.map((s) =>
+                `<span class="inline-flex items-center gap-1.5 text-xs text-text-light-muted dark:text-text-dark-muted">
+                    <strong class="text-text-light dark:text-text-dark">${StudyHub.escapeHtml(s.name)}:</strong>
+                    <span>${StudyHub.escapeHtml(s.rule)} (${s.totalMarks}M)</span>
+                </span>`
+            ).join('<span class="hidden sm:inline text-border-light dark:text-border-dark">&bull;</span>');
+
+            const qCards = currentMock.questions.map((q) => {
+                const qMailto = buildMockReportMailto(q);
+                return `
+                <div class="mock-q-card py-5 first:pt-2 border-b last:border-b-0 border-border-light dark:border-border-dark space-y-3">
+                    <div class="flex items-start justify-between gap-2 sm:gap-3">
+                        <div class="flex flex-wrap items-center gap-2 text-xs text-text-light-muted dark:text-text-dark-muted min-w-0">
+                            <span class="px-2 py-0.5 rounded bg-text-light dark:bg-text-dark text-bg-light dark:text-bg-dark font-bold shrink-0">Q${q.qNo}</span>
+                            <span class="font-medium">${StudyHub.escapeHtml(q.part)}</span>
+                            <span>&bull;</span>
+                            <span class="break-words">${StudyHub.escapeHtml(q.unit)}</span>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <span class="text-xs font-bold text-primary whitespace-nowrap">[${q.marks} Marks]</span>
+                            <a href="${qMailto}" title="Report issue with Q${q.qNo}" class="no-print inline-flex items-center justify-center w-7 h-7 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/20 text-text-light-muted dark:text-text-dark-muted hover:text-red-500 dark:hover:text-red-400 transition-colors">
+                                <span class="material-symbols-outlined text-[15px]">flag</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="text-sm sm:text-[15px] font-medium leading-relaxed text-text-light dark:text-text-dark min-w-0 break-words">
+                        ${StudyHub.renderStudyMarkdown(q.questionText)}
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-text-light-muted dark:text-text-dark-muted">
+                        <span class="min-w-0 break-words">Source: ${StudyHub.escapeHtml(q.sourceLabel)}${q.scaleNote ? ` • ${StudyHub.escapeHtml(q.scaleNote)}` : ''}</span>
+                        ${isExam ? `
+                        <label class="no-print inline-flex items-center gap-1.5 font-semibold text-text-light dark:text-text-dark shrink-0">
+                            <span>Your Score:</span>
+                            <input type="number" min="0" max="${q.marks}" step="0.5" value="0" data-max-marks="${q.marks}" oninput="recalcSelfScore()"
+                                class="self-grade-input w-14 h-7 px-1.5 rounded border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark text-center text-xs font-bold" />
+                            <span>/ ${q.marks}</span>
+                        </label>` : ''}
+                    </div>
+
+                    <details class="mock-sol-block group rounded-xl border border-border-light dark:border-border-dark bg-bg-light-secondary/60 dark:bg-bg-dark ${hideAnswers ? 'hidden' : ''}" ${isExam && examFinished ? 'open' : ''}>
+                        <summary class="cursor-pointer select-none px-3.5 py-2 text-xs font-semibold text-primary flex items-center justify-between">
+                            <span class="inline-flex items-center gap-1.5">
+                                <span class="material-symbols-outlined text-[15px]">lightbulb</span>
+                                View Solution
+                            </span>
+                            <span class="material-symbols-outlined text-[16px] group-open:rotate-180 transition-transform">expand_more</span>
+                        </summary>
+                        <div class="px-3.5 sm:px-4 pb-4 pt-2 border-t border-border-light dark:border-border-dark space-y-2 min-w-0 break-words">
+                            ${StudyHub.renderStudyMarkdown(q.solutionMarkdown)}
+                            ${q.commonMistakes ? `<div class="p-2.5 rounded-lg bg-amber-50 dark:bg-amber-900/20 text-xs text-amber-900 dark:text-amber-200"><strong>Exam Tip:</strong> ${StudyHub.formatInlineText(q.commonMistakes)}</div>` : ''}
+                        </div>
+                    </details>
+                </div>
+            `;
+            }).join('');
+
+            const overallReportMailto = buildMockReportMailto(null);
+
+            wrap.innerHTML = `
+                <div class="pb-5 mb-4 border-b border-border-light dark:border-border-dark">
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-text-light-muted dark:text-text-dark-muted mb-2">
+                        <span>SIT Archive Mock Paper (Beta &bull; Unofficial Study Aid)</span>
+                        ${currentMock.codes?.length ? `<span class="font-mono">Codes: ${StudyHub.escapeHtml(currentMock.codes.join(', '))}</span>` : ''}
+                    </div>
+                    <h2 class="text-xl sm:text-2xl font-bold break-words">${StudyHub.escapeHtml(currentMock.title)}</h2>
+                    <div class="flex flex-wrap gap-x-5 gap-y-1 text-xs sm:text-sm mt-2 text-text-light-muted dark:text-text-dark-muted">
+                        <span>Max Marks: <strong class="text-text-light dark:text-text-dark">${currentMock.maximumMarks}</strong></span>
+                        <span>Duration: <strong class="text-text-light dark:text-text-dark">${currentMock.durationMinutes} min</strong></span>
+                        <span>Questions: <strong class="text-text-light dark:text-text-dark">${currentMock.questions.length}</strong></span>
+                    </div>
+                    <p class="text-xs text-text-light-muted dark:text-text-dark-muted mt-2">${StudyHub.escapeHtml(scalingNote)}</p>
+                    <div class="mt-3 pt-3 border-t border-border-light/60 dark:border-border-dark/60 flex flex-wrap gap-x-3 gap-y-1">${sectionsSummary}</div>
+                    ${currentMock.usedCrossUnitFallback ? `<p class="mt-2 text-xs text-amber-600 dark:text-amber-400">Note: Selected units had fewer questions than ${currentMock.maximumMarks}M slots, so complementary syllabus units were included.</p>` : ''}
+                </div>
+                <div>${qCards}</div>
+                <div class="no-print mt-4 pt-4 border-t border-border-light dark:border-border-dark flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+                    <span class="text-text-light-muted dark:text-text-dark-muted">Spotted a calculation error, typo, or unclear step in this mock?</span>
+                    <a href="${overallReportMailto}" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg border border-red-200 dark:border-red-900/50 bg-red-50/70 dark:bg-red-900/20 text-red-600 dark:text-red-400 hover:bg-red-100 dark:hover:bg-red-900/30 font-semibold transition-colors whitespace-nowrap shrink-0">
+                        <span class="material-symbols-outlined text-[15px]">flag</span>
+                        Report Issue via Email
+                    </a>
+                </div>
+            `;
+            recalcSelfScore();
+        }
+
+        function setSimulatorMode(mode) {
+            simulatorMode = mode;
+            const isExam = mode === 'exam';
+            document.getElementById('mode-study-btn').className = !isExam
+                ? 'px-2.5 py-1 rounded-md text-xs font-semibold bg-primary text-white'
+                : 'px-2.5 py-1 rounded-md text-xs font-medium text-text-light-muted dark:text-text-dark-muted';
+            document.getElementById('mode-exam-btn').className = isExam
+                ? 'px-2.5 py-1 rounded-md text-xs font-semibold bg-primary text-white'
+                : 'px-2.5 py-1 rounded-md text-xs font-medium text-text-light-muted dark:text-text-dark-muted';
+            document.getElementById('timer-widget').classList.toggle('hidden', !isExam);
+            document.getElementById('exam-score-pill').classList.toggle('hidden', !isExam);
+            renderMockSheet();
+        }
+
+        function updateTimerDisplay() {
+            const h = String(Math.floor(remainingSec / 3600)).padStart(2, '0');
+            const m = String(Math.floor((remainingSec % 3600) / 60)).padStart(2, '0');
+            const s = String(remainingSec % 60).padStart(2, '0');
+            const el = document.getElementById('timer-display');
+            if (el) el.textContent = `${h}:${m}:${s}`;
+        }
+
+        function stopTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            timerInterval = null;
+            timerRunning = false;
+            const btn = document.getElementById('timer-toggle-btn');
+            if (btn) btn.textContent = 'Start';
+        }
+
+        function toggleExamTimer() {
+            if (timerRunning) {
+                stopTimer();
+                return;
+            }
+            timerRunning = true;
+            document.getElementById('timer-toggle-btn').textContent = 'Pause';
+            timerInterval = setInterval(() => {
+                if (remainingSec <= 1) {
+                    remainingSec = 0;
+                    updateTimerDisplay();
+                    finishExamEarly();
+                    return;
+                }
+                remainingSec--;
+                updateTimerDisplay();
+            }, 1000);
+        }
+
+        function finishExamEarly() {
+            stopTimer();
+            examFinished = true;
+            renderMockSheet();
+            if (activeSubject) {
+                StudyHub.recordMockActivity(activeSubject.slug, 'complete');
+            }
+        }
+
+        function recalcSelfScore() {
+            const inputs = document.querySelectorAll('.self-grade-input');
+            let scored = 0;
+            const total = currentMock ? currentMock.maximumMarks : 0;
+            inputs.forEach((inp) => {
+                const max = Number(inp.dataset.maxMarks) || 0;
+                const val = Math.max(0, Math.min(max, Number(inp.value) || 0));
+                scored += val;
+            });
+            const pct = total > 0 ? Math.round((scored / total) * 100) : 0;
+            const el = document.getElementById('self-score-val');
+            if (el) el.textContent = `${scored} / ${total} (${pct}%)`;
+        }
+
+        function printMock(questionsOnly) {
+            document.body.classList.toggle('print-questions-only', !!questionsOnly);
+            if (!questionsOnly) {
+                document.querySelectorAll('.mock-sol-block').forEach((d) => {
+                    d.classList.remove('hidden');
+                    d.setAttribute('open', 'open');
+                });
+            }
+            window.print();
+            document.body.classList.remove('print-questions-only');
+        }
+
+        function buildMockReportMailto(question) {
+            if (!currentMock || !activeSubject) return 'mailto:students.sit.archive@gmail.com';
+            const codesStr = (currentMock.codes || []).join(', ') || 'N/A';
+            const modeLabel = simulatorMode === 'exam' ? 'Timed Exam' : 'Study Mode';
+            const sourceLabel = document.getElementById('mock-source-mode')?.value || 'hybrid';
+            const diffLabel = document.getElementById('mock-difficulty')?.value || 'balanced';
+            const cleanText = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+
+            if (question) {
+                const qSnippet = cleanText(question.questionText).slice(0, 180);
+                const subject = encodeURIComponent(`SIT Archive - Mock Question Issue: ${activeSubject.title} (Q${question.qNo})`);
+                const body = encodeURIComponent(
+`Hi SIT Archive Team,
+
+I would like to report an issue with a Mock Paper question:
+
+📚 Subject: ${activeSubject.title} (${codesStr})
+📝 Mock Paper: ${currentMock.title}
+🎯 Config: ${currentMock.maximumMarks} Marks • ${currentMock.durationMinutes} min • ${modeLabel} • Seed #${currentSeed}
+❓ Question: Q${question.qNo} (${question.part}, ${question.marks} Marks)
+📖 Unit / Topic: ${question.unit}${question.topic ? ` — ${question.topic}` : ''}
+📌 Source PYQ: ${question.sourceLabel || 'Practice Variant'}
+🔗 Page: ${window.location.href}
+📄 Question Preview: ${qSnippet}${qSnippet.length >= 180 ? '...' : ''}
+
+🔴 Issue Description:
+[Please describe what looks wrong here - e.g., wrong calculation, final answer mismatch, typo, marks mismatch, or unclear diagram]
+
+Thank you!`
+                );
+                return `mailto:students.sit.archive@gmail.com?subject=${subject}&body=${body}`;
+            }
+
+            const qSummary = (currentMock.questions || [])
+                .slice(0, 16)
+                .map((q) => `Q${q.qNo} (${q.marks}M): ${q.topic || q.unit} [${q.sourceLabel || 'Mock'}]`)
+                .join('\n');
+
+            const subject = encodeURIComponent(`SIT Archive - Mock Paper Issue: ${currentMock.title} (${currentMock.maximumMarks}M)`);
+            const body = encodeURIComponent(
+`Hi SIT Archive Team,
+
+I would like to report an issue with the following Mock Paper:
+
+📚 Subject: ${activeSubject.title} (${codesStr})
+📝 Mock Paper: ${currentMock.title}
+🎯 Config: ${currentMock.maximumMarks} Marks • ${currentMock.durationMinutes} min • ${modeLabel}
+⚙️ Settings: Seed #${currentSeed} • Source: ${sourceLabel} • Emphasis: ${diffLabel}
+📌 Page: ${window.location.href}
+
+📋 Questions in this Set:
+${qSummary}
+
+🔴 Affected Question # & Issue Description:
+[Please state Question # (e.g., Q3) and describe the issue - e.g., wrong answer, math error, missing step, typo]
+
+Thank you!`
+            );
+            return `mailto:students.sit.archive@gmail.com?subject=${subject}&body=${body}`;
+        }
+
+        function buildPastPaperReportMailto(paper) {
+            const subTitle = activeSubject?.title || 'SIT Archive';
+            const title = paper?.courseTitle || subTitle;
+            const code = paper?.courseCode || 'N/A';
+            const driveLink = paper?.representativeDriveId ? `https://drive.google.com/file/d/${paper.representativeDriveId}/view` : 'N/A';
+            const subject = encodeURIComponent(`SIT Archive - Report Issue: ${title} (${code})`);
+            const body = encodeURIComponent(
+`Hi SIT Archive Team,
+
+I would like to report an issue with the following paper/solution:
+
+📚 Subject: ${subTitle}
+📄 Paper: ${title}
+📝 Code: ${code}
+📌 Exam: ${paper?.examType || 'N/A'} (${paper?.maximumMarks || '?'} Marks • ${paper?.examDate || paper?.batch || 'N/A'})
+🔗 Drive PDF: ${driveLink}
+
+🔴 Issue Description:
+[Please describe the issue here - e.g., wrong paper/solution step, math error, missing diagram, typo]
+
+Thank you!`
+            );
+            return `mailto:students.sit.archive@gmail.com?subject=${subject}&body=${body}`;
+        }
+
+        function updateToggleIcon(isDark) {
+            const icon = document.getElementById('theme-icon');
+            const iconMobile = document.getElementById('theme-icon-mobile');
+            if (icon) icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+            if (iconMobile) iconMobile.textContent = isDark ? 'light_mode' : 'dark_mode';
+        }
+
+        document.addEventListener('DOMContentLoaded', initMocksPage);
+    </script>
+
+    <script src="js/auth.js?v=2"></script>
+    <script src="js/nav-auth.js?v=2"></script>
+    <script src="js/animations.js?v=2"></script>
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("/sw.js").catch(err => console.log("SW registration failed", err));
+            });
+        }
+    </script>
+</body>
+
+</html>

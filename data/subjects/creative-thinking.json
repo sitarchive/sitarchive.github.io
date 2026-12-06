@@ -1,0 +1,400 @@
+{
+  "slug": "creative-thinking",
+  "title": "Creative Thinking",
+  "branches": [
+    "AIML",
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707240208",
+    "T6873"
+  ],
+  "distinctPaperCount": 3,
+  "totalFileRefs": 3,
+  "observedFormats": [
+    10
+  ],
+  "defaultTargetMarks": 10,
+  "overview": "Creative Thinking at SIT Hyderabad (Sem II across CSE, AIML, and CST) emphasizes applied design innovation through Edward de Bono's Six Thinking Hats, Daniel Pink's Conceptual Age six aptitudes (Design, Story, Symphony, Empathy, Play, Meaning), lateral problem-solving that challenges conventions, and Biomimicry (nature-inspired engineering). Across the 10-mark Unit Tests, Six Thinking Hats product ideation, biomimicry case designs, and non-traditional strategy framing dominate CSE and AIML papers while CST tests Conceptual Age theory.",
+  "units": [
+    {
+      "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+      "summary": "Covers the role of creativity in engineering innovation, divergent vs. convergent thinking, ideation tools (brainstorming, mind mapping, SCAMPER), and Edward de Bono's Six Thinking Hats parallel thinking framework.",
+      "keyFormulas": [
+        "Six Thinking Hats: White (Facts/Data) | Red (Emotions/Intuition) | Black (Risks/Caution) | Yellow (Benefits/Optimism) | Green (Creativity/Alternatives) | Blue (Process/Control)",
+        "SCAMPER Checklist: Substitute, Combine, Adapt, Modify/Magnify, Put to another use, Eliminate, Reverse",
+        "Engineering Design Cycle: Empathize / Define -> Diverge (Ideate) -> Converge (Evaluate) -> Prototype -> Test"
+      ]
+    },
+    {
+      "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+      "summary": "Covers Daniel Pink's Conceptual Age shift from purely left-brain analytical tasks to six right-brain aptitudes (Design, Story, Symphony, Empathy, Play, Meaning) and lateral thinking techniques for challenging conventional assumptions.",
+      "keyFormulas": [
+        "Six Conceptual Age Aptitudes (Daniel Pink): Design + Story + Symphony + Empathy + Play + Meaning",
+        "Lateral Thinking Shift: Identify Dominant Convention -> Challenge/Reverse Assumptions -> Provoke Alternatives (PO) -> Synthesize Unexpected Strategy"
+      ]
+    },
+    {
+      "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+      "summary": "Covers bio-inspired engineering using the Biomimicry Design Spiral: studying biological mechanisms (lotus leaf superhydrophobicity, shark skin micro-riblets, natural enclosures, ecosystem thermoregulation) and abstracting them into sustainable, functional human products.",
+      "keyFormulas": [
+        "Biomimicry Design Spiral: Identify Challenge -> Biologize Function -> Discover Natural Models -> Abstract Principle -> Emulate & Evaluate",
+        "Lotus Effect: Hierarchical micro-papillae + hydrophobic epicuticular wax -> Contact angle > 150° (self-cleaning)",
+        "Sharklet Pattern: Diamond-shaped micro-riblets disrupt microbial attachment without toxic biocides"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Biomimicry & Nature-Inspired Product Design",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested twice in both CSE and AIML papers (2M micro-surface coating/material + 3M sustainable packaging or urban heat ecosystem mapping). Expect tabular mapping from biological mechanism to engineering feature.",
+      "tier": "short"
+    },
+    {
+      "concept": "Edward de Bono's Six Thinking Hats for Smart Products",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Appears as a 3M applied question in both CSE (smart backpack) and AIML (smart jacket), requiring concrete product ideas from at least three distinct hat perspectives.",
+      "tier": "short"
+    },
+    {
+      "concept": "Challenging Conventions & Lateral Strategy Design",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Appears identically as a 2M CO2 prompt in CSE and AIML ('lone warrior vs. massive crowd' movie action scene), testing assumption reversal and step-by-step creative methodology.",
+      "tier": "short"
+    },
+    {
+      "concept": "Conceptual Age & Six Essential Aptitudes (Design, Story, Symphony, Empathy, Play, Meaning)",
+      "seenInCount": 1,
+      "outOfDistinct": 3,
+      "notes": "Forms the core of the CST paper (2M Story + 3M Six Aptitudes alongside 5M engineering creativity), testing Daniel Pink's A Whole New Mind framework.",
+      "tier": "short"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "creative-thinking_c1",
+      "representativeDriveId": "1bnO2x2pacyk8EuoxS7wMC2xQ24FpU3Pk",
+      "driveIds": [
+        "1bnO2x2pacyk8EuoxS7wMC2xQ24FpU3Pk"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Critical Thinking",
+      "courseCode": "T6873",
+      "examDate": "2025-03-21",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+          "topic": "Biomimicry & Lotus Effect Material",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Consider how lotus leaves remain impeccably clean even when immersed in muddy water, as water droplets roll off, taking dirt along with them. As a product designer, you're challenged to create a new type of building material that repels water and resists dirt accumulation. Describe what creative thinking skills needed to design he product.",
+          "solutionMarkdown": "### 1. Biological Insight (The Lotus Effect)\nLotus leaves achieve superhydrophobicity (water contact angle $> 150^\\circ$) through a **two-tier structure**: microscopic bumps (papillae) coated with hydrophobic nano-scale wax crystals. Water droplets bead up and roll off, picking up surface dirt.\n\n### 2. Creative Thinking Skills Needed to Design the Building Material\n1. **Keen Observation & Curiosity:** Noticing natural self-cleaning phenomena in muddy environments and asking *'how can a rigid wall imitate a living leaf?'*\n2. **Analogical / Biomimetic Thinking:** Abstracting the principle of micro-roughness + low surface energy from botany into materials science (e.g., $\\text{SiO}_2$/$\\text{TiO}_2$ nanoparticle exterior paints or textured concrete cladding).\n3. **Divergent Thinking (Ideation):** Brainstorming multiple embodiment options—self-cleaning facade coatings, hydrophobic glass tiles, or micro-textured roof panels—without premature filtering.\n4. **Convergent Thinking & Critical Evaluation:** Filtering ideas against real building constraints: UV durability, abrasion resistance, cost per square meter, and rainwater runoff safety.\n5. **Iterative Experimentation & Prototyping:** Testing droplet roll-off angles and dust-wash simulations across micro-texture prototypes.\n\n**Final Answer:** Designing a lotus-inspired self-cleaning building material requires observation/curiosity, biomimetic analogical thinking, divergent ideation across coatings/textures, convergent constraint evaluation (durability/cost), and iterative prototyping.",
+          "commonMistakes": "Connect each named creative thinking skill explicitly to the lotus-inspired building material rather than listing generic soft skills."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+          "topic": "Challenging Conventions & Lateral Strategy",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "You are directing an action scene for a movie where a lone warrior must battle a massive crowd. Instead of traditional combat, you decide to challenge conventions and design an unexpected strategy. Describe your creative thinking approach and steps involved. (This question may or may not be inspired by RRR 😄.)",
+          "solutionMarkdown": "### 1. Creative Thinking Approach: Lateral Thinking & Assumption Reversal\nRather than matching brute force with brute force, the director uses **assumption challenging**, **environment reframing**, and **storytelling** to transform the crowd's numerical advantage into a liability.\n\n### 2. Step-by-Step Creative Process\n1. **Identify Conventional Clichés:** Standard scenes rely on sequential 1-vs-1 fistfights where attackers wait politely in turns.\n2. **Challenge Core Assumptions:** Ask: *'Does the warrior have to physically defeat everyone?'* and *'Can the environment, momentum, or crowd psychology do the work instead?'*\n3. **Divergent Brainstorming (SCAMPER / Environment Mapping):**\n   - *Terrain bottleneck:* Lure the crowd onto a narrow bridge, slippery mud slope, or scaffolding so only 1–2 pursuers can engage at once.\n   - *Psychological diversion:* Use smoke, fire, mirrors, or captured symbols/alarms to trigger panic and turn crowd density into self-blocking chaos.\n   - *Chain-reaction physics:* Cut a single support rope, overturn barrels, or redirect water/dust to neutralize dozens in one strategic move.\n4. **Select & Storyboard (Convergent Step):** Combine a narrow chokepoint + released flood/smoke screen + target extraction so the warrior achieves the goal using wit and physics.\n\n**Final Answer:** By applying lateral thinking—identifying combat clichés, reversing force assumptions, brainstorming terrain/psychological chain reactions, and storyboarding a chokepoint + diversion strategy—the lone warrior outsmarts the crowd instead of fighting linearly.",
+          "commonMistakes": "Do not just narrate a cool fight move; explicitly explain the creative thinking steps (challenging assumptions, diverging, selecting)."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+          "topic": "Bio-Inspired Sustainable Packaging",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "You are part of a design team tasked with developing a sustainable packaging solution for a new product. To spark your creativity, you decided to consider how living organisms naturally protect and enclose themselves.\n\nIdentify three examples from nature where protection or packaging is achieved in unique ways, and describe the strategies they use.\nPresent your data on how these natural strategies can inspire your packaging design. Highlight the key features and potential benefits of your innovative solution.",
+          "solutionMarkdown": "### 1. Three Natural Packaging Examples & Bio-Inspired Translation\n| Natural Organism / Structure | Natural Protection Strategy | Translation to Sustainable Packaging Design |\n| :--- | :--- | :--- |\n| **1. Coconut Fruit (Husk + Shell)** | Multi-layer gradient defense: fibrous spongy mesocarp absorbs impact drops while hard lignified endocarp resists puncture. | **Dual-layer molded mycelium/coir cradle:** outer fibrous bio-foam absorbs shock during shipping; thin compressed bio-cellulose shell prevents crushing. |\n| **2. Beehive Honeycomb** | Repeating hexagonal lattice maximizes internal volume and compressive strength using minimum wall material. | **Hexagonal corrugated kraft-paper inserts** replace expanded polystyrene (EPS) foam while supporting heavy stacking loads. |\n| **3. Pomegranate / Pea Pod** | Compartmentalized tension membranes cradle delicate seeds individually, and pods split cleanly along natural seams without tools. | **Molded pulp micro-compartments + tear-tab seam** that cushions fragile electronics/glassware without tape, glue, or plastic bubble wrap. |\n\n### 2. Key Features & Potential Benefits of the Innovative Solution\n- **Key Features:** Glue-free origami hexagonal pulp shell, coconut-coir/mycelium shock-absorbing corner bumpers, and single-pull tear-seam opening.\n- **Environmental Benefits:** $100\\%$ home-compostable and plastic-free (eliminates EPS thermocol waste).\n- **Operational Benefits:** Up to $30\\%$ lighter shipping weight, flat-pack storage efficiency, and lower damage rates due to multi-axis impact absorption.\n\n**Final Answer:** Combining coconut multi-layer cushioning, honeycomb hexagonal strength-to-weight geometry, and pea-pod compartmentalized tear-seams yields a glue-free, biodegradable, shock-resistant packaging system.",
+          "commonMistakes": "Include *three* distinct natural examples with clear mapping from biological strategy to packaging feature and benefit."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+          "topic": "Six Thinking Hats Smart Backpack",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "You are designing a smart backpack that not only carries your books but also helps you stay organized, tracks your daily schedule, and reminds you of important deadlines. Apply the Six Thinking Hats technique to suggest ideas from at least three different perspectives.",
+          "solutionMarkdown": "Applying **Edward de Bono's Six Thinking Hats** to the smart student backpack (covering four complementary perspectives to exceed the minimum three):\n\n| Thinking Hat | Perspective Focus | Suggested Ideas & Design Decisions |\n| :--- | :--- | :--- |\n| **White Hat** *(Facts & Information)* | Objective specs & user data | Average student carry load ($4\\text{--}6\\text{ kg}$), typical 15-inch laptop + 3 textbooks dimensions, daily timetable data synced via university calendar APIs, and required battery runtime ($\\ge 7\\text{ days}$). |\n| **Green Hat** *(Creativity & Innovation)* | Novel product features | Add RFID/NFC pocket tags that automatically verify *'Lab Coat & Calculator packed for Tuesday's 10 AM lab'* and flash a gentle LED handle indicator by the door; integrate a small solar flap to trickle-charge the reminder module. |\n| **Black Hat** *(Caution & Risks)* | Potential flaws & mitigations | Risks include rain/water damage to electronics, added battery weight, and annoying audio alarms inside quiet classrooms. Mitigation: IPX4 waterproofing, ultra-light e-ink strap display + silent haptic vibration alerts instead of beeps. |\n| **Yellow Hat** *(Benefits & Value)* | Positive outcomes & feasibility | Eliminates forgotten assignments/ID cards, cuts morning rush stress, distributes weight ergonomically, and improves academic punctuality. |\n\n**Final Answer:** Using White (specs/load data), Green (RFID checklist & solar trickle-charge), Black (waterproofing & silent haptic strap alerts), and Yellow (reduced stress & punctuality) Hats produces a practical, student-friendly smart backpack.",
+          "commonMistakes": "Clearly label each hat color and keep each perspective strictly aligned with its role (e.g., Black = risks, Green = creative ideas, White = facts)."
+        }
+      ]
+    },
+    {
+      "clusterId": "creative-thinking_c2",
+      "representativeDriveId": "1EJ1CGbkqjH7XrLWM0WI7xJQbURGyIHBi",
+      "driveIds": [
+        "1EJ1CGbkqjH7XrLWM0WI7xJQbURGyIHBi"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Creative Thinking",
+      "courseCode": "T6873",
+      "examDate": "2025-03-21",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+          "topic": "Biomimicry & Shark Skin Coating",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Consider how shark skin, with its microscopic ridges, naturally deters the buildup of algae and bacteria. As a product designer, you're challenged to create an innovative hospital surface coating that minimizes infection risks by repelling harmful microbes. Describe the creative thinking skills and processes you would use to design this product, and illustrate your approach using appropriate tools.",
+          "solutionMarkdown": "### 1. Creative Thinking Skills & Biomimicry Process\n1. **Observation & Curiosity (Discover):** Recognizing that shark dermal denticles prevent biofouling *physically* via micro-topography rather than toxic chemicals.\n2. **Analogical Thinking (Abstract):** Translating the riblet geometry (diamond micro-ridges spaced smaller than bacterial cell width) to hospital high-touch surfaces (bed rails, door handles, tray tables).\n3. **Divergent & Convergent Thinking (Ideate & Evaluate):** Generating multiple surface fabrication methods and filtering for hospital-grade durability, wipe-cleanability, and non-toxicity.\n\n### 2. Creative Tools Used to Illustrate the Approach\n- **Mind Mapping:** Branching out from central node *'Anti-Microbial Surface'* into *Physical Topography (Sharklet film)*, *Target Surfaces (ICU rails, switches)*, and *Constraints (alcohol-wipe resistance, cost)*.\n- **SCAMPER Application:** *Substitute* toxic chemical sprays with micro-patterned silicone/polymer adhesive films; *Combine* micro-ridges with easy-peel replaceable sheets for hospital bedrails.\n- **Biomimicry Design Spiral / Prototyping:** Fabricating micro-molded polymer strips and testing bacterial colony adhesion against smooth control surfaces.\n\n**Final Answer:** Combining biomimetic observation, analogical transfer, and divergent-convergent filtering with tools like Mind Mapping, SCAMPER, and the Biomimicry Design Spiral yields a non-toxic, micro-ridged adhesive hospital film.",
+          "commonMistakes": "Note that the question specifically asks for both *skills/processes* AND *appropriate tools* (such as Mind Mapping, SCAMPER, or Design Spiral)."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+          "topic": "Challenging Conventions & Lateral Strategy",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "You are directing an action scene for a movie where a lone warrior must battle a massive crowd. Instead of traditional combat, you decide to challenge conventions and design an unexpected strategy. Describe your creative approach. (This question may or may not be inspired by RRR 😄)",
+          "solutionMarkdown": "### Creative Approach: Assumption Reversal & Lateral Thinking\nTraditional action choreography treats a crowd fight as sequential physical brawling. Challenging that convention shifts the objective from **defeating every opponent by strength** to **disrupting coordination and exploiting environment + psychology**.\n\n### Key Steps & Unexpected Strategy\n1. **Deconstruct & Challenge Assumptions:** Question why the battle must happen in an open space and why the crowd stays united.\n2. **Environmental Reframing:** Move the encounter to a tight vertical bottleneck (scaffolded tower, rope bridge, or burning courtyard) that neutralizes numerical superiority.\n3. **Force Multiplication & Diversion:** Use stealth triggers—cutting a single weight-bearing cable, igniting dry dust/oil for visual cover, or releasing startled animals/gates—to fracture crowd momentum in seconds.\n4. **Visual Storytelling:** Emphasize anticipation, clever timing, and cinematic tension rather than repetitive punches.\n\n**Final Answer:** Using lateral assumption-reversal, the strategy replaces brute-force brawling with chokepoint positioning, environmental chain reactions, and psychological disruption.",
+          "commonMistakes": "Explain the underlying creative methodology (challenging assumptions, lateral thinking) rather than writing only a movie plot summary."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+          "topic": "Six Thinking Hats Smart Jacket",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "You are directing a product design challenge for a smart jacket that does much more than keep you warm—it adapts to changing weather, monitors your vital signs, and even provides power to your devices on the go. Apply the Six Thinking Hats technique to generate innovative ideas from at least three different perspectives.",
+          "solutionMarkdown": "Applying **Edward de Bono's Six Thinking Hats** to the smart adaptive jacket (demonstrating four clear perspectives):\n\n| Thinking Hat | Perspective Focus | Innovative Ideas for the Smart Jacket |\n| :--- | :--- | :--- |\n| **White Hat** *(Data & Facts)* | Technical specs & needs | Target operating range ($-10^\\circ\\text{C}$ to $+30^\\circ\\text{C}$), vital sensors needed (heart rate, skin temperature, $\\text{SpO}_2$), and lightweight flexible Li-Po battery sizing ($5{,}000\\text{ mAh}$). |\n| **Green Hat** *(Creative Ideas)* | Novel mechanisms | Embed phase-change lining + automatic micro-vents that open when skin humidity spikes; weave flexible solar threads into the shoulders and kinetic piezoelectric strips at elbows to top up USB-C device power. |\n| **Black Hat** *(Risks & Caution)* | Safety & usability flaws | Washing damage to sensors, overheating heating-coils, and bulkiness. Mitigation: snap-out waterproof battery pod, auto thermal cutoff at $42^\\circ\\text{C}$, and machine-washable conductive yarn. |\n| **Yellow Hat** *(Benefits & Optimism)* | Value proposition | Ideal for trekkers, cyclists, and emergency responders—prevents hypothermia/heat exhaustion and eliminates dead phones during travel. |\n\n**Final Answer:** Applying White, Green, Black, and Yellow Hats produces a smart jacket featuring phase-change thermoregulation, textile energy harvesting, snap-out washable electronics, and automatic thermal safety cutoffs.",
+          "commonMistakes": "Do not forget the power-generation and vital-monitoring requirements from the prompt when detailing the Green and Black Hat ideas."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+          "topic": "Ecosystem Thermoregulation & Urban Heat",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Your city is facing a serious urban heat challenge, and you are leading a brainstorming session to develop creative solutions. To inspire your team, you decided to look to natural ecosystems and how they naturally regulate temperature.\n\nSelect different ecosystems (for example, forests, wetlands, or deserts) and find how they manage heat and maintain balance.\nPresent you data that maps out the essential elements and processes of these ecosystems, and show how these ideas could translate into practical strategies to reduce urban heat in your community.",
+          "solutionMarkdown": "### Ecosystem-to-City Thermoregulation Mapping\n| Natural Ecosystem | Key Elements | Natural Heat-Management Process | Practical Urban Heat-Reduction Strategy |\n| :--- | :--- | :--- | :--- |\n| **1. Forest Ecosystem** | Multi-layered canopy, broad leaves, dark organic soil | **Shading & Evapotranspiration:** Upper canopy intercepts solar radiation before it hits ground; leaf stomata release water vapor, cooling ambient air. | Create **Miyawaki mini-forests**, shaded tree-lined walkways, and multi-tier vertical green facades on heat-absorbing concrete buildings. |\n| **2. Wetland Ecosystem** | Standing water, aquatic reeds, permeable soil | **High Thermal Mass & Evaporative Cooling:** Water absorbs daytime heat slowly and releases latent cooling via surface evaporation and breeze channels. | Restore **urban lakes/bioswales**, install permeable sponge-pavements to retain rainwater, and build shaded cooling mist plazas along wind corridors. |\n| **3. Desert Ecosystem** | Light-colored sand/rocks, ribbed cacti, nocturnal cooling | **High Albedo & Self-Shading:** Pale surfaces reflect solar energy; pleated cactus ribs self-shade and store water internally without overheating. | Mandate **high-albedo cool roofs/pavements** (reflective white/mineral coatings) and ribbed, self-shading architectural facades. |\n\n### Community Implementation Impact\nCombining **canopy shade (forests)**, **water-retaining permeable corridors (wetlands)**, and **reflective self-shading surfaces (deserts)** lowers neighborhood surface temperatures by $3\\text{--}7^\\circ\\text{C}$ and reduces peak summer energy demand.\n\n**Final Answer:** Mapping forest evapotranspiration/shading, wetland evaporative cooling/permeability, and desert high-albedo/self-shading structures yields practical urban strategies: green corridors, permeable bioswales, and reflective cool-roof building codes.",
+          "commonMistakes": "Explicitly map *elements -> natural process -> practical urban strategy* for at least two to three distinct ecosystems."
+        }
+      ]
+    },
+    {
+      "clusterId": "creative-thinking_c3",
+      "representativeDriveId": "1llpB5Ugiq2otfqNelhzYDQLh_4Y7aFg9",
+      "driveIds": [
+        "1llpB5Ugiq2otfqNelhzYDQLh_4Y7aFg9"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Creative Thinking",
+      "courseCode": "0707240208",
+      "examDate": "2025-03-21",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1a",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+          "topic": "Creativity Applied in Engineering",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "How is creativity applied in engineering? Provide two examples.",
+          "solutionMarkdown": "### Application of Creativity in Engineering\nIn engineering, creativity translates scientific principles into novel, practical, cost-effective solutions under strict constraints (budget, safety, materials, sustainability). Rather than following fixed formulas, engineers reframe problems, combine ideas from unrelated fields, and prototype unconventional mechanisms.\n\n### Two Real-World Engineering Examples\n1. **Shinkansen Bullet Train Nose (Biomimicry in Aerospace/Rail):** Engineer Eiji Nakatsu modeled the train's front nose after a **kingfisher's beak**, eliminating sonic tunnel booms while reducing aerodynamic drag and electricity use by $15\\%$.\n2. **Foldable / Reusable SpaceX Rocket Boosters:** Instead of discarding expensive launch stages into the ocean, engineers creatively combined supersonic retro-propulsion, grid fins, and autonomous guidance to land boosters upright for reuse.\n\n**Final Answer:** Engineering applies creativity to overcome physical and cost constraints through cross-disciplinary synthesis, exemplified by the kingfisher-inspired Shinkansen nose and reusable self-landing rocket boosters.",
+          "commonMistakes": "Give concrete engineering systems (with the constraint solved) rather than vague art/painting examples."
+        },
+        {
+          "qNo": "1b",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+          "topic": "Story Skill in Conceptual Age",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Why is \"story\" considered an essential skill in the Conceptual Age?",
+          "solutionMarkdown": "### Importance of 'Story' in the Conceptual Age (Daniel Pink)\nIn the Information Age, raw facts and data were scarce and valuable. In the **Conceptual Age**, data and facts are abundant and instantly searchable, so competitive advantage shifts to **contextualizing information into emotionally resonant narratives**.\n\n1. **Meaning & Recall:** Humans remember stories far better than raw spreadsheets; story gives facts emotional context and memorability.\n2. **User-Centered Innovation:** Engineers and designers use user-journey storytelling to understand *why* a customer needs a product before writing specifications.\n3. **Persuasion & Collaboration:** Pitching technical ideas to investors, teammates, or clients requires crafting a clear problem-solution arc rather than listing isolated specifications.\n\n**Final Answer:** Story is essential in the Conceptual Age because abundant facts alone no longer persuade or differentiate—narrative transforms raw data into emotional meaning, user empathy, and compelling communication.",
+          "commonMistakes": "Tie 'Story' directly to Daniel Pink's transition from the Information Age (raw facts) to the Conceptual Age (context and emotion)."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+          "topic": "Creativity in Engineering Problem-Solving",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the role of creativity in engineering and problem-solving, with examples from real-life engineering challenges.",
+          "solutionMarkdown": "### Role of Creativity in Engineering Problem-Solving\n1. **Reframing Root Problems:** Creativity prevents engineers from solving the wrong symptom by questioning assumptions and redefining constraints.\n2. **Bridging Constraints (Cost, Scale, Sustainability):** When off-the-shelf components fail, divergent thinking generates alternative materials, architectures, or workflows.\n3. **Cross-Domain Transfer:** Borrowing mechanisms from nature, medicine, or everyday mechanics leads to breakthrough innovations.\n\n### Real-Life Engineering Challenge Examples\n- **Challenge 1 — Zero-Electricity Rural Vaccine Cooling:** *Problem:* Rural clinics lack reliable grid power for cold chains. *Creative Solution:* **Phase-change solar direct-drive refrigerators** store cold energy in ice banks rather than fragile chemical batteries.\n- **Challenge 2 — High-Rise Wind Resonance (Taipei 101):** *Problem:* Typhoon winds sway tall skyscrapers dangerously. *Creative Solution:* Engineers suspended a **660-tonne tuned mass damper sphere** inside the upper atrium—doubling as a functional stabilizer and a public architectural landmark.\n- **Challenge 3 — Fastening Without Glue (Velcro):** *Problem:* Needed a quick, reusable fastener. *Creative Solution:* George de Mestral mimicked **burdock burrs** sticking to dog fur using microscopic hooks and loops.\n\n**Final Answer:** Creativity drives engineering problem-solving by reframing constraints and transferring cross-domain ideas into breakthroughs like battery-free ice-bank vaccine coolers, Taipei 101's tuned mass damper, and Velcro.",
+          "commonMistakes": "Ensure every example clearly states *the engineering challenge/constraint* alongside *the creative solution*."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+          "topic": "Six Essential Conceptual Age Aptitudes",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the six essential aptitudes—design, story, symphony, empathy, play, and meaning—and their role in fostering creativity and innovation.",
+          "solutionMarkdown": "Proposed by **Daniel Pink** in *A Whole New Mind*, the **six essential high-concept/high-touch aptitudes** complement analytical logic to drive modern creativity and innovation:\n\n| Aptitude | Definition | Role in Fostering Creativity & Innovation |\n| :--- | :--- | :--- |\n| **1. Design** | Moving beyond basic utility to create aesthetically pleasing, intuitive, and emotionally engaging products. | Differentiates commodities by blending usability with delight (e.g., ergonomic interfaces). |\n| **2. Story** | Packaging facts into coherent, persuasive narratives with emotional resonance. | Aligns teams around a shared vision and makes complex technical innovations understandable to users. |\n| **3. Symphony** | Seeing the big picture, recognizing patterns, and synthesizing seemingly unrelated ideas across disciplines. | Produces breakthrough cross-domain combinations rather than siloed incremental fixes. |\n| **4. Empathy** | Putting oneself in another person's shoes to sense unspoken needs, frustrations, and context. | Uncovers real human pain points that rigid surveys or specifications miss. |\n| **5. Play** | Engaging in humor, curiosity, experimentation, and joyful exploration without fear of early failure. | Fuels psychological safety and divergent brainstorming, unlocking bold prototypes. |\n| **6. Meaning** | Seeking purpose, fulfillment, and positive human/societal impact beyond short-term profit. | Sustains long-term motivation and guides innovation toward ethical, high-impact goals. |\n\n**Final Answer:** Together, Design, Story, Symphony, Empathy, Play, and Meaning foster innovation by combining human-centered empathy and playful experimentation with cross-disciplinary synthesis, compelling narrative, functional beauty, and purposeful impact.",
+          "commonMistakes": "Define each of the six aptitudes accurately—especially 'Symphony' (big-picture synthesis, not music!)—and state how each fosters innovation."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "ct_var_1",
+      "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+      "topic": "Six Thinking Hats for Smart Study Desk",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "You are designing an ergonomic smart study desk for university students that tracks posture, adjusts lighting automatically, and minimizes digital distractions. Apply Edward de Bono's Six Thinking Hats technique using at least four distinct hats to propose design decisions.",
+      "solutionMarkdown": "Using **Edward de Bono's Six Thinking Hats**, each color isolates one mode of thinking to evaluate the smart study desk objectively:\n\n| Hat | Thinking Focus | Applied Design Ideas for the Smart Study Desk |\n| :--- | :--- | :--- |\n| **White Hat** | Facts, data & requirements | Gather ergonomic height standards ($70\\text{--}75\\text{ cm}$ sitting, $105\\text{--}115\\text{ cm}$ standing), recommended desk illuminance ($300\\text{--}500\\text{ lux}$), and student survey data on screen-fatigue hours. |\n| **Green Hat** | Creativity & new alternatives | Integrate an ambient light-bar that shifts from cool white during study sprints to warm amber before sleep; add an NFC 'Focus Dock' that silences phone notifications when the phone is placed face-down. |\n| **Black Hat** | Risks, constraints & caution | Identify failure points: camera-based posture sensors raise privacy concerns in dorms; motorized height columns raise cost and maintenance risk. Mitigation: use non-optical ultrasonic/pressure sensors instead of cameras. |\n| **Yellow Hat** | Optimism & value benefits | Improves spinal posture, lowers eye strain during late-night exam prep, and boosts sustained study sessions via distraction-free Pomodoro cues. |\n| **Blue Hat** | Process & synthesis | Sequence development: finalize privacy-safe pressure sensors first, build an MVP prototype for 20 students, and validate battery/power safety before mass production. |\n\n**Final Answer:** Applying White, Green, Black, Yellow, and Blue Hats yields a privacy-safe (non-camera), NFC focus-enabled, ergonomic desk backed by anthropometric data and staged prototyping.",
+      "commonMistakes": "Do not merely define the hat colors generically; every hat must propose concrete, product-specific ideas or risks."
+    },
+    {
+      "id": "ct_var_2",
+      "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+      "topic": "Daniel Pink's Six Aptitudes Applied to Engineering",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Explain why purely analytical left-brain skills are insufficient in the Conceptual Age. Illustrate how an engineering team building a rural telemedicine app can apply all six essential aptitudes—Design, Story, Symphony, Empathy, Play, and Meaning.",
+      "solutionMarkdown": "### Why Analytical Skills Alone Are Insufficient\nIn the **Conceptual Age** (Daniel Pink), routine rule-based analytical tasks (basic coding, calculations, standard diagnostics) are increasingly automated or outsourced. High-value engineering differentiation comes from **right-brain high-concept and high-touch aptitudes** that solve human problems creatively.\n\n### Application of the Six Aptitudes to a Rural Telemedicine App\n| Aptitude | Core Meaning | Concrete Application in Rural Telemedicine App |\n| :--- | :--- | :--- |\n| **1. Design** | Creating functional and emotionally engaging solutions | Icon-first, high-contrast voice-guided UI usable on low-end smartphones by semi-literate users. |\n| **2. Story** | Framing facts into compelling, memorable narratives | Replace dense medical jargon with short illustrated video stories in local dialects explaining preventive care and prescription adherence. |\n| **3. Symphony** | Seeing the big picture and connecting disparate pieces | Integrate low-bandwidth video triage, local ASHA worker scheduling, SMS medicine reminders, and pharmacy inventory into one unified care loop. |\n| **4. Empathy** | Deeply understanding users' lived emotions and constraints | Shadow rural patients to discover intermittent 2G connectivity and shared family phones, leading to offline symptom caching and privacy PINs. |\n| **5. Play** | Using curiosity, humor, and interactive experimentation | Add gentle gamified streaks and encouraging audio feedback for daily blood-pressure or medication check-ins. |\n| **6. Meaning** | Aligning engineering with deeper purpose and dignity | Focus on empowering village health workers and restoring healthcare dignity rather than chasing vanity engagement metrics. |\n\n**Final Answer:** Analytical competence builds working code, whereas Design, Story, Symphony, Empathy, Play, and Meaning ensure the telemedicine app is intuitive, culturally resonant, integrated, empathetic, engaging, and purpose-driven.",
+      "commonMistakes": "Avoid listing the six aptitudes without tying each one to a concrete engineering design decision."
+    },
+    {
+      "id": "ct_var_3",
+      "unit": "Unit 2: Conceptual Age Aptitudes & Lateral Thinking",
+      "topic": "Lateral Thinking & Assumption Reversal",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Medium",
+      "questionText": "A university library faces severe overcrowding during final exam week without budget to expand its building. Use lateral thinking (challenging assumptions and reverse brainstorming) to propose three non-traditional solutions and outline the creative steps used.",
+      "solutionMarkdown": "### Step-by-Step Lateral Thinking Process\n1. **State the Dominant Assumptions:** (a) Studying requires sitting inside the library building; (b) All students need books simultaneously at peak daytime hours; (c) The library is only a quiet room of physical tables.\n2. **Challenge & Reverse Assumptions:** Ask *'What if the library went to the students instead of students coming to the library?'* and *'What if empty spaces elsewhere became pop-up libraries?'*\n3. **Generate & Harvest Unexpected Solutions:**\n   - **Pop-Up Silent Zones in Idle Classrooms:** Convert underutilized lecture halls and seminar rooms after 5 PM into 'Extension Quiet Zones' with mobile QR check-in and portable power strips.\n   - **24/7 Digital-First 'Book-to-Hostel' Locker Drops:** Allow students to reserve reference books online and pick them up from smart lockers at hostels, eliminating seat-hogging by students who only need a book.\n   - **Live Occupancy Heatmap + Off-Peak Incentives:** Display real-time seat availability on campus screens and offer free coffee/tea vouchers for late-night ($11\\text{ PM}--6\\text{ AM}$) or early-morning ($6\\text{ AM}--9\\text{ AM}$) study slots to flatten demand peaks.\n\n**Final Answer:** Challenging spatial and timing assumptions via lateral thinking yields zero-construction solutions: after-hours classroom pop-up study zones, hostel book-pickup lockers, and occupancy-driven off-peak incentives.",
+      "commonMistakes": "Do not propose 'build another floor' or 'buy more land'—those violate the budget constraint and miss lateral assumption-challenging."
+    },
+    {
+      "id": "ct_var_4",
+      "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+      "topic": "Biomimicry Design Spiral for Water Harvesting",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Arid coastal towns suffer from fresh water scarcity despite heavy morning fog. Using the Biomimicry Design Spiral, show how two biological organisms inspire a passive fog-harvesting structure, mapping biological strategies to engineering features.",
+      "solutionMarkdown": "### Biomimicry Design Spiral Steps\n1. **Identify:** Capture potable water from humid fog without grid electricity.\n2. **Biologize:** Ask *'How does nature capture airborne moisture, coalesce droplets, and channel them cleanly without evaporation loss?'*\n3. **Discover & Abstract:** Study the **Namib Desert Beetle** (*Stenocara gracilipes*) and **Spider Silk / Pine Needles**.\n4. **Emulate & Evaluate:** Translate biological structures into a modular fog-harvesting mesh.\n\n### Nature-to-Design Mapping\n| Organism | Natural Strategy | Engineering Translation & Features | Benefit |\n| :--- | :--- | :--- | :--- |\n| **Namib Desert Beetle** | Wing covers combine **hydrophilic (water-attracting) bumps** that nucleate fog droplets with **hydrophobic (waxy) troughs** that rapidly slide droplets toward its mouth. | Dual-wettability collector mesh: hydrophilic $\\text{TiO}_2$/cotton nodes capture micro-droplets while hydrophobic polymer channels shed water into a gutter before wind re-evaporates it. | High yield ($3\\text{--}10\\text{ L/m}^2\\text{/day}$) with zero pumps. |\n| **Cribellate Spider Silk** | Periodic spindle-knots and joints create a surface-energy gradient driving directional droplet transport. | Micro-beaded tapered stainless/nylon fibers woven vertically so droplets coalesce downward cleanly instead of clogging mesh pores. | Prevents mesh clogging and withstands coastal winds. |\n\n**Final Answer:** Following the Biomimicry Design Spiral, combining the Namib beetle's hydrophilic-hydrophobic surface contrast with spider-silk directional droplet coalescence yields a passive, zero-energy fog-harvesting mesh.",
+      "commonMistakes": "Explicitly connect the biological mechanism (how the organism captures AND sheds water) to the physical material feature rather than merely naming the animal."
+    },
+    {
+      "id": "ct_var_5",
+      "unit": "Unit 3: Biomimicry & Nature-Inspired Innovation",
+      "topic": "Bio-Inspired Passive Building Cooling",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Rising summer temperatures drive massive air-conditioning energy consumption in urban office buildings. Select three natural organisms or ecosystems that regulate heat efficiently, present a structured comparative mapping of their thermoregulation strategies, and propose an integrated bio-inspired building facade and ventilation system.",
+      "solutionMarkdown": "### 1. Natural Thermoregulation Models (Comparative Mapping)\n| Biological Model | Core Heat-Regulation Mechanism | Structural / Process Elements | Engineering Translation for Urban Buildings |\n| :--- | :--- | :--- | :--- |\n| **1. Termite Mound (*Macrotermes*)** | Passive stack-effect convection | Porous outer chimneys + central thermal flue + cool underground cellar air drawn upward as warm air rises and exits top vents. | Double-skin building atrium with solar-chimney exhaust shafts and cool basement intake ducts (passive HVAC). |\n| **2. Barrel Cactus (*Ferocactus*)** | Self-shading & thermal mass | Vertical accordion pleats cast shade on adjacent ribs as the sun moves, while high-water-content tissue buffers temperature swings. | Pleated, origami-ribbed precast facade panels that self-shade $60\\%+$ of wall area at peak noon sun. |\n| **3. Wetland / Forest Canopy** | Evapotranspiration & layered albedo | Multi-tier leaf canopy intercepts direct solar radiation; capillary evaporation from stomata cools surrounding microclimate air by $3\\text{--}6^\\circ\\text{C}$. | Vertical green living walls + porous ceramic evaporative tiles irrigated with recycled greywater on sun-facing facades. |\n\n### 2. Integrated Bio-Inspired Building System Features\n- **Outer Layer (Cactus + Canopy):** Pleated ceramic/green-wall modules block direct solar gain and pre-cool incoming breeze via greywater evaporation.\n- **Core Airflow Loop (Termite Mound):** Sun-heated roof exhaust chimneys create negative pressure, pulling pre-cooled basement/wall-cavity air up through occupied floors.\n- **Quantified Benefits:** Cuts mechanical AC cooling load by $30\\text{--}50\\%$, lowers indoor peak temperature by $4\\text{--}6^\\circ\\text{C}$, and reduces urban heat-island radiation.\n\n**Final Answer:** Combining termite-mound stack ventilation, cactus self-shading ribbed facades, and wetland/canopy evaporative cooling produces an integrated passive-cooling architecture that cuts urban AC demand.",
+      "commonMistakes": "Ensure every biological example explains *how* heat moves (convection, shading, evaporation) rather than giving vague descriptions."
+    },
+    {
+      "id": "ct_var_6",
+      "unit": "Unit 1: Creative Thinking Foundations & Six Thinking Hats",
+      "topic": "SCAMPER & Mind Mapping for Campus Waste Reduction",
+      "tier": "short",
+      "baseMarks": 2,
+      "difficulty": "Easy",
+      "questionText": "How is creative thinking applied in engineering sustainability challenges? Apply any three SCAMPER prompts to redesign single-use plastic food containers on a college campus.",
+      "solutionMarkdown": "### Creativity in Engineering Sustainability\nCreative thinking enables engineers to redefine constraints (cost, durability, biodegradability) and turn waste streams into circular product value rather than making incremental tweaks.\n\n### Three SCAMPER Prompts Applied to Campus Food Containers\n1. **Substitute:** Replace petroleum-based polypropylene with molded **bagasse (sugarcane fiber)** or rice-husk composites that compost in 60 days.\n2. **Combine:** Merge the container lid with an **integrated foldable utensil** embossed along the rim and a QR deposit tag.\n3. **Reverse / Put to Another Use:** Instead of disposable takeaway boxes, adopt a **returnable deposit-loop container** returned to smart cafeteria bins for instant UPI deposit refunds.\n\n**Final Answer:** Engineering creativity solves sustainability constraints by substituting compostable agricultural fibers, combining integrated utensils/QR tracking, and reversing single-use ownership into deposit-return loops.",
+      "commonMistakes": "Pick distinct SCAMPER actions and ensure each yields a concrete, actionable engineering modification."
+    }
+  ]
+}

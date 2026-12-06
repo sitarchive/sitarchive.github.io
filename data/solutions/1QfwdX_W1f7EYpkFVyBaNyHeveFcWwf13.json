@@ -1,0 +1,173 @@
+{
+  "driveId": "1QfwdX_W1f7EYpkFVyBaNyHeveFcWwf13",
+  "clusterId": "communication-skills_c1",
+  "subjectSlug": "communication-skills",
+  "subjectTitle": "Communication Skills",
+  "courseTitle": "Communication Skills",
+  "courseCode": "0707220206",
+  "examType": "End-Sem",
+  "examDate": "2025-05-22",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML",
+    "CSE"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (5 x 1 = 5)",
+      "totalMarks": 5
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (5 x 5 = 25)",
+      "totalMarks": 25
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Communication Process & Feedback",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What does feedback in communication ensure?\nA) One-way communication\nB) Message distortion\nC) Closure of the loop\nD) Noise enhancement",
+      "solutionMarkdown": "In the communication cycle, **feedback** is the receiver's verbal or non-verbal response returned to the sender. It confirms whether the message was received and decoded accurately, converting linear transmission into a **two-way closed loop**.\n\n- **A) One-way communication:** Incorrect; feedback creates *two-way* communication.\n- **B) Message distortion & D) Noise enhancement:** Incorrect; feedback helps *detect and correct* noise/distortion.\n- **C) Closure of the loop:** Correct.\n\n**Final Answer:** C) Closure of the loop",
+      "commonMistakes": "Do not confuse feedback with noise; feedback closes the two-way loop and lets the sender verify comprehension."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Effective & Active Listening",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of these is a technique for effective listening?\nA) Multitasking\nB) Avoiding eye contact\nC) Giving undivided attention\nD) Interrupting politely",
+      "solutionMarkdown": "Effective (active) listening requires complete cognitive presence, attentive body language, and allowing the speaker to finish before responding.\n\n- **A) Multitasking:** Splits cognitive focus and creates psychological barriers.\n- **B) Avoiding eye contact:** Signals disengagement.\n- **C) Giving undivided attention:** Core technique of active listening.\n- **D) Interrupting politely:** Still disrupts the speaker's flow of thought.\n\n**Final Answer:** C) Giving undivided attention",
+      "commonMistakes": "Even 'polite' interruption breaks the speaker's train of thought and is not an effective listening technique."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Types of Communication",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following is an example of interpersonal communication?\nA) Memo to a department\nB) WhatsApp chat between two friends\nC) Advertisement on TV\nD) Social media post",
+      "solutionMarkdown": "**Interpersonal communication** is direct, two-way message exchange between two or a small number of people with immediate mutual feedback.\n\n- **A) Memo to a department:** Organizational/one-to-many formal communication.\n- **B) WhatsApp chat between two friends:** Direct dyadic exchange with mutual interaction -> **interpersonal**.\n- **C) Advertisement on TV & D) Social media post:** Mass/broadcast communication.\n\n**Final Answer:** B) WhatsApp chat between two friends",
+      "commonMistakes": "Do not confuse interpersonal (between two/few individuals) with intrapersonal (within oneself) or mass communication (TV/public posts)."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "SQ3R Reading Strategy",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "SQ3R focuses on.\nA) Grammar drills\nB) Vocabulary memorization\nC) Analyzing written text structure\nD) Non-verbal cues",
+      "solutionMarkdown": "**SQ3R** (**S**urvey, **Q**uestion, **R**ead, **R**ecite, **R**eview) is a systematic academic reading comprehension method designed to understand and retain written passages by first surveying headings, summaries, and **text structure**, then generating questions and actively reading.\n\n**Final Answer:** C) Analyzing written text structure",
+      "commonMistakes": "Remember SQ3R is a reading-comprehension study framework (Survey-Question-Read-Recite-Review), not a grammar or vocabulary drill."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Phonetic Transcription & IPA",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Identify the correct English word for the following phonetic transcription:\n/ɪn tə næ ʃə nəl/.\nA) Intervention\nB) International\nC) Interpretation\nD) Intonation",
+      "solutionMarkdown": "Break down the IPA syllables in `/ɪn tə næ ʃə nəl/`:\n- `/ɪn/` = *in-*\n- `/tə/` = *-ter-*\n- `/næ/` = *-na-*\n- `/ʃə/` = *-tio-*\n- `/nəl/` = *-nal*\n\nNotice `/ʃ/` represents the `sh` sound of `-ti-` in *international* (whereas *intervention* ends in `/ˈvenʃən/`, *interpretation* has `/prɪˈteɪ/`, and *intonation* has `/ˈneɪ/`).\n\n**Final Answer:** B) International",
+      "commonMistakes": "Check the stressed middle syllable (/næ/ with the ash vowel /æ/) rather than guessing purely from the prefix /ɪn/."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Communication Process & Feedback",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the process of communication in a professional scenario. Break it down into its components and explain each.",
+      "solutionMarkdown": "### Definition\nThe **communication process** is a dynamic, cyclic two-way exchange in which a sender encodes an idea into a message, transmits it through a channel to a receiver, who decodes it and returns feedback despite potential noise.\n\n### Process Flow\n```text\n[Sender] --> (Encoding) --> [Message] --> [Channel/Medium] --> (Decoding) --> [Receiver]\n   ^                                                                              |\n   +----------------------------- [Feedback] <------------------------------------+\n                          (affected at any stage by Noise)\n```\n\n### Components Explained with a Professional Scenario\n*Scenario:* A Project Manager updating a Software Team about an API security patch deadline.\n\n1. **Sender (Source):** The originator of the message who initiates communication (e.g., the Project Manager identifying the need for an urgent patch).\n2. **Ideation & Encoding:** Converting thoughts into symbols—words, charts, or technical terms—suited to the audience (e.g., drafting a concise sprint ticket and email).\n3. **Message:** The structured content being conveyed (e.g., \"Deploy the OAuth hotfix to staging by 5:00 PM Friday\").\n4. **Channel / Medium:** The pathway carrying the message (e.g., official Slack channel, email, or video stand-up).\n5. **Receiver:** The intended target audience who receives the transmission (e.g., the backend engineering team).\n6. **Decoding:** The receiver's cognitive interpretation of the symbols based on shared domain knowledge (e.g., engineers interpreting scope, branch, and test steps).\n7. **Feedback:** The receiver's response verifying comprehension and closing the loop (e.g., lead developer replying, \"Confirmed, PR #412 will be ready by 4:30 PM\").\n8. **Noise (Context/Barriers):** Any physical, technical, or semantic interference distorting the message (e.g., vague terminology, missed notification, or poor audio on a call).\n\n**Final Answer:** The professional communication process comprises 8 interconnected elements—Sender, Encoding, Message, Channel, Receiver, Decoding, Feedback, and Noise—where feedback closes the two-way loop.",
+      "commonMistakes": "Do not treat communication as one-way; always include Decoding, Feedback, and Noise alongside a concrete workplace example."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Transactional Analysis",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain Transactional Analysis and its types.",
+      "solutionMarkdown": "### Definition\n**Transactional Analysis (TA)**, developed by psychiatrist **Dr. Eric Berne**, is a psychological and communication framework that analyzes social interactions (\"transactions\") by examining the **ego states** from which people speak and respond.\n\n### The Three Ego States (P-A-C Model)\n| Ego State | Core Characteristics | Example Utterance |\n| :--- | :--- | :--- |\n| **Parent (P)** | Learned rules, authority, judgment (*Critical Parent*) or care/protection (*Nurturing Parent*) | \"You should always double-check your report before submitting.\" |\n| **Adult (A)** | Objective, rational, fact-based, calm problem-solving | \"The test logs show a timeout; let's inspect the query at 3:00 PM.\" |\n| **Child (C)** | Emotional, spontaneous, creative (*Free Child*) or defensive/rebellious/compliant (*Adapted Child*) | \"Why do you always blame me when the build fails?!\" |\n\n### Types of Transactions\n1. **Complementary (Parallel) Transactions:**\n   - The communication vectors are **parallel**: the receiver responds from the exact ego state addressed by the sender.\n   - *Result:* Smooth, predictable, and continuing communication (ideal: **Adult → Adult**).\n   - *Example:* Colleague A (Adult): *\"What time is the client demo?\"* → Colleague B (Adult): *\"At 2:30 PM in Room 3.\"* \n2. **Crossed Transactions:**\n   - The vectors **cross**: the receiver replies from an unexpected ego state, different from the one addressed.\n   - *Result:* Communication breaks down, creating friction or defensiveness until one party shifts back to Adult.\n   - *Example:* Manager (Adult): *\"Can we review why the module slipped?\"* → Engineer (Defensive Child): *\"You never give us enough time!\"*\n3. **Ulterior (Hidden) Transactions:**\n   - Involves **two levels simultaneously**: an overt social message (usually Adult-to-Adult) and a covert psychological message underneath (sarcasm, flattery, or guilt-tripping).\n   - *Example:* Saying *\"Great job finishing early—hope you actually tested the edge cases\"* (ostensibly praising, covertly Critical Parent → Child).\n\n**Final Answer:** Transactional Analysis (Eric Berne) models communication through Parent, Adult, and Child ego states and classifies interactions into Complementary, Crossed, and Ulterior transactions.",
+      "commonMistakes": "Do not list only the three ego states (Parent, Adult, Child); when asked for 'types' of TA, you must also explain Complementary, Crossed, and Ulterior transactions."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Formal Email Writing & Etiquette",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Draft a formal email to your project guide seeking an extension on your submission deadline. Ensure appropriate format, tone, and courtesy.",
+      "solutionMarkdown": "### Essential Format & Etiquette Checklist\n- Clear, specific **Subject Line**\n- Respectful **Salutation**\n- Concise statement of **progress made**, **valid reason** for delay, and **specific revised date**\n- Courteous **closing** and complete **student signature block**\n\n### Model Formal Email\n```text\nTo: dr.sharma@sithyd.siu.edu.in\nCc: project.coordinator@sithyd.siu.edu.in\nSubject: Request for 3-Day Extension on Minor Project Final Report Submission (PRN: 24070121045)\n\nRespected Dr. Sharma,\n\nI hope this email finds you well.\n\nI am writing to respectfully request a three-day extension on the final report submission for our minor project titled \"Smart Campus Energy Forecasting,\" currently scheduled for Friday, 23 May 2025.\n\nWe have completed data preprocessing, model training, and 85% of the documentation. However, while running final validation tests on the updated sensor dataset, we noticed an unexpected accuracy discrepancy that requires re-evaluation and additional ablation graphs to ensure our results meet academic standards.\n\nIf granted an extension until Monday, 26 May 2025, by 5:00 PM, we will submit the verified, complete report along with the reproducible codebase. I sincerely apologize for any inconvenience this may cause and appreciate your understanding and continued guidance.\n\nThank you for your time and consideration.\n\nSincerely,\nAarav Mehta\nB.Tech CSE (Batch 2024-28), Semester II\nPRN: 24070121045\nContact: +91-98XXXXXXXX\n```\n\n**Final Answer:** A complete formal extension-request email must include a specific subject line, respectful salutation, transparent progress status, a realistic revised deadline, and a formal student signature.",
+      "commonMistakes": "Avoid vague subjects like 'Help' or 'Extension', never use slang/emojis, and always state an exact new submission date."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Body Language & Non-Verbal Cues",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss the importance of body language during a job interview. Include examples to highlight miscommunication due to non-verbal cues.",
+      "solutionMarkdown": "### Importance of Body Language in a Job Interview\nNon-verbal communication (kinesics, posture, eye contact, paralanguage, and proxemics) accounts for a major share of first impressions and signals credibility long before technical answers are evaluated:\n\n1. **Establishes Confidence & Professionalism:** Upright posture, a firm handshake, and composed entry project preparedness and self-assurance.\n2. **Builds Rapport & Trust:** Steady, natural eye contact (60–70% of the time) and warm, genuine facial expressions show engagement and honesty.\n3. **Reinforces Verbal Answers:** Purposeful open-palm hand gestures emphasize key achievements and signal enthusiasm.\n4. **Demonstrates Composure Under Pressure:** Controlled breathing and minimal fidgeting show emotional stability during challenging technical questions.\n\n### Examples of Miscommunication from Non-Verbal Cues\n| Non-Verbal Cue | Candidate's Intended Meaning | Interviewer's Misinterpretation |\n| :--- | :--- | :--- |\n| **Crossed arms & leaning back** | Trying to stay comfortable or warm in an air-conditioned room | Perceived as defensive, closed-off, or arrogant |\n| **Avoiding eye contact / looking down** | Cultural deference or thinking hard about an algorithm | Perceived as dishonesty, lack of confidence, or disinterest |\n| **Pen-clicking, leg-bouncing, or hair-touching** | Coping with mild interview nervousness | Perceived as impatience, poor self-control, or lack of preparation |\n| **Flat facial expression & monotone voice** | Focusing strictly on giving accurate technical facts | Perceived as boredom or lack of enthusiasm for the role |\n\n**Final Answer:** Body language shapes interviewer impressions of confidence, trustworthiness, and enthusiasm; mismatched cues like crossed arms, averted gaze, or fidgeting can cause negative misinterpretation even when verbal answers are strong.",
+      "commonMistakes": "Do not just define body language generically—specifically tie each cue to a job interview setting and contrast intended vs. perceived meaning."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Speech Outline & Presentation Structure",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "You have to give a talk on \"Communication Skills for the Future Workplace.\" Prepare a structured speech outline, including opening, key points, and conclusion.",
+      "solutionMarkdown": "### Speech Outline: \"Communication Skills for the Future Workplace\"\n**Target Audience:** Engineering undergraduates & early-career professionals | **Duration:** 5–7 minutes\n\n#### 1. Opening (Introduction — ~1 min)\n- **Attention Hook:** *\"In 2030, AI will write half our routine code—so what will separate indispensable engineers from replaceable ones? How clearly they think, collaborate, and communicate across humans and machines.\"* \n- **Relevance & Credibility:** Highlight how hybrid teams, global remote work, and AI copilots have elevated communication from a 'soft skill' to a core engineering competency.\n- **Thesis & Preview:** Today we will explore three pillars of future-ready communication: **Hybrid Clarity, Cross-Cultural Empathy, and AI-Augmented Precision**.\n\n#### 2. Key Points (Body — ~4 min)\n- **Point 1: Asynchronous & Hybrid Written Clarity**\n  - *Explanation:* Distributed teams rely on concise emails, RFCs, and documentation rather than hallway chats.\n  - *Example:* Structuring Slack updates and project proposals using the 7 Cs to prevent timezone delays.\n- **Point 2: Active Listening & Cross-Cultural Emotional Intelligence**\n  - *Explanation:* Collaborating across diverse timezones and disciplines demands empathetic listening and non-verbal awareness on video calls.\n  - *Example:* Paraphrasing requirements in client calls and using Adult-to-Adult Transactional Analysis during code reviews.\n- **Point 3: Human-AI & Data Storytelling**\n  - *Explanation:* Engineers must translate complex AI outputs and metrics into actionable narratives for non-technical stakeholders.\n  - *Example:* Prompt engineering with clear context and presenting concise visual summaries to leadership.\n\n#### 3. Conclusion (~1 min)\n- **Summary of Main Points:** Restate the triad: clear asynchronous writing, empathetic active listening, and persuasive data storytelling.\n- **Call to Action (Clincher):** *\"Start treating every lab report, stand-up, and email this semester as live practice for your career—because technical brilliance only scales when others can understand and trust it. Thank you.\"* \n\n**Final Answer:** A complete speech outline must follow the three-part Opening (hook + thesis + preview), Key Points (3 structured arguments with examples), and Conclusion (recap + call-to-action) framework.",
+      "commonMistakes": "Write an actual structured outline with hook, thesis, signposted key points, examples, and a closing call-to-action—not a single unstructured essay paragraph."
+    }
+  ]
+}

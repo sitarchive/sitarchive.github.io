@@ -1,0 +1,112 @@
+{
+  "driveId": "1rnQG-z4eKfTm1-t29Ac65SVJMY6ZryYJ",
+  "clusterId": "theory-of-computation_c1",
+  "subjectSlug": "theory-of-computation",
+  "subjectTitle": "Theory of Computation",
+  "courseTitle": "Theory of Computation",
+  "courseCode": "0707210507",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-24",
+  "batch": "2024-28",
+  "semester": "Sem 5",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 24,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. The use of non-programmable calculators is allowed. Duration is 60 minutes (paper prints '10:00 am to 11:00 pm' as an AM/PM typo for 11:00 am).",
+      "totalMarks": 24
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Finite Automata (DFA, NFA & Epsilon-NFA)",
+      "topic": "NFA Construction & String Trace",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Draw the transition diagram for an NFA (without $\\varepsilon$-moves) that accepts strings starting with $10$ or $11$, where $\\Sigma = \\{0, 1\\}$. Verify the string $w = 10011$ is accepted or not.",
+      "solutionMarkdown": "### 1. Formal NFA Definition (Without $\\varepsilon$-Moves)\nLet $M = (Q, \\Sigma, \\delta, q_0, F)$ where $Q = \\{q_0, q_1, q_2\\}$, $\\Sigma = \\{0, 1\\}$, start state $q_0$, and accepting state $F = \\{q_2\\}$.\n\n### 2. Transition Diagram & Table\n```text\n          1              0, 1\n  ---> (q0) --------> (q1) --------> ((q2)) <---+ 0, 1\n                                       |        |\n                                       +--------+\n```\n*(Equivalently, using two branches from $q_0$ on `'1'`: $q_0 \\xrightarrow{1} q_1 \\xrightarrow{0} q_3$ and $q_0 \\xrightarrow{1} q_2 \\xrightarrow{1} q_4$, both looping on $0,1$.)*\n\n| State | Input `0` | Input `1` |\n| :--- | :---: | :---: |\n| $\\to q_0$ | $\\emptyset$ | $\\{q_1\\}$ |\n| $q_1$ | $\\{q_2\\}$ | $\\{q_2\\}$ |\n| $*q_2$ | $\\{q_2\\}$ | $\\{q_2\\}$ |\n\n### 3. Verification for $w = 10011$\n$$\\hat{\\delta}(q_0, 10011) \\implies q_0 \\xrightarrow{1} q_1 \\xrightarrow{0} q_2 \\xrightarrow{0} q_2 \\xrightarrow{1} q_2 \\xrightarrow{1} q_2 \\in F$$\nBecause the run ends in accepting state $q_2 \\in F$ (and $10011$ begins with $10$), **$w = 10011$ is accepted**.\n\n**Final Answer:** The 3-state NFA (with no $\\varepsilon$-moves) reaches $q_2 \\in F$ on $10011$, so **$w = 10011$ is ACCEPTED**.",
+      "commonMistakes": "Notice the prompt explicitly specifies *without $\\varepsilon$-moves*, and since it asks for an NFA rather than a DFA, missing transitions like $\\delta(q_0, 0)=\\emptyset$ are allowed without needing a trap state."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Finite Automata (DFA, NFA & Epsilon-NFA)",
+      "topic": "Epsilon-NFA to DFA Conversion",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Construct an $\\varepsilon$-NFA for the language $L = \\{0^n 1^m 2^p \\mid n, m, p \\ge 0\\}$ and convert it into an equivalent DFA.",
+      "solutionMarkdown": "### 1. $\\varepsilon$-NFA for $L = \\{0^n 1^m 2^p \\mid n, m, p \\ge 0\\}$\n```text\n         0                 1                 2\n       +---+             +---+             +---+\n       v   |    eps      v   |    eps      v   |\n  ---> (q0) ----------> (q1) ----------> ((q2))\n```\n- $Q_N = \\{q_0, q_1, q_2\\}$, $\\Sigma = \\{0, 1, 2\\}$, start $q_0$, $F_N = \\{q_2\\}$.\n\n### 2. Compute $\\varepsilon$-Closures\n- $\\varepsilon\\text{-closure}(q_0) = \\{q_0, q_1, q_2\\}$\n- $\\varepsilon\\text{-closure}(q_1) = \\{q_1, q_2\\}$\n- $\\varepsilon\\text{-closure}(q_2) = \\{q_2\\}$\n\n### 3. Subset Construction to Equivalent DFA\nStart state $A = \\varepsilon\\text{-closure}(q_0) = \\{q_0, q_1, q_2\\}$. Compute transitions $\\delta_D(S, a) = \\varepsilon\\text{-closure}(\\bigcup_{q\\in S}\\delta_N(q, a))$:\n- From $A = \\{q_0, q_1, q_2\\}$:\n  - on `0`: $\\varepsilon\\text{-closure}(\\{q_0\\}) = \\{q_0, q_1, q_2\\} = A$\n  - on `1`: $\\varepsilon\\text{-closure}(\\{q_1\\}) = \\{q_1, q_2\\} = B$\n  - on `2`: $\\varepsilon\\text{-closure}(\\{q_2\\}) = \\{q_2\\} = C$\n- From $B = \\{q_1, q_2\\}$:\n  - on `0`: $\\emptyset = D$ (Dead/Trap state)\n  - on `1`: $\\varepsilon\\text{-closure}(\\{q_1\\}) = B$\n  - on `2`: $\\varepsilon\\text{-closure}(\\{q_2\\}) = C$\n- From $C = \\{q_2\\}$:\n  - on `0`: $D$, on `1`: $D$, on `2`: $C$\n- From $D = \\emptyset$: transitions to $D$ on `0, 1, 2`.\n\nAccepting states in DFA (any subset containing $q_2$): $F_D = \\{A, B, C\\}$.\n\n| DFA State | Subset | `0` | `1` | `2` | Accepting? |\n| :--- | :--- | :---: | :---: | :---: | :---: |\n| $\\to *A$ | $\\{q_0,q_1,q_2\\}$ | $A$ | $B$ | $C$ | Yes |\n| $*B$ | $\\{q_1,q_2\\}$ | $D$ | $B$ | $C$ | Yes |\n| $*C$ | $\\{q_2\\}$ | $D$ | $D$ | $C$ | Yes |\n| $D$ | $\\emptyset$ | $D$ | $D$ | $D$ | No |\n\n### 4. DFA Transition Diagram\n```text\n       0                 1                 2\n     +---+             +---+             +---+\n     v   |      1      v   |      2      v   |\n--->((A)) ----------> ((B)) ----------> ((C))\n      |                 | 0               | 0,1\n      |                 v                 |\n      | (2 -> C)       (D) <--------------+\n      +---------------->^ (self-loop 0,1,2)\n```\n*(Explicitly: $A \\xrightarrow{2} C$ directly, and $B \\xrightarrow{0} D$, $C \\xrightarrow{0,1} D$.)*\n\n**Final Answer:** The 3-state $\\varepsilon$-NFA converts via subset construction into a 4-state complete DFA with states $\\{A, B, C, D\\}$, accepting states $F_D = \\{A, B, C\\}$, and dead state $D = \\emptyset$.",
+      "commonMistakes": "Because $n,m,p \\ge 0$ includes $\\varepsilon$, $0^*$, $1^*$, and $2^*$, all three states $A, B, C$ must be accepting states—only out-of-order inputs fall into dead state $D$."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Regular Expressions & Equivalence with Automata",
+      "topic": "RE to Finite Automaton (Thompson's Construction)",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Develop equivalent automata for the R.E. $(ab + b)^*(a + bb)^*a^*$",
+      "solutionMarkdown": "### 1. Structural Decomposition\nBreak the regular expression $R = R_1 \\cdot R_2 \\cdot R_3$ into three Kleene-star blocks concatenated in sequence:\n- $R_1 = (ab + b)^*$: loop over union of `ab` and `b`.\n- $R_2 = (a + bb)^*$: loop over union of `a` and `bb`.\n- $R_3 = a^*$: loop over `a`.\n\n### 2. Equivalent $\\varepsilon$-NFA Transition Diagram\nUsing hub states $q_0$ (for $R_1$), $q_1$ (for $R_2$), and $q_2$ (for $R_3$, accepting) with auxiliary states $p_1, p_2$:\n```text\n        +--- a ---> (p1) --- b ---+\n        |                         |\n        v                         |\n  ---> (q0) <------ b ------------+\n        |\n       eps\n        v\n       (q1) <-- a --+   (self-loop 'a' on q1)\n        |           ^\n        +--- b ---> (p2) --- b ---+\n        |\n       eps\n        v\n      ((q2)) <-- a --+  (self-loop 'a' on q2)\n```\n\n### 3. Transition Table ($Q = \\{q_0, p_1, q_1, p_2, q_2\\}$, Start $= q_0$, $F = \\{q_2\\}$)\n| State | `a` | `b` | $\\varepsilon$ |\n| :--- | :---: | :---: | :---: |\n| $\\to q_0$ | $\\{p_1\\}$ | $\\{q_0\\}$ | $\\{q_1\\}$ |\n| $p_1$ | $\\emptyset$ | $\\{q_0\\}$ | $\\emptyset$ |\n| $q_1$ | $\\{q_1\\}$ | $\\{p_2\\}$ | $\\{q_2\\}$ |\n| $p_2$ | $\\emptyset$ | $\\{q_1\\}$ | $\\emptyset$ |\n| $*q_2$ | $\\{q_2\\}$ | $\\emptyset$ | $\\emptyset$ |\n\n**Final Answer:** Concatenating the three Kleene-star sub-automata for $(ab+b)^*$, $(a+bb)^*$, and $a^*$ with $\\varepsilon$-transitions yields the 5-state equivalent $\\varepsilon$-NFA above (accepting $\\varepsilon$ via $q_0 \\xrightarrow{\\varepsilon} q_1 \\xrightarrow{\\varepsilon} q_2$).",
+      "commonMistakes": "Remember that each $(...)^*$ block can match zero repetitions, so $\\varepsilon$-transitions must allow bypassing $R_1$ and $R_2$ directly to $q_2$."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Finite Automata (DFA, NFA & Epsilon-NFA)",
+      "topic": "DFA Definition & Construction",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "What is DFA? Construct the DFA for the language: $L = \\{0^n 1^m : n, m \\ge 1\\}$",
+      "solutionMarkdown": "### 1. Definition of DFA\nA **Deterministic Finite Automaton (DFA)** is a 5-tuple $M = (Q, \\Sigma, \\delta, q_0, F)$ where:\n- $Q$ is a finite set of states,\n- $\\Sigma$ is a finite input alphabet,\n- $\\delta: Q \\times \\Sigma \\to Q$ is a total transition function assigning **exactly one** next state per state-symbol pair (no $\\varepsilon$-transitions, no ambiguity),\n- $q_0 \\in Q$ is the start state, and $F \\subseteq Q$ is the set of accepting states.\n\n### 2. DFA Construction for $L = \\{0^n 1^m : n, m \\ge 1\\}$\nEvery accepted string must begin with **at least one `0`**, followed by **at least one `1`**, with no `0` appearing after any `1`.\n\n```text\n           0             1\n  ---> (q0) -------> (q1) -------> ((q2)) <---+ 1\n        |             ^ |            |        |\n        | 1           +-+ 0          +--------+\n        |                            |\n        +------------> (qd) <--------+ 0\n                     (loop 0,1)\n```\n\n| State | Meaning | `0` | `1` | Accepting? |\n| :--- | :--- | :---: | :---: | :---: |\n| $\\to q_0$ | Start (need first `0`) | $q_1$ | $q_d$ | No |\n| $q_1$ | Saw $\\ge 1$ `0` (need first `1`) | $q_1$ | $q_2$ | No |\n| $*q_2$ | Saw $0^+ 1^+$ (valid!) | $q_d$ | $q_2$ | **Yes** |\n| $q_d$ | Dead / trap state | $q_d$ | $q_d$ | No |\n\n**Final Answer:** A DFA is a 5-tuple $(Q,\\Sigma,\\delta,q_0,F)$ with deterministic single-target transitions; the 4-state DFA above ($F=\\{q_2\\}$) requires at least one `0` ($q_0 \\to q_1$) followed by at least one `1` ($q_1 \\to q_2$) and traps any invalid transition in $q_d$.",
+      "commonMistakes": "A DFA must define transitions for *both* `0` and `1` from every state—always include the dead/trap state $q_d$ for `1` at $q_0$ and `0` at $q_2$."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Regular Expressions & Equivalence with Automata",
+      "topic": "Regular Expression (No Consecutive b's)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the regular expression for the language starting with `'a'` but not having consecutive `b`'s.",
+      "solutionMarkdown": "### Derivation Over $\\Sigma = \\{a, b\\}$\n1. **Constraint 1 (Starts with `'a'`):** The string must begin with a mandatory `a`.\n2. **Constraint 2 (No consecutive `b`'s / no `'bb'`):** Any `b` appearing in the remainder must be immediately followed by an `a`, except at most one single `b` at the very end of the string.\n3. Thus after the leading `a`, we repeat blocks of either `a` or `ba` (`(a + ba)*`), followed optionally by a single trailing `b` (`(\\varepsilon + b)`):\n$$R = a(a + ba)^*(\\varepsilon + b)$$\n*(Equivalently: $a(a + ba)^* + a(a + ba)^*b$.)*\n\n**Verification:** Matches `a`, `aa`, `ab`, `aba`, `aab`, `abab`; rejects `b`, `ba`, `abb`, `abba`.\n\n**Final Answer:** $R = a(a + ba)^*(\\varepsilon + b)$.",
+      "commonMistakes": "Writing `a(a + b)*` allows `bb`, and writing `a(a + ba)*` omits valid strings ending in a single `b` like `ab` or `abab`."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Regular Expressions & Equivalence with Automata",
+      "topic": "Regular Expression (At Least One 0 and 1)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is Regular Expression? Write the regular expression for the language having a string which should have atleast one $0$ and alteast one $1$.",
+      "solutionMarkdown": "### 1. Definition of Regular Expression\nA **Regular Expression (RE)** is an algebraic notation over an alphabet $\\Sigma$ built from base primitives ($\\emptyset$, $\\varepsilon$, and $a \\in \\Sigma$) using three operators—**union ($+$)**, **concatenation ($\\cdot$)**, and **Kleene star ($^*$)**—to precisely represent regular languages.\n\n### 2. Regular Expression for Strings with $\\ge 1$ `'0'` and $\\ge 1$ `'1'`\nOver $\\Sigma = \\{0, 1\\}$, either a `0` appears before a `1`, or a `1` appears before a `0`:\n$$R = (0 + 1)^*\\, 0\\, (0 + 1)^*\\, 1\\, (0 + 1)^* \\;+\\; (0 + 1)^*\\, 1\\, (0 + 1)^*\\, 0\\, (0 + 1)^*$$\n*(Simplified equivalent form: $00^*1(0+1)^* + 11^*0(0+1)^*$.)*\n\n**Verification:** Matches `01`, `10`, `001`, `1100`; rejects $\\varepsilon$, `0`, `000`, `1`, `111`.\n\n**Final Answer:** A regular expression algebraically describes a regular language via union, concatenation, and Kleene star; the required RE is $(0+1)^*0(0+1)^*1(0+1)^* + (0+1)^*1(0+1)^*0(0+1)^*$ (or $00^*1(0+1)^* + 11^*0(0+1)^*$).",
+      "commonMistakes": "Do not write only `(0+1)*0(0+1)*1(0+1)*`, as that misses strings like `10` or `110` where all `1`'s precede all `0`'s."
+    }
+  ]
+}

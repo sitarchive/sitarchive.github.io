@@ -1,0 +1,172 @@
+{
+  "driveId": "1i9tyM4KhkB9NgWlKYnU_yffypNt_jNB6",
+  "clusterId": "communication-skills_c5",
+  "subjectSlug": "communication-skills",
+  "subjectTitle": "Communication Skills",
+  "courseTitle": "Communication Skills (May 2025)",
+  "courseCode": "0707240104",
+  "examType": "Backlog",
+  "examDate": "2025-05-21",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (5 x 1 = 5 Marks)",
+      "totalMarks": 5
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (5 x 5 = 25 Marks)",
+      "totalMarks": 25
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q1",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Flowers Writing Paradigm",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following stages is NOT part of the Flowers Paradigm's four-stage framework in language learning?\na. Architect\nb. Madman\nc. Beggar\nd. Carpenter",
+      "solutionMarkdown": "Dr. Betty Sue Flowers' four-stage writing paradigm consists of **Madman** (brainstorming), **Architect** (outlining/organizing), **Carpenter** (drafting), and **Judge** (editing/polishing). **Beggar** is not part of the framework.\n\n**Final Answer:** c. Beggar",
+      "commonMistakes": "Remember the four exact personas in sequence: Madman -> Architect -> Carpenter -> Judge."
+    },
+    {
+      "qNo": "Q2",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Phonetic Transcription & IPA",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following represents the correct phonetic transcription of the word \"knife\"?\na. /knaɪf/\nb. /naɪf/\nc. /nɪfe/\nd. /kaɪf/",
+      "solutionMarkdown": "In English pronunciation, the initial `k` in **\"knife\"** is **silent**, the vowel `i` (with magic `e`) represents the diphthong `/aɪ/`, and the final `e` is silent. Therefore, the correct IPA transcription is **`/naɪf/`**.\n\n**Final Answer:** b. /naɪf/",
+      "commonMistakes": "Never pronounce silent initial letters (like 'k' in knife/know or 'w' in write) inside phonetic IPA transcriptions."
+    },
+    {
+      "qNo": "Q3",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Presentation Skills & Components",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following is NOT a key point of effective presentation skills?\na. Audience\nb. Facial Expression\nc. Eye Contact\nd. Time Management",
+      "solutionMarkdown": "In standard Communication Skills rubrics that distinguish macro **presentation pillars** (understanding your **Audience**, maintaining **Eye Contact** across the room, and **Time Management**) from micro **body-language/kinesics cues** (gestures, posture, and **Facial Expression**), **b. Facial Expression** is the odd item categorized separately under general body language.\n\n*(Note: In live delivery, natural facial expressions still support engagement, though Audience, Eye Contact, and Time Management are the explicitly highlighted key checkpoints for presentations.)*\n\n**Final Answer:** b. Facial Expression",
+      "commonMistakes": "Recognize how the syllabus separates macro presentation checkpoints (Audience, Structure, Time Management, Eye Contact) from general Body Language cues."
+    },
+    {
+      "qNo": "Q4",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Word Formation Processes",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following words is formed through blending?\na. Smoke + Fog → Smog\nb. Happy + Happier → Happiest\nc. Act + Action → Actor\nd. Nation + -al → National",
+      "solutionMarkdown": "**Blending** merges parts of two separate words (usually the beginning of the first and end of the second) into a single portmanteau word:\n- **a. `Smoke + Fog → Smog`:** Classic blend (`sm-` + `-og`) → **Correct**.\n- **d. `Nation + -al → National`:** Affixation (suffixation).\n\n**Final Answer:** a. Smoke + Fog → Smog",
+      "commonMistakes": "Distinguish blending (fusing fragments of two words like Smoke + Fog = Smog) from compounding (joining whole words like Tooth + Brush) and affixation (Nation + -al)."
+    },
+    {
+      "qNo": "Q5",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Barriers to Communication",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following is NOT a common barrier to effective communication?\na. Language differences\nb. Physical distractions\nc. Active listening\nd. Emotional interference",
+      "solutionMarkdown": "Language differences (semantic barrier), physical distractions (environmental barrier), and emotional interference (psychological barrier) all obstruct communication. **Active listening** is a *remedy/facilitator* that improves understanding, not a barrier.\n\n**Final Answer:** c. Active listening",
+      "commonMistakes": "Read the negative word 'NOT' carefully—Active listening overcomes barriers rather than causing them."
+    },
+    {
+      "qNo": "Q6",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Flowers Writing Paradigm",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain Flowers paradigm.",
+      "solutionMarkdown": "### Definition\nThe **Flowers Paradigm** (proposed by **Dr. Betty Sue Flowers** in 1979) is a four-stage creative writing and communication model that cures writer's block by separating **divergent idea generation** from **critical editing** through four sequential personas.\n\n### The Four Stages (Madman → Architect → Carpenter → Judge)\n| Stage | Role & Mindset | Key Action | Example (Drafting a Technical Report) |\n| :--- | :--- | :--- | :--- |\n| **1. Madman** | Creative, uninhibited, playful | Brainstorm raw ideas freely without self-censorship or grammar checks | Jot down every experiment observation, metric, and failure insight |\n| **2. Architect** | Logical, structural, strategic | Group notes, discard clutter, and design a clear outline | Arrange observations into Abstract, Method, Results, Discussion |\n| **3. Carpenter** | Practical, steady builder | Draft sentences and paragraphs following the Architect's blueprint | Write full paragraphs connecting graphs and conclusions cleanly |\n| **4. Judge** | Critical, analytical editor | Proofread grammar, punctuation, tone, formatting, and citations | Verify subject-verb agreement, concise phrasing, and IEEE references |\n\n### Why It Works\nWriters freeze when the **Judge** interrupts the **Madman** prematurely. Separating the four roles builds fluency first and accuracy at the end.\n\n**Final Answer:** The Flowers Paradigm divides writing into four sequential personas—Madman (brainstorm), Architect (organize), Carpenter (draft), and Judge (edit)—to prevent premature self-criticism.",
+      "commonMistakes": "Present the four roles in strict chronological order (Madman -> Architect -> Carpenter -> Judge) and explain why Judge must come last."
+    },
+    {
+      "qNo": "Q7",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "7 Cs of Communication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the 7C's of communication?",
+      "solutionMarkdown": "### Definition\nThe **7 Cs of Communication** are seven foundational principles (originated by Cutlip & Center) that ensure written and spoken messages are understood accurately and professionally.\n\n### The 7 Cs Explained with Examples\n| Principle | Meaning | Brief Example |\n| :--- | :--- | :--- |\n| **1. Clear** | Single focused goal; avoid ambiguous phrasing | *\"Submit Lab 4 PDF by 5 PM Friday\"* instead of *\"Send your work soon.\"* |\n| **2. Concise** | Say more in fewer words; remove filler | Replace *\"due to the fact that\"* with *\"because.\"* |\n| **3. Concrete** | Use exact facts, figures, and specifics | *\"Latency dropped from 420 ms to 95 ms\"* instead of *\"It got faster.\"* |\n| **4. Correct** | Accurate grammar, spelling, facts, and data | Double-check dates, recipient titles, and metrics before hitting Send. |\n| **5. Coherent** | Logical sequence where ideas flow smoothly | Group email points chronologically or by priority with transitions. |\n| **6. Complete** | Include all needed details (Who, What, When, Where, Why) | State meeting link, agenda, time, and required prep in an invite. |\n| **7. Courteous** | Respectful, empathetic, non-defensive tone | *\"Thank you for flagging this issue; we will resolve it by noon.\"* |\n\n**Final Answer:** The 7 Cs of effective communication are Clear, Concise, Concrete, Correct, Coherent, Complete, and Courteous.",
+      "commonMistakes": "Do not miss any of the seven C words or confuse 'Coherent' and 'Courteous'—give a concise meaning and example for each."
+    },
+    {
+      "qNo": "Q8",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Open, Closed & Artificial Language",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define Open, Closed and Artificial Language.",
+      "solutionMarkdown": "In linguistics and communication studies, language systems are classified by productivity, lexical flexibility, and origin into **Open**, **Closed**, and **Artificial** languages:\n\n### 1. Open Language (Productive / Natural System)\n- **Definition:** A communication system with **productivity (openness)**—users can continuously invent new words and recombine existing rules to express infinite novel ideas never heard before. In grammar, **open-class words** (nouns, main verbs, adjectives, adverbs) freely accept new additions.\n- **Example:** Natural human languages like English or Telugu, which readily adopt new terms such as *\"chatbot,\" \"selfie,\"* or *\"prompt.\"* \n\n### 2. Closed Language (Finite / Fixed System)\n- **Definition:** A restricted communication system containing a **strictly finite set of signals** with fixed, unchangeable meanings that cannot creatively generate new utterances. In linguistics, **closed-class words** (pronouns, prepositions, articles, conjunctions) form a fixed grammatical set.\n- **Example:** Traffic signals (Red/Amber/Green), animal alarm calls (e.g., bird warning cries), or fixed English prepositions (*in, on, at*).\n\n### 3. Artificial Language (Constructed / Formal System)\n- **Definition:** A language **intentionally designed** by humans with explicit syntax and vocabulary rules for specialized communication rather than evolving organically.\n- **Example:** International auxiliary languages (**Esperanto**), mathematical notation, or computer programming languages (**C, Python, SQL**) that enforce strict unambiguous rules.\n\n**Final Answer:** Open language allows infinite creative expression and expanding vocabulary (natural languages), Closed language uses fixed finite signals or grammatical words (traffic signs/function words), and Artificial language is deliberately engineered with formal rules (Esperanto, C, math notation).",
+      "commonMistakes": "Cover both the Hockett communication-system sense (infinite vs. finite signals) and linguistic open/closed word classes alongside clear examples of artificial languages."
+    },
+    {
+      "qNo": "Q9",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Word Formation Processes",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write any five types of word formation. Define and Give Examples",
+      "solutionMarkdown": "### Definition\n**Word formation** (morphology) refers to the linguistic processes by which new words are created from existing roots, morphemes, or borrowed vocabulary.\n\n### Five Types of Word Formation (with Definitions & Examples)\n1. **Affixation (Derivation):** Adding a **prefix** (before) or **suffix** (after) to a root word to alter meaning or word class.\n   - *Examples:* `un- + happy → unhappy`; `nation + -al → national`; `develop + -ment → development`.\n2. **Compounding:** Joining two or more complete independent words to form a new single concept.\n   - *Examples:* `key + board → keyboard`; `soft + ware → software`; `black + board → blackboard`.\n3. **Blending (Portmanteau):** Fusing clipped parts of two separate words (usually start of the first + end of the second).\n   - *Examples:* `smoke + fog → smog`; `breakfast + lunch → brunch`; `web + seminar → webinar`.\n4. **Clipping (Shortening):** Shortening a longer polysyllabic word without changing its core meaning.\n   - *Examples:* `laboratory → lab`; `mathematics → math`; `application → app`; `examination → exam`.\n5. **Acronyms & Initialisms:** Forming a word from the initial letters of a multi-word phrase.\n   - *Examples:* **LASER** (*Light Amplification by Stimulated Emission of Radiation*), **RAM** (*Random Access Memory*), **API** (*Application Programming Interface*).\n\n**Final Answer:** Five major word-formation processes are Affixation (*national*), Compounding (*software*), Blending (*smog*), Clipping (*lab*), and Acronyms/Initialisms (*LASER*).",
+      "commonMistakes": "Always give at least two accurate examples per type and avoid confusing Blending (fusing fragments like smog) with Compounding (fusing full words like software)."
+    },
+    {
+      "qNo": "Q10",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Listening Sub-Skills",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the two sub-skills of Listening?",
+      "solutionMarkdown": "### Definition\n**Listening** is an active, purposeful cognitive process of receiving, decoding, and interpreting spoken messages (unlike passive physiological *hearing*). Depending on the listener's goal, listening relies on **two core functional sub-skills**:\n\n### 1. Listening for Gist (Global Listening / Skimming)\n- **Definition:** Listening to grasp the **overall theme, main idea, or general attitude** of a speaker without worrying about every isolated word or minor detail.\n- **Purpose:** Rapidly understanding *what* the conversation or talk is broadly about.\n- **Example:** Listening to the opening two minutes of a tech keynote or radio news bulletin to understand the main topic.\n\n### 2. Listening for Specific Information (Selective Listening / Scanning)\n- **Definition:** Tuning into spoken audio with a **targeted goal** to extract specific facts—such as a date, name, deadline, number, or instruction—while filtering out irrelevant chatter.\n- **Purpose:** Capturing exact actionable data accurately.\n- **Example:** Listening closely to an airport announcement solely for your flight number and boarding gate, or noting an assignment deadline during a lecture.\n\n*(Complementary sub-skills often paired with these include **Listening for Detail / Intensive Listening** for full precision and **Inferring** tone/implied meaning.)*\n\n**Final Answer:** The two primary sub-skills of listening are Listening for Gist (capturing the overall main idea) and Listening for Specific Information (extracting targeted facts or figures).",
+      "commonMistakes": "Do not confuse 'types of listening' (biased, empathetic, critical) with the 'sub-skills of listening' (Listening for Gist vs. Listening for Specific Information)."
+    }
+  ]
+}

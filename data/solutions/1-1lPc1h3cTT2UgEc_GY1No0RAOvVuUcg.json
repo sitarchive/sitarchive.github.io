@@ -1,0 +1,145 @@
+{
+  "driveId": "1-1lPc1h3cTT2UgEc_GY1No0RAOvVuUcg",
+  "clusterId": "programming-and-problem-solving_c1",
+  "subjectSlug": "programming-and-problem-solving",
+  "subjectTitle": "Programming and Problem Solving",
+  "courseTitle": "Programming and Problem Solving",
+  "courseCode": "0707210106",
+  "examType": "End-Sem",
+  "examDate": "2024-12-19",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section A",
+      "rule": "All questions are compulsory. (4 x 2.5 = 10 Marks)",
+      "totalMarks": 10
+    },
+    {
+      "name": "Section B",
+      "rule": "All questions are compulsory. (4 x 5 = 20 Marks)",
+      "totalMarks": 20
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q1",
+      "part": "Section A",
+      "marks": 2.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Data and Information",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define data. What is information?",
+      "solutionMarkdown": "### 1. Data\n**Data** refers to raw, unorganized facts, figures, symbols, measurements, or observations collected from a source that do not yet carry explicit meaning on their own.\n- *Examples:* `28`, `\"CSE\"`, `89.5`, `19/12/2024`.\n\n### 2. Information\n**Information** is processed, structured, organized, and contextualized data that conveys meaning and supports decision-making.\n- *Example:* `\"Aarav from CSE scored 89.5% on 19/12/2024.\"`\n\n| Basis | Data | Information |\n| :--- | :--- | :--- |\n| **Form** | Raw, unprocessed facts | Processed, organized, meaningful output |\n| **Dependency** | Independent of information | Derived by processing data |\n| **Decision Use** | Not directly actionable | Directly useful for decisions |\n\n**Final Answer:** Data consists of raw, unorganized facts and figures, whereas information is processed, structured, and contextualized data that has meaning for decision-making.",
+      "commonMistakes": "Include a concrete example and a short comparison table showing how processing transforms raw data into meaningful information."
+    },
+    {
+      "qNo": "Q2",
+      "part": "Section A",
+      "marks": 2.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Python Basics & Operators",
+      "topic": "Features of Python",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "List the features of Python.",
+      "solutionMarkdown": "Key features of the Python programming language include:\n\n1. **Simple and Readable Syntax:** Uses clean indentation-based blocks resembling English pseudocode, lowering the learning curve.\n2. **Interpreted Language:** Code is compiled to bytecode and executed line by line by the Python Virtual Machine (PVM) without a manual compile/link cycle.\n3. **Dynamically Typed:** Variable types are inferred at runtime (no explicit type declarations required).\n4. **Cross-Platform / Portable:** Python programs run unmodified across Windows, macOS, and Linux.\n5. **Multi-Paradigm Support:** Supports procedural, object-oriented (classes/inheritance), and functional programming styles.\n6. **Rich Standard Library & Ecosystem:** Includes built-in modules (`math`, `os`, `json`) plus vast third-party packages (`NumPy`, `Pandas`, `Django`).\n7. **Free, Open-Source & Extensible:** Freely distributable and easily integrated with C/C++ extensions.\n\n**Final Answer:** Python's core features are simple readable syntax, interpreted execution, dynamic typing, portability, multi-paradigm (OOP/procedural/functional) support, open-source availability, and an extensive standard library.",
+      "commonMistakes": "For a 2.5-mark question, list at least 5–6 distinct technical features with one-line explanations rather than vague single words."
+    },
+    {
+      "qNo": "Q3",
+      "part": "Section A",
+      "marks": 2.5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions, Recursion & Modules",
+      "topic": "Return Statement in Functions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Describe the Syntax of `return ()` statement and its importance. With a simple example.",
+      "solutionMarkdown": "### 1. Syntax of `return` Statement\n```python\ndef function_name(parameters):\n    # function body\n    return expression   # parentheses optional: return (expression)\n```\n*(Note: In Python, `return` is a keyword, not a function call, though parentheses such as `return (a + b)` or `return (x, y)` for a tuple are syntactically valid.)*\n\n### 2. Importance of `return`\n- **Sends Results to Caller:** Passes one or multiple computed values back to the calling code so they can be assigned to variables or used in expressions.\n- **Terminates Function Execution:** Immediately exits the function and transfers control back to the caller (skipping any remaining lines in the function).\n- **Default `None` Behavior:** Without a `return` statement (or with bare `return`), Python returns `None`.\n\n### 3. Example\n```python\ndef add_numbers(a, b):\n    total = a + b\n    return (total)\n\nresult = add_numbers(10, 15)\nprint(\"Sum:\", result)   # Output: Sum: 25\n```\n\n**Final Answer:** The `return` statement (`return expression` or `return (expression)`) exits a function immediately and sends the resulting value back to the caller for further computation.",
+      "commonMistakes": "Clarify that return is a Python statement (not a function), and distinguish returning a value from merely printing it inside the function."
+    },
+    {
+      "qNo": "Q4",
+      "part": "Section A",
+      "marks": 2.5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Object-Oriented Programming in Python",
+      "topic": "Data Encapsulation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is data encapsulation?",
+      "solutionMarkdown": "### Definition\n**Data encapsulation** is a fundamental Object-Oriented Programming (OOP) principle of bundling data (attributes/variables) and the methods (functions) that operate on that data together inside a single unit (a **class**), while restricting direct unauthorized access to internal state.\n\n### Key Benefits & Python Mechanism\n- **Data Hiding & Integrity:** Prevents external code from assigning invalid values directly; state changes go through controlled methods (getters/setters).\n- **Access Conventions in Python:**\n  - Public (`name`): accessible everywhere.\n  - Protected (`_name`): convention indicating internal/subclass use.\n  - Private (`__name`): name-mangled by Python (`_ClassName__name`) to prevent accidental external access.\n\n### Example\n```python\nclass BankAccount:\n    def __init__(self, balance):\n        self.__balance = balance  # Private attribute\n\n    def deposit(self, amount):\n        if amount > 0:\n            self.__balance += amount\n\n    def get_balance(self):\n        return self.__balance\n```\n\n**Final Answer:** Data encapsulation bundles attributes and methods within a class and restricts direct external modification of internal data (using private attributes like `__balance` and public methods in Python).",
+      "commonMistakes": "Do not define encapsulation only as hiding data—emphasize both bundling data with methods in a class and controlling access via public interfaces."
+    },
+    {
+      "qNo": "Q5",
+      "part": "Section B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Computer System Components",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Describe the Components and Functions of Computer System with a Basic Flow Diagram.",
+      "solutionMarkdown": "### 1. Basic Flow Diagram (Von Neumann Architecture)\n```text\n                  +-------------------------------------+\n                  |     Central Processing Unit (CPU)   |\n+------------+    |  +---------------+  +------------+  |    +-------------+\n| Input Unit |--->|  | Control Unit  |  |    ALU     |  |--->| Output Unit |\n+------------+    |  |     (CU)      |<-| (Arith/Log)|  |    +-------------+\n                  |  +-------+-------+  +-----+------+  |\n                  |          |                ^         |\n                  |          v                |         |\n                  |  +-------------------------------+  |\n                  |  |     Primary Memory (RAM/ROM)  |  |\n                  |  +---------------+---------------+  |\n                  +------------------|------------------+\n                                     |\n                                     v\n                       +---------------------------+\n                       | Secondary Storage (SSD/HDD)|\n                       +---------------------------+\n     (Solid lines: Data/Instruction flow | CU directs all units)\n```\n\n### 2. Core Components and Functions\n1. **Input Unit:** Accepts raw data and instructions from the user/environment and converts them into binary machine-readable form (e.g., keyboard, mouse, scanner, microphone).\n2. **Central Processing Unit (CPU):** The brain of the computer, consisting of:\n   - **Arithmetic Logic Unit (ALU):** Performs arithmetic operations ($+, -, \\times, \\div$) and logical/comparison operations ($<, >, =, \\text{AND}, \\text{OR}$).\n   - **Control Unit (CU):** Fetches instructions from memory, decodes them, and coordinates timing/control signals across all hardware units.\n   - **Registers:** Ultra-fast small storage locations inside the CPU holding active instructions, addresses, and operands.\n3. **Memory / Storage Unit:**\n   - **Primary Memory (RAM / ROM / Cache):** Holds currently executing programs and active data for fast CPU access (RAM is volatile; ROM stores boot firmware).\n   - **Secondary Storage (SSD / HDD):** Non-volatile long-term storage for files, operating systems, and applications.\n4. **Output Unit:** Converts binary results produced by the CPU back into human-readable form (e.g., monitor, printer, speakers).\n\n**Final Answer:** A computer system operates via four functional units—Input Unit, CPU (ALU, Control Unit, Registers), Memory Unit (Primary + Secondary Storage), and Output Unit—working in an Input $\\to$ Process $\\to$ Store $\\to$ Output cycle.",
+      "commonMistakes": "Clearly separate the Control Unit and ALU inside the CPU block and label both Primary Memory and Secondary Storage in the flow diagram."
+    },
+    {
+      "qNo": "Q6",
+      "part": "Section B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Python Basics & Operators",
+      "topic": "Python Operators",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe Unary Operators, Bitwise Operators, Shift Operators and Logical Operators with examples.",
+      "solutionMarkdown": "### 1. Unary Operators\nOperate on a single operand:\n- **Unary Plus (`+x`):** Preserves numeric sign.\n- **Unary Minus (`-x`):** Negates the sign of `x` (e.g., `-(5) == -5`).\n- **Bitwise NOT (`~x`):** Inverts all bits; in Python two's complement `~x = -(x + 1)` (e.g., `~5 == -6`).\n- **Logical `not`:** Inverts Boolean truth value (`not True == False`).\n\n### 2. Bitwise Operators\nOperate bit by bit on integers (let `a = 6` (`0110`), `b = 3` (`0011`)):\n- **Bitwise AND (`&`):** `1` if both bits are `1` $\\implies$ `6 & 3 = 0010 = 2`.\n- **Bitwise OR (`|`):** `1` if either bit is `1` $\\implies$ `6 | 3 = 0111 = 7`.\n- **Bitwise XOR (`^`):** `1` if bits differ $\\implies$ `6 ^ 3 = 0101 = 5`.\n\n### 3. Shift Operators\nShift binary bits left or right:\n- **Left Shift (`<<`):** Shifts bits left and fills right with `0`s (multiplies by $2^n$): `5 << 2 = 0101_2 << 2 = 10100_2 = 20`.\n- **Right Shift (`>>`):** Shifts bits right (integer division by $2^n$): `20 >> 2 = 5`.\n\n### 4. Logical Operators\nCombine Boolean conditions (with short-circuit evaluation):\n- **`and`:** True only if both operands are truthy (`(5 > 2) and (3 < 4)` $\\to$ `True`).\n- **`or`:** True if at least one operand is truthy (`(5 < 2) or (3 < 4)` $\\to$ `True`).\n- **`not`:** Negates truth value (`not (5 > 2)` $\\to$ `False`).\n\n```python\na, b = 6, 3\nprint(-a, ~a)                     # Unary: -6 -7\nprint(a & b, a | b, a ^ b)        # Bitwise: 2 7 5\nprint(a << 1, a >> 1)             # Shift: 12 3\nprint(a > 4 and b < 5, not False) # Logical: True True\n```\n\n**Final Answer:** Python provides unary (`+`, `-`, `~`, `not`), bitwise (`&`, `|`, `^`), shift (`<<`, `>>`), and short-circuit logical (`and`, `or`, `not`) operators for numeric, bit-level, and Boolean operations.",
+      "commonMistakes": "Do not confuse bitwise operators (&, |) with logical operators (and, or) — in Python, `and`/`or` perform short-circuit Boolean logic while `&`/`|` operate bit-by-bit on integers."
+    },
+    {
+      "qNo": "Q7",
+      "part": "Section B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions, Recursion & Modules",
+      "topic": "Recursive Functions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is a recursive function? Describe the two major cases it has with an example.",
+      "solutionMarkdown": "### 1. Definition\nA **recursive function** is a function that solves a problem by calling itself directly or indirectly on smaller/simpler inputs until a stopping condition is reached.\n\n### 2. The Two Major Cases of Recursion\n1. **Base Case (Termination Case):**\n   - A simple condition whose answer is known directly without making another recursive call.\n   - Prevents infinite recursion and `RecursionError` (stack overflow).\n2. **Recursive Case (General Case):**\n   - Breaks the original problem into one or more smaller subproblems of the same type and invokes the function itself, making steady progress toward the base case.\n\n### 3. Example: Factorial of a Number ($n!$)\n$$n! = \\begin{cases} 1, & \\text{if } n = 0 \\text{ or } n = 1 \\quad (\\text{Base Case}) \\\\ n \\times (n - 1)!, & \\text{if } n > 1 \\quad (\\text{Recursive Case}) \\end{cases}$$\n\n```python\ndef factorial(n):\n    if n <= 1:                 # Base case\n        return 1\n    else:                      # Recursive case\n        return n * factorial(n - 1)\n\nprint(factorial(5))  # Output: 120\n```\n\n**Execution Trace (`factorial(4)`):**\n`factorial(4)` $\\to$ `4 * factorial(3)` $\\to$ `4 * 3 * factorial(2)` $\\to$ `4 * 3 * 2 * factorial(1)` $\\to$ `4 * 3 * 2 * 1 = 24`.\n\n**Final Answer:** A recursive function calls itself to solve smaller subproblems; every valid recursive function requires a **base case** (to stop recursion) and a **recursive case** (to reduce the problem toward the base case).",
+      "commonMistakes": "Always explicitly name both cases (Base Case and Recursive Case) and show the unwinding return trace on a small input like factorial(4) or factorial(5)."
+    },
+    {
+      "qNo": "Q8",
+      "part": "Section B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Object-Oriented Programming in Python",
+      "topic": "Inheritance in OOP",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is Multi-Level Inheritance? Give an example.",
+      "solutionMarkdown": "### 1. Definition\n**Multi-Level Inheritance** is a type of OOP inheritance in which a derived class inherits from a base class, and then a third class inherits from that derived class, forming a multi-step parent-child chain (`Class A` $\\to$ `Class B` $\\to$ `Class C`).\n\n```text\n[ Vehicle ]   <-- Base / Grandparent class\n     |\n     v\n[ Car ]       <-- Intermediate / Parent class\n     |\n     v\n[ ElectricCar ] <-- Derived / Child class (inherits from both Car & Vehicle)\n```\n\n### 2. Python Example\n```python\nclass Vehicle:                  # Level 0: Base class\n    def start(self):\n        print(\"Vehicle engine started\")\n\nclass Car(Vehicle):             # Level 1: Inherits from Vehicle\n    def drive(self):\n        print(\"Car is driving on 4 wheels\")\n\nclass ElectricCar(Car):         # Level 2: Inherits from Car (and Vehicle)\n    def charge(self):\n        print(\"Battery charging...\")\n\nev = ElectricCar()\nev.start()   # Inherited from Vehicle\nev.drive()   # Inherited from Car\nev.charge()  # Defined in ElectricCar\n```\n\n### 3. Advantages\n- Promotes hierarchical code reuse across specializations.\n- Allows progressive refinement without duplicating ancestor attributes or methods.\n\n**Final Answer:** Multi-level inheritance forms a sequential inheritance chain (`Grandparent -> Parent -> Child`) where the bottom class inherits features from all ancestor classes above it.",
+      "commonMistakes": "Do not confuse multi-level inheritance (chain A -> B -> C) with multiple inheritance (a single class inheriting directly from two sibling parents class C(A, B))."
+    }
+  ]
+}

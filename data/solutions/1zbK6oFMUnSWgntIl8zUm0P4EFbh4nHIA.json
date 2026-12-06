@@ -1,0 +1,111 @@
+{
+  "driveId": "1zbK6oFMUnSWgntIl8zUm0P4EFbh4nHIA",
+  "clusterId": "linear-algebra_c6",
+  "subjectSlug": "linear-algebra",
+  "subjectTitle": "Linear Algebra",
+  "courseTitle": "Linear Algebra (Nov 2025)",
+  "courseCode": "0707220101",
+  "examType": "Backlog",
+  "examDate": "2025-11-28",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary. Use of calculators is not allowed in the exam.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Inverse via Elementary Operations",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Using the elementary row operations, find the inverse of the matrix $P$, where $$P = \\begin{bmatrix} 1/9 & 8/9 & -4/9 \\\\ 4/9 & -4/9 & -7/9 \\\\ 8/9 & 1 & 4/9 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Set up $[P \\mid I]$ and clear denominators\n$$\\left[\\begin{array}{ccc|ccc} 1/9 & 8/9 & -4/9 & 1 & 0 & 0 \\\\ 4/9 & -4/9 & -7/9 & 0 & 1 & 0 \\\\ 8/9 & 1 & 4/9 & 0 & 0 & 1 \\end{array}\\right]$$\nMultiply each row by $9$ ($R_1 \\leftarrow 9R_1,\\ R_2 \\leftarrow 9R_2,\\ R_3 \\leftarrow 9R_3$):\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & 8 & -4 & 9 & 0 & 0 \\\\ 4 & -4 & -7 & 0 & 9 & 0 \\\\ 8 & 9 & 4 & 0 & 0 & 9 \\end{array}\\right]$$\n\n### Step 2: Eliminate below $(1, 1)$ and simplify Row 2\nApply $R_2 \\leftarrow R_2 - 4R_1$ and $R_3 \\leftarrow R_3 - 8R_1$:\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & 8 & -4 & 9 & 0 & 0 \\\\ 0 & -36 & 9 & -36 & 9 & 0 \\\\ 0 & -55 & 36 & -72 & 0 & 9 \\end{array}\\right]$$\nApply $R_2 \\leftarrow -\\frac{1}{9}R_2$:\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & 8 & -4 & 9 & 0 & 0 \\\\ 0 & 4 & -1 & 4 & -1 & 0 \\\\ 0 & -55 & 36 & -72 & 0 & 9 \\end{array}\\right]$$\n\n### Step 3: Eliminate $(3, 2)$ and normalize Row 3\nApply $R_3 \\leftarrow 4R_3 + 55R_2$:\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & 8 & -4 & 9 & 0 & 0 \\\\ 0 & 4 & -1 & 4 & -1 & 0 \\\\ 0 & 0 & 89 & -68 & -55 & 36 \\end{array}\\right]$$\nApply $R_3 \\leftarrow \\frac{1}{89}R_3$:\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & 8 & -4 & 9 & 0 & 0 \\\\ 0 & 4 & -1 & 4 & -1 & 0 \\\\ 0 & 0 & 1 & -68/89 & -55/89 & 36/89 \\end{array}\\right]$$\n\n### Step 4: Back-elimination to reach $[I \\mid P^{-1}]$\nApply $R_2 \\leftarrow R_2 + R_3$ and $R_1 \\leftarrow R_1 + 4R_3$:\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & 8 & 0 & 529/89 & -220/89 & 144/89 \\\\ 0 & 4 & 0 & 288/89 & -144/89 & 36/89 \\\\ 0 & 0 & 1 & -68/89 & -55/89 & 36/89 \\end{array}\\right]$$\nApply $R_2 \\leftarrow \\frac{1}{4}R_2$, then $R_1 \\leftarrow R_1 - 8R_2$:\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & 0 & 0 & -47/89 & 68/89 & 72/89 \\\\ 0 & 1 & 0 & 72/89 & -36/89 & 9/89 \\\\ 0 & 0 & 1 & -68/89 & -55/89 & 36/89 \\end{array}\\right]$$\n\n*(Note: The printed $(3,2)$ entry of $P$ is $1$; if it were a misprint for $1/9$, $P$ would be orthogonal and $P^{-1} = P^T$.)*\n\n**Final Answer:**\n$$P^{-1} = \\frac{1}{89}\\begin{bmatrix} -47 & 68 & 72 \\\\ 72 & -36 & 9 \\\\ -68 & -55 & 36 \\end{bmatrix}$$",
+      "commonMistakes": "Clear all fractions immediately by multiplying each row of $[P \\mid I]$ by $9$ (remembering to multiply the right-hand $I$ block by $9$ as well), and read the printed entry $(3,2) = 1$ carefully rather than assuming orthogonality."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Matrix Rank & Echelon Form",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Determine the rank of the matrix $$M = \\begin{bmatrix} 1 & 2 & 1 & 1 \\\\ 3 & 1 & 3 & 1 \\\\ 2 & 2 & 1 & 1 \\\\ 1 & 3 & 1 & 1 \\end{bmatrix}$$ using the column-Echelon form of the matrix.",
+      "solutionMarkdown": "### Step 1: Eliminate Row 1 to the right of $(1, 1)$\nApply $C_2 \\leftarrow C_2 - 2C_1$, $C_3 \\leftarrow C_3 - C_1$, $C_4 \\leftarrow C_4 - C_1$:\n$$M \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 3 & -5 & 0 & -2 \\\\ 2 & -2 & -1 & -1 \\\\ 1 & 1 & 0 & 0 \\end{bmatrix}$$\n\n### Step 2: Create pivot in Row 2, Column 2 and eliminate Row 2 to the right\nApply $C_2 \\leftarrow C_2 - 2C_4$, then $C_4 \\leftarrow C_4 - 2C_2$:\n$$\\xrightarrow{C_2 \\leftarrow C_2 - 2C_4} \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 3 & -1 & 0 & -2 \\\\ 2 & 0 & -1 & -1 \\\\ 1 & 1 & 0 & 0 \\end{bmatrix} \\xrightarrow{C_4 \\leftarrow C_4 - 2C_2} \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 3 & -1 & 0 & 0 \\\\ 2 & 0 & -1 & -1 \\\\ 1 & 1 & 0 & -2 \\end{bmatrix}$$\n\n### Step 3: Eliminate $(3, 4)$ using Column 3\nApply $C_4 \\leftarrow C_4 - C_3$:\n$$M \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ 3 & -1 & 0 & 0 \\\\ 2 & 0 & -1 & 0 \\\\ 1 & 1 & 0 & -2 \\end{bmatrix}$$\n\nThe column-echelon (lower-triangular) matrix has **4 non-zero columns** (pivots $1, -1, -1, -2$ along the main diagonal).\n\n**Final Answer:** $\\operatorname{rank}(M) = 4$.",
+      "commonMistakes": "Column-echelon form reduces the matrix to *lower* triangular form using column operations ($C_j \\leftarrow C_j + k C_i$); do not use row operations when column-echelon form is requested."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Linear Combination & Span",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write the vector $v = (1, -2, 5)$ as linear combination of the vectors $a = (1, 1, 1)$, $b = (1, 2, 3)$, and $c = (2, -1, 1)$.",
+      "solutionMarkdown": "### Step 1: Set up the vector equation $v = x a + y b + z c$\n$$x(1, 1, 1) + y(1, 2, 3) + z(2, -1, 1) = (1, -2, 5)$$\nThis gives the linear system:\n$$\\begin{cases}\nx + y + 2z = 1 \\\\\nx + 2y - z = -2 \\\\\nx + 3y + z = 5\n\\end{cases}$$\n\n### Step 2: Solve by row reduction\n$$[A \\mid v] = \\begin{bmatrix} 1 & 1 & 2 & \\big| & 1 \\\\ 1 & 2 & -1 & \\big| & -2 \\\\ 1 & 3 & 1 & \\big| & 5 \\end{bmatrix} \\xrightarrow{\\substack{R_2 \\leftarrow R_2 - R_1 \\\\ R_3 \\leftarrow R_3 - R_1}} \\begin{bmatrix} 1 & 1 & 2 & \\big| & 1 \\\\ 0 & 1 & -3 & \\big| & -3 \\\\ 0 & 2 & -1 & \\big| & 4 \\end{bmatrix}$$\nApply $R_3 \\leftarrow R_3 - 2R_2$:\n$$\\sim \\begin{bmatrix} 1 & 1 & 2 & \\big| & 1 \\\\ 0 & 1 & -3 & \\big| & -3 \\\\ 0 & 0 & 5 & \\big| & 10 \\end{bmatrix}$$\nBack-substituting:\n- $5z = 10 \\implies z = 2$\n- $y - 3(2) = -3 \\implies y = 3$\n- $x + 3 + 2(2) = 1 \\implies x = -6$\n\n*(Check: $-6(1,1,1) + 3(1,2,3) + 2(2,-1,1) = (-6+3+4,\\ -6+6-2,\\ -6+9+2) = (1, -2, 5)$.)*\n\n**Final Answer:** $v = -6a + 3b + 2c$.",
+      "commonMistakes": "Put vectors $a, b, c$ as *columns* (not rows) of the coefficient matrix when solving $x a + y b + z c = v$."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Basis & Dimension",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Let $W$ be the vector space of $\\mathbb{R}^5$ spanned by the vectors $u_1 = (1, 2, 1, 3, 2)$, $u_2 = (1, 3, 3, 5, 3)$, $u_3 = (3, 8, 7, 13, 8)$, $u_4 = (1, 4, 6, 9, 7)$, and $u_5 = (5, 13, 13, 25, 19)$. Find a basis of $W$ consisting of the original given vectors, and find $\\dim W$.",
+      "solutionMarkdown": "### Step 1: Place $u_1, u_2, u_3, u_4, u_5$ as COLUMNS of matrix $U$\nTo guarantee the resulting basis consists of the **original given vectors**, form $U = [u_1^T \\mid u_2^T \\mid u_3^T \\mid u_4^T \\mid u_5^T]$ and find its pivot columns:\n$$U = \\begin{bmatrix} 1 & 1 & 3 & 1 & 5 \\\\ 2 & 3 & 8 & 4 & 13 \\\\ 1 & 3 & 7 & 6 & 13 \\\\ 3 & 5 & 13 & 9 & 25 \\\\ 2 & 3 & 8 & 7 & 19 \\end{bmatrix}$$\n\n### Step 2: Reduce $U$ to row-echelon form\nApply $R_2 \\leftarrow R_2 - 2R_1$, $R_3 \\leftarrow R_3 - R_1$, $R_4 \\leftarrow R_4 - 3R_1$, $R_5 \\leftarrow R_5 - 2R_1$:\n$$U \\sim \\begin{bmatrix} 1 & 1 & 3 & 1 & 5 \\\\ 0 & 1 & 2 & 2 & 3 \\\\ 0 & 2 & 4 & 5 & 8 \\\\ 0 & 2 & 4 & 6 & 10 \\\\ 0 & 1 & 2 & 5 & 9 \\end{bmatrix}$$\nApply $R_3 \\leftarrow R_3 - 2R_2$, $R_4 \\leftarrow R_4 - 2R_2$, $R_5 \\leftarrow R_5 - R_2$:\n$$U \\sim \\begin{bmatrix} 1 & 1 & 3 & 1 & 5 \\\\ 0 & 1 & 2 & 2 & 3 \\\\ 0 & 0 & 0 & 1 & 2 \\\\ 0 & 0 & 0 & 2 & 4 \\\\ 0 & 0 & 0 & 3 & 6 \\end{bmatrix}$$\nApply $R_4 \\leftarrow R_4 - 2R_3$, $R_5 \\leftarrow R_5 - 3R_3$:\n$$U \\sim \\begin{bmatrix} 1 & 1 & 3 & 1 & 5 \\\\ 0 & 1 & 2 & 2 & 3 \\\\ 0 & 0 & 0 & 1 & 2 \\\\ 0 & 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 0 & 0 \\end{bmatrix}$$\n\n### Step 3: Identify pivot columns\nThe pivots appear in **columns 1, 2, and 4** (indeed $u_3 = u_1 + 2u_2$ and $u_5 = 4u_1 - u_2 + 2u_4$).\nTherefore the corresponding original vectors $\\{u_1, u_2, u_4\\}$ form a basis of $W$, and $\\dim W = 3$.\n\n**Final Answer:** Basis $= \\{u_1, u_2, u_4\\} = \\{(1, 2, 1, 3, 2),\\ (1, 3, 3, 5, 3),\\ (1, 4, 6, 9, 7)\\}$, and $\\dim W = 3$.",
+      "commonMistakes": "When asked for a basis *consisting of the original given vectors*, place the vectors as **columns** (not rows) and select the original columns corresponding to the pivot positions."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 3: Eigenvalues, Eigenvectors & Diagonalization",
+      "topic": "Orthogonal Diagonalization",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Let $A = \\begin{bmatrix} 2 & -2 \\\\ -2 & 5 \\end{bmatrix}$ be a real symmetric matrix. Find an orthogonal matrix $P$ such that $P^{-1}AP$ is a diagonal matrix.",
+      "solutionMarkdown": "### Step 1: Find the eigenvalues of $A$\n$$|A - \\lambda I| = \\begin{vmatrix} 2 - \\lambda & -2 \\\\ -2 & 5 - \\lambda \\end{vmatrix} = (2 - \\lambda)(5 - \\lambda) - 4 = \\lambda^2 - 7\\lambda + 6 = (\\lambda - 1)(\\lambda - 6) = 0$$\nEigenvalues: $\\lambda_1 = 1$ and $\\lambda_2 = 6$.\n\n### Step 2: Find orthonormal eigenvectors\n1. **For $\\lambda_1 = 1$:**\n   $$(A - I)X = \\begin{bmatrix} 1 & -2 \\\\ -2 & 4 \\end{bmatrix} \\begin{bmatrix} x \\\\ y \\end{bmatrix} = 0 \\implies x = 2y$$\n   Take $v_1 = \\begin{bmatrix} 2 \\\\ 1 \\end{bmatrix}$, normalize ($\\|v_1\\| = \\sqrt{5}$):\n   $$u_1 = \\frac{1}{\\sqrt{5}}\\begin{bmatrix} 2 \\\\ 1 \\end{bmatrix}$$\n\n2. **For $\\lambda_2 = 6$:**\n   $$(A - 6I)X = \\begin{bmatrix} -4 & -2 \\\\ -2 & -1 \\end{bmatrix} \\begin{bmatrix} x \\\\ y \\end{bmatrix} = 0 \\implies 2x + y = 0 \\implies y = -2x$$\n   Take $v_2 = \\begin{bmatrix} -1 \\\\ 2 \\end{bmatrix}$, normalize ($\\|v_2\\| = \\sqrt{5}$):\n   $$u_2 = \\frac{1}{\\sqrt{5}}\\begin{bmatrix} -1 \\\\ 2 \\end{bmatrix}$$\n\n### Step 3: Form orthogonal matrix $P$ and check $P^{-1}AP$\n$$P = \\frac{1}{\\sqrt{5}}\\begin{bmatrix} 2 & -1 \\\\ 1 & 2 \\end{bmatrix}$$\nSince $u_1 \\cdot u_2 = 0$ and $\\|u_1\\| = \\|u_2\\| = 1$, $P$ is orthogonal ($P^{-1} = P^T$):\n$$P^{-1} A P = P^T A P = \\begin{bmatrix} 1 & 0 \\\\ 0 & 6 \\end{bmatrix}$$\n\n**Final Answer:**\n$$P = \\frac{1}{\\sqrt{5}}\\begin{bmatrix} 2 & -1 \\\\ 1 & 2 \\end{bmatrix},\\quad\\text{which gives } P^{-1}AP = \\begin{bmatrix} 1 & 0 \\\\ 0 & 6 \\end{bmatrix}.$$",
+      "commonMistakes": "An *orthogonal* matrix requires unit-length orthogonal columns; forgetting to divide by $\\sqrt{5}$ makes $P^{-1} \\neq P^T$."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO6",
+      "unit": "Unit 5: Linear Transformations",
+      "topic": "Kernel, Range & Rank-Nullity",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Let $F: \\mathbb{R}^4 \\to \\mathbb{R}^3$ be the linear mapping defined by $$F(x, y, z, t) = (x - y + z + t,\\ x + 2z - t,\\ x + y + 3z - 3t)$$ Find a basis and the dimension of the image of $F$.",
+      "solutionMarkdown": "### Step 1: Evaluate $F$ on the standard basis of $\\mathbb{R}^4$\nThe image $\\operatorname{Im}(F)$ is spanned by the images of $e_1, e_2, e_3, e_4$:\n- $F(1, 0, 0, 0) = (1, 1, 1)$\n- $F(0, 1, 0, 0) = (-1, 0, 1)$\n- $F(0, 0, 1, 0) = (1, 2, 3)$\n- $F(0, 0, 0, 1) = (1, -1, -3)$\n\n### Step 2: Find a basis of $\\operatorname{Im}(F)$ via row-echelon form\nPlace these generating vectors as rows of $M$ (so row space of $M = \\operatorname{Im}(F)$):\n$$M = \\begin{bmatrix} 1 & 1 & 1 \\\\ -1 & 0 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & -1 & -3 \\end{bmatrix}$$\nApply $R_2 \\leftarrow R_2 + R_1$, $R_3 \\leftarrow R_3 - R_1$, $R_4 \\leftarrow R_4 - R_1$:\n$$M \\sim \\begin{bmatrix} 1 & 1 & 1 \\\\ 0 & 1 & 2 \\\\ 0 & 1 & 2 \\\\ 0 & -2 & -4 \\end{bmatrix}$$\nApply $R_3 \\leftarrow R_3 - R_2$ and $R_4 \\leftarrow R_4 + 2R_2$:\n$$M \\sim \\begin{bmatrix} 1 & 1 & 1 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$$\n\n### Step 3: Extract basis and dimension\nThe non-zero rows $\\{(1, 1, 1),\\ (0, 1, 2)\\}$ (or equivalently the first two original image vectors $\\{(1, 1, 1),\\ (-1, 0, 1)\\}$) are linearly independent and span $\\operatorname{Im}(F)$.\n\n**Final Answer:** Basis of $\\operatorname{Im}(F) = \\{(1, 1, 1),\\ (0, 1, 2)\\}$ (or $\\{(1, 1, 1),\\ (-1, 0, 1)\\}$), and $\\dim(\\operatorname{Im}(F)) = 2$.",
+      "commonMistakes": "Be careful to transpose correctly: putting $F(e_i)$ as rows and row-reducing gives a basis of $\\operatorname{Im}(F)$, whereas row-reducing the standard matrix $A_F$ directly identifies pivot columns for $\\operatorname{Im}(F)$ (do not read the *rows* of $A_F$!)."
+    }
+  ]
+}

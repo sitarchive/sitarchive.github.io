@@ -1,0 +1,116 @@
+{
+  "driveId": "1BWlD8x7VP_xXmKgRsRpezD52VVTsTND1",
+  "clusterId": "calculus_c3",
+  "subjectSlug": "calculus",
+  "subjectTitle": "Calculus",
+  "courseTitle": "Calculus",
+  "courseCode": "0707250201",
+  "examType": "End-Sem",
+  "examDate": "2026-06-08",
+  "batch": "2025-29",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (3 x 6 = 18 Marks)",
+      "totalMarks": 18
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (3 x 9 = 27 Marks)",
+      "totalMarks": 27
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Partial Derivatives & Laplace Equation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "If $u = z \\tan^{-1}\\left(\\frac{x}{y}\\right)$, find the value of $\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} + \\frac{\\partial^2 u}{\\partial z^2}$.",
+      "solutionMarkdown": "**Step 1: Compute first-order partial derivatives**\nGiven $u = z\\tan^{-1}\\left(\\frac{x}{y}\\right)$:\n$$\\frac{\\partial u}{\\partial x} = z \\cdot \\frac{1}{1 + (x/y)^2} \\cdot \\frac{1}{y} = \\frac{yz}{x^2 + y^2}$$\n$$\\frac{\\partial u}{\\partial y} = z \\cdot \\frac{1}{1 + (x/y)^2} \\cdot \\left(-\\frac{x}{y^2}\\right) = -\\frac{xz}{x^2 + y^2}$$\n$$\\frac{\\partial u}{\\partial z} = \\tan^{-1}\\left(\\frac{x}{y}\\right)$$\n\n**Step 2: Compute second-order partial derivatives**\n$$\\frac{\\partial^2 u}{\\partial x^2} = yz \\cdot \\frac{-(2x)}{(x^2 + y^2)^2} = -\\frac{2xyz}{(x^2 + y^2)^2}$$\n$$\\frac{\\partial^2 u}{\\partial y^2} = -xz \\cdot \\frac{-(2y)}{(x^2 + y^2)^2} = \\frac{2xyz}{(x^2 + y^2)^2}$$\n$$\\frac{\\partial^2 u}{\\partial z^2} = 0$$\n\n**Step 3: Sum all three second derivatives**\n$$\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} + \\frac{\\partial^2 u}{\\partial z^2} = -\\frac{2xyz}{(x^2+y^2)^2} + \\frac{2xyz}{(x^2+y^2)^2} + 0 = 0$$\n\n**Final Answer:** $0$.",
+      "commonMistakes": "Remember $\\frac{d}{du}(\\tan^{-1} u) = \\frac{1}{1+u^2}$ and multiply numerator and denominator by $y^2$ before differentiating a second time to avoid messy quotient algebra."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Reduction Formulae",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate the following integral by using reduction formulae: $\\int \\sin^4 x \\cos^4 x\\,dx$",
+      "solutionMarkdown": "**Step 1: State the reduction formula for $I_{m,n} = \\int \\sin^m x \\cos^n x\\,dx$**\nUsing integration by parts (or connecting $\\sin^{m-1} x \\cos^{n+1} x$):\n$$I_{m,n} = -\\frac{\\sin^{m-1} x \\cos^{n+1} x}{m + n} + \\frac{m - 1}{m + n} I_{m-2, n}$$\nAnd for $I_{0,n} = \\int \\cos^n x\\,dx$:\n$$I_{0,n} = \\frac{\\sin x \\cos^{n-1} x}{n} + \\frac{n - 1}{n} I_{0, n-2}$$\n\n**Step 2: Reduce $m$ from $4$ to $0$**\nFor $m = 4, n = 4$:\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} + \\frac{3}{8} I_{2,4}$$\nFor $m = 2, n = 4$:\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{1}{6} I_{0,4}$$\n\n**Step 3: Evaluate $I_{0,4} = \\int \\cos^4 x\\,dx$ by reduction**\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3}{4} I_{0,2}$$\n$$I_{0,2} = \\frac{\\sin x \\cos x}{2} + \\frac{1}{2}\\int 1\\,dx = \\frac{\\sin x \\cos x}{2} + \\frac{x}{2}$$\nThus:\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3\\sin x \\cos x}{8} + \\frac{3x}{8}$$\n\n**Step 4: Back-substitute to obtain $I_{4,4}$**\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16}$$\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} + \\frac{3}{8}\\left(-\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16}\\right) + C$$\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} - \\frac{\\sin x \\cos^5 x}{16} + \\frac{\\sin x \\cos^3 x}{64} + \\frac{3\\sin x \\cos x}{128} + \\frac{3}{128}x + C$$\n*(Equivalently, $\\frac{3}{128}x - \\frac{1}{128}\\sin 4x + \\frac{1}{1024}\\sin 8x + C$.)*\n\n**Final Answer:** $-\\frac{\\sin^3 x \\cos^5 x}{8} - \\frac{\\sin x \\cos^5 x}{16} + \\frac{\\sin x \\cos^3 x}{64} + \\frac{3\\sin x \\cos x}{128} + \\frac{3}{128}x + C$.",
+      "commonMistakes": "Do not use Wallis' definite-integral formula $\\frac{(m-1)!!(n-1)!!}{(m+n)!!}\\frac{\\pi}{2}$ here because this is an indefinite integral with no limits $[0, \\pi/2]$, and explicitly use reduction formulae as instructed."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Higher-Order Linear ODEs",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve the following non-homogeneous linear differential equation: $(D^6 - 64)y = e^x \\cosh 2x$, where $D = \\frac{d}{dx}$.",
+      "solutionMarkdown": "**Step 1: Solve the Auxiliary Equation for $y_c$**\n$$m^6 - 64 = 0 \\implies (m^3 - 8)(m^3 + 8) = 0$$\nFactoring each cubic:\n- $m^3 - 8 = (m - 2)(m^2 + 2m + 4) = 0 \\implies m = 2, \\; m = -1 \\pm i\\sqrt{3}$\n- $m^3 + 8 = (m + 2)(m^2 - 2m + 4) = 0 \\implies m = -2, \\; m = 1 \\pm i\\sqrt{3}$\n\nHence the complementary function is:\n$$y_c = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}\\left(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x\\right) + e^{x}\\left(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x\\right)$$\n\n**Step 2: Rewrite the RHS in exponential form**\n$$e^x \\cosh 2x = e^x \\left(\\frac{e^{2x} + e^{-2x}}{2}\\right) = \\frac{1}{2}e^{3x} + \\frac{1}{2}e^{-x}$$\n\n**Step 3: Compute the Particular Integral ($y_p$)**\nUsing $\\frac{1}{f(D)}e^{ax} = \\frac{1}{f(a)}e^{ax}$ when $f(a) \\neq 0$:\n- For $a = 3$: $3^6 - 64 = 729 - 64 = 665 \\neq 0$:\n$$\\text{PI}_1 = \\frac{1}{2(665)}e^{3x} = \\frac{e^{3x}}{1330}$$\n- For $a = -1$: $(-1)^6 - 64 = 1 - 64 = -63 \\neq 0$:\n$$\\text{PI}_2 = \\frac{1}{2(-63)}e^{-x} = -\\frac{e^{-x}}{126}$$\n\n**Step 4: Combine $y_c$ and $y_p$**\n$$y = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}\\left(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x\\right) + e^{x}\\left(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x\\right) + \\frac{e^{3x}}{1330} - \\frac{e^{-x}}{126}$$\n\n**Final Answer:** $y = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x) + e^{x}(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x) + \\frac{e^{3x}}{1330} - \\frac{e^{-x}}{126}$.",
+      "commonMistakes": "Do not forget the four complex roots $\\pm 1 \\pm i\\sqrt{3}$ of $m^6 - 64 = 0$ by writing only $m = \\pm 2$, and expand $\\cosh 2x = \\frac{e^{2x} + e^{-2x}}{2}$ before applying the $D$-operator."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Two-Variable Taylor Series",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Expand the function $f(x, y) = e^x \\cos y$ near the point $\\left(1, \\frac{\\pi}{4}\\right)$ by using Taylor's theorem.",
+      "solutionMarkdown": "**Step 1: Recall Taylor's Theorem in two variables about $(a, b)$**\nLet $h = x - a$ and $k = y - b$, where $a = 1$ and $b = \\frac{\\pi}{4}$:\n$$f(x, y) = f(a, b) + \\left(h f_x + k f_y\\right)_{(a,b)} + \\frac{1}{2!}\\left(h^2 f_{xx} + 2hk f_{xy} + k^2 f_{yy}\\right)_{(a,b)} + \\frac{1}{3!}\\left(h^3 f_{xxx} + 3h^2 k f_{xxy} + 3h k^2 f_{xyy} + k^3 f_{yyy}\\right)_{(a,b)} + \\cdots$$\n\n**Step 2: Evaluate partial derivatives at $\\left(1, \\frac{\\pi}{4}\\right)$**\nNote that $\\cos\\frac{\\pi}{4} = \\sin\\frac{\\pi}{4} = \\frac{1}{\\sqrt{2}}$. Let $K = \\frac{e}{\\sqrt{2}}$.\n\n| Derivative | Expression | Value at $(1, \\pi/4)$ |\n|---|---|---|\n| $f$ | $e^x\\cos y$ | $K$ |\n| $f_x$ | $e^x\\cos y$ | $K$ |\n| $f_y$ | $-e^x\\sin y$ | $-K$ |\n| $f_{xx}$ | $e^x\\cos y$ | $K$ |\n| $f_{xy}$ | $-e^x\\sin y$ | $-K$ |\n| $f_{yy}$ | $-e^x\\cos y$ | $-K$ |\n| $f_{xxx}$ | $e^x\\cos y$ | $K$ |\n| $f_{xxy}$ | $-e^x\\sin y$ | $-K$ |\n| $f_{xyy}$ | $-e^x\\cos y$ | $-K$ |\n| $f_{yyy}$ | $e^x\\sin y$ | $K$ |\n\n**Step 3: Substitute into Taylor's series up to 3rd degree terms**\nWith $h = x - 1$ and $k = y - \\frac{\\pi}{4}$:\n$$f(x, y) = \\frac{e}{\\sqrt{2}}\\left[1 + \\left((x-1) - \\left(y - \\frac{\\pi}{4}\\right)\\right) + \\frac{1}{2!}\\left((x-1)^2 - 2(x-1)\\left(y - \\frac{\\pi}{4}\\right) - \\left(y - \\frac{\\pi}{4}\\right)^2\\right) + \\frac{1}{3!}\\left((x-1)^3 - 3(x-1)^2\\left(y - \\frac{\\pi}{4}\\right) - 3(x-1)\\left(y - \\frac{\\pi}{4}\\right)^2 + \\left(y - \\frac{\\pi}{4}\\right)^3\\right) + \\cdots\\right]$$\n\n**Final Answer:** $f(x, y) = \\frac{e}{\\sqrt{2}}\\left[1 + (x-1) - \\left(y - \\frac{\\pi}{4}\\right) + \\frac{1}{2}\\left((x-1)^2 - 2(x-1)\\left(y - \\frac{\\pi}{4}\\right) - \\left(y - \\frac{\\pi}{4}\\right)^2\\right) + \\frac{1}{6}\\left((x-1)^3 - 3(x-1)^2\\left(y - \\frac{\\pi}{4}\\right) - 3(x-1)\\left(y - \\frac{\\pi}{4}\\right)^2 + \\left(y - \\frac{\\pi}{4}\\right)^3\\right) + \\cdots\\right]$.",
+      "commonMistakes": "Expand in powers of $(x - 1)$ and $(y - \\pi/4)$ rather than $x$ and $y$, and track signs carefully when differentiating $\\cos y$ and $\\sin y$."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Arc Length of Curves",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the length of the arc of the curve $y = e^x$ from the point $(0, 1)$ to $(1, e)$.",
+      "solutionMarkdown": "**Step 1: Recall the Cartesian arc length formula**\nFor a smooth curve $y = f(x)$ from $x = a$ to $x = b$:\n$$s = \\int_a^b \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}\\,dx$$\n\n**Step 2: Compute $\\frac{dy}{dx}$ and set up the integral**\nGiven $y = e^x$ from $(0, 1)$ to $(1, e)$, the limits are $x = 0$ to $x = 1$ and $\\frac{dy}{dx} = e^x$. Thus:\n$$s = \\int_0^1 \\sqrt{1 + e^{2x}}\\,dx$$\n\n**Step 3: Substitute $u = \\sqrt{1 + e^{2x}}$**\nSquaring both sides gives $u^2 = 1 + e^{2x}$, so $e^{2x} = u^2 - 1$. Differentiating gives:\n$$2u\\,du = 2e^{2x}\\,dx \\implies dx = \\frac{u\\,du}{e^{2x}} = \\frac{u\\,du}{u^2 - 1}$$\nChanging limits:\n- When $x = 0$: $u = \\sqrt{1 + e^0} = \\sqrt{2}$\n- When $x = 1$: $u = \\sqrt{1 + e^2}$\n\n**Step 4: Evaluate the transformed integral**\n$$s = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\frac{u^2}{u^2 - 1}\\,du = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\left(1 + \\frac{1}{u^2 - 1}\\right)du$$\n$$s = \\left[u + \\frac{1}{2}\\ln\\left|\\frac{u - 1}{u + 1}\\right|\\right]_{\\sqrt{2}}^{\\sqrt{1+e^2}}$$\nEvaluating at the limits:\n$$s = \\left(\\sqrt{1+e^2} - \\sqrt{2}\\right) + \\frac{1}{2}\\ln\\left(\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} \\cdot \\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\right)$$\nRationalizing denominators ($\\frac{\\sqrt{u^2}-1}{\\sqrt{u^2}+1} = \\frac{(\\sqrt{u^2}-1)^2}{u^2-1}$):\n$$\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} = \\frac{(\\sqrt{1+e^2}-1)^2}{e^2}, \\qquad \\frac{\\sqrt{2}+1}{\\sqrt{2}-1} = (\\sqrt{2}+1)^2$$\nTaking the half-logarithm simplifies the expression cleanly:\n$$s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right) \\approx 2.0035$$\n\n**Final Answer:** $s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right)$ (approx. $2.0035$ units).",
+      "commonMistakes": "Do not attempt to substitute $u = e^x$ without including $dx = du / u$; use $u = \\sqrt{1 + e^{2x}}$ so the integral simplifies to $\\int \\frac{u^2}{u^2 - 1}\\,du$."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Cauchy-Euler Differential Equations",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Solve the following Cauchy linear differential equation: $(x^2 D^2 + xD - 1)y = \\frac{x^3}{1 + x^2}$, where $D = \\frac{d}{dx}$.",
+      "solutionMarkdown": "**Step 1: Transform the Cauchy-Euler equation using $x = e^t$**\nLet $x = e^t$ so $t = \\ln x$ (for $x > 0$), and let $\\theta = \\frac{d}{dt}$. Then:\n$$xD = \\theta, \\qquad x^2 D^2 = \\theta(\\theta - 1)$$\nSubstituting into the ODE:\n$$\\left[\\theta(\\theta - 1) + \\theta - 1\\right]y = \\frac{e^{3t}}{1 + e^{2t}} \\implies (\\theta^2 - 1)y = \\frac{e^{3t}}{1 + e^{2t}}$$\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $m^2 - 1 = 0 \\implies m = 1, -1$.\n$$y_c = C_1 e^t + C_2 e^{-t} = C_1 x + \\frac{C_2}{x}$$\n\n**Step 3: Find the Particular Integral ($y_p$) by operator partial fractions**\n$$y_p = \\frac{1}{\\theta^2 - 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = \\frac{1}{2}\\left(\\frac{1}{\\theta - 1} - \\frac{1}{\\theta + 1}\\right)\\frac{e^{3t}}{1 + e^{2t}}$$\nRecall $\\frac{1}{\\theta - a} f(t) = e^{at} \\int e^{-at} f(t)\\,dt$:\n\n1. First part:\n$$\\frac{1}{\\theta - 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = e^t \\int \\frac{e^{2t}}{1 + e^{2t}}\\,dt = \\frac{1}{2}e^t \\ln(1 + e^{2t}) = \\frac{x}{2}\\ln(1 + x^2)$$\n\n2. Second part (put $u = e^t = x$, $du = e^t\\,dt$):\n$$\\frac{1}{\\theta + 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = e^{-t} \\int \\frac{e^{4t}}{1 + e^{2t}}\\,dt = e^{-t} \\int \\frac{u^3}{1 + u^2}\\,du$$\n$$= e^{-t} \\int \\left(u - \\frac{u}{1 + u^2}\\right)du = e^{-t}\\left(\\frac{u^2}{2} - \\frac{1}{2}\\ln(1 + u^2)\\right) = \\frac{x}{2} - \\frac{1}{2x}\\ln(1 + x^2)$$\n\n**Step 4: Combine to get $y_p$ and the General Solution**\n$$y_p = \\frac{1}{2}\\left[\\frac{x}{2}\\ln(1 + x^2) - \\frac{x}{2} + \\frac{1}{2x}\\ln(1 + x^2)\\right] = \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2) - \\frac{x}{4}$$\nSince $-\\frac{x}{4}$ can be absorbed into $C_1 x$ (or kept explicitly), the general solution is:\n$$y = C_1 x + \\frac{C_2}{x} + \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2) - \\frac{x}{4}$$\n\n**Final Answer:** $y = C_1 x + \\frac{C_2}{x} + \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2)$ (absorbing $-\\frac{x}{4}$ into $C_1 x$).",
+      "commonMistakes": "Remember $x^2 D^2 = \\theta(\\theta - 1)$, not $\\theta^2$, and split $\\frac{1}{\\theta^2 - 1} = \\frac{1}{2}\\left(\\frac{1}{\\theta - 1} - \\frac{1}{\\theta + 1}\\right)$ before integrating."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "entrepreneurship-venture",
+  "title": "Entrepreneurship Venture",
+  "branches": [
+    "AIML"
+  ],
+  "codes": [
+    "T2646"
+  ],
+  "distinctPaperCount": 1,
+  "totalFileRefs": 1,
+  "observedFormats": [
+    15
+  ],
+  "defaultTargetMarks": 15,
+  "overview": "Entrepreneurship Venture (T2646) for Sem 1 AIML introduces foundational venture creation concepts, focusing on the four stages of entrepreneurial venture development in emerging economies, definitions and drivers of entrepreneurship, and structural distinctions between independent entrepreneurs and corporate intrapreneurs.",
+  "units": [
+    {
+      "unit": "Unit 1: Foundations of Entrepreneurship & Intrapreneurship",
+      "summary": "Covers classical and modern definitions of entrepreneurship (Schumpeter, Drucker, Stevenson), entrepreneurial mindset and risk-bearing, and comparing independent entrepreneurs against corporate intrapreneurs across ownership, capital, autonomy, and reward.",
+      "keyFormulas": [
+        "\\text{Entrepreneurship} = \\text{Opportunity Recognition} + \\text{Resource Mobilization} + \\text{Calculated Risk} + \\text{Value Creation}",
+        "\\text{Entrepreneur (External Ownership/Risk)} \\neq \\text{Intrapreneur (Internal Corporate Innovation)}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Entrepreneurship in Emerging Economies",
+      "summary": "Covers the four evolutionary venture stages in emerging markets—Opportunity Identification & Ideation, Validation & Resource Mobilization, Growth & Scaling amid institutional voids, and Maturity/Consolidation—as well as factor-, efficiency-, and innovation-driven transitions.",
+      "keyFormulas": [
+        "\\text{Emerging Venture Stages: } \\text{1. Ideation} \\to \\text{2. Validation/Launch} \\to \\text{3. Growth/Scaling} \\to \\text{4. Maturity/Exit}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Four Stages of Entrepreneurship in Emerging Economies",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.1 (5M) and echoed in Q.2 (10M), carrying central weightage on venture evolution in developing markets.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Entrepreneurship Definition & Entrepreneur vs. Intrapreneur",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.2 (10M) requiring conceptual definitions, key characteristics, and comparative differentiation.",
+      "tier": "long"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "entrepreneurship-venture_c1",
+      "representativeDriveId": "1vTQnLB2jFpEtzeZxpdMTGMlHlnuYifTd",
+      "driveIds": [
+        "1vTQnLB2jFpEtzeZxpdMTGMlHlnuYifTd"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Entrepreneurship Venture",
+      "courseCode": "T2646",
+      "examDate": "2024-10-19",
+      "maximumMarks": 15,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use of non-programmable calculators is allowed. (Printed time '10:00 am to 11:00 pm' reflects a 60-minute Unit Test ending at 11:00 am.)",
+          "totalMarks": 15
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": null,
+          "unit": "Unit 2: Entrepreneurship in Emerging Economies",
+          "topic": "Four Stages of Entrepreneurship in Emerging Economies",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a note on four stages of entrepreneurship in emerging economies.",
+          "solutionMarkdown": "Entrepreneurial ventures in **emerging economies** (such as India, Southeast Asia, Latin America, and parts of Africa) evolve through **four distinct stages**, adapting to resource constraints and institutional voids:\n\n### 1. Stage 1: Opportunity Identification & Ideation (Nascent Stage)\n- Entrepreneurs spot unmet basic needs, informal-sector inefficiencies, or localized pain points (often transitioning from *necessity-driven* self-employment to *opportunity-driven* problem solving).\n- Focus is on market observation, problem validation, and adapting global or local business models to domestic affordability constraints.\n\n### 2. Stage 2: Resource Mobilization & Frugal Startup Launch (Early / Seed Stage)\n- Founders overcome scarce formal credit by **bootstrapping**, relying on personal/family capital, microfinance, incubators, or angel investors.\n- Products rely on **frugal innovation** (low-cost MVPs, mobile/voice-first interfaces, micro-pricing) to gain early customer trust and navigate business registration.\n\n### 3. Stage 3: Growth, Formalization & Scaling (Expansion Stage)\n- Successful ventures formalize accounting, tax compliance, supply chains, and talent hiring while overcoming infrastructure and distribution bottlenecks (e.g., partnering with local retail agents).\n- Financing shifts toward institutional Venture Capital, Private Equity, or commercial credit as revenues scale regionally or nationally.\n\n### 4. Stage 4: Maturity, Consolidation & Ecosystem Reinvestment (Established Stage)\n- Ventures achieve sustainable market leadership, expand through M&A, international markets, or IPOs, and foster **corporate intrapreneurship**.\n- Mature founders and early employees recycle capital, mentorship, and talent back into the emerging ecosystem, fueling the next wave of startups *(mirroring the macro progression from factor-driven to efficiency-driven and innovation-driven economies)*.\n\n**Final Answer:** The four stages of entrepreneurship in emerging economies are **(1) Opportunity Identification & Ideation**, **(2) Resource Mobilization & Frugal Launch**, **(3) Growth, Formalization & Scaling**, and **(4) Maturity, Consolidation & Ecosystem Reinvestment**.",
+          "commonMistakes": "Highlight emerging-economy specifics—such as frugal innovation, informal capital/bootstrapping, and overcoming institutional/infrastructure voids—rather than describing generic developed-market startups."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 10,
+          "orGroup": null,
+          "coTag": null,
+          "unit": "Unit 1: Foundations of Entrepreneurship & Intrapreneurship",
+          "topic": "Entrepreneurship Definition & Entrepreneur vs. Intrapreneur",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Write a note on four stages of entrepreneurship in emerging economies. Define entrepreneurship? What is the difference between an entrepreneur and an intra-preneur.",
+          "solutionMarkdown": "*(Note: The first sentence repeats Q.1; below is a concise recap of the four stages followed by full 10-mark coverage of entrepreneurship and the entrepreneur vs. intrapreneur comparison.)*\n\n### Part 1: Recap — Four Stages of Entrepreneurship in Emerging Economies\n1. **Ideation & Opportunity Discovery:** Identifying unmet local needs and institutional gaps.\n2. **Validation & Frugal Launch:** Bootstrapping an affordable MVP with seed/informal capital.\n3. **Growth & Scaling:** Formalizing operations, building resilient distribution, and raising institutional VC/PE.\n4. **Maturity & Ecosystem Reinvestment:** Consolidating market leadership (IPO/M&A) and mentoring new founders.\n\n### Part 2: Definition & Core Nature of Entrepreneurship\n**Entrepreneurship** is the dynamic process of identifying an opportunity, mobilizing scarce resources, assuming calculated financial, operational, and career risks, and building an innovative organization to create new economic or social value.\n- **Joseph Schumpeter:** Driving *creative destruction* via new products, processes, markets, or business models.\n- **Peter Drucker:** Systematic innovation that shifts resources into areas of higher productivity and yield.\n- **Howard Stevenson:** *\"The pursuit of opportunity beyond resources currently controlled.\"* \n\n### Part 3: Entrepreneur vs. Intrapreneur\n\n| Basis of Comparison | Entrepreneur | Intrapreneur |\n| :--- | :--- | :--- |\n| **Organizational Status** | Independent founder operating **outside** any existing enterprise; creates a new venture. | Employee innovator operating **inside** an established organization (*intra-corporate*). |\n| **Capital & Resources** | Must raise funds personally (savings, angels, VCs, loans) and build infrastructure from scratch. | Utilizes the parent company's existing capital, R&D labs, brand, and distribution channels. |\n| **Risk Bearing** | Bears full personal financial, legal, and reputational risk of failure. | Bears minimal personal financial loss; primary risk is internal career/reputation setback. |\n| **Ownership & Rewards** | Holds primary equity ownership and captures uncapped profits/valuation upside. | Receives salary, bonuses, or limited internal stock/recognition; IP & primary profits belong to the firm. |\n| **Decision Autonomy** | Complete strategic autonomy over vision, pivots, and culture. | Constrained by corporate hierarchy, board approvals, and existing brand guidelines. |\n| **Primary Objective** | Build a self-sustaining standalone business and disrupt markets. | Launch new business lines, products, or efficiencies to keep the parent corporation competitive. |\n| **Real-World Examples** | Deepinder Goyal (Zomato), Ritesh Agarwal (OYO), Elon Musk (SpaceX). | Paul Buchheit (creating Gmail inside Google), Ken Kutaragi (PlayStation inside Sony). |\n\n**Final Answer:** **Entrepreneurship** is the pursuit of opportunity and value creation through innovation and calculated risk; **entrepreneurs** create independent ventures with personal risk and equity ownership, whereas **intrapreneurs** innovate inside existing corporations using corporate resources and bounded personal risk.",
+          "commonMistakes": "Because the printed Q.2 duplicates Q.1's opening prompt, include a crisp summary of the four stages before dedicating full depth and a structured table to the definition of entrepreneurship and entrepreneur vs. intrapreneur."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "ev_var_01",
+      "unit": "Unit 1: Foundations of Entrepreneurship & Intrapreneurship",
+      "topic": "Entrepreneur vs. Intrapreneur",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Classify the following traits as belonging primarily to an **Entrepreneur** or an **Intrapreneur**, and briefly justify each: (a) Raises external angel/VC seed funding while bearing personal financial liability, (b) Launches an internal AI copilot product using company R&D budget, (c) Retains full equity ownership and strategic autonomy.",
+      "solutionMarkdown": "1. **(a) Entrepreneur:** Independently raises external capital and personally assumes financial and market risk.\n2. **(b) Intrapreneur:** Innovates from within an established firm using corporate infrastructure, brand, and R&D capital without personal downside liability.\n3. **(c) Entrepreneur:** Holds primary equity ownership and independent decision-making authority outside an existing corporate hierarchy.\n\n**Final Answer:** (a) **Entrepreneur**; (b) **Intrapreneur**; (c) **Entrepreneur**.",
+      "commonMistakes": "Do not assume intrapreneurs lack creativity or leadership—the key difference is organizational boundary, capital source, and equity/risk ownership."
+    },
+    {
+      "id": "ev_var_02",
+      "unit": "Unit 2: Entrepreneurship in Emerging Economies",
+      "topic": "Emerging Economy Challenges & Institutional Voids",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Identify four structural challenges (**institutional voids**) faced by startups in **emerging economies** during early validation and scaling, and explain one strategy founders use to overcome each.",
+      "solutionMarkdown": "| Institutional / Market Challenge | Impact on Emerging-Market Startups | Founder Strategy to Overcome |\n| :--- | :--- | :--- |\n| **1. Limited Formal Venture Credit** | Traditional banks demand collateral; early equity capital is scarce. | Bootstrap via customer advances, microfinance, angel networks, and digital payment cashflows. |\n| **2. Fragmented Logistics & Infrastructure** | Unreliable power, cold-chain gaps, and last-mile delivery bottlenecks. | Build asset-light local partner networks (e.g., hyperlocal kirana/agent hubs) or hybrid offline-online models. |\n| **3. Low Consumer Purchasing Power** | High-ticket subscriptions fail in price-sensitive segments. | Offer **sachet/micro-pricing**, pay-per-use models, and frugal (*jugaad*) product engineering. |\n| **4. Regulatory & Trust Deficits** | Complex licensing and low trust in unknown digital brands. | Leverage digital public infrastructure (e.g., UPI/e-KYC), cash-on-delivery, and community referrals. |\n\n**Final Answer:** Emerging-economy ventures overcome **credit scarcity, infrastructure gaps, price sensitivity, and trust/regulatory friction** via bootstrapping, partner-led distribution, micro-pricing, and digital public rails.",
+      "commonMistakes": "Anchor examples in real emerging-market mechanics (micro-pricing, partner logistics, trust-building) rather than copying Silicon Valley SaaS playbooks verbatim."
+    },
+    {
+      "id": "ev_var_03",
+      "unit": "Unit 1: Foundations of Entrepreneurship & Intrapreneurship",
+      "topic": "Necessity vs. Opportunity Entrepreneurship",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Differentiate between **Necessity-Driven Entrepreneurship** and **Opportunity-Driven Entrepreneurship** in developing markets, and explain how national ecosystems shift from one to the other.",
+      "solutionMarkdown": "| Dimension | Necessity-Driven Entrepreneurship | Opportunity-Driven Entrepreneurship |\n| :--- | :--- | :--- |\n| **Primary Trigger** | Lack of formal employment options; survival income need. | Identifying an unserved market gap, scalable technology, or inefficiency. |\n| **Innovation & Scale** | Typically replicative micro-enterprises (petty retail, local services) with low growth ceiling. | Differentiated value proposition designed for scalable revenue and job creation. |\n| **Capital & Risk Profile** | Informal savings/family loans; risk-averse focus on immediate cashflow. | Angel/VC/ecosystem capital; calculated risk for long-term equity value. |\n\n### Ecosystem Shift Mechanism\nAs emerging economies invest in **digital infrastructure, higher education, incubators, startup-friendly credit, and transparent IP/regulatory enforcement**, entrepreneurs transition from survival micro-ventures toward scalable, innovation-led startups.\n\n**Final Answer:** **Necessity entrepreneurship** arises from lack of wage jobs and stays small/replicative, whereas **opportunity entrepreneurship** exploits scalable market gaps; ecosystems shift toward opportunity ventures as credit, talent, and digital infrastructure mature.",
+      "commonMistakes": "Include both the economic trigger and the scalability/job-creation contrast when distinguishing necessity vs. opportunity ventures."
+    },
+    {
+      "id": "ev_var_04",
+      "unit": "Unit 2: Entrepreneurship in Emerging Economies",
+      "topic": "Venture Lifecycle Case Analysis",
+      "tier": "long",
+      "baseMarks": 10,
+      "difficulty": "Hard",
+      "questionText": "Suppose you are launching an **AI-powered multilingual crop-advisory and marketplace startup** in an emerging agricultural economy. Map your startup's journey across all **four stages of entrepreneurship in emerging economies**, detailing key milestones, financing sources, operational risks, and how an internal corporate **intrapreneurial** spin-off would differ.",
+      "solutionMarkdown": "### Part A: Four-Stage Emerging-Economy Venture Roadmap\n1. **Stage 1 — Opportunity Identification & Ideation (Nascent Stage):**\n   - *Milestones:* Field discovery across 3 rural districts uncovering yield loss from delayed pest diagnosis and fragmented middlemen.\n   - *Financing:* Founder savings, university incubator grants.\n   - *Risks:* Misreading farmer smartphone literacy or local dialect variations.\n2. **Stage 2 — Validation, Frugal Prototyping & Launch (Early Stage):**\n   - *Milestones:* WhatsApp/voice-first MVP in local languages paired with local agri-input dealers; 500 pilot farmers.\n   - *Financing:* Angel investors, government agri-tech seed funds.\n   - *Risks:* Trust deficit and willingness-to-pay barriers (solved via freemium advisory + transaction commission).\n3. **Stage 3 — Growth, Formalization & Scaling (Expansion Stage):**\n   - *Milestones:* Multi-state expansion, credit/insurance partnerships via digital KYC, formalized supply-chain logistics.\n   - *Financing:* Series A/B Venture Capital, impact funds.\n   - *Risks:* Working-capital crunch, seasonal demand spikes, compliance across state agri-mandates.\n4. **Stage 4 — Maturity, Ecosystem Integration & Exit (Established Stage):**\n   - *Milestones:* Market leadership, data-driven precision-finance platform, IPO or strategic acquisition by a major agribusiness; alumni launch spin-off ventures.\n\n### Part B: Startup Entrepreneur vs. Corporate Intrapreneur Comparison\nIf launched instead as an **intrapreneurial unit** inside a large telecom or fertilizer conglomerate: initial customer access, legal compliance, and R&D capital are immediately available, but decision speed slows under corporate approvals, upside equity belongs largely to the parent firm, and career downside risk is bounded by salary.\n\n**Final Answer:** Progressing through **Ideation -> Frugal Launch -> Ecosystem Scaling -> Maturity** bridges institutional voids step by step, whereas an **intrapreneurial** variant trades equity upside and autonomy for immediate corporate capital and distribution.",
+      "commonMistakes": "Explicitly connect financing instruments, risks, and operational milestones to *each* of the four stages rather than writing generic startup advice."
+    }
+  ]
+}

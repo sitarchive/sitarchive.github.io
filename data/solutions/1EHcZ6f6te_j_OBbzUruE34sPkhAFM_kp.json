@@ -1,0 +1,111 @@
+{
+  "driveId": "1EHcZ6f6te_j_OBbzUruE34sPkhAFM_kp",
+  "clusterId": "programming-in-c_c9",
+  "subjectSlug": "programming-in-c",
+  "subjectTitle": "Programming in C",
+  "courseTitle": "Programming in C",
+  "courseCode": "0707240206",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-19",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1a",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "C Basics & Keywords",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Why is C called a middle-level language?",
+      "solutionMarkdown": "C is called a **middle-level language** because it bridges the gap between **low-level (machine/assembly)** languages and **high-level** languages:\n- **Low-level features:** Direct memory addressing with pointers, bit-level manipulation (`&`, `|`, `<<`), and close hardware/OS control (used to build kernels and drivers).\n- **High-level features:** Portable, readable structured constructs (`if`, `for`, functions, `struct`) independent of specific CPU instructions.\n\n**Final Answer:** C combines low-level hardware/memory control (pointers, bitwise operations) with high-level structured programming constructs (`for`, functions, `struct`).",
+      "commonMistakes": "Mention both halves—low-level pointer/bit control AND high-level structured portability—rather than just calling it 'neither high nor low'."
+    },
+    {
+      "qNo": "Q.1b",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Data Types & Preprocessor",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the role of the C preprocessor?",
+      "solutionMarkdown": "The **C Preprocessor (`cpp`)** is the first stage of compilation that performs **textual transformations** on source code (`#...` directives) *before* the actual C compiler parses it:\n1. **Header File Inclusion (`#include`):** Inserts contents of headers like `<stdio.h>`.\n2. **Macro Expansion (`#define`):** Replaces symbolic constants and macros (e.g., `#define PI 3.14`).\n3. **Conditional Compilation (`#ifdef`, `#ifndef`, `#endif`):** Includes or excludes code blocks based on defined flags (e.g., header guards).\n4. **Comment Removal:** Strips comments prior to compilation.\n\n**Final Answer:** The C preprocessor processes `#` directives (`#include`, `#define`, `#ifdef`) to expand macros, include headers, and conditionally select code before compilation begins.",
+      "commonMistakes": "Remember preprocessor directives start with `#` and do NOT end with a semicolon `;`."
+    },
+    {
+      "qNo": "Q.1c",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "Array Fundamentals & Initialization",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the advantages of using arrays?",
+      "solutionMarkdown": "1. **Single Name for Multiple Values:** Stores large collections of homogeneous data cleanly without declaring hundreds of separate variables.\n2. **$O(1)$ Random Access:** Direct access to any element `a[i]` via base address offset calculation.\n3. **Easy Iteration & Algorithms:** Simplifies sorting, searching, and aggregation using loops.\n4. **Contiguous Memory & Cache Efficiency:** Adjacent elements improve CPU cache performance.\n\n**Final Answer:** Arrays provide $O(1)$ indexed access, clean loop-based processing under one identifier, and cache-friendly contiguous storage.",
+      "commonMistakes": "Stick to core properties (direct indexing, loop traversal, contiguous storage) and note arrays hold homogeneous elements."
+    },
+    {
+      "qNo": "Q.1d",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "String Fundamentals & Null Character",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the purpose of the null character (\\0) in strings?",
+      "solutionMarkdown": "In C, strings do not store a separate length header; instead, the **null character `'\\0'` (ASCII $0$)** serves as a **sentinel marker indicating the exact end of the string** inside a `char` array.\n\nFunctions like `printf(\"%s\", s)`, `strlen(s)`, and `strcpy()` scan sequentially until they encounter `'\\0'`. Without `'\\0'`, they read past the array boundary into garbage memory (undefined behavior).\n\n**Final Answer:** The null character `'\\0'` marks the end of a C string so library functions and loops know where the string terminates.",
+      "commonMistakes": "Remember `char s[6]` can hold at most 5 visible characters because 1 byte is reserved for `'\\0'`."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Switch Statement & Break",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the switch statement in C with syntax and an example.",
+      "solutionMarkdown": "The **`switch` statement** is a multi-way branching construct that compares an **integer or character expression** against constant `case` labels and executes the matching branch.\n\n### Syntax\n```c\nswitch (expression) {\n    case constant1:\n        // statements\n        break;\n    case constant2:\n        // statements\n        break;\n    default:\n        // runs if no case matches\n}\n```\n- **`break`:** Exits the `switch` block; omitting it causes **fall-through** into subsequent cases.\n- **`default`:** Optional fallback case when no label matches.\n\n### Example (Simple Arithmetic Menu)\n```c\n#include <stdio.h>\n\nint main(void) {\n    char op = '+';\n    int a = 8, b = 4;\n\n    switch (op) {\n        case '+': printf(\"%d\\n\", a + b); break; // Outputs 12\n        case '-': printf(\"%d\\n\", a - b); break;\n        case '*': printf(\"%d\\n\", a * b); break;\n        default : printf(\"Invalid operator\\n\");\n    }\n    return 0;\n}\n```\n\n**Final Answer:** `switch` dispatches execution on an integral/`char` value across constant `case` branches, using `break` to prevent fall-through and `default` for unmatched values.",
+      "commonMistakes": "Do not use `float`/`double` expressions or string literals in `switch`/`case`—C requires integer or character constant expressions."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "1D Array Algorithms",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write a C program to find the sum of elements in a one-dimensional array.",
+      "solutionMarkdown": "```c\n#include <stdio.h>\n\nint main(void) {\n    int n, sum = 0;\n    int arr[100];\n\n    printf(\"Enter number of elements (1-100): \");\n    if (scanf(\"%d\", &n) != 1 || n <= 0 || n > 100) {\n        printf(\"Invalid size.\\n\");\n        return 1;\n    }\n\n    printf(\"Enter %d elements: \", n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &arr[i]);\n        sum += arr[i];\n    }\n\n    printf(\"Sum of array elements = %d\\n\", sum);\n    return 0;\n}\n```\n\n**Final Answer:** Read $n$ elements into `arr` and accumulate `sum += arr[i]` across indices `0` to `n - 1` (initialized with `sum = 0`).",
+      "commonMistakes": "Always initialize `sum = 0` before accumulating array elements."
+    }
+  ]
+}

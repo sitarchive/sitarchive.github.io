@@ -1,0 +1,376 @@
+{
+  "slug": "design-and-analysis-of-algorithms",
+  "title": "Design and Analysis of Algorithms",
+  "branches": [
+    "AIML",
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210505",
+    "T7909"
+  ],
+  "distinctPaperCount": 2,
+  "totalFileRefs": 3,
+  "observedFormats": [
+    10,
+    15
+  ],
+  "defaultTargetMarks": 15,
+  "overview": "Design and Analysis of Algorithms across the CSE/CST Mid-Term (15M) and AIML Unit Test (10M) emphasizes asymptotic and frequency-table complexity analysis, recurrence solving via substitution, Heap Sort, Greedy Fractional Knapsack, and Dynamic Programming (0/1 Knapsack, Optimal Binary Search Trees, and Traveling Salesperson Problem). Dynamic Programming carries the largest share of marks in both assessments (33% in Mid-Term, 50% of attempted marks in Unit Test), alongside fundamental algorithm analysis using step/frequency counts.",
+  "units": [
+    {
+      "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+      "summary": "Covers algorithm properties, pseudocode conventions, frequency-count time complexity derivation, asymptotic notations ($O, \\Omega, \\Theta, o$), and recurrence relation solving by substitution.",
+      "keyFormulas": [
+        "f(n) = O(g(n)) \\iff \\exists\\, c > 0, n_0 \\ge 1 \\text{ s.t. } 0 \\le f(n) \\le c\\,g(n)\\ \\forall n \\ge n_0",
+        "f(n) = \\Omega(g(n)) \\iff \\exists\\, c > 0, n_0 \\ge 1 \\text{ s.t. } 0 \\le c\\,g(n) \\le f(n)\\ \\forall n \\ge n_0",
+        "f(n) = \\Theta(g(n)) \\iff c_1\\,g(n) \\le f(n) \\le c_2\\,g(n)\\ \\forall n \\ge n_0",
+        "f(n) = o(g(n)) \\iff \\lim_{n \\to \\infty} \\frac{f(n)}{g(n)} = 0",
+        "T(2^k) = T(2^{k-1}) + 1,\\ T(1)=0 \\implies T(n) = \\log_2 n = \\Theta(\\log n)"
+      ]
+    },
+    {
+      "unit": "Unit 2: Heaps & Sorting",
+      "summary": "Covers array-based binary tree indexing, Max Heap construction via bottom-up heapify, and in-place ascending Heap Sort with extract-max swaps.",
+      "keyFormulas": [
+        "\\text{Parent}(i) = \\lfloor (i-1)/2 \\rfloor,\\quad \\text{Left}(i) = 2i+1,\\quad \\text{Right}(i) = 2i+2 \\text{ (0-indexed)}",
+        "\\text{Build-Max-Heap Time} = O(n),\\quad \\text{Heap Sort Time} = O(n \\log n),\\quad \\text{Auxiliary Space} = O(1)"
+      ]
+    },
+    {
+      "unit": "Unit 3: Greedy Method",
+      "summary": "Covers greedy choice property and solving the Fractional Knapsack problem by sorting items in non-increasing order of profit-to-weight ratio $p_i / w_i$.",
+      "keyFormulas": [
+        "\\text{Maximize } \\sum_{i=1}^n p_i x_i \\text{ subject to } \\sum_{i=1}^n w_i x_i \\le m,\\quad x_i \\in [0, 1]",
+        "\\text{Greedy Priority Key: } r_i = \\frac{p_i}{w_i} \\text{ (non-increasing order)},\\quad \\text{Time} = O(n \\log n)"
+      ]
+    },
+    {
+      "unit": "Unit 4: Dynamic Programming",
+      "summary": "Covers the Principle of Optimality, 0/1 Knapsack tabular DP, Optimal Binary Search Trees (OBST) with $w(i,j), c(i,j), r(i,j)$, and the Held-Karp Traveling Salesperson Problem (TSP) recurrence.",
+      "keyFormulas": [
+        "\\text{0/1 Knapsack: } V[i,w] = \\max\\bigl(V[i-1,w],\\; p_i + V[i-1, w - w_i]\\bigr)",
+        "\\text{OBST: } w(i,j) = w(i,j-1) + p_j + q_j,\\quad c(i,j) = \\min_{i < k \\le j}\\bigl\\{c(i,k-1) + c(k,j)\\bigr\\} + w(i,j)",
+        "\\text{TSP: } g(i, S) = \\min_{k \\in S}\\bigl\\{c_{ik} + g(k, S \\setminus \\{k\\})\\bigr\\},\\quad g(i, \\emptyset) = c_{i1}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Frequency Table Method for Time Complexity",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Tested in both papers: matrix addition frequency table in CSE/CST Mid-Term (2M) and while-loop frequency counts in AIML Unit Test Q.5 (2M).",
+      "tier": "short"
+    },
+    {
+      "concept": "Knapsack Problem (0/1 DP & Greedy Fractional)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Appears in both papers under different paradigms: 0/1 Knapsack using DP in Mid-Term Q.3 (5M) and Fractional Knapsack using Greedy method in Unit Test Q.2 (2M).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Dynamic Programming Optimization (0/1 Knapsack, OBST, TSP)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Highest-weightage unit in both exams: 0/1 Knapsack (5M in Mid-Term) and Principle of Optimality (1M) + OBST vs TSP (4M OR pair in Unit Test).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Recurrence Relations & Asymptotic Analysis",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Mid-Term tests recurrence solving via substitution T(2^k) (3M), while Unit Test tests asymptotic notations O, Omega, Theta, and o (2M).",
+      "tier": "short"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "design-and-analysis-of-algorithms_c1",
+      "representativeDriveId": "1yWWavgRizTfQEy573NlmMnmEshKizE3H",
+      "driveIds": [
+        "1yWWavgRizTfQEy573NlmMnmEshKizE3H",
+        "1UPm1oQlWa-6uIySnp6wXu-aNyikiRvUw"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 5",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Design and Analysis of Algorithms",
+      "courseCode": "0707210505",
+      "examDate": "2026-09-23",
+      "maximumMarks": 15,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 15
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1 a)",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+          "topic": "Frequency Table Analysis",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Write an algorithm for the addition of two matrices and compute its time complexity using the frequency table method.",
+          "solutionMarkdown": "### 1. Algorithm for Addition of Two $m \\times n$ Matrices\n```text\nAlgorithm MatrixAdd(A, B, C, m, n)\n{\n    for i := 1 to m do\n    {\n        for j := 1 to n do\n        {\n            C[i, j] := A[i, j] + B[i, j];\n        }\n    }\n}\n```\n*(For square $n \\times n$ matrices, set $m = n$.)*\n\n### 2. Frequency Table (Step Count Analysis)\n\n| Statement | Cost / Step | Frequency | Total Steps |\n| :--- | :---: | :---: | :---: |\n| `Algorithm MatrixAdd(A, B, C, m, n)` | $0$ | — | $0$ |\n| `{` | $0$ | — | $0$ |\n| `for i := 1 to m do` | $1$ | $m + 1$ | $m + 1$ |\n| `for j := 1 to n do` | $1$ | $m(n + 1)$ | $mn + m$ |\n| `C[i, j] := A[i, j] + B[i, j];` | $1$ | $mn$ | $mn$ |\n| `}` | $0$ | — | $0$ |\n\n### 3. Time Complexity Calculation\nSumming the total steps:\n$$T(m, n) = (m + 1) + (mn + m) + mn = 2mn + 2m + 1$$\n- For general $m \\times n$ matrices: $T(m, n) = \\Theta(mn)$.\n- For square $n \\times n$ matrices ($m = n$): $T(n) = 2n^2 + 2n + 1 = \\Theta(n^2)$.\n\n**Final Answer:** The frequency count is $2mn + 2m + 1$, giving time complexity $\\Theta(mn)$ (or $\\Theta(n^2)$ for square matrices).",
+          "commonMistakes": "Include the extra loop-termination comparison (+1) for both the outer loop (`m+1`) and every execution of the inner loop (`m(n+1)`)."
+        },
+        {
+          "qNo": "Q.1 b)",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+          "topic": "Recurrence Substitution Method",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Solve the following recurrence relation using the substitution method:\n$$T(2^k) = \\begin{cases} T(2^{k-1}) + 1 & , k > 0 \\\\ 0 & , k = 0 \\end{cases}$$",
+          "solutionMarkdown": "### 1. Backward Substitution in Terms of $k$\nGiven:\n$$T(2^k) = T(2^{k-1}) + 1 \\quad (k > 0), \\qquad T(2^0) = T(1) = 0$$\n\nSubstitute $k \\to k-1$ repeatedly:\n- Step 1: $T(2^k) = T(2^{k-1}) + 1$\n- Step 2: $T(2^k) = \\bigl[T(2^{k-2}) + 1\\bigr] + 1 = T(2^{k-2}) + 2$\n- Step 3: $T(2^k) = \\bigl[T(2^{k-3}) + 1\\bigr] + 2 = T(2^{k-3}) + 3$\n\nAfter $i$ substitutions:\n$$T(2^k) = T(2^{k-i}) + i$$\n\n### 2. Apply Base Case ($k - i = 0 \\implies i = k$)\n$$T(2^k) = T(2^0) + k = 0 + k = k$$\n\n### 3. Express in Terms of Input Size $n = 2^k$\nSince $n = 2^k \\implies k = \\log_2 n$:\n$$T(n) = \\log_2 n = \\Theta(\\log n)$$\n\n*(Verification by induction: For $k=0$, $T(2^0) = 0$ holds. Assuming $T(2^{k-1}) = k-1$, we get $T(2^k) = (k-1) + 1 = k$.)*\n\n**Final Answer:** $T(2^k) = k$, which in terms of $n = 2^k$ is $T(n) = \\log_2 n = \\Theta(\\log n)$.",
+          "commonMistakes": "Be careful not to write `T(n) = n`—here the argument is `2^k` and the base case `k = 0` yields `T(1) = 0`, so the number of steps `k` equals `log_2(n)`."
+        },
+        {
+          "qNo": "Q.2 a)",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Heaps & Sorting",
+          "topic": "Max Heap and Heap Sort",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Given the elements $A = \\{100, 119, 118, 171, 112, 151, 132\\}$, construct a Max Heap and sort the elements in ascending order using the Heap Sort algorithm.",
+          "solutionMarkdown": "### 1. Phase 1: Construct a Max Heap ($n = 7$)\nInitial array (0-indexed): $A = [100, 119, 118, 171, 112, 151, 132]$.\nStart bottom-up `Max-Heapify` from the last internal node $i = \\lfloor 7/2 \\rfloor - 1 = 2$ down to $0$:\n- **$i = 2$ (value $118$, children $151, 132$):** Largest child is $151$; swap $118 \\leftrightarrow 151 \\implies [100, 119, 151, 171, 112, 118, 132]$.\n- **$i = 1$ (value $119$, children $171, 112$):** Largest child is $171$; swap $119 \\leftrightarrow 171 \\implies [100, 171, 151, 119, 112, 118, 132]$.\n- **$i = 0$ (value $100$, children $171, 151$):** Largest child is $171$; swap $100 \\leftrightarrow 171 \\implies [171, 100, 151, 119, 112, 118, 132]$.\n  Now heapify index $1$ ($100$, children $119, 112$): swap $100 \\leftrightarrow 119 \\implies [171, 119, 151, 100, 112, 118, 132]$.\n\n*(Note: Top-down sequential insertion produces the exact same Max Heap.)*\n```text\n          171\n        /     \\\n      119     151\n     /  \\    /   \\\n   100  112 118  132\n```\n**Max Heap:** $[171, 119, 151, 100, 112, 118, 132]$.\n\n### 2. Phase 2: Heap Sort (Repeated Extract-Max & Heapify)\n\n| Pass | Swap Root with End | Remaining Array Before Heapify | Heap After `Max-Heapify(0)` | Sorted Suffix |\n| :---: | :---: | :--- | :--- | :--- |\n| 1 | $171 \\leftrightarrow 132$ | $[132, 119, 151, 100, 112, 118]$ | $[151, 119, 132, 100, 112, 118]$ | $[171]$ |\n| 2 | $151 \\leftrightarrow 118$ | $[118, 119, 132, 100, 112]$ | $[132, 119, 118, 100, 112]$ | $[151, 171]$ |\n| 3 | $132 \\leftrightarrow 112$ | $[112, 119, 118, 100]$ | $[119, 112, 118, 100]$ | $[132, 151, 171]$ |\n| 4 | $119 \\leftrightarrow 100$ | $[100, 112, 118]$ | $[118, 112, 100]$ | $[119, 132, 151, 171]$ |\n| 5 | $118 \\leftrightarrow 100$ | $[100, 112]$ | $[112, 100]$ | $[118, 119, 132, 151, 171]$ |\n| 6 | $112 \\leftrightarrow 100$ | $[100]$ | $[100]$ | $[112, 118, 119, 132, 151, 171]$ |\n\n**Final Answer:** Max Heap is $[171, 119, 151, 100, 112, 118, 132]$, and the ascending sorted array is $\\{100, 112, 118, 119, 132, 151, 171\\}$.",
+          "commonMistakes": "Do not build a Min Heap when asked for ascending sort with Max Heap—Max Heap places the largest element at the root so swapping it to the back yields ascending order in place."
+        },
+        {
+          "qNo": "Q.3 a)",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Dynamic Programming",
+          "topic": "0/1 Knapsack Dynamic Programming",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve the following 0/1 Knapsack problem using Dynamic Programming. A knapsack has a capacity of $5\\text{ kg}$, and the items are (Weight, Profit): $(2,3)$, $(3,4)$, $(4,5)$, and $(5,6)$. Determine the selected items and maximum profit.",
+          "solutionMarkdown": "### 1. Problem Setup & DP Recurrence\nCapacity $W = 5\\text{ kg}$, $n = 4$ items:\n- Item 1: $(w_1, p_1) = (2, 3)$\n- Item 2: $(w_2, p_2) = (3, 4)$\n- Item 3: $(w_3, p_3) = (4, 5)$\n- Item 4: $(w_4, p_4) = (5, 6)$\n\nRecurrence relation for $V[i, w]$:\n$$V[i, w] = \\begin{cases} 0 & \\text{if } i = 0 \\text{ or } w = 0 \\\\ V[i-1, w] & \\text{if } w_i > w \\\\ \\max\\bigl(V[i-1, w],\\; p_i + V[i-1, w - w_i]\\bigr) & \\text{if } w_i \\le w \\end{cases}$$\n\n### 2. Dynamic Programming Table\n\n| Item $i$ $(w_i, p_i)$ \\ $w$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| $i=0$ (Empty) | $0$ | $0$ | $0$ | $0$ | $0$ | $0$ |\n| $i=1:\\ (2, 3)$ | $0$ | $0$ | $3$ | $3$ | $3$ | $3$ |\n| $i=2:\\ (3, 4)$ | $0$ | $0$ | $3$ | $4$ | $4$ | $7$ |\n| $i=3:\\ (4, 5)$ | $0$ | $0$ | $3$ | $4$ | $5$ | $7$ |\n| $i=4:\\ (5, 6)$ | $0$ | $0$ | $3$ | $4$ | $5$ | **$7$** |\n\nKey transitions for $w = 5$:\n- $V[2, 5] = \\max(V[1, 5], 4 + V[1, 2]) = \\max(3, 4 + 3) = 7$\n- $V[3, 5] = \\max(V[2, 5], 5 + V[2, 1]) = \\max(7, 5 + 0) = 7$\n- $V[4, 5] = \\max(V[3, 5], 6 + V[3, 0]) = \\max(7, 6 + 0) = 7$\n\n### 3. Backtracking Selected Items\nStart at $V[4, 5] = 7$:\n- $V[4, 5] = V[3, 5] = 7 \\implies$ Item 4 is **not selected**.\n- $V[3, 5] = V[2, 5] = 7 \\implies$ Item 3 is **not selected**.\n- $V[2, 5] = 7 \\ne V[1, 5] = 3 \\implies$ **Item 2 $(w_2=3, p_2=4)$ IS selected**; remaining capacity $= 5 - 3 = 2$.\n- $V[1, 2] = 3 \\ne V[0, 2] = 0 \\implies$ **Item 1 $(w_1=2, p_1=3)$ IS selected**; remaining capacity $= 2 - 2 = 0$.\n\nTotal weight $= 2 + 3 = 5\\text{ kg}$, Total profit $= 3 + 4 = 7$.\n\n**Final Answer:** Selected items are Item 1 $(2, 3)$ and Item 2 $(3, 4)$ ($x = (1, 1, 0, 0)$), giving a maximum profit of $7$.",
+          "commonMistakes": "Backtrack carefully from `V[n, W]` up to row 0: only include item `i` when `V[i, w] != V[i-1, w]` (if equal, skip item `i` to avoid selecting items 3 or 4 by mistake)."
+        }
+      ]
+    },
+    {
+      "clusterId": "design-and-analysis-of-algorithms_c2",
+      "representativeDriveId": "13FZr8zJhyAvi10Afmv1mE3peQmzPNLIx",
+      "driveIds": [
+        "13FZr8zJhyAvi10Afmv1mE3peQmzPNLIx"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 4",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Design and Analysis of Algorithms",
+      "courseCode": "T7909",
+      "examDate": "2026-03-25",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Part A",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 4
+        },
+        {
+          "name": "Part B",
+          "rule": "Students must answer one question from Q.4 or Q.5, and one question from Q.6 or Q.7.",
+          "totalMarks": 6
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Part A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+          "topic": "Algorithm & Pseudocode Conventions",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define Algorithm. List the Pseudocode Conventions.",
+          "solutionMarkdown": "### 1. Definition of an Algorithm\nAn **algorithm** is a finite, well-defined, step-by-step sequence of computational instructions that takes zero or more inputs, transforms them through unambiguous operations, and terminates in finite time to produce at least one output.\n\nFive essential characteristics: **Input**, **Output**, **Definiteness**, **Finiteness**, and **Effectiveness**.\n\n### 2. Standard Pseudocode Conventions (Horowitz–Sahni Style)\n1. **Comments** begin with `//` and continue until the end of the line.\n2. **Blocks** are delimited with matching braces `{` and `}`.\n3. **Identifiers** begin with a letter; simple data types (integer, float, char, boolean) are used without explicit variable declarations where clear.\n4. **Assignment** uses `:=` (e.g., `x := x + 1;`).\n5. **Looping constructs** use `for`, `while`, and `repeat ... until` (e.g., `while (cond) do { ... }`).\n6. **Conditional statements** use `if (cond) then ... else ...` and `case`.\n7. **Array indexing** uses square brackets `A[i]` or `A[i, j]`, and I/O uses `read` / `write`.\n\n**Final Answer:** An algorithm is a finite, unambiguous sequence of steps producing output from inputs in finite time; pseudocode conventions standardize comments (`//`), blocks (`{ }`), assignment (`:=`), loops (`for`, `while`), conditionals (`if-then-else`), and array notation (`A[i]`).",
+          "commonMistakes": "For 1 mark, clearly state the five properties of an algorithm along with concise bullet points for pseudocode syntax conventions."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Greedy Method",
+          "topic": "Greedy Fractional Knapsack",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Solve the given knapsack problem using Greedy method. $n = 3, m = 20, (p_1, p_2, p_3) = (25, 24, 15)$, and $(w_1, w_2, w_3) = (18, 15, 10)$.",
+          "solutionMarkdown": "### 1. Compute Profit-to-Weight Ratios ($p_i / w_i$)\n\n| Item ($i$) | Profit ($p_i$) | Weight ($w_i$) | Ratio ($p_i / w_i$) | Priority |\n| :---: | :---: | :---: | :---: | :---: |\n| $1$ | $25$ | $18$ | $25/18 \\approx 1.389$ | 3 |\n| $2$ | $24$ | $15$ | $24/15 = 1.600$ | 1 |\n| $3$ | $15$ | $10$ | $15/10 = 1.500$ | 2 |\n\nOrder by decreasing $p_i / w_i$: **Item 2 $\\to$ Item 3 $\\to$ Item 1**.\n\n### 2. Greedy Selection ($m = 20$)\n1. **Select Item 2 ($w_2 = 15 \\le 20$):** Take completely ($x_2 = 1$).\n   - Remaining capacity $= 20 - 15 = 5$, Profit $= 24$.\n2. **Select Item 3 ($w_3 = 10 > 5$):** Take fraction $x_3 = \\frac{5}{10} = \\frac{1}{2} = 0.5$.\n   - Remaining capacity $= 0$, Profit added $= \\frac{1}{2} \\times 15 = 7.5$.\n3. **Item 1:** Capacity exhausted ($x_1 = 0$).\n\n### 3. Optimal Solution\n- Solution vector: $(x_1, x_2, x_3) = (0, 1, 0.5)$\n- Total weight: $0(18) + 1(15) + 0.5(10) = 20$\n- Maximum profit: $24 + 7.5 = 31.5$\n\n**Final Answer:** Optimal solution vector is $(x_1, x_2, x_3) = (0, 1, 1/2)$ with maximum profit $31.5$ ($\\frac{63}{2}$).",
+          "commonMistakes": "Choosing Item 1 first because it has the highest raw profit (`25`) yields only `25 + (2/15)*24 = 28.2`, which is suboptimal; greedy knapsack must sort by `p_i / w_i`."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Part A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Dynamic Programming",
+          "topic": "Principle of Optimality",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define principle of optimality.",
+          "solutionMarkdown": "The **Principle of Optimality** (formulated by Richard Bellman) states that an optimal sequence of decisions has the property that, whatever the initial state and initial decision are, the remaining decisions must constitute an optimal decision sequence with regard to the state resulting from the first decision.\n\nEquivalently, a problem exhibits **optimal substructure** if an optimal solution to the overall problem always contains optimal solutions to its subproblems—making Dynamic Programming applicable.\n\n**Final Answer:** The Principle of Optimality states that in an optimal sequence of decisions, regardless of the initial state and first decision, the remaining decisions must form an optimal policy for the resulting state.",
+          "commonMistakes": "State clearly that sub-decisions must remain optimal with respect to the state produced by earlier choices—this distinguishes DP optimal substructure from simple divide-and-conquer."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Part B",
+          "marks": 2,
+          "orGroup": "Q4-Q5",
+          "coTag": "CO1",
+          "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+          "topic": "Asymptotic Notations",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Describe and differentiate the various asymptotic notations: Big O, Omega, Theta, and Little o notations with examples.",
+          "solutionMarkdown": "### Comparison of Asymptotic Notations\n\n| Notation | Bound Type | Formal Definition | Limit Intuition ($n \\to \\infty$) | Example |\n| :--- | :--- | :--- | :--- | :--- |\n| **Big-$O$** | Asymptotic **upper** bound (tight or loose) | $f(n) = O(g(n)) \\iff \\exists\\, c > 0, n_0 \\ge 1 : 0 \\le f(n) \\le c\\,g(n)\\ \\forall n \\ge n_0$ | $\\limsup \\frac{f(n)}{g(n)} < \\infty$ | $3n + 5 = O(n)$ and also $O(n^2)$ |\n| **Big-$\\Omega$** | Asymptotic **lower** bound (tight or loose) | $f(n) = \\Omega(g(n)) \\iff \\exists\\, c > 0, n_0 \\ge 1 : 0 \\le c\\,g(n) \\le f(n)\\ \\forall n \\ge n_0$ | $\\liminf \\frac{f(n)}{g(n)} > 0$ | $3n^2 + 2n = \\Omega(n^2)$ and $\\Omega(n)$ |\n| **Theta ($\\Theta$)** | Asymptotically **tight** bound | $f(n) = \\Theta(g(n)) \\iff c_1 g(n) \\le f(n) \\le c_2 g(n)\\ \\forall n \\ge n_0$ | $0 < \\lim \\frac{f(n)}{g(n)} < \\infty$ | $5n^2 + 3n = \\Theta(n^2)$ |\n| **Little-$o$** | **Strict** upper bound (not asymptotically tight) | $f(n) = o(g(n)) \\iff \\forall c > 0,\\ \\exists n_0 : 0 \\le f(n) < c\\,g(n)\\ \\forall n \\ge n_0$ | $\\lim \\frac{f(n)}{g(n)} = 0$ | $2n = o(n^2)$, but $2n^2 \\ne o(n^2)$ |\n\n**Key Distinction:** Big-$O$ allows $f(n)$ to grow at the *same* rate as $g(n)$ (e.g., $2n^2 = O(n^2)$), whereas Little-$o$ requires $f(n)$ to be *strictly slower* than $g(n)$ ($2n^2 \\ne o(n^2)$). $\\Theta(g(n))$ holds if and only if $f(n) = O(g(n))$ and $f(n) = \\Omega(g(n))$.\n\n**Final Answer:** $O$ gives an upper bound, $\\Omega$ gives a lower bound, $\\Theta$ gives a tight two-sided bound, and $o$ gives a strict upper bound where $f(n)/g(n) \\to 0$.",
+          "commonMistakes": "Do not confuse Big-O (which requires existence of *some* constant `c > 0`, allowing tight bounds) with Little-o (which must hold for *all* `c > 0`, excluding tight bounds)."
+        },
+        {
+          "qNo": "Q.5 (OR)",
+          "part": "Part B",
+          "marks": 2,
+          "orGroup": "Q4-Q5",
+          "coTag": "CO1",
+          "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+          "topic": "Frequency Table Analysis",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Determine the frequency counts for all statements in the following algorithm segment:\n```text\ni := 1;\nwhile (i <= n) do\n{\n    x := x + 1;\n    i := i + 1;\n}\n```",
+          "solutionMarkdown": "### Statement-by-Statement Frequency Table ($n \\ge 1$)\n\n| Statement | Cost / Execution | Frequency Count | Total Steps |\n| :--- | :---: | :---: | :---: |\n| `i := 1;` | $1$ | $1$ | $1$ |\n| `while (i <= n) do` | $1$ | $n + 1$ | $n + 1$ |\n| `{` | $0$ | — | $0$ |\n| `x := x + 1;` | $1$ | $n$ | $n$ |\n| `i := i + 1;` | $1$ | $n$ | $n$ |\n| `}` | $0$ | — | $0$ |\n\n*(Explanation: `i` takes values $1, 2, \\dots, n$ when the loop condition evaluates true ($n$ times), and $i = n + 1$ when it evaluates false once more to exit, giving $n + 1$ checks of `while (i <= n)`.)*\n\nTotal step count:\n$$T(n) = 1 + (n + 1) + n + n = 3n + 2 = \\Theta(n)$$\n*(If $n < 1$, the `while` test executes $1$ time and the body executes $0$ times, giving $T(n) = 2$.)*\n\n**Final Answer:** Statement frequencies are `1`, `n + 1`, `n`, and `n` respectively, yielding total step count $3n + 2$ ($\\Theta(n)$).",
+          "commonMistakes": "The `while (i <= n)` condition is checked `n + 1` times, not `n` times, because the final failing check (`i = n + 1`) is required to exit the loop."
+        },
+        {
+          "qNo": "Q.6",
+          "part": "Part B",
+          "marks": 4,
+          "orGroup": "Q6-Q7",
+          "coTag": "CO3",
+          "unit": "Unit 4: Dynamic Programming",
+          "topic": "Optimal Binary Search Tree",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Apply dynamic programming technique to construct the optimal binary search tree OBST by computing $w(i,j), r(i,j)$, and $c(i,j)$, where $0 \\le i < j \\le 4$, for the identifier set $(a_1, a_2, a_3, a_4) = (\\text{cout}, \\text{float}, \\text{if}, \\text{while})$ with successful search probabilities $p(1)= 1/20, p(2) = 1/5, p(3) = 1/10, p(4) = 1/20$, and unsuccessful search probabilities $q(0)= 1/5, q(1) = 1/10, q(2)= 1/5, q(3)= 1/20$, and $q(4) = 1/20$.",
+          "solutionMarkdown": "### 1. Convert Probabilities to Common Denominator ($20$)\nScaling by $20$ (exact fractions $\\times 20$):\n- $p(1..4) = \\left(\\frac{1}{20}, \\frac{4}{20}, \\frac{2}{20}, \\frac{1}{20}\\right)$\n- $q(0..4) = \\left(\\frac{4}{20}, \\frac{2}{20}, \\frac{4}{20}, \\frac{1}{20}, \\frac{1}{20}\\right)$\nCheck: $\\sum p_i + \\sum q_i = \\frac{1+4+2+1 + 4+2+4+1+1}{20} = \\frac{20}{20} = 1$.\n\nRecurrences (Horowitz–Sahni):\n- $w(i,i) = q(i),\\quad c(i,i) = 0,\\quad r(i,i) = 0$\n- $w(i,j) = w(i,j-1) + p(j) + q(j)$\n- $c(i,j) = \\min_{i < k \\le j}\\bigl\\{c(i,k-1) + c(k,j)\\bigr\\} + w(i,j)$\n\n### 2. Computing $w(i,j)$, $c(i,j)$, and $r(i,j)$ (values shown as $\\text{numerator}/20$)\n\n- **$j - i = 0$ (Base Cases):**\n  - $(0,0): w=\\frac{4}{20}, c=0, r=0$\n  - $(1,1): w=\\frac{2}{20}, c=0, r=0$\n  - $(2,2): w=\\frac{4}{20}, c=0, r=0$\n  - $(3,3): w=\\frac{1}{20}, c=0, r=0$\n  - $(4,4): w=\\frac{1}{20}, c=0, r=0$\n\n- **$j - i = 1$:**\n  - $(0,1): w=\\frac{4+1+2}{20}=\\frac{7}{20},\\; c=0+0+\\frac{7}{20}=\\frac{7}{20},\\; r=1$\n  - $(1,2): w=\\frac{2+4+4}{20}=\\frac{10}{20},\\; c=0+0+\\frac{10}{20}=\\frac{10}{20},\\; r=2$\n  - $(2,3): w=\\frac{4+2+1}{20}=\\frac{7}{20},\\; c=0+0+\\frac{7}{20}=\\frac{7}{20},\\; r=3$\n  - $(3,4): w=\\frac{1+1+1}{20}=\\frac{3}{20},\\; c=0+0+\\frac{3}{20}=\\frac{3}{20},\\; r=4$\n\n- **$j - i = 2$:**\n  - $(0,2): w=\\frac{7+4+4}{20}=\\frac{15}{20}$. $k=1: 0+\\frac{10}{20}=\\frac{10}{20}$; $k=2: \\frac{7}{20}+0=\\frac{7}{20}$ (min).\n    $\\implies c(0,2)=\\frac{7+15}{20}=\\frac{22}{20},\\; r(0,2)=2$.\n  - $(1,3): w=\\frac{10+2+1}{20}=\\frac{13}{20}$. $k=2: 0+\\frac{7}{20}=\\frac{7}{20}$ (min); $k=3: \\frac{10}{20}+0=\\frac{10}{20}$.\n    $\\implies c(1,3)=\\frac{7+13}{20}=\\frac{20}{20},\\; r(1,3)=2$.\n  - $(2,4): w=\\frac{7+1+1}{20}=\\frac{9}{20}$. $k=3: 0+\\frac{3}{20}=\\frac{3}{20}$ (min); $k=4: \\frac{7}{20}+0=\\frac{7}{20}$.\n    $\\implies c(2,4)=\\frac{3+9}{20}=\\frac{12}{20},\\; r(2,4)=3$.\n\n- **$j - i = 3$:**\n  - $(0,3): w=\\frac{15+2+1}{20}=\\frac{18}{20}$.\n    - $k=1: 0+\\frac{20}{20}=\\frac{20}{20}$; $k=2: \\frac{7}{20}+\\frac{7}{20}=\\frac{14}{20}$ (min); $k=3: \\frac{22}{20}+0=\\frac{22}{20}$.\n    $\\implies c(0,3)=\\frac{14+18}{20}=\\frac{32}{20},\\; r(0,3)=2$.\n  - $(1,4): w=\\frac{13+1+1}{20}=\\frac{15}{20}$.\n    - $k=2: 0+\\frac{12}{20}=\\frac{12}{20}$ (min); $k=3: \\frac{10}{20}+\\frac{3}{20}=\\frac{13}{20}$; $k=4: \\frac{20}{20}+0=\\frac{20}{20}$.\n    $\\implies c(1,4)=\\frac{12+15}{20}=\\frac{27}{20},\\; r(1,4)=2$.\n\n- **$j - i = 4$:**\n  - $(0,4): w=\\frac{18+1+1}{20}=\\frac{20}{20}=1$.\n    - $k=1: c(0,0)+c(1,4) = 0 + \\frac{27}{20} = \\frac{27}{20}$\n    - $k=2: c(0,1)+c(2,4) = \\frac{7}{20} + \\frac{12}{20} = \\frac{19}{20}$ **(min)**\n    - $k=3: c(0,2)+c(3,4) = \\frac{22}{20} + \\frac{3}{20} = \\frac{25}{20}$\n    - $k=4: c(0,3)+c(4,4) = \\frac{32}{20} + 0 = \\frac{32}{20}$\n    $\\implies c(0,4)=\\frac{19+20}{20}=\\frac{39}{20} = 1.95,\\; r(0,4)=2$.\n\n### 3. Reconstructed OBST\n- Root: $r(0,4) = 2 \\implies a_2 = \\text{float}$\n- Left of `float`: $r(0,1) = 1 \\implies a_1 = \\text{cout}$\n- Right of `float`: $r(2,4) = 3 \\implies a_3 = \\text{if}$, with right child $r(3,4) = 4 \\implies a_4 = \\text{while}$\n\n```text\n          float (a2)\n         /          \\\n     cout (a1)     if (a3)\n     /     \\      /     \\\n    E0     E1    E2    while (a4)\n                       /        \\\n                      E3        E4\n```\n\n**Final Answer:** Optimal cost is $c(0,4) = \\frac{39}{20} = 1.95$ with root $r(0,4) = 2$ ($\\text{float}$), left child $\\text{cout}$, right child $\\text{if}$, and $\\text{if}$'s right child $\\text{while}$.",
+          "commonMistakes": "Expressing every `p(i)` and `q(i)` over common denominator 20 avoids rounding drift; also note `c(i,j)` adds `w(i,j)` once to `c(i,k-1) + c(k,j)`."
+        },
+        {
+          "qNo": "Q.7 (OR)",
+          "part": "Part B",
+          "marks": 4,
+          "orGroup": "Q6-Q7",
+          "coTag": "CO3",
+          "unit": "Unit 4: Dynamic Programming",
+          "topic": "Traveling Salesperson DP",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Solve the given Traveling Salesperson Problem (TSP) by applying dynamic programming using the directed graph and edge length matrix:\n$$C = \\begin{bmatrix} 0 & 10 & 15 & 20 \\\\ 5 & 0 & 9 & 10 \\\\ 6 & 13 & 0 & 12 \\\\ 8 & 8 & 9 & 0 \\end{bmatrix}$$",
+          "solutionMarkdown": "### 1. Dynamic Programming Formulation (Starting at Vertex $1$)\nLet $g(i, S)$ be the minimum cost of a path starting at vertex $i$, visiting every vertex in subset $S$ exactly once, and returning to vertex $1$:\n$$g(i, \\emptyset) = C[i, 1], \\qquad g(i, S) = \\min_{k \\in S}\\bigl\\{C[i, k] + g(k, S \\setminus \\{k\\})\\bigr\\}$$\n\n### 2. Bottom-Up Evaluation\n\n**Stage 1: $|S| = 0$ (Base Cases)**\n- $g(2, \\emptyset) = C[2,1] = 5$\n- $g(3, \\emptyset) = C[3,1] = 6$\n- $g(4, \\emptyset) = C[4,1] = 8$\n\n**Stage 2: $|S| = 1$**\n- $g(2, \\{3\\}) = C[2,3] + g(3, \\emptyset) = 9 + 6 = 15$\n- $g(2, \\{4\\}) = C[2,4] + g(4, \\emptyset) = 10 + 8 = 18$\n- $g(3, \\{2\\}) = C[3,2] + g(2, \\emptyset) = 13 + 5 = 18$\n- $g(3, \\{4\\}) = C[3,4] + g(4, \\emptyset) = 12 + 8 = 20$\n- $g(4, \\{2\\}) = C[4,2] + g(2, \\emptyset) = 8 + 5 = 13$\n- $g(4, \\{3\\}) = C[4,3] + g(3, \\emptyset) = 9 + 6 = 15$\n\n**Stage 3: $|S| = 2$**\n- $g(2, \\{3, 4\\}) = \\min\\begin{cases} C[2,3] + g(3,\\{4\\}) = 9 + 20 = 29 \\\\ C[2,4] + g(4,\\{3\\}) = 10 + 15 = 25 \\end{cases} = 25$ (via $4$)\n- $g(3, \\{2, 4\\}) = \\min\\begin{cases} C[3,2] + g(2,\\{4\\}) = 13 + 18 = 31 \\\\ C[3,4] + g(4,\\{2\\}) = 12 + 13 = 25 \\end{cases} = 25$ (via $4$)\n- $g(4, \\{2, 3\\}) = \\min\\begin{cases} C[4,2] + g(2,\\{3\\}) = 8 + 15 = 23 \\\\ C[4,3] + g(3,\\{2\\}) = 9 + 18 = 27 \\end{cases} = 23$ (via $2$)\n\n**Stage 4: $|S| = 3$ (Start from Vertex $1$)**\n$$g(1, \\{2, 3, 4\\}) = \\min\\begin{cases} C[1,2] + g(2, \\{3,4\\}) = 10 + 25 = 35 \\quad \\text{(min)} \\\\ C[1,3] + g(3, \\{2,4\\}) = 15 + 25 = 40 \\\\ C[1,4] + g(4, \\{2,3\\}) = 20 + 23 = 43 \\end{cases} = 35$$\n\n### 3. Tour Reconstruction\n1. From $1$, choose $2$ (cost $10$).\n2. At $g(2, \\{3,4\\})$, choose $4$ (cost $10$).\n3. At $g(4, \\{3\\})$, choose $3$ (cost $9$).\n4. Return from $3$ to $1$: $C[3,1] = 6$.\n\nTotal tour cost $= 10 + 10 + 9 + 6 = 35$.\n\n**Final Answer:** Optimal TSP tour is $1 \\to 2 \\to 4 \\to 3 \\to 1$ with minimum total cost $35$.",
+          "commonMistakes": "Since the edge-length matrix is asymmetric (`C[i,j] != C[j,i]`), always read row `i` column `j` for directed edge `i -> j`, and do not confuse `g(k, S\\{k})` order."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "daa_var_1",
+      "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+      "topic": "Frequency Table Analysis",
+      "tier": "short",
+      "baseMarks": 2,
+      "difficulty": "Easy",
+      "questionText": "Determine the frequency count and asymptotic time complexity for the following algorithm segment using the frequency table method:\n```text\nAlgorithm SumDiagonal(A, n)\n{\n    sum := 0;\n    for i := 1 to n do\n        for j := 1 to n do\n            if (i = j) then\n                sum := sum + A[i, j];\n    return sum;\n}\n```",
+      "solutionMarkdown": "### 1. Statement-by-Statement Frequency Table\n\n| Statement | Cost / Step | Frequency | Total Steps |\n| :--- | :---: | :---: | :---: |\n| `Algorithm SumDiagonal(A, n)` | $0$ | — | $0$ |\n| `{` | $0$ | — | $0$ |\n| `sum := 0;` | $1$ | $1$ | $1$ |\n| `for i := 1 to n do` | $1$ | $n + 1$ | $n + 1$ |\n| `for j := 1 to n do` | $1$ | $n(n + 1)$ | $n^2 + n$ |\n| `if (i = j) then` | $1$ | $n^2$ | $n^2$ |\n| `sum := sum + A[i, j];` | $1$ | $n$ | $n$ |\n| `return sum;` | $1$ | $1$ | $1$ |\n| `}` | $0$ | — | $0$ |\n\n### 2. Total Step Count & Complexity\nSumming the total steps column:\n$$T(n) = 1 + (n + 1) + (n^2 + n) + n^2 + n + 1 = 2n^2 + 3n + 3$$\n\nSince the highest-order term is $2n^2$, the asymptotic time complexity is $\\Theta(n^2)$.\n\n**Final Answer:** Total step count is $T(n) = 2n^2 + 3n + 3$, giving time complexity $\\Theta(n^2)$.",
+      "commonMistakes": "Remember that the outer `for` loop test executes `n + 1` times and the inner `for` loop test executes `n + 1` times for each of the `n` outer iterations (`n(n+1)`), while the `if (i = j)` branch body executes only `n` times."
+    },
+    {
+      "id": "daa_var_2",
+      "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+      "topic": "Recurrence Substitution Method",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Medium",
+      "questionText": "Solve the recurrence relation $T(n) = 2\\,T(n/2) + n$ for $n > 1$ with base case $T(1) = 1$ (assuming $n = 2^k$) using the backward substitution method.",
+      "solutionMarkdown": "### 1. Backward Substitution Expansion\nLet $n = 2^k$ (so $k = \\log_2 n$). Starting from the recurrence:\n$$T(n) = 2\\,T\\!\\left(\\frac{n}{2}\\right) + n$$\n\nSubstitute $T(n/2) = 2\\,T(n/4) + n/2$:\n$$T(n) = 2\\left[2\\,T\\!\\left(\\frac{n}{4}\\right) + \\frac{n}{2}\\right] + n = 2^2\\,T\\!\\left(\\frac{n}{2^2}\\right) + 2n$$\n\nSubstitute $T(n/4) = 2\\,T(n/8) + n/4$:\n$$T(n) = 2^2\\left[2\\,T\\!\\left(\\frac{n}{8}\\right) + \\frac{n}{4}\\right] + 2n = 2^3\\,T\\!\\left(\\frac{n}{2^3}\\right) + 3n$$\n\n### 2. General Pattern After $i$ Substitutions\n$$T(n) = 2^i\\,T\\!\\left(\\frac{n}{2^i}\\right) + i\\,n$$\n\n### 3. Applying the Base Case\nThe recursion terminates when $\\frac{n}{2^i} = 1 \\implies 2^i = n \\implies i = \\log_2 n$. Substituting $i = \\log_2 n$ and $T(1) = 1$:\n$$T(n) = n\\,T(1) + n \\log_2 n = n(1) + n \\log_2 n = n \\log_2 n + n$$\n\nThus, $T(n) = \\Theta(n \\log n)$.\n\n**Final Answer:** $T(n) = n \\log_2 n + n = \\Theta(n \\log n)$.",
+      "commonMistakes": "Do not forget the additive term at each level remains `n` (because `2^i * (n / 2^i) = n`), not `1`; also remember to convert the stopping index `i` back to `log_2 n`."
+    },
+    {
+      "id": "daa_var_3",
+      "unit": "Unit 3: Greedy Method",
+      "topic": "Greedy Fractional Knapsack",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Solve the Fractional Knapsack problem using the Greedy method for $n = 4$ items with capacity $m = 15$, profits $(p_1, p_2, p_3, p_4) = (10, 5, 15, 7)$, and weights $(w_1, w_2, w_3, w_4) = (2, 3, 5, 7)$.",
+      "solutionMarkdown": "### 1. Compute Profit-to-Weight Ratios ($p_i / w_i$)\n\n| Item ($i$) | Profit ($p_i$) | Weight ($w_i$) | Ratio ($p_i / w_i$) | Greedy Rank |\n| :---: | :---: | :---: | :---: | :---: |\n| $1$ | $10$ | $2$ | $5.00$ | 1 |\n| $2$ | $5$ | $3$ | $1.67$ | 3 |\n| $3$ | $15$ | $5$ | $3.00$ | 2 |\n| $4$ | $7$ | $7$ | $1.00$ | 4 |\n\nSort items in descending order of $p_i / w_i$: **Item 1 $\\to$ Item 3 $\\to$ Item 2 $\\to$ Item 4**.\n\n### 2. Greedy Selection (Capacity $m = 15$)\n1. **Item 1 ($w_1 = 2 \\le 15$):** Take full item ($x_1 = 1$). Remaining capacity $= 15 - 2 = 13$, profit $= 10$.\n2. **Item 3 ($w_3 = 5 \\le 13$):** Take full item ($x_3 = 1$). Remaining capacity $= 13 - 5 = 8$, profit $= 10 + 15 = 25$.\n3. **Item 2 ($w_2 = 3 \\le 8$):** Take full item ($x_2 = 1$). Remaining capacity $= 8 - 3 = 5$, profit $= 25 + 5 = 30$.\n4. **Item 4 ($w_4 = 7 > 5$):** Take fraction $x_4 = \\frac{5}{7}$. Remaining capacity $= 0$, profit $= 30 + \\frac{5}{7}(7) = 35$.\n\n### 3. Solution Summary\n- Solution vector: $(x_1, x_2, x_3, x_4) = \\left(1,\\; 1,\\; 1,\\; \\frac{5}{7}\\right)$\n- Total weight: $2(1) + 3(1) + 5(1) + 7(5/7) = 15$\n- Total profit: $10 + 5 + 15 + 5 = 35$\n\n**Final Answer:** Solution vector is $(1, 1, 1, 5/7)$ with maximum profit $35$.",
+      "commonMistakes": "Always sort by profit/weight ratio (`p_i / w_i`), not by highest profit (`p_3 = 15`) or lowest weight alone, and place solution fractions back in the original item order `(x_1, x_2, x_3, x_4)`."
+    },
+    {
+      "id": "daa_var_4",
+      "unit": "Unit 2: Heaps & Sorting",
+      "topic": "Max Heap and Heap Sort",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Given the array $A = \\{45, 20, 65, 10, 80, 35, 50\\}$, construct a Max Heap using bottom-up heapification and sort the elements in ascending order using Heap Sort.",
+      "solutionMarkdown": "### 1. Initial Complete Binary Tree\nArray ($n = 7$, 0-indexed): $[45, 20, 65, 10, 80, 35, 50]$.\nLast non-leaf node index is $\\lfloor 7/2 \\rfloor - 1 = 2$.\n\n### 2. Phase 1: Build Max Heap (Bottom-Up `Max-Heapify`)\n- **$i = 2$ (value $65$, children $35, 50$):** $65 \\ge \\max(35, 50)$, no swap $\\implies [45, 20, 65, 10, 80, 35, 50]$.\n- **$i = 1$ (value $20$, children $10, 80$):** Swap $20 \\leftrightarrow 80 \\implies [45, 80, 65, 10, 20, 35, 50]$.\n- **$i = 0$ (value $45$, children $80, 65$):** Swap $45 \\leftrightarrow 80 \\implies [80, 45, 65, 10, 20, 35, 50]$.\n  Heapify index $1$ ($45$ vs children $10, 20$): $45 \\ge 20$, done.\n\n**Max Heap:** $[80, 45, 65, 10, 20, 35, 50]$.\n\n### 3. Phase 2: Extract-Max & Heapify Steps\n\n| Step | Swap Root & Last | Heap Before Heapify | Heap After Heapify | Sorted Suffix |\n| :---: | :---: | :--- | :--- | :--- |\n| 1 | $80 \\leftrightarrow 50$ | $[50, 45, 65, 10, 20, 35]$ | $[65, 45, 50, 10, 20, 35]$ | $[80]$ |\n| 2 | $65 \\leftrightarrow 35$ | $[35, 45, 50, 10, 20]$ | $[50, 45, 35, 10, 20]$ | $[65, 80]$ |\n| 3 | $50 \\leftrightarrow 20$ | $[20, 45, 35, 10]$ | $[45, 20, 35, 10]$ | $[50, 65, 80]$ |\n| 4 | $45 \\leftrightarrow 10$ | $[10, 20, 35]$ | $[35, 20, 10]$ | $[45, 50, 65, 80]$ |\n| 5 | $35 \\leftrightarrow 10$ | $[10, 20]$ | $[20, 10]$ | $[35, 45, 50, 65, 80]$ |\n| 6 | $20 \\leftrightarrow 10$ | $[10]$ | $[10]$ | $[20, 35, 45, 50, 65, 80]$ |\n\n**Final Answer:** Initial Max Heap is $[80, 45, 65, 10, 20, 35, 50]$, and the sorted ascending array is $[10, 20, 35, 45, 50, 65, 80]$.",
+      "commonMistakes": "After swapping the root with the last heap element, decrement the heap size before running `Max-Heapify(0)` so already-sorted elements at the end are never pulled back into the heap."
+    },
+    {
+      "id": "daa_var_5",
+      "unit": "Unit 4: Dynamic Programming",
+      "topic": "0/1 Knapsack Dynamic Programming",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Solve the 0/1 Knapsack problem using Dynamic Programming for knapsack capacity $W = 6$ and items given as $(\\text{Weight}, \\text{Profit})$: $(1, 2), (2, 3), (3, 5), (4, 6)$. Find the maximum profit and selected items.",
+      "solutionMarkdown": "### 1. DP Recurrence\nLet $V[i, w]$ denote the maximum profit using items $\\{1, \\dots, i\\}$ within capacity $w$:\n$$V[i, w] = \\begin{cases} 0 & \\text{if } i=0 \\text{ or } w=0 \\\\ V[i-1, w] & \\text{if } w_i > w \\\\ \\max\\bigl(V[i-1, w],\\; p_i + V[i-1, w - w_i]\\bigr) & \\text{if } w_i \\le w \\end{cases}$$\n\n### 2. DP Table ($i = 0 \\dots 4,\\; w = 0 \\dots 6$)\n\n| Item $(w_i, p_i)$ \\ Capacity $w$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $i=0$ (None) | $0$ | $0$ | $0$ | $0$ | $0$ | $0$ | $0$ |\n| $i=1:\\ (1, 2)$ | $0$ | $2$ | $2$ | $2$ | $2$ | $2$ | $2$ |\n| $i=2:\\ (2, 3)$ | $0$ | $2$ | $3$ | $5$ | $5$ | $5$ | $5$ |\n| $i=3:\\ (3, 5)$ | $0$ | $2$ | $3$ | $5$ | $7$ | $8$ | $10$ |\n| $i=4:\\ (4, 6)$ | $0$ | $2$ | $3$ | $5$ | $7$ | $8$ | **$10$** |\n\n### 3. Backtracking Selected Items from $V[4, 6] = 10$\n- $V[4, 6] = 10 = V[3, 6] \\implies$ **Item 4 is NOT selected**.\n- $V[3, 6] = 10 \\ne V[2, 6] = 5 \\implies$ **Item 3 $(w_3=3, p_3=5)$ IS selected**. Remaining capacity $= 6 - 3 = 3$.\n- $V[2, 3] = 5 \\ne V[1, 3] = 2 \\implies$ **Item 2 $(w_2=2, p_2=3)$ IS selected**. Remaining capacity $= 3 - 2 = 1$.\n- $V[1, 1] = 2 \\ne V[0, 1] = 0 \\implies$ **Item 1 $(w_1=1, p_1=2)$ IS selected**. Remaining capacity $= 1 - 1 = 0$.\n\nVerification: Total weight $= 1 + 2 + 3 = 6 \\le 6$, Total profit $= 2 + 3 + 5 = 10$.\n\n**Final Answer:** Selected items are Item 1 $(1,2)$, Item 2 $(2,3)$, and Item 3 $(3,5)$, yielding a maximum profit of $10$.",
+      "commonMistakes": "In 0/1 Knapsack, never split items or pick the same item twice; always look up `V[i-1, w - w_i]` from the previous row (`i-1`), not the current row `i`."
+    },
+    {
+      "id": "daa_var_6",
+      "unit": "Unit 4: Dynamic Programming",
+      "topic": "Optimal Binary Search Tree",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Construct the Optimal Binary Search Tree (OBST) by computing $w(i,j)$, $c(i,j)$, and $r(i,j)$ for $0 \\le i < j \\le 3$ given keys $(a_1, a_2, a_3) = (\\text{do}, \\text{if}, \\text{while})$ with successful search probabilities $p(1)=0.2, p(2)=0.1, p(3)=0.2$ and unsuccessful search probabilities $q(0)=0.1, q(1)=0.15, q(2)=0.15, q(3)=0.1$.",
+      "solutionMarkdown": "### 1. Recurrence Relations (Horowitz–Sahni Convention)\nCheck total probability: $\\sum p_i + \\sum q_i = (0.2+0.1+0.2) + (0.1+0.15+0.15+0.1) = 0.5 + 0.5 = 1.0$.\n- Base cases ($j - i = 0$): $w(i,i) = q(i),\\quad c(i,i) = 0,\\quad r(i,i) = 0$.\n- Inductive step ($j - i \\ge 1$):\n  $$w(i,j) = w(i,j-1) + p(j) + q(j)$$\n  $$c(i,j) = \\min_{i < k \\le j}\\bigl\\{c(i,k-1) + c(k,j)\\bigr\\} + w(i,j), \\qquad r(i,j) = \\arg\\min_{k}\\bigl\\{c(i,k-1) + c(k,j)\\bigr\\}$$\n\n### 2. Bottom-Up Computation by Subtree Size $d = j - i$\n- **$d = 0$:**\n  - $(0,0): w = 0.10,\\ c = 0,\\ r = 0$\n  - $(1,1): w = 0.15,\\ c = 0,\\ r = 0$\n  - $(2,2): w = 0.15,\\ c = 0,\\ r = 0$\n  - $(3,3): w = 0.10,\\ c = 0,\\ r = 0$\n- **$d = 1$:**\n  - $(0,1): w = 0.10 + 0.20 + 0.15 = 0.45,\\ c = c(0,0)+c(1,1)+0.45 = 0.45,\\ r = 1$\n  - $(1,2): w = 0.15 + 0.10 + 0.15 = 0.40,\\ c = c(1,1)+c(2,2)+0.40 = 0.40,\\ r = 2$\n  - $(2,3): w = 0.15 + 0.20 + 0.10 = 0.45,\\ c = c(2,2)+c(3,3)+0.45 = 0.45,\\ r = 3$\n- **$d = 2$:**\n  - $(0,2): w = 0.45 + 0.10 + 0.15 = 0.70$. Candidates:\n    - $k=1: c(0,0)+c(1,2) = 0 + 0.40 = 0.40$ (min)\n    - $k=2: c(0,1)+c(2,2) = 0.45 + 0 = 0.45$\n    $\\implies c(0,2) = 0.40 + 0.70 = 1.10,\\ r(0,2) = 1$.\n  - $(1,3): w = 0.40 + 0.20 + 0.10 = 0.70$. Candidates:\n    - $k=2: c(1,1)+c(2,3) = 0 + 0.45 = 0.45$\n    - $k=3: c(1,2)+c(3,3) = 0.40 + 0 = 0.40$ (min)\n    $\\implies c(1,3) = 0.40 + 0.70 = 1.10,\\ r(1,3) = 3$.\n- **$d = 3$:**\n  - $(0,3): w = 0.70 + 0.20 + 0.10 = 1.00$. Candidates:\n    - $k=1: c(0,0)+c(1,3) = 0 + 1.10 = 1.10$\n    - $k=2: c(0,1)+c(2,3) = 0.45 + 0.45 = 0.90$ (min)\n    - $k=3: c(0,2)+c(3,3) = 1.10 + 0 = 1.10$\n    $\\implies c(0,3) = 0.90 + 1.00 = 1.90,\\ r(0,3) = 2$.\n\n### 3. OBST Structure\n- Root: $r(0,3) = 2 \\implies a_2 = \\text{if}$\n- Left child $r(0,1) = 1 \\implies a_1 = \\text{do}$\n- Right child $r(2,3) = 3 \\implies a_3 = \\text{while}$\n\n```text\n          if (a2)\n         /       \\\n     do (a1)    while (a3)\n     /    \\      /      \\\n    E0    E1    E2      E3\n```\n\n**Final Answer:** Minimum OBST cost is $c(0,3) = 1.90$ with root $r(0,3) = 2$ ($\\text{if}$), left child $\\text{do}$, and right child $\\text{while}$.",
+      "commonMistakes": "In Horowitz-Sahni OBST indexing, remember that choosing root `k` splits `(i, j)` into left subtree `(i, k-1)` and right subtree `(k, j)` (not `(k+1, j)`)."
+    }
+  ]
+}

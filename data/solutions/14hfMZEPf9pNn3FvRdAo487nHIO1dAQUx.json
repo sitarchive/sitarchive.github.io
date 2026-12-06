@@ -1,0 +1,172 @@
+{
+  "driveId": "14hfMZEPf9pNn3FvRdAo487nHIO1dAQUx",
+  "clusterId": "communication-skills_c3",
+  "subjectSlug": "communication-skills",
+  "subjectTitle": "Communication Skills",
+  "courseTitle": "Communication Skills",
+  "courseCode": "0707240104",
+  "examType": "End-Sem",
+  "examDate": "2024-12-18",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (5 x 1 = 5 Marks)",
+      "totalMarks": 5
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (5 x 5 = 25 Marks)",
+      "totalMarks": 25
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q1",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Transactional Analysis",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following stages is NOT part of the Transactional Analysis?\na. Child Ego\nb. Parent Ego\nc. Elders Ego\nd. Adult Ego",
+      "solutionMarkdown": "Eric Berne's Transactional Analysis defines exactly three ego states (**P-A-C**): **Parent Ego**, **Adult Ego**, and **Child Ego**. **\"Elders Ego\"** is not an ego state in TA.\n\n**Final Answer:** c. Elders Ego",
+      "commonMistakes": "Remember the acronym P-A-C (Parent, Adult, Child); 'Elders Ego' is a distractor."
+    },
+    {
+      "qNo": "Q2",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Phonetic Transcription & IPA",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following represents are not CONSONANT sounds?\na. /k/\nb. /n/\nc. /n/\nd. /ɪ/",
+      "solutionMarkdown": "Analyze each IPA symbol:\n- **a. `/k/`:** Voiceless velar plosive — **consonant** sound (as in *cat*).\n- **b. `/n/` (and duplicate c. `/n/` on paper):** Voiced alveolar nasal — **consonant** sound (as in *net*).\n- **d. `/ɪ/`:** Near-close near-front unrounded **vowel** sound (as in *sit*, *bit*) — **NOT a consonant**.\n\n**Final Answer:** d. /ɪ/",
+      "commonMistakes": "Recognize /ɪ/ as the short vowel sound in 'kit/sit', not a consonant or the letter x."
+    },
+    {
+      "qNo": "Q3",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Group Discussion Strategies",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following is NOT a key point Group Discussion?\na. Argument\nb. logic\nc. rationale\nd. fallacy",
+      "solutionMarkdown": "An effective Group Discussion relies on reasoned **arguments**, sound **logic**, and clear **rationale** (supporting evidence). A **fallacy** is an error in reasoning that weakens arguments and must be avoided.\n\n**Final Answer:** d. fallacy",
+      "commonMistakes": "Do not confuse 'argument' (a reasoned point backed by evidence, which IS essential in GD) with 'fallacy' (flawed reasoning to avoid)."
+    },
+    {
+      "qNo": "Q4",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Word Formation Processes",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following words is formed through Affixation?\na. Smoke + Fog → Smog\nb. Happy + Happier → Happies\nc. Act + Action → Actor\nd. Nation + -al → National",
+      "solutionMarkdown": "**Affixation** forms a new word by attaching a prefix or suffix to a root/base word:\n- **a. `Smoke + Fog → Smog`:** **Blending** (portmanteau).\n- **b. & c.:** Incorrectly written word-formation pairs (`happy + -er → happier`, `act + -or → actor`).\n- **d. `Nation + -al → National`:** Attaches the derivational suffix **`-al`** to the root `Nation` → **Affixation (suffixation)**.\n\n**Final Answer:** d. Nation + -al → National",
+      "commonMistakes": "Check for an explicit prefix or suffix (-al, un-, -ness) added to a root word rather than blending two whole words like Smoke + Fog."
+    },
+    {
+      "qNo": "Q5",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Body Language & Non-Verbal Cues",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following is NOT part Body Language?\na. Gesture\nb. Facial Expression\nc. Eye Contact\nd. Dress Code",
+      "solutionMarkdown": "**Body language (kinesics)** comprises physical movements and expressions of the body such as **gestures**, **facial expressions**, **eye contact**, and posture. **Dress Code** belongs to personal appearance / artifactics (external attire), not kinesics/body language.\n\n**Final Answer:** d. Dress Code",
+      "commonMistakes": "While attire is part of broader non-verbal impression management, it is artifactics/appearance rather than body language (kinesics)."
+    },
+    {
+      "qNo": "Q6",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Transactional Analysis",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain Transactional Analysis with example",
+      "solutionMarkdown": "### Definition\n**Transactional Analysis (TA)**, introduced by **Dr. Eric Berne**, is a theory of personality and interpersonal communication that analyzes exchanges (\"transactions\") between individuals through three psychological **ego states**: **Parent**, **Adult**, and **Child**.\n\n### 1. Three Ego States (P-A-C)\n- **Parent (P):** Authoritative, rule-based, judgmental (*Critical Parent*) or protective/supportive (*Nurturing Parent*).\n- **Adult (A):** Objective, logical, unemotional, fact-driven decision-making.\n- **Child (C):** Emotional, creative (*Free Child*) or submissive/rebellious (*Adapted Child*).\n\n### 2. Core Transaction Types\n- **Complementary Transaction (Parallel):** Stimulus and response stay aligned on the same ego-state axis (communication continues smoothly).\n- **Crossed Transaction:** Response comes from an unexpected ego state, causing conflict or communication breakdown.\n- **Ulterior Transaction:** Sends an overt Adult message with a hidden Parent/Child psychological subtext.\n\n### 3. Workplace Example\nSuppose a software lead asks an engineer: *\"Could you share the unit test coverage report by 4 PM?\"* (**Adult → Adult**).\n- **Complementary Response (Adult → Adult):** *\"Sure, currently it is at 78%; I will send the updated report by 4 PM.\"* → Smooth collaboration.\n- **Crossed Response (Child → Parent):** *\"Why are you micromanaging me?!\"* → Conversation stalls.\n\n**Final Answer:** Transactional Analysis explains communication via Parent, Adult, and Child ego states and Complementary, Crossed, and Ulterior transactions, where Adult-to-Adult complementary exchanges sustain productive dialogue.",
+      "commonMistakes": "Include at least one full two-turn dialogue contrasting a Complementary vs. Crossed transaction rather than defining P-A-C alone."
+    },
+    {
+      "qNo": "Q7",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Barriers to Communication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "List out any four Barriers of Communication?",
+      "solutionMarkdown": "### Definition\nA **communication barrier** is any obstacle that prevents the receiver from interpreting a message as intended by the sender.\n\n### Four Major Barriers (with Examples)\n1. **Physical / Environmental Barriers:**\n   - *Meaning:* Tangible obstructions such as loud ambient noise, poor internet connectivity, faulty audio, or distance.\n   - *Example:* Construction noise outside a lecture hall drowning out the speaker's instructions.\n2. **Semantic / Language Barriers:**\n   - *Meaning:* Misunderstandings caused by unfamiliar vocabulary, heavy technical jargon, ambiguous words, or grammar errors.\n   - *Example:* A doctor explaining a diagnosis purely in Latin medical terms to a lay patient.\n3. **Psychological / Emotional Barriers:**\n   - *Meaning:* Internal mental blocks like stress, anger, bias, low confidence, or premature evaluation.\n   - *Example:* A defensive employee refusing to hear constructive feedback during an appraisal.\n4. **Organizational / Hierarchical Barriers:**\n   - *Meaning:* Rigid corporate hierarchies, overly formal rules, or too many communication layers that filter or delay messages.\n   - *Example:* An intern's bug alert losing urgency after passing through multiple supervisors.\n\n**Final Answer:** Four key communication barriers are Physical, Semantic (Linguistic), Psychological, and Organizational barriers, each solvable through clearer channels, plain language, active listening, and flatter feedback loops.",
+      "commonMistakes": "Provide definitions and real-world examples for all four barriers—remember the paper instruction to support answers with definitions and examples."
+    },
+    {
+      "qNo": "Q8",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Types of Communication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the types of Communication?",
+      "solutionMarkdown": "### Definition\n**Communication** is the structured exchange of ideas, facts, and feelings between individuals. It is classified along three major dimensions:\n\n### 1. Based on Medium / Expression\n| Type | Description | Example |\n| :--- | :--- | :--- |\n| **Verbal (Oral)** | Spoken words, pitch, and tone in real time | Interviews, lectures, team stand-ups |\n| **Written** | Permanent text-based messages | Formal emails, project reports, memos |\n| **Non-Verbal** | Gestures, facial expressions, posture, eye contact, proxemics | Nodding in agreement, confident posture |\n| **Visual** | Charts, diagrams, infographics, UI icons | Architecture block diagrams, pie charts |\n\n### 2. Based on Number of Participants\n- **Intrapersonal:** Internal self-talk and reflection (planning before a talk).\n- **Interpersonal:** Direct exchange between two or a few individuals (peer mentoring).\n- **Group Communication:** Interactive collaboration within a team or committee (Group Discussion).\n- **Mass Communication:** One-to-many broadcast via media (TV, public press releases).\n\n### 3. Based on Organizational Channel & Flow\n- **Formal vs. Informal (Grapevine):** Official documented memos vs. casual hallway chats.\n- **Directional Flows:** **Downward** (manager to team), **Upward** (status report to manager), **Horizontal/Lateral** (peer teams), and **Diagonal** (cross-functional across levels).\n\n**Final Answer:** Communication is categorized by medium (Verbal, Written, Non-Verbal, Visual), participant scope (Intrapersonal, Interpersonal, Group, Mass), and organizational flow (Formal/Informal; Upward, Downward, Horizontal, Diagonal).",
+      "commonMistakes": "Avoid listing only Verbal and Non-verbal; cover participant-based and organizational types as well for full 5-mark depth."
+    },
+    {
+      "qNo": "Q9",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Presentation Skills & Components",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the SIX vital components that has to be considered for Presentation?",
+      "solutionMarkdown": "### Definition\nAn effective **presentation** is a planned, audience-centered delivery of structured information using verbal, non-verbal, and visual channels.\n\n### The Six Vital Components of a Presentation\n1. **Clear Purpose & Core Objective:** Define *why* you are speaking—to inform, persuade, demonstrate, or motivate—so every slide supports one thesis.\n   - *Example:* Pitching a cloud migration plan to reduce hosting costs by 25%.\n2. **Audience Analysis:** Tailor depth, jargon, and examples to listeners' backgrounds, expectations, and prior knowledge.\n   - *Example:* Focusing on ROI for executives vs. system architecture for engineers.\n3. **Logical Structure & Organization:** Arrange content into an **Introduction** (hook + agenda), **Body** (2–4 signposted points), and **Conclusion** (recap + call-to-action).\n4. **Visual Aids & Slide Design:** Use clean visuals, charts, and concise keywords (never walls of text) to reinforce spoken ideas.\n5. **Verbal & Non-Verbal Delivery:** Maintain clear voice modulation (pace, volume, pauses), steady eye contact, open posture, and purposeful gestures.\n6. **Time Management & Interactive Q&A:** Rehearse pacing to finish within allotted limits and reserve time to address audience questions confidently.\n\n**Final Answer:** The six vital presentation components are Purpose, Audience Analysis, Logical Structure, Visual Aids, Verbal/Non-Verbal Delivery, and Time Management with Q&A.",
+      "commonMistakes": "Make sure all six distinct components are explicitly numbered and supported with brief rationale or examples."
+    },
+    {
+      "qNo": "Q10",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Logical Fallacies in Communication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is fallacy? List any three fallacies and give example.",
+      "solutionMarkdown": "### Definition\nA **logical fallacy** is a flaw or error in reasoning that makes an argument invalid, deceptive, or weak—even if it sounds persuasive on the surface. Recognizing fallacies is essential in Group Discussions, debates, and critical reading.\n\n### Three Common Logical Fallacies (with Examples)\n1. **Ad Hominem (Personal Attack):**\n   - *Meaning:* Attacking the character, motive, or background of the speaker instead of addressing their actual argument.\n   - *Example:* *\"You can't trust Priya's cybersecurity proposal—she only joined the team last month.\"* \n2. **Straw Man Fallacy:**\n   - *Meaning:* Distorting, exaggerating, or oversimplifying an opponent's viewpoint to make it easier to knock down.\n   - *Example:* Person A: *\"We should optimize database queries before buying bigger servers.\"* → Person B: *\"So you want to freeze all infrastructure spending forever?\"*\n3. **False Dilemma (Either-Or Fallacy):**\n   - *Meaning:* Presenting only two extreme alternatives when reasonable middle options exist.\n   - *Example:* *\"Either we launch without automated tests today, or our entire startup goes bankrupt.\"* \n\n*(Other valid examples include **Hasty Generalization**, **Slippery Slope**, and **Appeal to Authority**.)*\n\n**Final Answer:** A fallacy is a flawed reasoning pattern that weakens an argument; three common types are Ad Hominem, Straw Man, and False Dilemma.",
+      "commonMistakes": "Do not confuse a factual falsehood with a logical fallacy; a fallacy specifically concerns broken reasoning between premise and conclusion."
+    }
+  ]
+}

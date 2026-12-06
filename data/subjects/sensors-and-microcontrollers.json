@@ -1,0 +1,631 @@
+{
+  "slug": "sensors-and-microcontrollers",
+  "title": "Sensors and Microcontrollers",
+  "branches": [
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210307",
+    "0707240307",
+    "TE7745"
+  ],
+  "distinctPaperCount": 3,
+  "totalFileRefs": 6,
+  "observedFormats": [
+    10,
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "Sensors and Microcontrollers at SIT Hyderabad covers electronics prototyping and measurement instruments, TCP/IP networking and IoT architectures, physical/chemical transducers (LiDAR, capacitive accelerometers, piezoelectric, temperature, and CO2 sensors), Arduino/NodeMCU microcontroller interfacing with PWM, and real-world IoT applications in healthcare, Industry 4.0, and connected vehicles. Both 45-mark End-Sem and Backlog papers pair five 3M CO1-CO5 short questions in Section A with five 6M design/analysis questions in Section B, while the 10M Unit Test concentrates on multimeter measurements and CO3 sensors.",
+  "units": [
+    {
+      "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+      "summary": "Covers solderless breadboards and jumper wires, digital multimeter operation (voltage, current, resistance, and continuity), LEDs and their variants, and fundamental electrical circuit configurations (open, closed, short, series, and parallel).",
+      "keyFormulas": [
+        "V = I \\cdot R \\quad (\\text{Ohm's Law})",
+        "R_{\\text{series}} = \\sum_{i=1}^n R_i, \\qquad \\frac{1}{R_{\\text{parallel}}} = \\sum_{i=1}^n \\frac{1}{R_i}",
+        "R_{\\text{LED}} = \\frac{V_{\\text{supply}} - V_f}{I_f}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+      "summary": "Covers computer network operation, the TCP/IP protocol suite layers, IPv4 vs. IPv6 addressing, the IoT conceptual framework, enabling technologies (sensing, communication, cloud/analytics), and Machine-to-Machine (M2M) communication.",
+      "keyFormulas": [
+        "\\text{IPv4 Address Space} = 2^{32} \\approx 4.3 \\times 10^9 \\text{ addresses (32-bit dotted decimal)}",
+        "\\text{IPv6 Address Space} = 2^{128} \\approx 3.4 \\times 10^{38} \\text{ addresses (128-bit colon hex)}",
+        "\\text{IoT Framework} = \\text{Physical Objects} + \\text{Sensors/Actuators} + \\text{Connectivity} + \\text{Cloud/Analytics}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Sensors & Transducers",
+      "summary": "Covers sensor classification, LiDAR time-of-flight principles and types, capacitive MEMS accelerometers, piezoelectric sensors, temperature transducers (RTD, thermocouple, thermistor, IC), and NDIR vs. semiconductor CO2 gas sensors.",
+      "keyFormulas": [
+        "d = \\frac{c \\cdot \\Delta t}{2} \\quad (\\text{LiDAR Time-of-Flight Distance})",
+        "C = \\frac{\\varepsilon A}{d}, \\quad \\Delta C \\propto a \\quad (\\text{Capacitive Accelerometer})",
+        "I = I_0 e^{-\\alpha c L} \\quad (\\text{Beer-Lambert Law for NDIR CO}_2\\text{ at }4.26\\,\\mu\\text{m})",
+        "R_T = R_0[1 + \\alpha(T - T_0)] \\quad (\\text{RTD Linear Resistance-Temperature Relation})"
+      ]
+    },
+    {
+      "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+      "summary": "Covers microcontroller I/O ports (digital GPIO, analog ADC, serial UART/I2C/SPI/USB), Arduino Uno (ATmega328P) architecture, NodeMCU (ESP8266) pinout and Wi-Fi advantages, and Pulse Width Modulation (PWM) frequency and duty cycle.",
+      "keyFormulas": [
+        "f = \\frac{1}{T} = \\frac{1}{T_{\\text{ON}} + T_{\\text{OFF}}}",
+        "\\text{Duty Cycle (\\%)} = \\frac{T_{\\text{ON}}}{T} \\times 100\\%, \\qquad V_{\\text{avg}} = V_{\\text{max}} \\cdot \\frac{T_{\\text{ON}}}{T}",
+        "\\text{10-bit ADC Resolution} = \\frac{V_{\\text{ref}}}{2^{10} - 1} = \\frac{5\\text{ V}}{1023} \\approx 4.89\\text{ mV/step}"
+      ]
+    },
+    {
+      "unit": "Unit 5: IoT Applications & Smart Systems",
+      "summary": "Covers domain-specific IoT deployments including Industry 4.0 predictive maintenance and digital twins, smart healthcare (continuous glucose monitoring, depression/mood monitoring, remote vitals), and connected vehicles (Cars 2.0: V2X, ADAS, telematics).",
+      "keyFormulas": [
+        "\\text{Closed-Loop Smart Health} = \\text{Wearable Biosensor} \\to \\text{BLE/Wi-Fi Gateway} \\to \\text{Cloud ML Analytics} \\to \\text{Clinician Alert}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Digital Multimeter Measurement & Circuit Testing (CO1)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested in End-Sem (6M continuity, current, voltage) and Unit Test (2M voltage, current, resistance with terminal connections).",
+      "tier": "medium"
+    },
+    {
+      "concept": "LiDAR Working Principle & Classification (CO3)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested in End-Sem (3M principle + types) and Unit Test (3M detailed working + classification by functionality and applications).",
+      "tier": "short"
+    },
+    {
+      "concept": "CO2 Sensors: NDIR & Semiconductor Principles (CO3)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Asked in both 45M papers: 6M detailed NDIR & Semiconductor CO2 diagrams in End-Sem and 3M CO2 sensor + industrial application in Backlog.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Capacitive Accelerometer Working Principle (CO3)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Appears in Unit Test (2M with neat diagram) and Backlog (6M paired with piezoelectric sensor).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Arduino Architecture & Microcontroller Interfacing (CO4)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested in both 45M papers: End-Sem asks Arduino components (3M) + NodeMCU vs Arduino (6M); Backlog asks Arduino architecture + PWM/duty cycle (6M).",
+      "tier": "medium"
+    },
+    {
+      "concept": "IoT in Healthcare Systems (CO5)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "6M Section B CO5 question in both 45M papers: two real-world healthcare IoT examples (End-Sem) and glucose + mood monitoring analysis (Backlog).",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "sensors-and-microcontrollers_c1",
+      "representativeDriveId": "1sMy0N_itkIHGFiXYvsr5hbm6uv7UmTyL",
+      "driveIds": [
+        "1sMy0N_itkIHGFiXYvsr5hbm6uv7UmTyL",
+        "1T_5Eez_6OnI9Iwa3HZ3vU_zJTID4RPLm"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "End-Sem",
+      "courseTitle": "Sensors and Microcontrollers",
+      "courseCode": "0707210307",
+      "examDate": "2025-11-28",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section A",
+          "rule": "Answer all the questions (Each question carries equal marks).",
+          "totalMarks": 15
+        },
+        {
+          "name": "Section B",
+          "rule": "Answer all the questions (Each question carries equal marks).",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "A1",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+          "topic": "Breadboard & Jumper Wires",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define the purpose of using jumper wires in a breadboard and list the types of jumper wires.",
+          "solutionMarkdown": "### 1. Purpose of Jumper Wires\n**Jumper wires** are insulated electrical wires with connector pins at each end used to establish **temporary, solderless electrical connections** between components on a breadboard or between a breadboard and microcontroller headers (e.g., Arduino/NodeMCU) during circuit prototyping and testing.\n\n### 2. Types of Jumper Wires (by Connector Ends)\n1. **Male-to-Male (M–M):** Pins on both ends; used to interconnect two breadboard tie-points or breadboard to female Arduino headers.\n2. **Male-to-Female (M–F):** One pin end and one socket end; used to connect male sensor/module header pins (e.g., HC-SR04, NodeMCU pins) into a breadboard.\n3. **Female-to-Female (F–F):** Sockets on both ends; used to connect two male header pins directly without a breadboard (e.g., Raspberry Pi GPIO to sensor module).\n\n*(By wire construction, they are also categorized as **solid-core** rigid wires that stay flat on breadboards and **stranded** flexible Dupont wires.)*\n\n**Final Answer:** Jumper wires create quick, reusable, solderless interconnections on breadboards and microcontroller pins; the three connector types are **Male-to-Male**, **Male-to-Female**, and **Female-to-Female**.",
+          "commonMistakes": "State both the connector-based types (M-M, M-F, F-F) and where each is used (breadboard holes vs. male module headers)."
+        },
+        {
+          "qNo": "A2",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+          "topic": "TCP/IP Model",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "List and label the layers of the TCP/IP Model.",
+          "solutionMarkdown": "### 1. Layers of the TCP/IP Model (4-Layer Standard Architecture)\n```text\n+-----------------------------------------------------+\n| 4. Application Layer  (HTTP, MQTT, CoAP, DNS, SMTP) |\n+-----------------------------------------------------+\n| 3. Transport Layer    (TCP, UDP)                    |\n+-----------------------------------------------------+\n| 2. Internet Layer     (IPv4, IPv6, ICMP, ARP)       |\n+-----------------------------------------------------+\n| 1. Network Access /   (Ethernet, Wi-Fi, IEEE 802.15)|\n|    Link Layer                                       |\n+-----------------------------------------------------+\n```\n*(Note: In the 5-layer updated TCP/IP model used in some textbooks, Layer 1 is split into Physical Layer and Data Link Layer.)*\n\n### 2. Brief Layer Roles\n1. **Network Access (Host-to-Network) Layer:** Handles physical bit signaling and MAC-level frame delivery across the local link.\n2. **Internet Layer:** Performs logical IP addressing and packet routing across interconnected networks.\n3. **Transport Layer:** Provides end-to-end process delivery (`TCP` reliable stream or `UDP` lightweight datagrams).\n4. **Application Layer:** Supplies user/IoT protocols and data formats directly to applications.\n\n**Final Answer:** From bottom to top, the four layers of the TCP/IP model are **Network Access (Link) Layer**, **Internet Layer**, **Transport Layer**, and **Application Layer**.",
+          "commonMistakes": "Do not confuse the 4-layer TCP/IP model with the 7-layer OSI model (Session and Presentation are merged into the Application layer in TCP/IP)."
+        },
+        {
+          "qNo": "A3",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sensors & Transducers",
+          "topic": "LiDAR Sensing",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "State the working principle of LIDAR and list the LIDAR types.",
+          "solutionMarkdown": "### 1. Working Principle of LiDAR\n**LiDAR (Light Detection and Ranging)** is an active optical remote-sensing method that emits rapid laser pulses (typically near-infrared, e.g., $905\\text{ nm}$ or $1550\\text{ nm}$) toward a target and measures the **Time-of-Flight ($\\Delta t$)** or phase shift of the reflected photons returning to a photodetector. Target distance $d$ is computed as:\n$$d = \\frac{c \\cdot \\Delta t}{2}$$\nwhere $c \\approx 3 \\times 10^8\\text{ m/s}$ is the speed of light. Combining range with scan angles builds high-resolution 3D point clouds.\n\n### 2. Types of LiDAR\n- **By Platform / Deployment:**\n  1. **Airborne LiDAR** (Topographic and Bathymetric mapping from drones/aircraft).\n  2. **Terrestrial LiDAR** (Static tripod scanners and Mobile vehicle-mounted scanners).\n- **By Scanning / Architecture Mechanism:**\n  1. **Mechanical (Spinning) LiDAR** (360° rotating mirror/emitter assembly).\n  2. **Solid-State / MEMS LiDAR** (Flash LiDAR, Optical Phased Array, or MEMS micro-mirrors with no macroscopic moving parts).\n\n**Final Answer:** LiDAR determines 3D distance via $d = \\frac{c \\cdot \\Delta t}{2}$ using reflected laser pulses; primary types include Airborne (Topographic/Bathymetric), Terrestrial (Static/Mobile), Mechanical, and Solid-State (Flash/MEMS/OPA) LiDAR.",
+          "commonMistakes": "Always state the factor of 1/2 in d = c * Delta t / 2 because the laser light makes a round trip to the object and back."
+        },
+        {
+          "qNo": "A4",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+          "topic": "Arduino Architecture",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Identify the basic components of Arduino architecture.",
+          "solutionMarkdown": "An **Arduino Uno** board is built around the 8-bit **ATmega328P** microcontroller and comprises the following core components:\n\n1. **Microcontroller Unit (MCU — ATmega328P):** Contains the CPU core, $32\\text{ KB}$ Flash program memory, $2\\text{ KB}$ SRAM, and $1\\text{ KB}$ EEPROM.\n2. **Clock / Crystal Oscillator ($16\\text{ MHz}$):** Generates precise timing pulses synchronizing instruction execution.\n3. **Power Supply & Voltage Regulator:** Barrel jack ($7\\text{--}12\\text{ V}$ input), USB $5\\text{ V}$ input, $5\\text{ V}$ & $3.3\\text{ V}$ regulators, and `VIN`/`5V`/`3.3V`/`GND` power pins.\n4. **Digital I/O Pins (`D0`–`D13`):** 14 GPIO pins (6 supporting PWM output: `3, 5, 6, 9, 10, 11`), plus UART (`0, 1`), SPI (`10–13`).\n5. **Analog Input Pins (`A0`–`A5`):** 6 channels connected to an internal 10-bit ADC (also `A4=SDA`, `A5=SCL` for $\\text{I}^2\\text{C}$).\n6. **USB-to-Serial Interface & ICSP Header / Reset Button:** Enables sketch uploading from a PC via UART bootloader and in-circuit programming/reset.\n\n**Final Answer:** The basic components of Arduino architecture are the **ATmega328P MCU** (Flash/SRAM/EEPROM), **$16\\text{ MHz}$ oscillator**, **power & voltage regulator block**, **14 Digital I/O (6 PWM) pins**, **6 Analog ADC pins**, **USB-to-Serial bridge**, and **Reset/ICSP circuitry**.",
+          "commonMistakes": "Name the actual microcontroller IC (ATmega328P) and specify pin counts (14 digital I/O with 6 PWM, 6 analog inputs) rather than giving vague descriptions."
+        },
+        {
+          "qNo": "A5",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: IoT Applications & Smart Systems",
+          "topic": "Industry 4.0 IoT Applications",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Mention any two IoT applications in the field of Industry 4.0.",
+          "solutionMarkdown": "Two key Industrial IoT (IIoT) applications in **Industry 4.0** are:\n\n1. **Predictive Maintenance of Machinery:**\n   - Vibration (accelerometer), acoustic, and temperature sensors mounted on turbines, pumps, and CNC motors stream real-time health telemetry.\n   - Edge/cloud ML models detect early bearing wear or overheating trends and trigger maintenance *before* unexpected breakdown, cutting downtime and repair costs.\n\n2. **Smart Inventory Tracking & Automated Logistics:**\n   - RFID tags, BLE beacons, and smart shelf weight/optical sensors track raw materials and finished goods across warehouses automatically.\n   - Integrates directly with ERP and AGV (Automated Guided Vehicle) fleets for just-in-time replenishment and zero manual stock-taking errors.\n\n**Final Answer:** Two major Industry 4.0 IoT applications are **Predictive Maintenance** (sensor-based fault forecasting on factory equipment) and **Smart Inventory & Asset Tracking** (RFID/sensor-automated warehouse and supply-chain visibility).",
+          "commonMistakes": "Specify which sensors are used and what operational problem is solved (e.g., accelerometers for predictive maintenance) instead of giving generic labels."
+        },
+        {
+          "qNo": "B1",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+          "topic": "Digital Multimeter Measurements",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the working of a multi-meter and demonstrate how it can be used to test circuit continuity, current, and voltage.",
+          "solutionMarkdown": "### 1. Working Principle of a Digital Multimeter (DMM)\nA **Digital Multimeter (DMM)** integrates a voltmeter, ammeter, and ohmmeter into one instrument using an internal **Analog-to-Digital Converter (ADC)** and LCD readout:\n- **Input Conditioning:** The rotary selector switch routes the input through calibrated precision voltage-divider resistors (for voltage), low-resistance shunt resistors (for current), or a known constant current source (for resistance/continuity).\n- **ADC & Display:** The conditioned analog voltage is digitized by a dual-slope or successive-approximation ADC and displayed numerically with polarity and unit.\n\n### 2. Measurement Procedures & Terminal Connections\n\n1. **Testing Circuit Continuity:**\n   - **Preparation:** **Power OFF** the circuit and discharge capacitors.\n   - **Setup:** Black probe in `COM`, red probe in `VΩmA`. Turn dial to **Continuity (`🔊` / diode symbol)**.\n   - **Action:** Touch probes across the two ends of the wire/trace/fuse. A continuous beep (resistance $< \\sim 50\\ \\Omega$) indicates an intact closed path; silence indicates an open circuit.\n\n2. **Measuring Voltage (DC/AC):**\n   - **Setup:** Black probe in `COM`, red probe in `VΩmA`. Select `V⎓` (DC) or `V~` (AC) at a range above expected voltage.\n   - **Connection:** Connect **in parallel** across the component/battery terminals (high internal impedance $\\sim 10\\text{ M}\\Omega$ draws negligible current).\n\n3. **Measuring Current:**\n   - **Setup:** Black probe in `COM`, red probe in `mA` (small currents) or `10A` (high currents). Select `A⎓` or `A~`.\n   - **Connection:** Power off, break the circuit branch, and connect the meter **in series** so all branch current flows through the internal shunt resistor, then power on and read.\n\n**Final Answer:** A DMM converts conditioned voltage, shunt-current drop, or constant-current resistance drop via an internal ADC to an LCD readout: test **continuity** unpowered across points, **voltage in parallel**, and **current in series**.",
+          "commonMistakes": "Explicitly emphasize powering off the circuit before continuity testing and breaking the circuit to place the DMM in series for current (vs. parallel for voltage)."
+        },
+        {
+          "qNo": "B2",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+          "topic": "IPv4 vs IPv6 Addressing",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Differentiate between IPv4 and IPv6 addressing with suitable examples.",
+          "solutionMarkdown": "### 1. Comparison: IPv4 vs. IPv6 Addressing\n\n| Parameter | IPv4 | IPv6 |\n| :--- | :--- | :--- |\n| **Address Length** | 32 bits (4 bytes) | 128 bits (16 bytes) |\n| **Address Space** | $2^{32} \\approx 4.29 \\times 10^9$ addresses | $2^{128} \\approx 3.4 \\times 10^{38}$ addresses |\n| **Notation Format** | Dotted-decimal (4 octets, 0–255) | Colon-hexadecimal (eight 16-bit groups) |\n| **Header Structure** | Variable 20–60 bytes (12–14 fields + options) | Fixed 40 bytes (8 fields, simplified routing) |\n| **Configuration** | Manual or DHCP | Built-in SLAAC (Stateless Autoconfiguration) or DHCPv6 |\n| **NAT Requirement** | Heavily relies on NAT due to address exhaustion | Eliminates NAT; true end-to-end reachability |\n| **Broadcast Support** | Supports Broadcast, Unicast, Multicast | No Broadcast; uses Unicast, Multicast, Anycast |\n| **Security (IPsec)** | Optional | Integrated / native framework support |\n\n### 2. Suitable Address Examples\n- **IPv4 Examples:**\n  - Private LAN address: `192.168.1.25`\n  - Loopback address: `127.0.0.1`\n- **IPv6 Examples:**\n  - Full global unicast: `2001:0db8:85a3:0000:0000:8a2e:0370:7334`\n  - Zero-compressed form: `2001:db8:85a3::8a2e:370:7334`\n  - Loopback address: `::1`\n\n**Final Answer:** IPv4 uses 32-bit dotted-decimal addresses (e.g., `192.168.1.25`) with ~$4.3\\text{ billion}$ addresses and relies on NAT, whereas IPv6 uses 128-bit colon-hexadecimal addresses (e.g., `2001:db8::1`) with $2^{128}$ addresses, fixed 40-byte headers, SLAAC, and no broadcast.",
+          "commonMistakes": "Remember that IPv6 replaces broadcast with multicast/anycast and allows `::` zero-compression only once in an address."
+        },
+        {
+          "qNo": "B3",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sensors & Transducers",
+          "topic": "CO2 Gas Sensors",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Describe the working principle of an NDIR $\\text{CO}_2$ Sensor and a Semiconductor $\\text{CO}_2$ Sensor with the help of neat diagrams.",
+          "solutionMarkdown": "### 1. NDIR (Non-Dispersive Infrared) $\\text{CO}_2$ Sensor\n- **Working Principle:** $\\text{CO}_2$ molecules strongly absorb infrared (IR) light at a characteristic wavelength of $\\lambda = 4.26\\ \\mu\\text{m}$. An IR source shines broadband light through a gas sample chamber; a narrow optical bandpass filter passes only $4.26\\ \\mu\\text{m}$ light to a thermopile detector. As $\\text{CO}_2$ concentration $c$ increases, transmitted IR intensity drops exponentially per the Beer–Lambert law ($I = I_0 e^{-\\alpha c L}$).\n```text\n             +-------------------------------------+\n  [IR Lamp]  |   Optical Sample Tube (CO2 gas)     |  [4.26 um Filter]  [IR Detector]\n   ( )))  ==>|   o  CO2   o       o   CO2   o      |===> [||||] =======> [ Thermopile ]\n             +-------------------------------------+         |\n                   ^  Gas Diffusion Ports ^                  v\n                                                       [ Signal Amp -> ppm ]\n```\n\n### 2. Semiconductor (Metal-Oxide / MOS) $\\text{CO}_2$ Sensor\n- **Working Principle:** Uses a thin metal-oxide semiconductor film (e.g., $\\text{SnO}_2$ or doped metal oxide) heated to $250\\text{--}400^\\circ\\text{C}$ by an integrated micro-heater. In clean air, adsorbed oxygen captures free electrons from the oxide, creating a high baseline resistance. When $\\text{CO}_2$ interacts with the heated sensing surface (often via carbonate/hydroxyl surface reactions), charge carrier concentration changes, producing a measurable electrical resistance change across sensing electrodes read via a voltage divider.\n```text\n           Gas Molecules (CO2)\n             v      v      v\n    +-----------------------------------+\n    |  Metal-Oxide Sensing Film (SnO2)  | <-- Electrode A / Electrode B\n    +-----------------------------------+\n    |       Alumina Ceramic Substrate   |\n    +-----------------------------------+\n    |  ~~~~~ Heater Coil (Vh) ~~~~~     |\n    +-----------------------------------+\n```\n\n**Final Answer:** An **NDIR sensor** measures $4.26\\ \\mu\\text{m}$ infrared attenuation across a gas chamber via the Beer–Lambert law, whereas a **semiconductor sensor** measures resistance changes in a heated metal-oxide layer caused by surface gas adsorption.",
+          "commonMistakes": "Include the optical bandpass filter (4.26 um) in the NDIR diagram and the heating coil in the MOS semiconductor sensor diagram."
+        },
+        {
+          "qNo": "B4",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+          "topic": "NodeMCU vs Arduino Architecture",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss the architecture of NodeMCU including power pins, $\\text{I}^2\\text{C}$ pins, SPI, and GPIO, and explain its advantages over Arduino.",
+          "solutionMarkdown": "### 1. NodeMCU (ESP8266-12E) Architecture\nNodeMCU is an open-source IoT development board built around Espressif's **ESP8266EX** 32-bit Tensilica L106 RISC SoC ($80/160\\text{ MHz}$) with integrated $2.4\\text{ GHz}$ Wi-Fi (`802.11 b/g/n`), $4\\text{ MB}$ external SPI Flash, CP2102/CH340 USB-UART bridge, and onboard $3.3\\text{ V}$ LDO regulator.\n\n### 2. Pin Groups on NodeMCU\n- **Power Pins:**\n  - `VIN`: $5\\text{ V}$ external unregulated input (fed into onboard $3.3\\text{ V}$ regulator).\n  - `3V3`: Regulated $3.3\\text{ V}$ output/supply rails for sensors and logic.\n  - `GND`: Ground reference pins.\n- **GPIO Pins:** `D0`–`D8` (plus `SD2`, `SD3`, `RX`/`D9`, `TX`/`D10`) provide $3.3\\text{ V}$ digital I/O, software PWM, and interrupt support (`D1`–`D8`). Includes 1 analog input `A0` (10-bit ADC).\n- **$\\text{I}^2\\text{C}$ Pins:** Software/default `Wire` bus mapped to `D1` (`GPIO5` = **SCL** clock) and `D2` (`GPIO4` = **SDA** data).\n- **SPI Pins (HSPI User Interface):** `D5` (`GPIO14` = **SCLK**), `D6` (`GPIO12` = **MISO**), `D7` (`GPIO13` = **MOSI**), `D8` (`GPIO15` = **CS/SS**).\n\n### 3. Advantages of NodeMCU over Arduino Uno\n\n| Feature | NodeMCU (ESP8266) | Arduino Uno (ATmega328P) |\n| :--- | :--- | :--- |\n| **Wireless Connectivity** | Integrated Wi-Fi (`802.11 b/g/n`) built in | None (requires external Wi-Fi shield/ESP01) |\n| **Processor & Clock** | 32-bit RISC @ $80\\text{--}160\\text{ MHz}$ | 8-bit AVR @ $16\\text{ MHz}$ |\n| **Memory** | $4\\text{ MB}$ Flash, $\\sim 80\\text{ KB}$ user DRAM | $32\\text{ KB}$ Flash, $2\\text{ KB}$ SRAM |\n| **IoT Readiness & Cost** | Compact, low cost per Wi-Fi node | Bulkier & pricier once Wi-Fi shield added |\n\n**Final Answer:** NodeMCU (ESP8266) combines a $3.3\\text{ V}$ 32-bit MCU and built-in Wi-Fi with `VIN`/`3V3`/`GND` power pins, `D1`/`D2` ($\\text{I}^2\\text{C}$), `D5`–`D8` (SPI), and `D0`–`D8` GPIOs, offering built-in Wi-Fi, 5–10x faster clock, and vastly larger memory than Arduino Uno.",
+          "commonMistakes": "Note that NodeMCU GPIO pins are 3.3 V logic (not 5 V tolerant like Arduino Uno) and explicitly map board labels (D1, D2, D5-D8) to their GPIO numbers."
+        },
+        {
+          "qNo": "B5",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: IoT Applications & Smart Systems",
+          "topic": "IoT in Healthcare",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the applications of IoT in healthcare systems with two real-world examples.",
+          "solutionMarkdown": "### 1. Role of IoT in Healthcare (IoMT — Internet of Medical Things)\nHealthcare IoT connects wearable biosensors, implantable medical devices, and hospital equipment over wireless links (BLE, Wi-Fi, cellular) to cloud analytics dashboards, enabling **continuous remote patient monitoring**, **early anomaly alerts**, **automated clinical data logging**, and **reduced hospital readmissions**.\n\n### 2. Real-World Examples\n1. **Continuous Glucose Monitoring (CGM) & Automated Insulin Delivery (e.g., Dexcom / FreeStyle Libre + Smart Insulin Pumps):**\n   - A tiny subcutaneous electrochemical sensor measures interstitial glucose levels every few minutes.\n   - A BLE transmitter streams readings to the patient's smartphone and cloud portal, alerting patients/caregivers of hypoglycemia/hyperglycemia and dynamically modulating insulin pump dosing.\n\n2. **Smart Cardiac Telemetry & Wearable ECG Patches (e.g., Apple Watch ECG / iRhythm Zio / ICU Telemetry):**\n   - Photoplethysmography (PPG) and single-lead ECG electrodes continuously track heart rate variability, atrial fibrillation (AFib), and $\\text{SpO}_2$.\n   - Real-time edge filtering flags arrhythmias and notifies cardiologists immediately with time-stamped ECG strips, enabling timely intervention outside clinic walls.\n\n**Final Answer:** Healthcare IoT enables continuous remote vitals monitoring, automated emergency alerts, and proactive treatment, exemplified by **BLE Continuous Glucose Monitors (CGM)** for diabetes management and **Wearable ECG/Cardiac Telemetry patches** for arrhythmia detection.",
+          "commonMistakes": "Explain the full IoT loop—sensor acquisition, wireless transmission (BLE/Wi-Fi), cloud processing, and clinical action—for each real-world example."
+        }
+      ]
+    },
+    {
+      "clusterId": "sensors-and-microcontrollers_c2",
+      "representativeDriveId": "1wxKEY6eLarg54A5SYnjVP5t_1PDaU5w5",
+      "driveIds": [
+        "1wxKEY6eLarg54A5SYnjVP5t_1PDaU5w5",
+        "1VktdgxsBNLNvTFuThGHQw63ZO_LeXiv0"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Sensors and Microcontrollers",
+      "courseCode": "TE7745",
+      "examDate": "2025-08-29",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "Answer the questions to get up to 10 marks.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+          "topic": "Digital Multimeter Measurements",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain how to measure voltage, current, and resistance using a digital multi-meter with proper terminal connections.",
+          "solutionMarkdown": "| Quantity | Black Probe Terminal | Red Probe Terminal | Dial Setting | Circuit Connection |\n| :--- | :--- | :--- | :--- | :--- |\n| **Voltage ($V$)** | `COM` | `VΩmA` | `V⎓` (DC) or `V~` (AC) | **Parallel** across component (power ON) |\n| **Current ($I$)** | `COM` | `mA` or `10A` | `A⎓` or `A~` | **Series** in broken circuit branch (power ON after connecting) |\n| **Resistance ($R$)** | `COM` | `VΩmA` | `Ω` (Ohms) | **Parallel** across isolated component (**power OFF**) |\n\n**Final Answer:** Plug the black lead into `COM` and red into `VΩmA` (`mA`/`10A` for current); measure **voltage in parallel** (powered), **current in series** (break loop), and **resistance in parallel** with circuit power turned OFF.",
+          "commonMistakes": "Do not forget to specify moving the red probe to the `10A`/`mA` jack for current and turning power OFF before measuring resistance."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sensors & Transducers",
+          "topic": "Sensor Classification",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define a sensor. Explain in detail how sensors are classified based on their working principles and applications.",
+          "solutionMarkdown": "### 1. Definition\nA **sensor** is a physical device (input transducer) that detects changes in a physical, chemical, or biological quantity (such as temperature, pressure, light, motion, or gas concentration) and converts it into a measurable electrical signal (voltage, current, resistance, or capacitance).\n\n### 2. Classification of Sensors\n- **Based on Working Principle (Transduction Mechanism):**\n  - *Resistive:* Thermistor, LDR, Strain gauge ($\\Delta R$).\n  - *Capacitive:* Capacitive accelerometer, proximity/humidity sensor ($\\Delta C$).\n  - *Inductive / Electromagnetic:* LVDT, Hall-effect sensor.\n  - *Piezoelectric / Optical:* Piezo vibration sensor, photodiode, NDIR/LiDAR.\n  - *(Also Active vs. Passive, and Analog vs. Digital output.)*\n- **Based on Applications:**\n  - *Environmental / Gas:* DHT11 (humidity/temp), MQ-2 / NDIR $\\text{CO}_2$.\n  - *Automotive / Robotics:* LiDAR, ultrasonic, MPU6050 IMU.\n  - *Healthcare / Industrial:* ECG/SpO2, RTD/thermocouples, pressure sensors.\n\n**Final Answer:** A sensor converts a physical/chemical stimulus into an electrical signal; sensors are classified by **working principle** (resistive, capacitive, inductive, piezoelectric, optical; active/passive) and by **application domain** (environmental, automotive, healthcare, industrial).",
+          "commonMistakes": "Cover both classification axes explicitly requested—working principles AND applications—rather than only listing active/passive and analog/digital."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sensors & Transducers",
+          "topic": "Accelerometer & Piezoelectric Sensors",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "What is an accelerometer sensor? Explain the working principle of a capacitive accelerometer with the help of a neat diagram.",
+          "solutionMarkdown": "### 1. Accelerometer Sensor\nAn **accelerometer** is an electromechanical sensor that measures **proper acceleration** (static gravitational tilt and dynamic motion/vibration) along one or more axes ($x, y, z$).\n\n### 2. Capacitive Accelerometer Working & Diagram\n- A suspended silicon **proof mass** attached to micro-springs sits between fixed stator plates, forming two differential capacitors $C_1 = \\frac{\\varepsilon A}{d_1}$ and $C_2 = \\frac{\\varepsilon A}{d_2}$.\n- When accelerated ($F = m a$), the proof mass deflects by $\\Delta d$, decreasing one gap ($d - \\Delta d$) and increasing the other ($d + \\Delta d$), creating a measurable capacitance difference $\\Delta C = C_1 - C_2 \\propto a$.\n\n```text\n  Fixed Plate 1      Movable Proof Mass       Fixed Plate 2\n  |           |      +----------------+       |           |\n  |===========|<-d1->|   m (Spring)   |<-d2-->|===========|\n  |           |      +----------------+       |           |\n        C1 = eA/(d - dx)                C2 = eA/(d + dx)\n                   Acceleration a ---> (Mass shifts left)\n```\n\n**Final Answer:** An accelerometer measures static and dynamic acceleration; a **capacitive accelerometer** senses inertial deflection of a spring-mounted proof mass between stator plates as a differential capacitance shift $\\Delta C \\propto a$.",
+          "commonMistakes": "Show both plates forming differential capacitors C1 and C2 around the moving proof mass rather than a single-plate diagram."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sensors & Transducers",
+          "topic": "Temperature Sensors",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "List the different types of temperature sensors. Explain any two sensors in detail along with their construction, working principle, and applications.",
+          "solutionMarkdown": "### 1. Types of Temperature Sensors\n- **Contact Sensors:** Thermocouples, Resistance Temperature Detectors (RTDs), Thermistors (NTC/PTC), Semiconductor IC sensors (e.g., LM35, DS18B20).\n- **Non-Contact Sensors:** Infrared (IR) pyrometers / thermal cameras.\n\n### 2. Detailed Explanation of Two Temperature Sensors\n\n**A. Thermocouple**\n- **Construction:** Two dissimilar metal wires (e.g., Chromel & Alumel for Type-K) joined at a sensing (hot) junction and terminated at a reference (cold) junction.\n- **Working Principle:** Operates on the **Seebeck effect**—a temperature difference between the hot and cold junctions generates a proportional millivolt EMF ($V \\propto \\Delta T$).\n- **Applications:** Industrial furnaces, kilns, jet engine exhaust, and gas appliances ($-200^\\circ\\text{C}$ to $+1800^\\circ\\text{C}$).\n\n**B. Resistance Temperature Detector (RTD — e.g., Pt100)**\n- **Construction:** High-purity platinum wire wound on a ceramic/glass bobbin (or thin-film platinum on ceramic) inside a protective metal sheath.\n- **Working Principle:** Electrical resistance of platinum increases linearly with temperature: $R_T = R_0[1 + \\alpha(T - T_0)]$, where $R_0 = 100\\ \\Omega$ at $0^\\circ\\text{C}$.\n- **Applications:** Precision HVAC, pharmaceutical reactors, food processing, and laboratory calibration.\n\n**Final Answer:** Major temperature sensor types are thermocouples, RTDs, thermistors, IC sensors, and IR sensors; **thermocouples** generate Seebeck EMF for ultra-high temperatures while **RTDs** measure linear metal resistance changes for high accuracy.",
+          "commonMistakes": "Explicitly organize each chosen sensor under Construction, Working Principle, and Applications so no rubric section is missed."
+        },
+        {
+          "qNo": "Q.5",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sensors & Transducers",
+          "topic": "LiDAR Sensing",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is LiDAR? Explain its working principle in detail and classify different LiDAR technologies based on their functionality and applications.",
+          "solutionMarkdown": "### 1. Definition & Working Principle\n**LiDAR (Light Detection and Ranging)** is an active optical sensing technology that illuminates targets with pulsed laser light and measures the return **Time-of-Flight ($\\Delta t$)** via a sensitive photodetector (e.g., APD/SPAD):\n$$d = \\frac{c \\cdot \\Delta t}{2}$$\nRapidly sweeping laser beams across azimuth and elevation creates dense 3D spatial point clouds.\n\n### 2. Classification by Functionality & Applications\n1. **Based on Functionality (Scanning & Detection):**\n   - *Mechanical Spinning LiDAR:* Rotating mirror/laser head for $360^\\circ$ perception.\n   - *Solid-State LiDAR (MEMS, Optical Phased Array, Flash):* Compact, vibration-resistant beam steering or wide-area single-pulse illumination.\n   - *ToF Pulsed vs. FMCW (Frequency-Modulated Continuous-Wave):* Direct pulse timing vs. coherent Doppler velocity + range detection.\n2. **Based on Applications:**\n   - *Topographic Airborne LiDAR:* Terrain elevation mapping (DEM), forestry, urban planning.\n   - *Bathymetric LiDAR:* Dual green ($532\\text{ nm}$) and IR lasers for coastal/underwater seafloor mapping.\n   - *Terrestrial / Automotive LiDAR:* Autonomous driving obstacle detection (ADAS), robotics SLAM, and heritage 3D scanning.\n\n**Final Answer:** LiDAR measures distance via laser Time-of-Flight ($d = \\frac{c\\Delta t}{2}$) to build 3D point clouds, classified functionally into mechanical, solid-state (MEMS/Flash/OPA), and FMCW LiDAR, and by application into topographic, bathymetric, terrestrial, and automotive LiDAR.",
+          "commonMistakes": "Make sure to include both functional classification (mechanical vs. solid-state/FMCW) and application classification (topographic, bathymetric, terrestrial/automotive)."
+        }
+      ]
+    },
+    {
+      "clusterId": "sensors-and-microcontrollers_c3",
+      "representativeDriveId": "1f71UsMnH31Gwm1OY0gbuIeXAlNNRA40p",
+      "driveIds": [
+        "1f71UsMnH31Gwm1OY0gbuIeXAlNNRA40p",
+        "1hOytOkoL-rIGzy6hHx7FqfXUUGhRSGEQ"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "Backlog",
+      "courseTitle": "Sensors and Microcontrollers",
+      "courseCode": "0707210307",
+      "examDate": "2026-06-12",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section A",
+          "rule": "Answer all the questions (Each question carries equal marks).",
+          "totalMarks": 15
+        },
+        {
+          "name": "Section B",
+          "rule": "Answer all the questions (Each question carries equal marks).",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "A1",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+          "topic": "LEDs and Types",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is LED and list types of LED?",
+          "solutionMarkdown": "### 1. Definition of LED\nAn **LED (Light Emitting Diode)** is a two-lead semiconductor PN-junction diode that emits light through **electroluminescence** when forward-biased—electrons recombine with holes across the bandgap and release energy as photons.\n\n### 2. Types of LEDs\n1. **Standard Through-Hole (DIP) LED:** Classic $3\\text{ mm}$/$5\\text{ mm}$ indicator LEDs.\n2. **SMD (Surface-Mount Device) LED:** Compact flat LEDs soldered directly onto PCBs (e.g., strips, displays).\n3. **RGB / Bi-Color & Tri-Color LED:** Integrates Red, Green, and Blue emitters in one package to produce millions of colors.\n4. **High-Power & COB (Chip-on-Board) LED:** High-lumen arrays used in flashlights, streetlights, and automotive headlights.\n5. **Infrared (IR) & Ultraviolet (UV) LED:** Non-visible emitters used in TV remotes, optocouplers, and sterilization/curing.\n6. **OLED (Organic LED):** Flexible organic emissive layers used in modern smartphone and TV displays.\n\n**Final Answer:** An LED is a forward-biased PN-junction semiconductor diode emitting photons via electroluminescence; major types include DIP, SMD, RGB, High-Power/COB, IR/UV, and OLED.",
+          "commonMistakes": "Remember that an LED requires forward bias (anode positive, cathode negative) and an external series current-limiting resistor to avoid burnout."
+        },
+        {
+          "qNo": "A2",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+          "topic": "Computer Networks & IoT",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define computer network. How does a computer network work?",
+          "solutionMarkdown": "### 1. Definition\nA **computer network** is a collection of interconnected computing devices (hosts, sensors, servers, routers, switches) linked via wired or wireless communication media to exchange data and share hardware/software resources.\n\n### 2. How a Computer Network Works\n1. **Packetization & Addressing:** Data is broken into small packets tagged with source and destination addresses (IP and MAC addresses) following standardized **protocols** (TCP/IP).\n2. **Transmission over Media:** Bits are encoded as electrical pulses (Ethernet), light pulses (fiber), or RF waves (Wi-Fi/BLE).\n3. **Switching & Routing:** Local **switches** forward frames within a LAN using MAC addresses, while **routers** inspect IP headers to forward packets hop-by-hop across networks.\n4. **Reassembly & Verification:** The destination checks integrity (checksums/CRC), reassembles packets in sequence, and delivers data to the target application.\n\n**Final Answer:** A computer network interconnects devices to share data and resources by splitting messages into addressed packets, transmitting them over physical media, switching/routing via protocols like TCP/IP, and reassembling them at the receiver.",
+          "commonMistakes": "Explain the end-to-end packet switching workflow (addressing, transmission media, routing/switching, reassembly) rather than giving only a one-line definition."
+        },
+        {
+          "qNo": "A3",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sensors & Transducers",
+          "topic": "CO2 Gas Sensors",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a $\\text{CO}_2$ sensor? Give one industrial application.",
+          "solutionMarkdown": "### 1. Definition\nA **$\\text{CO}_2$ (carbon dioxide) sensor** is a gas transducer that measures the concentration of $\\text{CO}_2$ gas (typically in parts per million, $\\text{ppm}$, or volume percentage) using optical **NDIR** ($4.26\\ \\mu\\text{m}$ infrared absorption), **metal-oxide semiconductor** resistance changes, or **electrochemical** reactions.\n\n### 2. Industrial Application\n- **Smart HVAC & Building Automation (Demand-Controlled Ventilation):** Factories, cleanrooms, and commercial warehouses monitor indoor $\\text{CO}_2$ levels continuously; when levels rise above safe thresholds (e.g., $>1000\\text{ ppm}$), microcontrollers automatically modulate fresh-air intake dampers and exhaust fans to safeguard worker health while saving HVAC energy.\n- *(Other valid examples: Controlled-atmosphere greenhouses, food-packaging MAP quality control, and brewery fermentation monitoring.)*\n\n**Final Answer:** A $\\text{CO}_2$ sensor quantifies carbon dioxide concentration (in ppm) via NDIR, semiconductor, or electrochemical sensing; a key industrial application is **demand-controlled HVAC ventilation** in factories and warehouses (or greenhouse/fermentation monitoring).",
+          "commonMistakes": "Name the sensing technology (NDIR/semiconductor) and output unit (ppm) along with a concrete industrial application."
+        },
+        {
+          "qNo": "A4",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+          "topic": "Microcontroller Ports & PWM",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define and list three types of ports.",
+          "solutionMarkdown": "### 1. Definition of a Port\nIn microcontrollers and computing systems, a **port** is a hardware interface (a group of physical pins or connector terminals mapped to internal I/O registers) through which the processor communicates with external sensors, actuators, peripherals, or other systems.\n\n### 2. Three Types of Ports\n1. **Digital I/O (GPIO) Ports:** General-purpose bidirectional pins reading or outputting binary logic levels (`HIGH`/`LOW`), used for LEDs, relays, and push buttons.\n2. **Analog Input Ports (ADC Pins):** Pins routed to an Analog-to-Digital Converter (e.g., `A0`–`A5` on Arduino) to sample continuous sensor voltages (e.g., temperature potentiometers).\n3. **Serial Communication Ports (UART / $\\text{I}^2\\text{C}$ / SPI / USB):** Interfaces that transmit bits sequentially over dedicated data/clock lines to communicate with modules, displays, or host PCs.\n\n**Final Answer:** A port is a physical/register-mapped hardware interface connecting a microcontroller to external peripherals; three primary types are **Digital I/O (GPIO) ports**, **Analog (ADC) input ports**, and **Serial communication ports (UART/$\\text{I}^2\\text{C}$/SPI/USB)**.",
+          "commonMistakes": "Focus on microcontroller/system hardware I/O ports (GPIO, Analog/ADC, Serial/USB) rather than confusing them solely with TCP/UDP network port numbers."
+        },
+        {
+          "qNo": "A5",
+          "part": "Section A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: IoT Applications & Smart Systems",
+          "topic": "Smart Connected Cars",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "List any two modern IoT applications in cars 2.0.",
+          "solutionMarkdown": "Two modern IoT applications in **Cars 2.0** (connected, software-defined, and intelligent vehicles) are:\n\n1. **V2X (Vehicle-to-Everything) & ADAS Collision Avoidance:**\n   - Combines onboard LiDAR, radar, and camera sensors with V2V/V2I wireless alerts to warn drivers (or trigger automatic braking) for blind-spot vehicles, forward collisions, and smart traffic-signal timing.\n\n2. **Predictive Maintenance, Telematics & OTA Updates:**\n   - CAN-bus sensors stream engine temperature, battery health, and tire pressure to cloud analytics platforms to flag faults early, enable stolen-vehicle GPS tracking, and deliver Over-the-Air (OTA) firmware upgrades.\n\n**Final Answer:** Two modern IoT applications in Cars 2.0 are **V2X-assisted ADAS safety** (collision alerts and smart traffic integration) and **real-time vehicle telematics with predictive maintenance / OTA updates**.",
+          "commonMistakes": "Connect each automotive application explicitly to sensors/wireless connectivity (V2X, CAN-bus telemetry, GPS) rather than listing generic infotainment features."
+        },
+        {
+          "qNo": "B1",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+          "topic": "Electrical Circuit Types",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Explain the different types of circuits with suitable diagrams.",
+          "solutionMarkdown": "Electrical circuits are classified both by **continuity/path state** and **component topology**:\n\n### 1. Closed, Open, and Short Circuits\n- **Closed Circuit:** A complete, unbroken conductive loop allowing continuous current flow from source through load.\n- **Open Circuit:** A broken loop (open switch or disconnected wire) where current is zero ($I = 0$).\n- **Short Circuit:** An unintended low-resistance bypass across the supply, causing dangerously high surge current.\n\n```text\nClosed Circuit:        Open Circuit:           Short Circuit:\n+---[ Switch(ON) ]--+  +---/ Switch(OFF) --+   +-------+----------+\n|                   |  |                   |   |       | (Bypass) |\n(+) V            [Load](+) V            [Load] (+) V   |       [Load]\n(-)                 |  (-)                 |   (-)     |          |\n+-------------------+  +-------------------+   +-------+----------+\n```\n\n### 2. Series, Parallel, and Series–Parallel Circuits\n- **Series Circuit:** Components connected end-to-end along a single path; current $I$ is identical everywhere, voltages divide, and $R_{\\text{eq}} = R_1 + R_2$.\n- **Parallel Circuit:** Components connected across the same two nodes; voltage $V$ is identical across branches, currents divide, and $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$.\n- **Series–Parallel (Combination) Circuit:** Combines both series and parallel branches in one network.\n\n```text\nSeries Circuit:            Parallel Circuit:\n+---[ R1 ]---[ R2 ]---+    +----+---[ R1 ]---+----+\n|                     |    |    |            |    |\n(V)                   |   (V)   +---[ R2 ]---+    |\n+---------------------+    +----------------------+\n```\n\n**Final Answer:** Electrical circuits include **Closed**, **Open**, and **Short** circuits (by path continuity) and **Series**, **Parallel**, and **Series–Parallel** circuits (by connection topology), each governing how voltage and current distribute across loads.",
+          "commonMistakes": "Draw clean labeled diagrams for BOTH continuity types (closed/open/short) and topology types (series/parallel) for full 6-mark coverage."
+        },
+        {
+          "qNo": "B2",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+          "topic": "IoT Conceptual Framework & M2M",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss the IoT conceptual framework, technology behind IoT, and explain the role of M2M communication.",
+          "solutionMarkdown": "### 1. IoT Conceptual Framework\nThe standard IoT conceptual framework links physical things to actionable intelligence:\n$$\\text{Physical Object + Controller + Sensor/Actuator} \\longrightarrow \\text{Connectivity/Gateway} \\longrightarrow \\text{Cloud/Data Analytics} \\longrightarrow \\text{Applications/Services}$$\n1. **Perception / Sensing Layer:** Sensors gather physical parameters; actuators execute physical actions.\n2. **Network / Gateway Layer:** Aggregates local sensor links and routes telemetry securely to servers.\n3. **Processing / Cloud Layer:** Stores, cleans, and runs analytics/ML rules on incoming streams.\n4. **Application Layer:** Delivers dashboards, mobile alerts, and automated control commands.\n\n### 2. Core Enabling Technologies Behind IoT\n- **Sensors & Low-Power MCUs:** MEMS sensors, RFID/NFC tags, ESP8266/ESP32, ARM Cortex-M.\n- **Communication Protocols:** Short-range (BLE, Zigbee, Wi-Fi), LPWAN (LoRaWAN, NB-IoT), and lightweight messaging (MQTT, CoAP, IPv6/6LoWPAN).\n- **Cloud, Edge Computing & AI Analytics:** Scalable time-series storage and anomaly detection.\n\n### 3. Role of M2M (Machine-to-Machine) Communication\n**M2M communication** enables direct automated data exchange between two or more embedded machines (wired or cellular/wireless) **without human intervention** (e.g., a smart meter reporting usage to a utility server, or a factory PLC halting a conveyor on sensor fault). M2M forms the foundational device-to-device connectivity layer that IoT expands with IP networking, cloud APIs, and multi-application analytics.\n\n**Final Answer:** The IoT framework integrates Perception, Network, Processing, and Application layers powered by MEMS sensors, wireless protocols (MQTT/BLE/LoRa/IPv6), and cloud analytics, while **M2M communication** automates direct machine-to-machine telemetry without human intervention.",
+          "commonMistakes": "Explicitly address all three parts of the prompt—conceptual framework, enabling technologies, and M2M communication's distinct role."
+        },
+        {
+          "qNo": "B3",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Sensors & Transducers",
+          "topic": "Accelerometer & Piezoelectric Sensors",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe the working principle of a piezoelectric sensor and capacitive accelerometer sensor.",
+          "solutionMarkdown": "### 1. Piezoelectric Sensor\n- **Principle (Direct Piezoelectric Effect):** When mechanical force, pressure, strain, or vibration is applied to an asymmetric crystalline material (such as Quartz, PZT ceramic, or Rochelle salt), the crystal lattice deforms and displaces internal positive and negative charge centers, producing an electric charge $q = d \\cdot F$ and voltage $V = q / C$ proportional to the applied dynamic force.\n- **Key Characteristics:** Active (self-generating) sensor; excels at high-frequency dynamic vibration, shock, and acoustic sensing (cannot sustain purely static DC force due to charge leakage).\n- **Applications:** Engine knock sensors, ultrasonic transducers, piezoelectric buzzers, industrial vibration monitoring.\n\n### 2. Capacitive Accelerometer Sensor\n- **Principle (Differential Capacitance under Inertia):** A micro-machined silicon proof mass $m$ suspended on spring flexures sits between fixed stator plates forming differential capacitors $C_1$ and $C_2$ ($C = \\varepsilon A / d$).\n- When accelerated ($F = ma$), the proof mass shifts by $\\Delta x$, shrinking one dielectric gap ($d - \\Delta x$) and widening the other ($d + \\Delta x$). The resulting capacitance difference $\\Delta C = C_1 - C_2 \\propto a$ is converted into an output voltage or digital reading.\n- **Key Characteristics:** Measures both **static tilt (DC gravity)** and **dynamic acceleration** with low power and high thermal stability.\n- **Applications:** Smartphone screen auto-rotation, airbag crash detection, step counters, drone stabilization.\n\n**Final Answer:** A **piezoelectric sensor** generates charge/voltage ($q = dF$) from crystal deformation under dynamic force, whereas a **capacitive accelerometer** converts inertial displacement of a spring-suspended proof mass into a differential capacitance change $\\Delta C \\propto a$.",
+          "commonMistakes": "Highlight that piezoelectric sensors naturally detect dynamic/changing forces (due to charge leakage under static loads), whereas capacitive accelerometers measure both static gravity tilt and dynamic motion."
+        },
+        {
+          "qNo": "B4",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+          "topic": "Arduino Architecture & PWM",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the architecture of Arduino board and give brief information about PWM, frequency, and duty cycle.",
+          "solutionMarkdown": "### 1. Architecture of Arduino (Uno / ATmega328P)\n- **ATmega328P Microcontroller:** 8-bit Harvard-architecture AVR MCU with $32\\text{ KB}$ Flash (code), $2\\text{ KB}$ SRAM (variables), and $1\\text{ KB}$ EEPROM (non-volatile data).\n- **Clock & Power Stage:** $16\\text{ MHz}$ crystal oscillator; $7\\text{--}12\\text{ V}$ barrel jack or $5\\text{ V}$ USB supply regulated to stable $5\\text{ V}$ and $3.3\\text{ V}$ rails.\n- **I/O & Communication Peripherals:** 14 Digital I/O pins (`D0`–`D13`, with 6 hardware PWM pins `~3, ~5, ~6, ~9, ~10, ~11`), 6 Analog input pins (`A0`–`A5`, 10-bit ADC), UART (`0, 1`), SPI (`10–13`), and $\\text{I}^2\\text{C}$ (`A4/A5`).\n- **USB-Serial Bridge & Reset:** ATmega16U2/CH340 chip handles USB programming and serial debugging.\n\n### 2. PWM, Frequency, and Duty Cycle\n- **Pulse Width Modulation (PWM):** A technique for simulating variable analog voltage levels using a fast digital square wave that switches rapidly between $0\\text{ V}$ (`LOW`) and $5\\text{ V}$ (`HIGH`) (via `analogWrite(pin, 0..255)` on Arduino).\n- **Frequency ($f$):** Number of complete ON–OFF cycles per second, $f = \\frac{1}{T}$ (Arduino Uno hardware PWM runs at $\\sim 490\\text{ Hz}$ on pins 3,9,10,11 and $\\sim 980\\text{ Hz}$ on pins 5,6).\n- **Duty Cycle ($D$):** Percentage of one period $T$ during which the signal stays `HIGH`:\n  $$\\text{Duty Cycle (\\%)} = \\frac{T_{\\text{ON}}}{T_{\\text{ON}} + T_{\\text{OFF}}} \\times 100\\%, \\qquad V_{\\text{avg}} = V_{\\text{HIGH}} \\times \\frac{T_{\\text{ON}}}{T}$$\n  For example, `analogWrite(9, 128)` outputs a $\\approx 50\\%$ duty cycle ($V_{\\text{avg}} \\approx 2.5\\text{ V}$) for LED dimming or DC motor speed control.\n\n**Final Answer:** Arduino architecture centers on the ATmega328P ($16\\text{ MHz}$, Flash/SRAM/EEPROM, 14 digital & 6 analog pins); **PWM** modulates average power using square-wave **frequency** ($f = 1/T$) and **duty cycle** ($T_{\\text{ON}}/T \\times 100\\%$).",
+          "commonMistakes": "Include the duty cycle formula and note which Arduino Uno digital pins (~3, ~5, ~6, ~9, ~10, ~11) actually support hardware PWM."
+        },
+        {
+          "qNo": "B5",
+          "part": "Section B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: IoT Applications & Smart Systems",
+          "topic": "IoT in Healthcare",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Analyze how IoT is contributing to glucose monitoring and depression/mood monitoring.",
+          "solutionMarkdown": "### 1. IoT in Continuous Glucose Monitoring (CGM)\n- **Sensing & Acquisition:** A wearable subcutaneous enzymatic/electrochemical sensor samples interstitial fluid glucose every 1–5 minutes, replacing painful manual finger-pricks.\n- **Connectivity & Cloud Analytics:** A compact BLE transmitter relays readings to a smartphone app and HIPAA-compliant cloud platform.\n- **Clinical Impact:** Predicts rapid glycemic spikes or nocturnal hypoglycemia trends in real time, notifies caregivers, and integrates directly into closed-loop **automated insulin pumps** (artificial pancreas systems).\n\n### 2. IoT in Depression & Mood Monitoring\n- **Multimodal Passive Sensing:** Smartwatches, fitness bands, smart rings, and smartphone sensors passively track physiological and behavioral biomarkers—**heart rate variability (HRV)**, **electrodermal activity (EDA)**, **sleep architecture/circadian disruption**, **physical activity levels**, and **speech/interaction cadence**.\n- **Connectivity & ML Inference:** Encrypted telemetry streams via BLE/Wi-Fi to cloud AI models that detect longitudinal mood decline, social withdrawal, or severe stress patterns.\n- **Clinical Impact:** Enables early intervention alerts for psychiatrists, personalized cognitive-behavioral nudges, and objective mood tracking between therapy visits.\n\n**Final Answer:** IoT transforms **glucose monitoring** via BLE-connected subcutaneous CGM sensors feeding predictive alerts and automated insulin pumps, and aids **depression/mood monitoring** via wearable HRV, sleep, and activity sensors analyzed continuously by cloud ML for early clinical intervention.",
+          "commonMistakes": "Detail specific physiological sensors and closed-loop clinical benefits for both conditions (interstitial electrochemical sensors for CGM; HRV/sleep/EDA/activity biometrics for mood)."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "sm_var_1",
+      "unit": "Unit 1: Basic Electronics, Prototyping & Measurements",
+      "topic": "Digital Multimeter & LED Circuits",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "A $5\\text{ V}$ DC source powers an LED ($V_f = 2\\text{ V}$, rated $I_f = 15\\text{ mA}$) through a series resistor $R$. Calculate the required resistor $R$, and state how you connect a digital multimeter to verify (a) LED forward voltage and (b) circuit current.",
+      "solutionMarkdown": "### 1. Current-Limiting Resistor Calculation\n$$R = \\frac{V_{\\text{supply}} - V_f}{I_f} = \\frac{5\\text{ V} - 2\\text{ V}}{15 \\times 10^{-3}\\text{ A}} = \\frac{3}{0.015} = 200\\ \\Omega$$\n\n### 2. Multimeter Connections\n- **(a) Measuring Forward Voltage ($V_f$):** Set dial to **DC Voltage (`V⎓`)**, plug black probe into `COM` and red probe into `VΩmA`, and connect the multimeter **in parallel** across the LED anode (+) and cathode (−).\n- **(b) Measuring Current ($I_f$):** Set dial to **DC Current (`mA`)**, move red probe to `mA` (or `10A` for high current) and black probe to `COM`, break the circuit loop, and connect the multimeter **in series** with the LED and resistor.\n\n**Final Answer:** $R = 200\\ \\Omega$; connect the multimeter in **parallel** across the LED for voltage and **in series** in the broken branch for current.",
+      "commonMistakes": "Never connect an ammeter in parallel across a voltage source or component—its near-zero internal resistance creates a short circuit that blows the meter fuse."
+    },
+    {
+      "id": "sm_var_2",
+      "unit": "Unit 2: Networking & IoT Architecture Fundamentals",
+      "topic": "TCP/IP Layers & IPv6 Addressing",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Compare the 4-layer TCP/IP model with the IoT conceptual architecture, and explain why IPv6 is essential for large-scale IoT deployments compared to IPv4.",
+      "solutionMarkdown": "### 1. TCP/IP Model Mapped to IoT Stack\n\n| TCP/IP Layer | Primary Protocols / Technologies | Role in IoT Systems |\n| :--- | :--- | :--- |\n| **Application Layer** | MQTT, CoAP, HTTP, AMQP | Telemetry messaging, device telemetry payloads, REST APIs |\n| **Transport Layer** | TCP, UDP | Reliable control (TCP) vs. low-overhead sensor datagrams (UDP) |\n| **Internet Layer** | IPv4, IPv6, 6LoWPAN, RPL | Global/mesh packet addressing and routing across gateways |\n| **Network Access (Link)** | Wi-Fi, BLE, Zigbee, LoRa, Ethernet | Physical/MAC framing from sensor nodes to local gateways |\n\n### 2. Why IPv6 is Essential for IoT over IPv4\n1. **Vast Address Space:** IPv4 uses 32-bit addresses ($2^{32} \\approx 4.3 \\times 10^9$), already exhausted, whereas IPv6 uses 128-bit addresses ($2^{128} \\approx 3.4 \\times 10^{38}$), enabling unique end-to-end IPs for billions of IoT nodes without NAT bottlenecks.\n2. **Stateless Address Autoconfiguration (SLAAC):** IoT sensors can self-configure globally routable addresses without heavy DHCP infrastructure.\n3. **6LoWPAN Compatibility & Simplified Header:** Fixed 40-byte IPv6 headers compress cleanly over IEEE 802.15.4 low-power wireless links and support built-in IPsec security.\n\n**Final Answer:** TCP/IP links sensor physical radios (`Network Access`) through `IPv6`/`6LoWPAN` (`Internet`) and `TCP`/`UDP` (`Transport`) to `MQTT`/`CoAP` (`Application`); IPv6 provides $2^{128}$ addresses, SLAAC auto-configuration, and NAT-free scalability required by massive IoT networks.",
+      "commonMistakes": "Explicitly connect IPv6's 128-bit addressing and SLAAC/6LoWPAN support to IoT constraints rather than listing generic IPv4 vs IPv6 header differences alone."
+    },
+    {
+      "id": "sm_var_3",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "LiDAR Distance & Temperature Sensors",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "A Time-of-Flight (ToF) LiDAR sensor measures a round-trip laser pulse travel time of $\\Delta t = 120\\text{ ns}$. Calculate the target distance $d$ (given $c = 3 \\times 10^8\\text{ m/s}$). Also compare **Thermocouple** vs. **RTD (Pt100)** temperature sensors.",
+      "solutionMarkdown": "### 1. LiDAR Distance Calculation\nSince the laser pulse travels from the emitter to the target and back (round-trip distance $2d$):\n$$d = \\frac{c \\cdot \\Delta t}{2} = \\frac{(3 \\times 10^8\\text{ m/s}) \\times (120 \\times 10^{-9}\\text{ s})}{2} = \\frac{36}{2} = 18\\text{ m}$$\n\n### 2. Thermocouple vs. RTD (Pt100)\n\n| Feature | Thermocouple | RTD (e.g., Pt100) |\n| :--- | :--- | :--- |\n| **Working Principle** | Seebeck effect (voltage generated at dissimilar metal junction) | Positive temperature coefficient of metal resistance ($R_T = R_0[1+\\alpha\\Delta T]$) |\n| **Active / Passive** | Active (self-generating mV output) | Passive (requires excitation current) |\n| **Temperature Range** | Very wide ($-200^\\circ\\text{C}$ to $+1800^\\circ\\text{C}$) | Moderate ($-200^\\circ\\text{C}$ to $+650^\\circ\\text{C}$) |\n| **Accuracy & Linearity** | Lower accuracy; requires cold-junction compensation | High accuracy, repeatability, and near-linear response |\n\n**Final Answer:** The LiDAR target is at **$18\\text{ m}$**; thermocouples are active wide-range sensors based on the Seebeck effect, whereas RTDs are passive high-accuracy resistance sensors.",
+      "commonMistakes": "Do not forget to divide c * Delta t by 2 in ToF LiDAR calculations, since Delta t represents the round-trip time."
+    },
+    {
+      "id": "sm_var_4",
+      "unit": "Unit 3: Sensors & Transducers",
+      "topic": "NDIR CO2 vs Capacitive Accelerometer",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Explain the physical transduction mechanism, internal construction, and key limitations of (a) an NDIR $\\text{CO}_2$ gas sensor and (b) a MEMS capacitive accelerometer.",
+      "solutionMarkdown": "### (a) NDIR (Non-Dispersive Infrared) $\\text{CO}_2$ Sensor\n1. **Construction:** Consists of an IR emitter lamp, a reflective optical gas chamber with gas diffusion ports, a narrow-band optical filter centered at $\\lambda = 4.26\\ \\mu\\text{m}$, and a thermopile/pyroelectric IR detector (often paired with a reference channel at $3.91\\ \\mu\\text{m}$).\n2. **Mechanism:** $\\text{CO}_2$ molecules absorb infrared radiation specifically at $4.26\\ \\mu\\text{m}$. Higher $\\text{CO}_2$ concentration $c$ attenuates the transmitted IR intensity according to the Beer–Lambert law: $I = I_0 e^{-\\alpha c L}$.\n3. **Limitations:** Higher cost and larger footprint than metal-oxide (MOS) sensors; sensitive to dust/condensation inside the optical cavity and barometric pressure drift.\n\n### (b) MEMS Capacitive Accelerometer\n1. **Construction:** A micro-machined silicon proof mass suspended by flexible cantilever springs sits between fixed comb-drive stator plates forming differential capacitors $C_1$ and $C_2$.\n2. **Mechanism:** Under external acceleration $a$, inertial force $F = m a$ displaces the proof mass by $\\Delta x = ma/k$, narrowing one gap ($d - \\Delta x$) and widening the opposite gap ($d + \\Delta x$). Capacitance $C = \\varepsilon A / d$ changes differentially ($C_1 - C_2 \\propto a$), which is converted to voltage by a readout ASIC.\n3. **Limitations:** Sensitive to parasitic capacitance, mechanical shock beyond rated $g$-limit, and temperature-induced spring stiffness drift.\n\n**Final Answer:** NDIR sensors measure $4.26\\ \\mu\\text{m}$ IR absorption by $\\text{CO}_2$ via the Beer–Lambert law, while MEMS capacitive accelerometers measure differential gap capacitance shifts caused by proof-mass inertia.",
+      "commonMistakes": "Specify the characteristic 4.26 um absorption band for NDIR CO2 sensors and explain differential capacitance (C1 increases while C2 decreases) in MEMS accelerometers."
+    },
+    {
+      "id": "sm_var_5",
+      "unit": "Unit 4: Microcontrollers & Hardware Interfacing",
+      "topic": "PWM Duty Cycle & NodeMCU Pins",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "A microcontroller generates a $5\\text{ V}$ PWM signal with a period of $T = 2\\text{ ms}$ and pulse ON-time $T_{\\text{ON}} = 0.6\\text{ ms}$. Calculate the PWM frequency, duty cycle, and average output voltage. Also state the default $\\text{I}^2\\text{C}$ and SPI pins on a NodeMCU (ESP8266).",
+      "solutionMarkdown": "### 1. PWM Calculations\n- **Frequency ($f$):**\n  $$f = \\frac{1}{T} = \\frac{1}{2 \\times 10^{-3}\\text{ s}} = 500\\text{ Hz}$$\n- **Duty Cycle ($D$):**\n  $$D = \\frac{T_{\\text{ON}}}{T} \\times 100\\% = \\frac{0.6\\text{ ms}}{2.0\\text{ ms}} \\times 100\\% = 30\\%$$\n- **Average Output Voltage ($V_{\\text{avg}}$):**\n  $$V_{\\text{avg}} = V_{\\text{high}} \\times \\frac{T_{\\text{ON}}}{T} = 5\\text{ V} \\times 0.30 = 1.5\\text{ V}$$\n\n### 2. NodeMCU (ESP8266-12E) Communication Pins\n- **$\text{I}^2\\text{C}$ Pins (default):** `D1` (GPIO5) $\\to$ **SCL** (Clock), `D2` (GPIO4) $\\to$ **SDA** (Data).\n- **SPI (HSPI) Pins:** `D5` (GPIO14) $\\to$ **SCLK**, `D6` (GPIO12) $\\to$ **MISO**, `D7` (GPIO13) $\\to$ **MOSI**, `D8` (GPIO15) $\\to$ **CS/SS**.\n\n**Final Answer:** $f = 500\\text{ Hz}$, Duty Cycle $= 30\\%$, $V_{\\text{avg}} = 1.5\\text{ V}$; NodeMCU uses `D1`/`D2` for $\\text{I}^2\\text{C}$ and `D5`–`D8` for SPI.",
+      "commonMistakes": "Remember that NodeMCU board labels (D1, D2, D5-D8) do not match ESP8266 GPIO numbers (GPIO5, GPIO4, GPIO14, GPIO12, GPIO13, GPIO15), and NodeMCU I/O operates at 3.3 V rather than 5 V."
+    },
+    {
+      "id": "sm_var_6",
+      "unit": "Unit 5: IoT Applications & Smart Systems",
+      "topic": "Industry 4.0 & Connected Vehicles",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Explain how edge sensors and microcontrollers enable **predictive maintenance** in Industry 4.0 and **V2X safety** in Cars 2.0.",
+      "solutionMarkdown": "### 1. Predictive Maintenance in Industry 4.0\n- Accelerometers, temperature sensors, and current transducers continuously monitor CNC motors and bearings.\n- Edge microcontrollers filter vibration anomalies and send telemetry over MQTT/Wi-Fi to cloud analytics, scheduling repairs *before* catastrophic breakdown reduces unplanned downtime.\n\n### 2. V2X Safety in Cars 2.0\n- Onboard LiDAR, radar, and GPS units fuse environmental data with Vehicle-to-Vehicle (V2V) and Vehicle-to-Infrastructure (V2I) messages.\n- Real-time hazard alerts (blind-spot collision, emergency braking ahead, smart traffic light phasing) reduce accidents and traffic congestion.\n\n**Final Answer:** Industrial vibration/thermal sensing drives predictive maintenance to eliminate unplanned downtime, while Cars 2.0 fuse LiDAR/radar perception with V2X communication for collision avoidance.",
+      "commonMistakes": "Distinguish predictive maintenance (forecasting failure from sensor trends before breakdown) from reactive or scheduled calendar maintenance."
+    }
+  ]
+}

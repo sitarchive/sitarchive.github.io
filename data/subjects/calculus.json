@@ -1,0 +1,1225 @@
+{
+  "slug": "calculus",
+  "title": "Calculus",
+  "branches": [
+    "AIML",
+    "CSE",
+    "CSE-AIML"
+  ],
+  "codes": [
+    "0707210101",
+    "0707220201",
+    "0707250201"
+  ],
+  "distinctPaperCount": 7,
+  "totalFileRefs": 7,
+  "observedFormats": [
+    15,
+    45,
+    60
+  ],
+  "defaultTargetMarks": 60,
+  "overview": "SIT Hyderabad's Calculus curriculum spans two course tracks: CSE Sem 1 (0707210101, 60M/150 min) adding successive differentiation, MVT, and complex analyticity/contour integration alongside core topics, and AIML/CSE-AIML Sem 2 (0707220201 & 0707250201, 45M/90 min End-Sem and 15M/60 min Unit Test) focused on multivariable calculus, reduction & Beta-Gamma integrals, arc length/volumes, and higher-order/Cauchy-Euler/Legendre ODEs. Across all 7 papers, every question is compulsory with zero internal choices and heavy repetition of canonical templates.",
+  "units": [
+    {
+      "unit": "Unit 1: Single-Variable Differential Calculus",
+      "summary": "Covers successive differentiation ($n$th derivatives via partial fractions and decomposition), Lagrange's Mean Value Theorem inequalities, and single-variable Taylor series approximations (CSE 0707210101).",
+      "keyFormulas": [
+        "$\\frac{d^n}{dx^n}(x + a)^{-m} = (-1)^n \\frac{(m + n - 1)!}{(m - 1)!}(x + a)^{-(m+n)}$",
+        "$\\text{LMVT: } \\frac{f(b) - f(a)}{b - a} = f'(c), \\; c \\in (a, b)$",
+        "$f(x + h) = f(x) + h f'(x) + \\frac{h^2}{2!}f''(x) + \\frac{h^3}{3!}f'''(x) + \\cdots$"
+      ]
+    },
+    {
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "summary": "Covers multivariable limits along paths, partial differentiation, Laplace/heat PDE verification, Euler's theorem on homogeneous functions, two-variable Taylor expansions, unconstrained extrema via $rt - s^2$, and Lagrange's method of undetermined multipliers.",
+      "keyFormulas": [
+        "$\\text{Euler's Theorem: } x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = n u \\text{ (degree } n\\text{)}$",
+        "$\\text{Extrema: } r = f_{xx}, \\; s = f_{xy}, \\; t = f_{yy}; \\; rt - s^2 > 0 \\text{ & } r < 0 \\implies \\text{local max}; \\; r > 0 \\implies \\text{local min}$",
+        "$\\text{Lagrange Multipliers: } \\nabla f + \\lambda \\nabla g = 0, \\; g(x, y, z) = 0$",
+        "$f(a+h, b+k) = f(a,b) + (h f_x + k f_y) + \\frac{1}{2!}(h^2 f_{xx} + 2hk f_{xy} + k^2 f_{yy}) + \\cdots$"
+      ]
+    },
+    {
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "summary": "Covers reduction formulae for $\\int \\sin^m x \\cos^n x\\,dx$, differentiation under the integral sign (Leibniz's rule), Beta-Gamma evaluations and duplication/reflection identities, Cartesian arc length, enclosed loop areas, and volumes of revolution.",
+      "keyFormulas": [
+        "$I_{m,n} = -\\frac{\\sin^{m-1} x \\cos^{n+1} x}{m+n} + \\frac{m-1}{m+n}I_{m-2,n}$",
+        "$B(m, n) = \\int_0^1 t^{m-1}(1-t)^{n-1}\\,dt = \\frac{\\Gamma(m)\\Gamma(n)}{\\Gamma(m+n)}$",
+        "$\\Gamma(z)\\Gamma(1-z) = \\frac{\\pi}{\\sin(\\pi z)}, \\qquad \\Gamma(n) = \\frac{2^{n-1}}{\\sqrt{\\pi}}\\Gamma\\left(\\frac{n}{2}\\right)\\Gamma\\left(\\frac{n+1}{2}\\right)$",
+        "$s = \\int_a^b \\sqrt{1 + (y')^2}\\,dx, \\qquad V_x = \\pi\\int_a^b y^2\\,dx, \\qquad V_y = \\pi\\int_c^d x^2\\,dy$"
+      ]
+    },
+    {
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "summary": "Covers exact first-order differential equations, higher-order linear ODEs with constant coefficients ($D$-operator), method of variation of parameters, Cauchy-Euler equations ($x = e^t$), and Legendre linear equations ($a + bx = e^t$).",
+      "keyFormulas": [
+        "$\\text{Exact ODE: } \\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x} \\implies \\int_{y\\text{ const}} M\\,dx + \\int (N\\text{ terms free of }x)\\,dy = C$",
+        "$\\text{Variation of Parameters: } y_p = u y_1 + v y_2, \\; u = -\\int \\frac{y_2 R}{W}\\,dx, \\; v = \\int \\frac{y_1 R}{W}\\,dx$",
+        "$\\text{Cauchy-Euler: } x = e^t \\implies xD = \\theta, \\; x^2 D^2 = \\theta(\\theta-1), \\; x^3 D^3 = \\theta(\\theta-1)(\\theta-2)$",
+        "$\\text{Legendre: } a + bx = e^t \\implies (a+bx)^n D^n = b^n \\theta(\\theta-1)\\cdots(\\theta-n+1)$"
+      ]
+    },
+    {
+      "unit": "Unit 5: Complex Differentiation & Contour Integration",
+      "summary": "Covers complex differentiability, Cauchy-Riemann equations (Cartesian and polar), harmonic functions and harmonic conjugates, and contour integration via parameterization and Cauchy's Integral Formula (CSE 0707210101).",
+      "keyFormulas": [
+        "$\\text{CR Equations: } u_x = v_y, \\; u_y = -v_x \\quad \\text{or} \\quad u_r = \\frac{1}{r}v_\\theta, \\; v_r = -\\frac{1}{r}u_\\theta$",
+        "$\\text{Laplace Equation: } u_{xx} + u_{yy} = 0$",
+        "$\\text{Cauchy Integral Formula: } \\oint_C \\frac{f(z)}{z - z_0}\\,dz = 2\\pi i\\,f(z_0)$"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Partial Derivatives, PDE Identities & Euler's Homogeneous Theorem",
+      "seenInCount": 7,
+      "outOfDistinct": 7,
+      "notes": "Appears in 100% of papers (3–6M across Unit Tests, End-Sem, and Backlog papers). Includes heat/Laplace PDE verification, Euler degree-0 expressions, and $(1 - 2xy + y^2)^{-1/2}$ identities.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Arc Length of Cartesian Curves (especially y = e^x from (0,1) to (1,e))",
+      "seenInCount": 5,
+      "outOfDistinct": 7,
+      "notes": "Appears in 5 of 7 papers, with $y = e^x$ from $(0,1)$ to $(1,e)$ asked verbatim in 4 End-Sem/Backlog papers (`c1`, `c3`, `c6`, `c7`) and $y = \\log(\\sec x)$ in Unit Test `c5`.",
+      "tier": "long"
+    },
+    {
+      "concept": "Cauchy-Euler & Legendre Linear Differential Equations",
+      "seenInCount": 5,
+      "outOfDistinct": 7,
+      "notes": "High-weight Section B fixture (6M–9M in `c2`, `c3`, `c6`, `c7`; 4M in `c1`). Covers both standard $x = e^t$ Cauchy equations and shifted $(a + bx) = e^t$ Legendre equations.",
+      "tier": "long"
+    },
+    {
+      "concept": "Higher-Order Linear ODEs with Constant Coefficients (D-Operator)",
+      "seenInCount": 5,
+      "outOfDistinct": 7,
+      "notes": "Core Section A problem (3M–6M in `c2`, `c3`, `c4`, `c6`, `c7`). Tests repeated roots, $m^6 - 64 = 0$, and $D$-operator PI with exponential/hyperbolic/trigonometric RHS.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Multivariable Maxima, Minima & Constrained Extrema",
+      "seenInCount": 4,
+      "outOfDistinct": 7,
+      "notes": "Asked in 4 papers (`c1`, `c2`, `c5`, `c6`), most commonly $f(x, y) = x^3 + y^3 - 3axy$ (3–6M) and 8M constrained Lagrange multiplier or $rt - s^2$ problems.",
+      "tier": "long"
+    },
+    {
+      "concept": "Taylor's Series Expansion (One & Two Variables)",
+      "seenInCount": 4,
+      "outOfDistinct": 7,
+      "notes": "Appears in Section B of `c1` (8M, $\\tan^{-1}(x+h)$), `c3`/`c7` (9M, $e^x\\cos y$ near $(1, \\pi/4)$), and `c4` (6M, $\\cos x \\cos y$).",
+      "tier": "long"
+    },
+    {
+      "concept": "Reduction Formulae for sin^m(x) cos^n(x) Integrals",
+      "seenInCount": 3,
+      "outOfDistinct": 7,
+      "notes": "Standard Section A question in AIML/CSE-AIML papers (`c3`, `c4`, `c7`, 3–6M) asking for indefinite evaluation using reduction formulae.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Multivariable Limits & Path-Dependence Tests",
+      "seenInCount": 3,
+      "outOfDistinct": 7,
+      "notes": "Short 2–3M opener in `c4`, `c5`, `c6`; $\\lim_{(x,y)\\to(0,0)} \\frac{x^2 y}{x^4 + y^2}$ (parabolic path $y = x^2$) repeats across `c4` and `c5`.",
+      "tier": "short"
+    },
+    {
+      "concept": "Beta & Gamma Function Integrals and Identities",
+      "seenInCount": 3,
+      "outOfDistinct": 7,
+      "notes": "Featured in `c2` (4M product integral), `c4` (6M reflection+duplication proof), and `c6` (6M product of Beta integrals).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Method of Variation of Parameters & Exact Differential Equations",
+      "seenInCount": 3,
+      "outOfDistinct": 7,
+      "notes": "Exact ODEs appear in `c4` and `c6` (6M), while $(D^2 - 1)y = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$ via variation of parameters repeats verbatim in `c1` (8M) and `c4` (6M).",
+      "tier": "long"
+    },
+    {
+      "concept": "Differentiation Under the Integral Sign (Leibniz's Rule)",
+      "seenInCount": 2,
+      "outOfDistinct": 7,
+      "notes": "Recurring 3M parameter-differentiation integral in `c5` ($\\int_0^\\infty \\frac{e^{-x}\\sin bx}{x}dx$) and `c6` ($\\int_0^1 \\frac{x^\\alpha - 1}{\\ln x}dx$).",
+      "tier": "short"
+    },
+    {
+      "concept": "Successive Differentiation, CR Equations & Cauchy Integral Formula (CSE Track)",
+      "seenInCount": 2,
+      "outOfDistinct": 7,
+      "notes": "Appears in 100% (2/2) of CSE `0707210101` papers (`c1`, `c2`): Q1 is $y_n$ (4M), Q5 is complex differentiation/contour integral (4M), and Q10 is harmonic conjugates / CIF (8M).",
+      "tier": "long"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "calculus_c1",
+      "representativeDriveId": "1lCnD1E6GzAYdKxQH6gL6OPfR-lZCkY65",
+      "driveIds": [
+        "1lCnD1E6GzAYdKxQH6gL6OPfR-lZCkY65"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 1",
+      "examType": "End-Sem",
+      "courseTitle": "Calculus",
+      "courseCode": "0707210101",
+      "examDate": "2025-12-22",
+      "maximumMarks": 60,
+      "durationMinutes": 150,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Short answer type questions. All questions are compulsory. (5 x 4 = 20 Marks)",
+          "totalMarks": 20
+        },
+        {
+          "name": "Section - B",
+          "rule": "Long answer type questions. All questions are compulsory. (5 x 8 = 40 Marks)",
+          "totalMarks": 40
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Single-Variable Differential Calculus",
+          "topic": "Successive Differentiation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the value of $y_n$, if $y = \\frac{x^4}{(x-1)(x-2)}$, where $y_n$ represents the $n$th derivative of $y$.",
+          "solutionMarkdown": "**Step 1: Perform polynomial long division**\nSince $\\deg(\\text{numerator}) = 4 \\ge \\deg(\\text{denominator}) = 2$, divide $x^4$ by $(x-1)(x-2) = x^2 - 3x + 2$:\n$$x^4 = (x^2 + 3x + 7)(x^2 - 3x + 2) + (15x - 14)$$\n$$y = x^2 + 3x + 7 + \\frac{15x - 14}{(x-1)(x-2)}$$\n\n**Step 2: Resolve the proper fraction into partial fractions**\nLet $\\frac{15x - 14}{(x-1)(x-2)} = \\frac{A}{x - 1} + \\frac{B}{x - 2}$:\n- Setting $x = 1$: $A = \\frac{15(1) - 14}{1 - 2} = -1$\n- Setting $x = 2$: $B = \\frac{15(2) - 14}{2 - 1} = 16$\nThus:\n$$y = x^2 + 3x + 7 - \\frac{1}{x - 1} + \\frac{16}{x - 2}$$\n\n**Step 3: Apply the standard $n$th derivative formula**\nRecall $\\frac{d^n}{dx^n}(x - a)^{-1} = \\frac{(-1)^n n!}{(x - a)^{n+1}}$.\nFor the polynomial part $P(x) = x^2 + 3x + 7$: $P'(x) = 2x + 3$, $P''(x) = 2$, and $P^{(n)}(x) = 0$ for all $n \\ge 3$.\n\n- For $n = 1$: $y_1 = 2x + 3 + \\frac{1}{(x-1)^2} - \\frac{16}{(x-2)^2}$\n- For $n = 2$: $y_2 = 2 - \\frac{2}{(x-1)^3} + \\frac{32}{(x-2)^3}$\n- For $n \\ge 3$:\n$$y_n = (-1)^n n! \\left[\\frac{16}{(x - 2)^{n+1}} - \\frac{1}{(x - 1)^{n+1}}\\right]$$\n\n**Final Answer:** For $n \\ge 3$, $y_n = (-1)^n n! \\left[\\frac{16}{(x - 2)^{n+1}} - \\frac{1}{(x - 1)^{n+1}}\\right]$ (with $+2x+3$ for $n=1$ and $+2$ for $n=2$).",
+          "commonMistakes": "Never apply partial fractions directly to an improper rational function without first performing polynomial long division."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Partial Derivatives & Heat Equation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If $z = c t^{-\\frac{1}{2}} e^{-\\frac{x^2}{4a^2 t}}$, then prove that $\\frac{\\partial z}{\\partial t} = a^2 \\frac{\\partial^2 z}{\\partial x^2}$.",
+          "solutionMarkdown": "**Step 1: Compute $\\frac{\\partial z}{\\partial t}$ using the product and chain rules**\nGiven $z = c t^{-1/2} e^{-x^2 / (4a^2 t)}$:\n$$\\frac{\\partial z}{\\partial t} = c\\left(-\\frac{1}{2}t^{-3/2}\\right)e^{-\\frac{x^2}{4a^2 t}} + c t^{-1/2} e^{-\\frac{x^2}{4a^2 t}} \\left(\\frac{x^2}{4a^2 t^2}\\right)$$\n$$\\frac{\\partial z}{\\partial t} = z\\left(-\\frac{1}{2t} + \\frac{x^2}{4a^2 t^2}\\right)$$\n\n**Step 2: Compute $\\frac{\\partial z}{\\partial x}$ and $\\frac{\\partial^2 z}{\\partial x^2}$**\n$$\\frac{\\partial z}{\\partial x} = z \\cdot \\left(-\\frac{2x}{4a^2 t}\\right) = -\\frac{x}{2a^2 t}z$$\nDifferentiating again with respect to $x$:\n$$\\frac{\\partial^2 z}{\\partial x^2} = -\\frac{1}{2a^2 t}z - \\frac{x}{2a^2 t}\\frac{\\partial z}{\\partial x} = -\\frac{1}{2a^2 t}z - \\frac{x}{2a^2 t}\\left(-\\frac{x}{2a^2 t}z\\right) = z\\left(-\\frac{1}{2a^2 t} + \\frac{x^2}{4a^4 t^2}\\right)$$\n\n**Step 3: Multiply by $a^2$ and compare**\n$$a^2 \\frac{\\partial^2 z}{\\partial x^2} = z\\left(-\\frac{1}{2t} + \\frac{x^2}{4a^2 t^2}\\right) = \\frac{\\partial z}{\\partial t}$$\n\n**Final Answer:** $\\frac{\\partial z}{\\partial t} = a^2 \\frac{\\partial^2 z}{\\partial x^2}$ (hence proved).",
+          "commonMistakes": "When differentiating $t^{-1/2} e^{-x^2/(4a^2 t)}$ wrt $t$, do not forget the product rule or drop the negative sign in $\\frac{d}{dt}(-t^{-1}) = +t^{-2}$."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Arc Length of Curves",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the length of the arc of the curve $y = e^x$ from the point $(0, 1)$ to $(1, e)$.",
+          "solutionMarkdown": "**Step 1: Recall the Cartesian arc length formula**\nFor a smooth curve $y = f(x)$ from $x = a$ to $x = b$:\n$$s = \\int_a^b \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}\\,dx$$\n\n**Step 2: Compute $\\frac{dy}{dx}$ and set up the integral**\nGiven $y = e^x$ from $(0, 1)$ to $(1, e)$, the limits are $x = 0$ to $x = 1$ and $\\frac{dy}{dx} = e^x$. Thus:\n$$s = \\int_0^1 \\sqrt{1 + e^{2x}}\\,dx$$\n\n**Step 3: Substitute $u = \\sqrt{1 + e^{2x}}$**\nSquaring both sides gives $u^2 = 1 + e^{2x}$, so $e^{2x} = u^2 - 1$. Differentiating gives:\n$$2u\\,du = 2e^{2x}\\,dx \\implies dx = \\frac{u\\,du}{e^{2x}} = \\frac{u\\,du}{u^2 - 1}$$\nChanging limits:\n- When $x = 0$: $u = \\sqrt{1 + e^0} = \\sqrt{2}$\n- When $x = 1$: $u = \\sqrt{1 + e^2}$\n\n**Step 4: Evaluate the transformed integral**\n$$s = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\frac{u^2}{u^2 - 1}\\,du = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\left(1 + \\frac{1}{u^2 - 1}\\right)du$$\n$$s = \\left[u + \\frac{1}{2}\\ln\\left|\\frac{u - 1}{u + 1}\\right|\\right]_{\\sqrt{2}}^{\\sqrt{1+e^2}}$$\nEvaluating at the limits:\n$$s = \\left(\\sqrt{1+e^2} - \\sqrt{2}\\right) + \\frac{1}{2}\\ln\\left(\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} \\cdot \\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\right)$$\nRationalizing denominators ($\\frac{\\sqrt{u^2}-1}{\\sqrt{u^2}+1} = \\frac{(\\sqrt{u^2}-1)^2}{u^2-1}$):\n$$\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} = \\frac{(\\sqrt{1+e^2}-1)^2}{e^2}, \\qquad \\frac{\\sqrt{2}+1}{\\sqrt{2}-1} = (\\sqrt{2}+1)^2$$\nTaking the half-logarithm simplifies the expression cleanly:\n$$s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right) \\approx 2.0035$$\n\n**Final Answer:** $s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right)$ (approx. $2.0035$ units).",
+          "commonMistakes": "Use $u = \\sqrt{1 + e^{2x}}$ so $dx = \\frac{u\\,du}{u^2 - 1}$, rather than forgetting the Jacobian factor $e^{2x}$ when substituting."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Cauchy-Euler Differential Equations",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve $(x^3 D^3 + x^2 D^2 - 2)y = x + \\frac{1}{x^3}$",
+          "solutionMarkdown": "**Step 1: Apply the Cauchy-Euler substitution $x = e^t$**\nLet $x = e^t$ ($t = \\ln x$ for $x > 0$) and $\\theta = \\frac{d}{dt}$. Then:\n$$xD = \\theta, \\qquad x^2 D^2 = \\theta(\\theta - 1), \\qquad x^3 D^3 = \\theta(\\theta - 1)(\\theta - 2)$$\nThe operator becomes:\n$$\\theta(\\theta - 1)(\\theta - 2) + \\theta(\\theta - 1) - 2 = \\theta(\\theta - 1)^2 - 2 = \\theta^3 - 2\\theta^2 + \\theta - 2 = (\\theta - 2)(\\theta^2 + 1)$$\nAnd the RHS is $e^t + e^{-3t}$.\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $(m - 2)(m^2 + 1) = 0 \\implies m = 2, \\; \\pm i$.\n$$y_c = C_1 e^{2t} + C_2 \\cos t + C_3 \\sin t = C_1 x^2 + C_2 \\cos(\\ln x) + C_3 \\sin(\\ln x)$$\n\n**Step 3: Find the Particular Integral ($y_p$)**\n- For $e^t$ ($a = 1$): $\\frac{1}{(1 - 2)(1^2 + 1)}e^t = -\\frac{1}{2}e^t = -\\frac{x}{2}$\n- For $e^{-3t}$ ($a = -3$): $\\frac{1}{(-3 - 2)((-3)^2 + 1)}e^{-3t} = -\\frac{1}{50}e^{-3t} = -\\frac{1}{50x^3}$\n\n**Step 4: Write the General Solution**\n$$y = C_1 x^2 + C_2 \\cos(\\ln x) + C_3 \\sin(\\ln x) - \\frac{x}{2} - \\frac{1}{50x^3}$$\n\n**Final Answer:** $y = C_1 x^2 + C_2 \\cos(\\ln x) + C_3 \\sin(\\ln x) - \\frac{x}{2} - \\frac{1}{50x^3}$.",
+          "commonMistakes": "Do not replace $x^3 D^3$ with $\\theta^3$; always use $\\theta(\\theta - 1)(\\theta - 2)$."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Complex Differentiation & Contour Integration",
+          "topic": "Complex Contour Integration",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\int (z - a)^n\\,dz$ over the circle $C$ with centre $a$ and radius $r$. Also discuss the case when $n = -1$.",
+          "solutionMarkdown": "**Step 1: Parameterize the circle $C$**\nThe positively oriented circle $C: |z - a| = r$ is parameterized by:\n$$z - a = r e^{i\\theta}, \\qquad dz = i r e^{i\\theta}\\,d\\theta, \\qquad 0 \\le \\theta \\le 2\\pi$$\n\n**Step 2: Evaluate the integral for integer $n \\neq -1$**\n$$\\oint_C (z - a)^n\\,dz = \\int_0^{2\\pi} (r e^{i\\theta})^n (i r e^{i\\theta}\\,d\\theta) = i r^{n+1} \\int_0^{2\\pi} e^{i(n+1)\\theta}\\,d\\theta$$\n$$= i r^{n+1} \\left[\\frac{e^{i(n+1)\\theta}}{i(n+1)}\\right]_0^{2\\pi} = \\frac{r^{n+1}}{n+1}\\left(e^{2\\pi i(n+1)} - 1\\right) = 0$$\n*(Note: For $n \\ge 0$, $(z - a)^n$ is analytic inside and on $C$, so the result also follows immediately from Cauchy's Theorem.)*\n\n**Step 3: Discuss the special case $n = -1$**\nWhen $n = -1$, the denominator $n + 1 = 0$ invalidates the antiderivative above, and $(z - a)^{-1}$ has a simple pole at $z = a$ inside $C$:\n$$\\oint_C \\frac{dz}{z - a} = \\int_0^{2\\pi} \\frac{i r e^{i\\theta}}{r e^{i\\theta}}\\,d\\theta = \\int_0^{2\\pi} i\\,d\\theta = 2\\pi i$$\n\n**Final Answer:** $\\oint_C (z - a)^n\\,dz = 0$ for all integers $n \\neq -1$, and $\\oint_C (z - a)^{-1}\\,dz = 2\\pi i$ when $n = -1$.",
+          "commonMistakes": "Do not treat $\\oint_C (z-a)^{-1}\\,dz$ as zero by Cauchy's Theorem—the integrand is not analytic at the center $z = a$ inside $C$."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Single-Variable Differential Calculus",
+          "topic": "Taylor Series Expansion",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Expand $\\tan^{-1}(x + h)$ in powers of $h$ and hence find the value of $\\tan^{-1}(1.003)$ up to 5 places of decimal.",
+          "solutionMarkdown": "**Step 1: Recall Taylor's theorem for $f(x + h)$**\n$$f(x + h) = f(x) + h f'(x) + \\frac{h^2}{2!}f''(x) + \\frac{h^3}{3!}f'''(x) + \\frac{h^4}{4!}f^{(4)}(x) + \\cdots$$\n\n**Step 2: Compute derivatives of $f(x) = \\tan^{-1} x$**\n- $f'(x) = \\frac{1}{1 + x^2}$\n- $f''(x) = \\frac{-2x}{(1 + x^2)^2}$\n- $f'''(x) = \\frac{-2(1+x^2)^2 + 2x \\cdot 2(1+x^2)(2x)}{(1+x^2)^4} = \\frac{2(3x^2 - 1)}{(1 + x^2)^3}$\n- $f^{(4)}(x) = \\frac{2(6x)(1+x^2) - 2(3x^2-1)\\cdot 6x}{(1+x^2)^4} = \\frac{24x(1 - x^2)}{(1 + x^2)^4}$\n\nTherefore, the Taylor expansion in powers of $h$ is:\n$$\\tan^{-1}(x + h) = \\tan^{-1} x + \\frac{h}{1 + x^2} - \\frac{x h^2}{(1 + x^2)^2} + \\frac{(3x^2 - 1)h^3}{3(1 + x^2)^3} + \\frac{x(1 - x^2)h^4}{(1 + x^2)^4} + \\cdots$$\n\n**Step 3: Substitute $x = 1$ and $h = 0.003$**\nAt $x = 1$: $\\tan^{-1}(1) = \\frac{\\pi}{4} \\approx 0.78539816$, $1 + x^2 = 2$, $3x^2 - 1 = 2$, $1 - x^2 = 0$:\n$$\\tan^{-1}(1 + h) = \\frac{\\pi}{4} + \\frac{h}{2} - \\frac{h^2}{4} + \\frac{h^3}{12} + \\mathcal{O}(h^5)$$\nEvaluating each term for $h = 0.003$:\n- $\\frac{\\pi}{4} \\approx 0.78539816$\n- $+\\frac{0.003}{2} = +0.00150000$\n- $-\\frac{(0.003)^2}{4} = -0.00000225$\n- $+\\frac{(0.003)^3}{12} = +0.00000000225$\n\nSumming:\n$$\\tan^{-1}(1.003) \\approx 0.78689591 \\approx 0.78690 \\text{ (to 5 decimal places)}$$\n\n**Final Answer:** $\\tan^{-1}(x + h) = \\tan^{-1} x + \\frac{h}{1+x^2} - \\frac{xh^2}{(1+x^2)^2} + \\frac{(3x^2-1)h^3}{3(1+x^2)^3} + \\cdots$, and $\\tan^{-1}(1.003) \\approx 0.78690$.",
+          "commonMistakes": "Use $\\frac{\\pi}{4} \\approx 0.785398$ in radians (not $45^\\circ$) and round $0.7868959$ up to $0.78690$, not $0.78689$."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Maxima and Minima (Two Variables)",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Examine the function $u = x^3 y^2 (12 - 3x - 4y)$ for extreme values",
+          "solutionMarkdown": "**Step 1: Expand $u$ and find $u_x$ and $u_y$**\n$$u = 12x^3 y^2 - 3x^4 y^2 - 4x^3 y^3$$\n$$p = \\frac{\\partial u}{\\partial x} = 36x^2 y^2 - 12x^3 y^2 - 12x^2 y^3 = 12x^2 y^2 (3 - x - y)$$\n$$q = \\frac{\\partial u}{\\partial y} = 24x^3 y - 6x^4 y - 12x^3 y^2 = 6x^3 y (4 - x - 2y)$$\n\n**Step 2: Locate stationary points ($p = 0, q = 0$)**\nFor interior points with $x \\neq 0, y \\neq 0$:\n$$x + y = 3, \\qquad x + 2y = 4 \\implies y = 1, \\; x = 2$$\nThus $(2, 1)$ is the unique interior stationary point. (Boundary lines $x = 0$ and $y = 0$ also make $p = q = 0$.)\n\n**Step 3: Compute second-order partial derivatives**\n$$r = u_{xx} = 72xy^2 - 36x^2 y^2 - 24xy^3$$\n$$s = u_{xy} = 72x^2 y - 24x^3 y - 36x^2 y^2$$\n$$t = u_{yy} = 24x^3 - 6x^4 - 24x^3 y$$\n\nEvaluate at $(2, 1)$:\n- $r = 72(2)(1) - 36(4)(1) - 24(2)(1) = 144 - 144 - 48 = -48$\n- $s = 72(4)(1) - 24(8)(1) - 36(4)(1) = 288 - 192 - 144 = -48$\n- $t = 24(8) - 6(16) - 24(8)(1) = 192 - 96 - 192 = -96$\n\n**Step 4: Apply the second-derivative test**\n- At $(2, 1)$: $rt - s^2 = (-48)(-96) - (-48)^2 = 4608 - 2304 = 2304 > 0$, and $r = -48 < 0$. Hence $(2, 1)$ is a **local maximum**, with:\n$$u(2, 1) = 2^3 \\cdot 1^2 (12 - 6 - 4) = 16$$\n- Along $x = 0$ or $y = 0$: $rt - s^2 = 0$ (test inconclusive). By sign analysis, $u$ changes sign across $x = 0$ (since $x^3$ is odd), so points on $x = 0$ are not extrema; along $y = 0$, $u = 0$ is a local minimum for $x \\in (0, 4)$ and a local maximum for $x \\in (-\\infty, 0) \\cup (4, \\infty)$.\n\n**Final Answer:** Local maximum at $(2, 1)$ with $u_{\\max} = 16$ (and degenerate boundary behavior along $x=0$ and $y=0$).",
+          "commonMistakes": "Factor $u_x$ and $u_y$ cleanly before solving $u_x = u_y = 0$, and do not overlook the sign check when $rt - s^2 = 0$ along $x = 0$ or $y = 0$."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Volume of Solid of Revolution",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Find the volume of the solid generated by revolving the region bounded by the curve $y = \\log x$ and $x = 2$ about the $x$-axis.",
+          "solutionMarkdown": "**Step 1: Determine the region and limits of integration**\nThe curve $y = \\ln x$ intersects the $x$-axis ($y = 0$) at $x = 1$ (since $\\ln 1 = 0$). Between $x = 1$ and $x = 2$, $\\ln x \\ge 0$. Revolving the region bounded by $y = \\ln x$, the $x$-axis, and $x = 2$ about the $x$-axis gives:\n$$V = \\pi \\int_1^2 y^2\\,dx = \\pi \\int_1^2 (\\ln x)^2\\,dx$$\n\n**Step 2: Integrate $\\int (\\ln x)^2\\,dx$ by parts twice**\nLet $u = (\\ln x)^2$, $dv = dx \\implies du = \\frac{2\\ln x}{x}\\,dx$, $v = x$:\n$$\\int (\\ln x)^2\\,dx = x(\\ln x)^2 - 2\\int \\ln x\\,dx$$\nSince $\\int \\ln x\\,dx = x\\ln x - x$:\n$$\\int (\\ln x)^2\\,dx = x(\\ln x)^2 - 2x\\ln x + 2x$$\n\n**Step 3: Evaluate from $x = 1$ to $x = 2$**\n$$V = \\pi\\left[x(\\ln x)^2 - 2x\\ln x + 2x\\right]_1^2$$\n$$V = \\pi\\left[(2(\\ln 2)^2 - 4\\ln 2 + 4) - (0 - 0 + 2)\\right]$$\n$$V = \\pi\\left[2(\\ln 2)^2 - 4\\ln 2 + 2\\right] = 2\\pi(\\ln 2 - 1)^2$$\n\n**Final Answer:** $V = 2\\pi(\\ln 2 - 1)^2$ cubic units (approx. $0.5916$).",
+          "commonMistakes": "Recognize that revolution about the $x$-axis uses the $x$-axis ($y = 0$) as the implicit lower boundary, making the lower limit $x = 1$ (where $\\log x = 0$), not $x = 0$."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Method of Variation of Parameters",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Solve $(D^2 - 1)y = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$ by using method of variation of parameters.",
+          "solutionMarkdown": "**Step 1: Find the Complementary Function ($y_c$)**\nThe homogeneous equation is $(D^2 - 1)y = 0$. Its auxiliary equation is:\n$$m^2 - 1 = 0 \\implies m = 1, -1$$\nHence:\n$$y_c = C_1 e^x + C_2 e^{-x}$$\nTake $y_1 = e^x$, $y_2 = e^{-x}$, and $R(x) = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$.\n\n**Step 2: Compute the Wronskian $W$**\n$$W = \\begin{vmatrix} y_1 & y_2 \\\\ y_1' & y_2' \\end{vmatrix} = \\begin{vmatrix} e^x & e^{-x} \\\\ e^x & -e^{-x} \\end{vmatrix} = -1 - 1 = -2$$\n\n**Step 3: Set up Particular Integral $y_p = u y_1 + v y_2$**\nBy Variation of Parameters, $u = -\\int \\frac{y_2 R(x)}{W}\\,dx$ and $v = \\int \\frac{y_1 R(x)}{W}\\,dx$.\n\n**Step 4: Evaluate $u$**\n$$u = -\\int \\frac{e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\,dx = \\frac{1}{2}\\int e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]dx$$\nLet $t = e^{-x}$, so $dt = -e^{-x}\\,dx$ (i.e., $e^{-x}\\,dx = -dt$):\n$$u = -\\frac{1}{2}\\int (t\\sin t + \\cos t)\\,dt$$\nUsing integration by parts on $\\int t\\sin t\\,dt = -t\\cos t + \\sin t$:\n$$u = -\\frac{1}{2}\\left(-t\\cos t + \\sin t + \\sin t\\right) = \\frac{1}{2}t\\cos t - \\sin t = \\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})$$\n\n**Step 5: Evaluate $v$**\n$$v = \\int \\frac{e^x\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\,dx = -\\frac{1}{2}\\int \\left[\\sin(e^{-x}) + e^x\\cos(e^{-x})\\right]dx$$\nObserve the exact derivative $\\frac{d}{dx}\\left[e^x \\cos(e^{-x})\\right] = e^x\\cos(e^{-x}) + e^x(-\\sin(e^{-x}))(-e^{-x}) = e^x\\cos(e^{-x}) + \\sin(e^{-x})$. Therefore:\n$$v = -\\frac{1}{2}e^x\\cos(e^{-x})$$\n\n**Step 6: Combine $y_p$ and write the General Solution**\n$$y_p = u e^x + v e^{-x} = \\left[\\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})\\right]e^x - \\frac{1}{2}e^x\\cos(e^{-x})e^{-x}$$\n$$y_p = \\frac{1}{2}\\cos(e^{-x}) - e^x\\sin(e^{-x}) - \\frac{1}{2}\\cos(e^{-x}) = -e^x\\sin(e^{-x})$$\nGeneral solution $y = y_c + y_p$:\n$$y = C_1 e^x + C_2 e^{-x} - e^x\\sin(e^{-x})$$\n\n**Final Answer:** $y = C_1 e^x + C_2 e^{-x} - e^x\\sin(e^{-x})$.",
+          "commonMistakes": "Notice $\\frac{d}{dx}[e^x \\cos(e^{-x})] = e^x\\cos(e^{-x}) + \\sin(e^{-x})$ when integrating $v$; without spotting this, students get stuck integrating $e^x\\cos(e^{-x})$ separately."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Complex Differentiation & Contour Integration",
+          "topic": "Harmonic Functions & Conjugates",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Prove that $u = x^2 - y^2$ and $v = \\frac{y}{x^2+y^2}$ are harmonic functions of $(x, y)$, but are not harmonic conjugates.",
+          "solutionMarkdown": "**Step 1: Verify that $u = x^2 - y^2$ satisfies Laplace's equation**\n$$u_x = 2x \\implies u_{xx} = 2$$\n$$u_y = -2y \\implies u_{yy} = -2$$\n$$u_{xx} + u_{yy} = 2 + (-2) = 0$$\nHence $u$ is harmonic on $\\mathbb{R}^2$.\n\n**Step 2: Verify that $v = \\frac{y}{x^2 + y^2}$ satisfies Laplace's equation for $(x, y) \\neq (0, 0)$**\n$$v_x = \\frac{-2xy}{(x^2 + y^2)^2}$$\n$$v_{xx} = \\frac{-2y(x^2 + y^2)^2 - (-2xy)\\cdot 2(x^2+y^2)(2x)}{(x^2 + y^2)^4} = \\frac{-2y(x^2+y^2) + 8x^2 y}{(x^2+y^2)^3} = \\frac{6x^2 y - 2y^3}{(x^2+y^2)^3}$$\n$$v_y = \\frac{(x^2 + y^2) - y(2y)}{(x^2 + y^2)^2} = \\frac{x^2 - y^2}{(x^2 + y^2)^2}$$\n$$v_{yy} = \\frac{-2y(x^2 + y^2)^2 - (x^2 - y^2)\\cdot 2(x^2+y^2)(2y)}{(x^2 + y^2)^4} = \\frac{-2y(x^2+y^2) - 4y(x^2-y^2)}{(x^2+y^2)^3} = \\frac{-6x^2 y + 2y^3}{(x^2+y^2)^3}$$\nAdding both:\n$$v_{xx} + v_{yy} = \\frac{6x^2 y - 2y^3 - 6x^2 y + 2y^3}{(x^2+y^2)^3} = 0$$\nHence $v$ is also harmonic wherever $(x, y) \\neq (0, 0)$.\n\n**Step 3: Test Cauchy-Riemann (CR) equations for harmonic conjugacy**\nFor $v$ to be a harmonic conjugate of $u$, we must have $u_x = v_y$ and $u_y = -v_x$ (or for $u$ to be conjugate of $v$: $v_x = u_y, v_y = -u_x$). Here:\n$$u_x = 2x \\neq \\frac{x^2 - y^2}{(x^2 + y^2)^2} = v_y$$\n$$u_y = -2y \\neq \\frac{2xy}{(x^2 + y^2)^2} = -v_x$$\nNeither pair of CR equations holds.\n\n**Final Answer:** Both $u$ and $v$ satisfy $f_{xx} + f_{yy} = 0$ and are harmonic, but they fail the Cauchy-Riemann equations and therefore are not harmonic conjugates.",
+          "commonMistakes": "Satisfying Laplace's equation individually ($u_{xx}+u_{yy}=0$ and $v_{xx}+v_{yy}=0$) is not enough for $u + iv$ to be analytic; you must also check $u_x = v_y$ and $u_y = -v_x$."
+        }
+      ]
+    },
+    {
+      "clusterId": "calculus_c2",
+      "representativeDriveId": "1YXFKdadqoGPDuTQidmvoqh6d_XlQL6kE",
+      "driveIds": [
+        "1YXFKdadqoGPDuTQidmvoqh6d_XlQL6kE"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Calculus",
+      "courseCode": "0707210101",
+      "examDate": "2026-06-08",
+      "maximumMarks": 60,
+      "durationMinutes": 150,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Short answer type questions. All questions are compulsory. (5 x 4 = 20 Marks)",
+          "totalMarks": 20
+        },
+        {
+          "name": "Section - B",
+          "rule": "Long answer type questions. All questions are compulsory. (5 x 8 = 40 Marks)",
+          "totalMarks": 40
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Single-Variable Differential Calculus",
+          "topic": "Successive Differentiation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the value of $y_n$, if $y = \\frac{x}{(x+1)^4}$, where $y_n$ represents the $n$th derivative of $y$.",
+          "solutionMarkdown": "**Step 1: Decompose $y$ into powers of $(x + 1)$**\nWrite $x = (x + 1) - 1$:\n$$y = \\frac{(x + 1) - 1}{(x + 1)^4} = (x + 1)^{-3} - (x + 1)^{-4}$$\n\n**Step 2: Apply the $n$th derivative formula for $(x + a)^{-m}$**\nRecall that for a positive integer $m$:\n$$\\frac{d^n}{dx^n}(x + a)^{-m} = (-1)^n \\frac{(m + n - 1)!}{(m - 1)!}(x + a)^{-(m + n)}$$\n- For $m = 3$: $\\frac{d^n}{dx^n}(x + 1)^{-3} = (-1)^n \\frac{(n + 2)!}{2!}(x + 1)^{-(n + 3)}$\n- For $m = 4$: $\\frac{d^n}{dx^n}(x + 1)^{-4} = (-1)^n \\frac{(n + 3)!}{3!}(x + 1)^{-(n + 4)}$\n\n**Step 3: Combine and simplify**\n$$y_n = (-1)^n \\left[\\frac{(n + 2)!}{2(x + 1)^{n + 3}} - \\frac{(n + 3)!}{6(x + 1)^{n + 4}}\\right]$$\nFactoring out $\\frac{(-1)^n (n+2)!}{6(x + 1)^{n + 4}}$:\n$$y_n = \\frac{(-1)^n (n + 2)!}{6(x + 1)^{n + 4}}\\left[3(x + 1) - (n + 3)\\right] = \\frac{(-1)^n (n + 2)! (3x - n)}{6(x + 1)^{n + 4}}$$\n\n**Final Answer:** $y_n = \\frac{(-1)^n (n + 2)! (3x - n)}{6(x + 1)^{n + 4}}$.",
+          "commonMistakes": "Use $x = (x + 1) - 1$ to split the fraction directly instead of attempting repeated quotient-rule differentiation or Leibnitz's theorem."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Euler's Theorem & Partial Derivatives",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If $u = e^{\\frac{x}{y}} \\sin\\left(\\frac{x}{y}\\right) + e^{\\frac{y}{x}} \\cos\\left(\\frac{x}{y}\\right)$, then prove that $x \\frac{\\partial u}{\\partial x} + y \\frac{\\partial u}{\\partial y} = 0$.",
+          "solutionMarkdown": "**Method 1: Euler's Theorem on Homogeneous Functions**\nReplace $(x, y)$ by $(kx, ky)$ for $k > 0$:\n$$u(kx, ky) = e^{\\frac{kx}{ky}} \\sin\\left(\\frac{kx}{ky}\\right) + e^{\\frac{ky}{kx}} \\cos\\left(\\frac{kx}{ky}\\right) = k^0 u(x, y)$$\nThus $u(x, y)$ is a homogeneous function of degree $n = 0$. By Euler's Theorem:\n$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = n u = 0 \\cdot u = 0$$\n\n**Method 2: Direct Verification by Partial Differentiation**\n$$\\frac{\\partial u}{\\partial x} = \\frac{1}{y} e^{x/y}\\left(\\sin\\frac{x}{y} + \\cos\\frac{x}{y}\\right) - \\frac{y}{x^2}e^{y/x}\\cos\\frac{x}{y} - \\frac{1}{y}e^{y/x}\\sin\\frac{x}{y}$$\n$$\\frac{\\partial u}{\\partial y} = -\\frac{x}{y^2} e^{x/y}\\left(\\sin\\frac{x}{y} + \\cos\\frac{x}{y}\\right) + \\frac{1}{x}e^{y/x}\\cos\\frac{x}{y} + \\frac{x}{y^2}e^{y/x}\\sin\\frac{x}{y}$$\nMultiplying the first by $x$, the second by $y$, and adding causes every pair of terms to cancel:\n$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 0$$\n\n**Final Answer:** $x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 0$ (hence proved).",
+          "commonMistakes": "Check the arguments carefully: the second term has $e^{y/x}$ multiplied by $\\cos(x/y)$, both of which are still invariant under $(x, y) \\mapsto (kx, ky)$ (degree $0$)."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Beta and Gamma Functions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\int_0^1 \\frac{x^2}{\\sqrt{1 - x^4}}\\,dx \\times \\int_0^1 \\frac{1}{\\sqrt{1 - x^4}}\\,dx$.",
+          "solutionMarkdown": "**Step 1: Substitute $x^4 = t$ in both integrals**\nLet $x^4 = t$, so $x = t^{1/4}$ and $dx = \\frac{1}{4}t^{-3/4}\\,dt$. Limits remain $0$ to $1$.\n\n**Step 2: Express each integral as a Beta function**\n$$I_1 = \\int_0^1 \\frac{x^2}{\\sqrt{1 - x^4}}\\,dx = \\frac{1}{4}\\int_0^1 t^{1/2}(1 - t)^{-1/2} t^{-3/4}\\,dt = \\frac{1}{4}\\int_0^1 t^{-1/4}(1 - t)^{-1/2}\\,dt = \\frac{1}{4}B\\left(\\frac{3}{4}, \\frac{1}{2}\\right)$$\n$$I_2 = \\int_0^1 \\frac{1}{\\sqrt{1 - x^4}}\\,dx = \\frac{1}{4}\\int_0^1 t^{-3/4}(1 - t)^{-1/2}\\,dt = \\frac{1}{4}B\\left(\\frac{1}{4}, \\frac{1}{2}\\right)$$\n\n**Step 3: Convert to Gamma functions and multiply**\nUsing $B(m, n) = \\frac{\\Gamma(m)\\Gamma(n)}{\\Gamma(m+n)}$:\n$$I_1 \\times I_2 = \\frac{1}{16} \\cdot \\frac{\\Gamma\\left(\\frac{3}{4}\\right)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma\\left(\\frac{5}{4}\\right)} \\cdot \\frac{\\Gamma\\left(\\frac{1}{4}\\right)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma\\left(\\frac{3}{4}\\right)}$$\nSince $\\Gamma\\left(\\frac{5}{4}\\right) = \\frac{1}{4}\\Gamma\\left(\\frac{1}{4}\\right)$ and $\\Gamma\\left(\\frac{1}{2}\\right) = \\sqrt{\\pi}$:\n$$I_1 \\times I_2 = \\frac{1}{16} \\cdot \\frac{\\Gamma\\left(\\frac{3}{4}\\right)\\sqrt{\\pi}}{\\frac{1}{4}\\Gamma\\left(\\frac{1}{4}\\right)} \\cdot \\frac{\\Gamma\\left(\\frac{1}{4}\\right)\\sqrt{\\pi}}{\\Gamma\\left(\\frac{3}{4}\\right)} = \\frac{1}{4}(\\sqrt{\\pi})^2 = \\frac{\\pi}{4}$$\n\n**Final Answer:** $\\frac{\\pi}{4}$.",
+          "commonMistakes": "Remember $B(m, n) = \\int_0^1 t^{m-1}(1-t)^{n-1}\\,dt$, so an exponent $t^{-1/4}$ gives $m = \\frac{3}{4}$ (not $-\\frac{1}{4}$), and use $\\Gamma\\left(\\frac{5}{4}\\right) = \\frac{1}{4}\\Gamma\\left(\\frac{1}{4}\\right)$ to cancel $\\Gamma\\left(\\frac{1}{4}\\right)$."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Higher-Order Linear ODEs",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve $(D - 1)^2 (D^2 + 1)y = e^x + \\sin^2\\frac{x}{2}$",
+          "solutionMarkdown": "**Step 1: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $(m - 1)^2 (m^2 + 1) = 0 \\implies m = 1, 1, \\pm i$.\n$$y_c = (C_1 + C_2 x)e^x + C_3 \\cos x + C_4 \\sin x$$\n\n**Step 2: Simplify the RHS**\nUsing $\\sin^2\\frac{x}{2} = \\frac{1 - \\cos x}{2}$:\n$$\\text{RHS} = e^x + \\frac{1}{2} - \\frac{1}{2}\\cos x$$\n\n**Step 3: Find the Particular Integral term by term**\n- For $e^x$ (root $m = 1$ of multiplicity $2$):\n$$\\text{PI}_1 = \\frac{1}{(D-1)^2 (D^2+1)}e^x = \\frac{1}{1^2+1}\\frac{1}{(D-1)^2}e^x = \\frac{1}{2}\\cdot\\frac{x^2}{2!}e^x = \\frac{x^2 e^x}{4}$$\n- For $\\frac{1}{2}e^{0x}$:\n$$\\text{PI}_2 = \\frac{1}{(0-1)^2 (0^2+1)}\\left(\\frac{1}{2}\\right) = \\frac{1}{2}$$\n- For $-\\frac{1}{2}\\cos x$ (note $D^2 = -1$ makes $D^2 + 1 = 0$, so first apply $\\frac{1}{(D-1)^2}$ while the operand is purely $\\cos x$):\n$$\\frac{1}{(D - 1)^2}\\left(-\\frac{1}{2}\\cos x\\right) = \\frac{1}{D^2 - 2D + 1}\\left(-\\frac{1}{2}\\cos x\\right) = \\frac{1}{-1 - 2D + 1}\\left(-\\frac{1}{2}\\cos x\\right) = \\frac{1}{4D}\\cos x = \\frac{1}{4}\\sin x$$\nNow apply $\\frac{1}{D^2 + 1}$ (using $\\frac{1}{D^2 + a^2}\\sin ax = -\\frac{x}{2a}\\cos ax$):\n$$\\text{PI}_3 = \\frac{1}{D^2 + 1}\\left(\\frac{1}{4}\\sin x\\right) = -\\frac{x}{8}\\cos x$$\n\n**Step 4: Write the General Solution**\n$$y = (C_1 + C_2 x)e^x + C_3\\cos x + C_4\\sin x + \\frac{x^2 e^x}{4} + \\frac{1}{2} - \\frac{x}{8}\\cos x$$\n\n**Final Answer:** $y = (C_1 + C_2 x)e^x + C_3\\cos x + C_4\\sin x + \\frac{x^2 e^x}{4} + \\frac{1}{2} - \\frac{x}{8}\\cos x$.",
+          "commonMistakes": "Do not apply $\\frac{1}{D^2+1}$ before $\\frac{1}{(D-1)^2}$ and then substitute $D^2 = -1$ onto $x\\sin x$, because $D^2(x\\sin x) \\neq -x\\sin x$."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Complex Differentiation & Contour Integration",
+          "topic": "Cauchy-Riemann Equations",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Show that the real and imaginary parts of the function $w = \\log z$ satisfy the Cauchy-Riemann equations when $z$ is not zero. Also find its derivative.",
+          "solutionMarkdown": "**Step 1: Express $w = \\log z$ in polar and Cartesian components**\nFor $z = r e^{i\\theta} = x + iy \\neq 0$ ($r = \\sqrt{x^2 + y^2} > 0$, $\\theta = \\arg z$):\n$$w = \\log z = \\ln r + i\\theta = u(r, \\theta) + i v(r, \\theta)$$\nwhere $u = \\ln r = \\frac{1}{2}\\ln(x^2 + y^2)$ and $v = \\theta = \\tan^{-1}\\left(\\frac{y}{x}\\right)$ (locally on any branch cut away from $z = 0$).\n\n**Step 2: Verify the Polar Cauchy-Riemann Equations**\n$$\\frac{\\partial u}{\\partial r} = \\frac{1}{r}, \\quad \\frac{\\partial u}{\\partial \\theta} = 0, \\quad \\frac{\\partial v}{\\partial r} = 0, \\quad \\frac{\\partial v}{\\partial \\theta} = 1$$\nChecking polar CR conditions for $r > 0$:\n- $\\frac{\\partial u}{\\partial r} = \\frac{1}{r} = \\frac{1}{r}\\frac{\\partial v}{\\partial \\theta}$ (satisfied)\n- $\\frac{\\partial v}{\\partial r} = 0 = -\\frac{1}{r}\\frac{\\partial u}{\\partial \\theta}$ (satisfied)\n\n*(Cartesian check: $u_x = \\frac{x}{x^2+y^2} = v_y$ and $u_y = \\frac{y}{x^2+y^2} = -v_x$ for $(x, y) \\neq (0, 0)$.)*\n\n**Step 3: Find the derivative $\\frac{dw}{dz}$**\nUsing the Cartesian (or polar) formula for $f'(z)$:\n$$\\frac{dw}{dz} = \\frac{\\partial u}{\\partial x} + i\\frac{\\partial v}{\\partial x} = \\frac{x - iy}{x^2 + y^2} = \\frac{\\bar{z}}{z\\bar{z}} = \\frac{1}{z}$$\n(Equivalently in polar form: $e^{-i\\theta}(u_r + i v_r) = e^{-i\\theta}\\left(\\frac{1}{r} + 0\\right) = \\frac{1}{r e^{i\\theta}} = \\frac{1}{z}$.)\n\n**Final Answer:** The real and imaginary parts of $w = \\log z$ satisfy the CR equations for all $z \\neq 0$ (away from the branch cut), and $\\frac{dw}{dz} = \\frac{1}{z}$.",
+          "commonMistakes": "Remember the factor $\\frac{1}{r}$ in the polar CR equations ($u_r = \\frac{1}{r}v_\\theta$, $v_r = -\\frac{1}{r}u_\\theta$) and $e^{-i\\theta}$ in $\\frac{dw}{dz} = e^{-i\\theta}(u_r + i v_r)$."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Single-Variable Differential Calculus",
+          "topic": "Lagrange's Mean Value Theorem",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Using Lagrange's Mean Value theorem, prove that: $\\frac{b - a}{1 + b^2} < \\tan^{-1} b - \\tan^{-1} a < \\frac{b - a}{1 + a^2}$ and hence deduce that $\\frac{\\pi}{4} + \\frac{3}{25} < \\tan^{-1}\\frac{4}{3} < \\frac{\\pi}{4} + \\frac{1}{6}$.",
+          "solutionMarkdown": "**Step 1: Apply Lagrange's Mean Value Theorem (LMVT) to $f(x) = \\tan^{-1} x$**\nAssume $0 \\le a < b$. The function $f(x) = \\tan^{-1} x$ is continuous on $[a, b]$ and differentiable on $(a, b)$ with $f'(x) = \\frac{1}{1 + x^2}$. By LMVT, there exists $c \\in (a, b)$ such that:\n$$\\frac{\\tan^{-1} b - \\tan^{-1} a}{b - a} = f'(c) = \\frac{1}{1 + c^2}$$\n\n**Step 2: Establish the double inequality**\nSince $0 \\le a < c < b$, squaring and adding $1$ preserves order:\n$$1 + a^2 < 1 + c^2 < 1 + b^2$$\nTaking reciprocals reverses the inequalities:\n$$\\frac{1}{1 + b^2} < \\frac{1}{1 + c^2} < \\frac{1}{1 + a^2}$$\nSubstituting $\\frac{1}{1 + c^2} = \\frac{\\tan^{-1} b - \\tan^{-1} a}{b - a}$ and multiplying through by $(b - a) > 0$:\n$$\\frac{b - a}{1 + b^2} < \\tan^{-1} b - \\tan^{-1} a < \\frac{b - a}{1 + a^2}$$\n\n**Step 3: Deduce the numerical bounds**\nPut $a = 1$ and $b = \\frac{4}{3}$ (so $b - a = \\frac{1}{3}$, $1 + a^2 = 2$, $1 + b^2 = 1 + \\frac{16}{9} = \\frac{25}{9}$, and $\\tan^{-1}(1) = \\frac{\\pi}{4}$):\n$$\\frac{1/3}{25/9} < \\tan^{-1}\\frac{4}{3} - \\frac{\\pi}{4} < \\frac{1/3}{2}$$\n$$\\frac{3}{25} < \\tan^{-1}\\frac{4}{3} - \\frac{\\pi}{4} < \\frac{1}{6}$$\nAdding $\\frac{\\pi}{4}$ across all three parts:\n$$\\frac{\\pi}{4} + \\frac{3}{25} < \\tan^{-1}\\frac{4}{3} < \\frac{\\pi}{4} + \\frac{1}{6}$$\n\n**Final Answer:** Both the general LMVT inequality and $\\frac{\\pi}{4} + \\frac{3}{25} < \\tan^{-1}\\frac{4}{3} < \\frac{\\pi}{4} + \\frac{1}{6}$ are proved.",
+          "commonMistakes": "State explicitly that $0 \\le a < b$ so squaring $a < c < b$ keeps $a^2 < c^2 < b^2$, and reverse inequality direction when taking reciprocals."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Lagrange's Method of Multipliers",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Find the maximum value of the $f = x^2 y^3 z^4$ subject to the condition $x + y + z = 5$.",
+          "solutionMarkdown": "**Step 1: Set up the Lagrangian**\nAssuming $x, y, z > 0$ (since otherwise $f$ is unbounded if negative variables are permitted), define:\n$$F(x, y, z, \\lambda) = x^2 y^3 z^4 + \\lambda(x + y + z - 5)$$\n\n**Step 2: Set partial derivatives to zero**\n$$\\frac{\\partial F}{\\partial x} = 2x y^3 z^4 + \\lambda = 0 \\implies \\lambda = -2x y^3 z^4$$\n$$\\frac{\\partial F}{\\partial y} = 3x^2 y^2 z^4 + \\lambda = 0 \\implies \\lambda = -3x^2 y^2 z^4$$\n$$\\frac{\\partial F}{\\partial z} = 4x^2 y^3 z^3 + \\lambda = 0 \\implies \\lambda = -4x^2 y^3 z^3$$\n\n**Step 3: Solve for $x, y, z$**\nMultiplying the three relations by $x, y, z$ respectively gives:\n$$2f = -\\lambda x, \\qquad 3f = -\\lambda y, \\qquad 4f = -\\lambda z$$\nHence:\n$$\\frac{x}{2} = \\frac{y}{3} = \\frac{z}{4} = \\frac{x + y + z}{2 + 3 + 4} = \\frac{5}{9}$$\nTherefore:\n$$x = \\frac{10}{9}, \\qquad y = \\frac{15}{9} = \\frac{5}{3}, \\qquad z = \\frac{20}{9}$$\n\n**Step 4: Compute the maximum value of $f$**\n$$f_{\\max} = \\left(\\frac{10}{9}\\right)^2 \\left(\\frac{15}{9}\\right)^3 \\left(\\frac{20}{9}\\right)^4 = \\frac{10^2 \\cdot 15^3 \\cdot 20^4}{9^9} = \\frac{2^{10} \\cdot 5^9}{3^{15}} = \\frac{2{,}000{,}000{,}000}{14{,}348{,}907} \\approx 139.3834$$\n*(By AM-GM on $\\frac{x}{2}, \\frac{x}{2}, \\frac{y}{3}, \\frac{y}{3}, \\frac{y}{3}, \\frac{z}{4}, \\frac{z}{4}, \\frac{z}{4}, \\frac{z}{4}$, this stationary point is confirmed to be the global maximum for $x, y, z > 0$.)*\n\n**Final Answer:** $f_{\\max} = \\left(\\frac{10}{9}\\right)^2\\left(\\frac{5}{3}\\right)^3\\left(\\frac{20}{9}\\right)^4 = \\frac{2^{10} \\cdot 5^9}{3^{15}} \\approx 139.3834$.",
+          "commonMistakes": "Use the proportionality trick $x/2 = y/3 = z/4 = (x+y+z)/9$ after multiplying the Lagrange equations by $x, y, z$, instead of eliminating $\\lambda$ through messy pairwise divisions."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Area Enclosed by Curves",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Find the area enclosed by the curve $a^2 y^2 = x^2 (2a - x)(x - a)$.",
+          "solutionMarkdown": "**Step 1: Analyze symmetry and domain of the loop ($a > 0$)**\nSince only $y^2$ appears, the curve is symmetric about the $x$-axis. For $y$ to be real:\n$$(2a - x)(x - a) \\ge 0 \\implies a \\le x \\le 2a$$\n(The point $(0, 0)$ is an isolated acnode; the closed loop lies on $x \\in [a, 2a]$.)\n\n**Step 2: Set up the area integral**\n$$A = 2\\int_a^{2a} y\\,dx = \\frac{2}{a}\\int_a^{2a} x\\sqrt{(2a - x)(x - a)}\\,dx$$\n\n**Step 3: Complete the square and substitute**\n$$(2a - x)(x - a) = -x^2 + 3ax - 2a^2 = \\frac{a^2}{4} - \\left(x - \\frac{3a}{2}\\right)^2$$\nLet $x - \\frac{3a}{2} = \\frac{a}{2}\\sin\\theta$, so $dx = \\frac{a}{2}\\cos\\theta\\,d\\theta$ and $\\sqrt{(2a-x)(x-a)} = \\frac{a}{2}\\cos\\theta$.\nLimits: at $x = a$, $\\theta = -\\frac{\\pi}{2}$; at $x = 2a$, $\\theta = \\frac{\\pi}{2}$.\n\n**Step 4: Evaluate the integral**\n$$A = \\frac{2}{a} \\int_{-\\pi/2}^{\\pi/2} \\left(\\frac{3a}{2} + \\frac{a}{2}\\sin\\theta\\right)\\left(\\frac{a}{2}\\cos\\theta\\right)\\left(\\frac{a}{2}\\cos\\theta\\right)d\\theta$$\n$$A = \\frac{a^2}{4} \\int_{-\\pi/2}^{\\pi/2} (3 + \\sin\\theta)\\cos^2\\theta\\,d\\theta$$\nBecause $\\sin\\theta \\cos^2\\theta$ is odd on $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, its integral is $0$, while $\\int_{-\\pi/2}^{\\pi/2}\\cos^2\\theta\\,d\\theta = \\frac{\\pi}{2}$:\n$$A = \\frac{3a^2}{4} \\cdot \\frac{\\pi}{2} = \\frac{3\\pi a^2}{8}$$\n\n**Final Answer:** $A = \\frac{3\\pi a^2}{8}$ square units.",
+          "commonMistakes": "Do not integrate from $x = 0$ to $2a$: for $x \\in (0, a)$, $(2a-x)(x-a) < 0$, so the real loop exists strictly on $[a, 2a]$; also remember the factor of $2$ for symmetry about the $x$-axis."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Legendre Linear Differential Equations",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Solve $(x - 1)^3 \\frac{d^3 y}{dx^3} + 2(x - 1)^2 \\frac{d^2 y}{dx^2} - 4(x - 1) \\frac{dy}{dx} + 4y = 4 \\log(x - 1)$.",
+          "solutionMarkdown": "**Step 1: Apply Legendre's substitution $x - 1 = e^t$**\nFor $x > 1$, let $x - 1 = e^t$ so $t = \\ln(x - 1)$ and $\\theta = \\frac{d}{dt}$. Then:\n$$(x - 1)\\frac{dy}{dx} = \\theta y, \\qquad (x - 1)^2\\frac{d^2 y}{dx^2} = \\theta(\\theta - 1)y, \\qquad (x - 1)^3\\frac{d^3 y}{dx^3} = \\theta(\\theta - 1)(\\theta - 2)y$$\nSubstituting into the ODE:\n$$\\left[\\theta(\\theta - 1)(\\theta - 2) + 2\\theta(\\theta - 1) - 4\\theta + 4\\right]y = 4t$$\nSimplify the operator:\n$$\\theta(\\theta - 1)[(\\theta - 2) + 2] - 4(\\theta - 1) = (\\theta^2 - 4)(\\theta - 1) = (\\theta - 1)(\\theta - 2)(\\theta + 2)$$\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $(m - 1)(m - 2)(m + 2) = 0 \\implies m = 1, 2, -2$.\n$$y_c = C_1 e^t + C_2 e^{2t} + C_3 e^{-2t} = C_1(x - 1) + C_2(x - 1)^2 + \\frac{C_3}{(x - 1)^2}$$\n\n**Step 3: Find the Particular Integral ($y_p$)**\n$$y_p = \\frac{1}{\\theta^3 - \\theta^2 - 4\\theta + 4}(4t) = \\frac{1}{4}\\left[1 - \\left(\\theta + \\frac{\\theta^2}{4} - \\frac{\\theta^3}{4}\\right)\\right]^{-1}(4t)$$\nExpanding up to degree $1$ in $\\theta$ (since $\\theta^2(t) = 0$):\n$$y_p = (1 + \\theta + \\cdots)t = t + 1 = \\ln(x - 1) + 1$$\n\n**Step 4: Write the General Solution**\n$$y = C_1(x - 1) + C_2(x - 1)^2 + \\frac{C_3}{(x - 1)^2} + \\ln(x - 1) + 1$$\n\n**Final Answer:** $y = C_1(x - 1) + C_2(x - 1)^2 + \\frac{C_3}{(x - 1)^2} + \\ln(x - 1) + 1$.",
+          "commonMistakes": "Because the shifted variable is $(x - 1)$, substitute $x - 1 = e^t$ (not $x = e^t$), and remember $\\frac{1}{4 - 4\\theta + \\cdots}(4t) = (1 + \\theta)t = t + 1$, not just $t$."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Complex Differentiation & Contour Integration",
+          "topic": "Cauchy's Integral Formula",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\int_C \\frac{4 - 3z}{z(z - 1)(z - 2)}\\,dz$ over the curve $C$ by using Cauchy integral formula. Where $C$ is the circle: $|z| = \\frac{3}{2}$.",
+          "solutionMarkdown": "**Step 1: Classify the singularities relative to $C: |z| = \\frac{3}{2}$**\nThe integrand has simple poles at $z = 0, 1, 2$:\n- $|0| = 0 < \\frac{3}{2}$ $\\implies$ **inside** $C$\n- $|1| = 1 < \\frac{3}{2}$ $\\implies$ **inside** $C$\n- $|2| = 2 > \\frac{3}{2}$ $\\implies$ **outside** $C$\n\n**Step 2: Decompose into partial fractions**\n$$\\frac{4 - 3z}{z(z - 1)(z - 2)} = \\frac{A}{z} + \\frac{B}{z - 1} + \\frac{C_0}{z - 2}$$\n- $A = \\left.\\frac{4 - 3z}{(z-1)(z-2)}\\right|_{z=0} = \\frac{4}{(-1)(-2)} = 2$\n- $B = \\left.\\frac{4 - 3z}{z(z-2)}\\right|_{z=1} = \\frac{1}{(1)(-1)} = -1$\n- $C_0 = \\left.\\frac{4 - 3z}{z(z-1)}\\right|_{z=2} = \\frac{-2}{2(1)} = -1$\nThus:\n$$\\oint_C \\frac{4 - 3z}{z(z - 1)(z - 2)}\\,dz = 2\\oint_C \\frac{dz}{z} - \\oint_C \\frac{dz}{z - 1} - \\oint_C \\frac{dz}{z - 2}$$\n\n**Step 3: Apply Cauchy's Integral Formula and Cauchy's Theorem**\nBy Cauchy's Integral Formula $\\oint_C \\frac{f(z)}{z - z_0}\\,dz = 2\\pi i\\, f(z_0)$ (with $f(z) = 1$ for the first two integrals) and Cauchy's Theorem for the third (since $\\frac{1}{z - 2}$ is analytic on and inside $|z| = \\frac{3}{2}$):\n- $2\\oint_C \\frac{1}{z - 0}\\,dz = 2(2\\pi i) = 4\\pi i$\n- $-\\oint_C \\frac{1}{z - 1}\\,dz = -2\\pi i$\n- $-\\oint_C \\frac{1}{z - 2}\\,dz = 0$\n\nSumming:\n$$\\oint_C \\frac{4 - 3z}{z(z - 1)(z - 2)}\\,dz = 4\\pi i - 2\\pi i + 0 = 2\\pi i$$\n\n**Final Answer:** $2\\pi i$.",
+          "commonMistakes": "Always check which poles lie inside $|z| = \\frac{3}{2}$ before applying Cauchy's Integral Formula; including the outside pole $z = 2$ wrongly turns the integral into $0$."
+        }
+      ]
+    },
+    {
+      "clusterId": "calculus_c3",
+      "representativeDriveId": "1BWlD8x7VP_xXmKgRsRpezD52VVTsTND1",
+      "driveIds": [
+        "1BWlD8x7VP_xXmKgRsRpezD52VVTsTND1"
+      ],
+      "branchesCovered": [
+        "CSE-AIML"
+      ],
+      "branch": "CSE-AIML",
+      "batch": "2025-29",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Calculus",
+      "courseCode": "0707250201",
+      "examDate": "2026-06-08",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All questions are compulsory. (3 x 6 = 18 Marks)",
+          "totalMarks": 18
+        },
+        {
+          "name": "Section - B",
+          "rule": "All questions are compulsory. (3 x 9 = 27 Marks)",
+          "totalMarks": 27
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Partial Derivatives & Laplace Equation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If $u = z \\tan^{-1}\\left(\\frac{x}{y}\\right)$, find the value of $\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} + \\frac{\\partial^2 u}{\\partial z^2}$.",
+          "solutionMarkdown": "**Step 1: Compute first-order partial derivatives**\nGiven $u = z\\tan^{-1}\\left(\\frac{x}{y}\\right)$:\n$$\\frac{\\partial u}{\\partial x} = z \\cdot \\frac{1}{1 + (x/y)^2} \\cdot \\frac{1}{y} = \\frac{yz}{x^2 + y^2}$$\n$$\\frac{\\partial u}{\\partial y} = z \\cdot \\frac{1}{1 + (x/y)^2} \\cdot \\left(-\\frac{x}{y^2}\\right) = -\\frac{xz}{x^2 + y^2}$$\n$$\\frac{\\partial u}{\\partial z} = \\tan^{-1}\\left(\\frac{x}{y}\\right)$$\n\n**Step 2: Compute second-order partial derivatives**\n$$\\frac{\\partial^2 u}{\\partial x^2} = yz \\cdot \\frac{-(2x)}{(x^2 + y^2)^2} = -\\frac{2xyz}{(x^2 + y^2)^2}$$\n$$\\frac{\\partial^2 u}{\\partial y^2} = -xz \\cdot \\frac{-(2y)}{(x^2 + y^2)^2} = \\frac{2xyz}{(x^2 + y^2)^2}$$\n$$\\frac{\\partial^2 u}{\\partial z^2} = 0$$\n\n**Step 3: Sum all three second derivatives**\n$$\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} + \\frac{\\partial^2 u}{\\partial z^2} = -\\frac{2xyz}{(x^2+y^2)^2} + \\frac{2xyz}{(x^2+y^2)^2} + 0 = 0$$\n\n**Final Answer:** $0$.",
+          "commonMistakes": "Remember $\\frac{d}{du}(\\tan^{-1} u) = \\frac{1}{1+u^2}$ and multiply numerator and denominator by $y^2$ before differentiating a second time to avoid messy quotient algebra."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Reduction Formulae",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Evaluate the following integral by using reduction formulae: $\\int \\sin^4 x \\cos^4 x\\,dx$",
+          "solutionMarkdown": "**Step 1: State the reduction formula for $I_{m,n} = \\int \\sin^m x \\cos^n x\\,dx$**\nUsing integration by parts (or connecting $\\sin^{m-1} x \\cos^{n+1} x$):\n$$I_{m,n} = -\\frac{\\sin^{m-1} x \\cos^{n+1} x}{m + n} + \\frac{m - 1}{m + n} I_{m-2, n}$$\nAnd for $I_{0,n} = \\int \\cos^n x\\,dx$:\n$$I_{0,n} = \\frac{\\sin x \\cos^{n-1} x}{n} + \\frac{n - 1}{n} I_{0, n-2}$$\n\n**Step 2: Reduce $m$ from $4$ to $0$**\nFor $m = 4, n = 4$:\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} + \\frac{3}{8} I_{2,4}$$\nFor $m = 2, n = 4$:\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{1}{6} I_{0,4}$$\n\n**Step 3: Evaluate $I_{0,4} = \\int \\cos^4 x\\,dx$ by reduction**\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3}{4} I_{0,2}$$\n$$I_{0,2} = \\frac{\\sin x \\cos x}{2} + \\frac{1}{2}\\int 1\\,dx = \\frac{\\sin x \\cos x}{2} + \\frac{x}{2}$$\nThus:\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3\\sin x \\cos x}{8} + \\frac{3x}{8}$$\n\n**Step 4: Back-substitute to obtain $I_{4,4}$**\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16}$$\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} + \\frac{3}{8}\\left(-\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16}\\right) + C$$\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} - \\frac{\\sin x \\cos^5 x}{16} + \\frac{\\sin x \\cos^3 x}{64} + \\frac{3\\sin x \\cos x}{128} + \\frac{3}{128}x + C$$\n*(Equivalently, $\\frac{3}{128}x - \\frac{1}{128}\\sin 4x + \\frac{1}{1024}\\sin 8x + C$.)*\n\n**Final Answer:** $-\\frac{\\sin^3 x \\cos^5 x}{8} - \\frac{\\sin x \\cos^5 x}{16} + \\frac{\\sin x \\cos^3 x}{64} + \\frac{3\\sin x \\cos x}{128} + \\frac{3}{128}x + C$.",
+          "commonMistakes": "Do not use Wallis' definite-integral formula $\\frac{(m-1)!!(n-1)!!}{(m+n)!!}\\frac{\\pi}{2}$ here because this is an indefinite integral with no limits $[0, \\pi/2]$, and explicitly use reduction formulae as instructed."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Higher-Order Linear ODEs",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve the following non-homogeneous linear differential equation: $(D^6 - 64)y = e^x \\cosh 2x$, where $D = \\frac{d}{dx}$.",
+          "solutionMarkdown": "**Step 1: Solve the Auxiliary Equation for $y_c$**\n$$m^6 - 64 = 0 \\implies (m^3 - 8)(m^3 + 8) = 0$$\nFactoring each cubic:\n- $m^3 - 8 = (m - 2)(m^2 + 2m + 4) = 0 \\implies m = 2, \\; m = -1 \\pm i\\sqrt{3}$\n- $m^3 + 8 = (m + 2)(m^2 - 2m + 4) = 0 \\implies m = -2, \\; m = 1 \\pm i\\sqrt{3}$\n\nHence the complementary function is:\n$$y_c = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}\\left(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x\\right) + e^{x}\\left(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x\\right)$$\n\n**Step 2: Rewrite the RHS in exponential form**\n$$e^x \\cosh 2x = e^x \\left(\\frac{e^{2x} + e^{-2x}}{2}\\right) = \\frac{1}{2}e^{3x} + \\frac{1}{2}e^{-x}$$\n\n**Step 3: Compute the Particular Integral ($y_p$)**\nUsing $\\frac{1}{f(D)}e^{ax} = \\frac{1}{f(a)}e^{ax}$ when $f(a) \\neq 0$:\n- For $a = 3$: $3^6 - 64 = 729 - 64 = 665 \\neq 0$:\n$$\\text{PI}_1 = \\frac{1}{2(665)}e^{3x} = \\frac{e^{3x}}{1330}$$\n- For $a = -1$: $(-1)^6 - 64 = 1 - 64 = -63 \\neq 0$:\n$$\\text{PI}_2 = \\frac{1}{2(-63)}e^{-x} = -\\frac{e^{-x}}{126}$$\n\n**Step 4: Combine $y_c$ and $y_p$**\n$$y = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}\\left(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x\\right) + e^{x}\\left(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x\\right) + \\frac{e^{3x}}{1330} - \\frac{e^{-x}}{126}$$\n\n**Final Answer:** $y = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x) + e^{x}(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x) + \\frac{e^{3x}}{1330} - \\frac{e^{-x}}{126}$.",
+          "commonMistakes": "Do not forget the four complex roots $\\pm 1 \\pm i\\sqrt{3}$ of $m^6 - 64 = 0$ by writing only $m = \\pm 2$, and expand $\\cosh 2x = \\frac{e^{2x} + e^{-2x}}{2}$ before applying the $D$-operator."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - B",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Two-Variable Taylor Series",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Expand the function $f(x, y) = e^x \\cos y$ near the point $\\left(1, \\frac{\\pi}{4}\\right)$ by using Taylor's theorem.",
+          "solutionMarkdown": "**Step 1: Recall Taylor's Theorem in two variables about $(a, b)$**\nLet $h = x - a$ and $k = y - b$, where $a = 1$ and $b = \\frac{\\pi}{4}$:\n$$f(x, y) = f(a, b) + \\left(h f_x + k f_y\\right)_{(a,b)} + \\frac{1}{2!}\\left(h^2 f_{xx} + 2hk f_{xy} + k^2 f_{yy}\\right)_{(a,b)} + \\frac{1}{3!}\\left(h^3 f_{xxx} + 3h^2 k f_{xxy} + 3h k^2 f_{xyy} + k^3 f_{yyy}\\right)_{(a,b)} + \\cdots$$\n\n**Step 2: Evaluate partial derivatives at $\\left(1, \\frac{\\pi}{4}\\right)$**\nNote that $\\cos\\frac{\\pi}{4} = \\sin\\frac{\\pi}{4} = \\frac{1}{\\sqrt{2}}$. Let $K = \\frac{e}{\\sqrt{2}}$.\n\n| Derivative | Expression | Value at $(1, \\pi/4)$ |\n|---|---|---|\n| $f$ | $e^x\\cos y$ | $K$ |\n| $f_x$ | $e^x\\cos y$ | $K$ |\n| $f_y$ | $-e^x\\sin y$ | $-K$ |\n| $f_{xx}$ | $e^x\\cos y$ | $K$ |\n| $f_{xy}$ | $-e^x\\sin y$ | $-K$ |\n| $f_{yy}$ | $-e^x\\cos y$ | $-K$ |\n| $f_{xxx}$ | $e^x\\cos y$ | $K$ |\n| $f_{xxy}$ | $-e^x\\sin y$ | $-K$ |\n| $f_{xyy}$ | $-e^x\\cos y$ | $-K$ |\n| $f_{yyy}$ | $e^x\\sin y$ | $K$ |\n\n**Step 3: Substitute into Taylor's series up to 3rd degree terms**\nWith $h = x - 1$ and $k = y - \\frac{\\pi}{4}$:\n$$f(x, y) = \\frac{e}{\\sqrt{2}}\\left[1 + \\left((x-1) - \\left(y - \\frac{\\pi}{4}\\right)\\right) + \\frac{1}{2!}\\left((x-1)^2 - 2(x-1)\\left(y - \\frac{\\pi}{4}\\right) - \\left(y - \\frac{\\pi}{4}\\right)^2\\right) + \\frac{1}{3!}\\left((x-1)^3 - 3(x-1)^2\\left(y - \\frac{\\pi}{4}\\right) - 3(x-1)\\left(y - \\frac{\\pi}{4}\\right)^2 + \\left(y - \\frac{\\pi}{4}\\right)^3\\right) + \\cdots\\right]$$\n\n**Final Answer:** $f(x, y) = \\frac{e}{\\sqrt{2}}\\left[1 + (x-1) - \\left(y - \\frac{\\pi}{4}\\right) + \\frac{1}{2}\\left((x-1)^2 - 2(x-1)\\left(y - \\frac{\\pi}{4}\\right) - \\left(y - \\frac{\\pi}{4}\\right)^2\\right) + \\frac{1}{6}\\left((x-1)^3 - 3(x-1)^2\\left(y - \\frac{\\pi}{4}\\right) - 3(x-1)\\left(y - \\frac{\\pi}{4}\\right)^2 + \\left(y - \\frac{\\pi}{4}\\right)^3\\right) + \\cdots\\right]$.",
+          "commonMistakes": "Expand in powers of $(x - 1)$ and $(y - \\pi/4)$ rather than $x$ and $y$, and track signs carefully when differentiating $\\cos y$ and $\\sin y$."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - B",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Arc Length of Curves",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Find the length of the arc of the curve $y = e^x$ from the point $(0, 1)$ to $(1, e)$.",
+          "solutionMarkdown": "**Step 1: Recall the Cartesian arc length formula**\nFor a smooth curve $y = f(x)$ from $x = a$ to $x = b$:\n$$s = \\int_a^b \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}\\,dx$$\n\n**Step 2: Compute $\\frac{dy}{dx}$ and set up the integral**\nGiven $y = e^x$ from $(0, 1)$ to $(1, e)$, the limits are $x = 0$ to $x = 1$ and $\\frac{dy}{dx} = e^x$. Thus:\n$$s = \\int_0^1 \\sqrt{1 + e^{2x}}\\,dx$$\n\n**Step 3: Substitute $u = \\sqrt{1 + e^{2x}}$**\nSquaring both sides gives $u^2 = 1 + e^{2x}$, so $e^{2x} = u^2 - 1$. Differentiating gives:\n$$2u\\,du = 2e^{2x}\\,dx \\implies dx = \\frac{u\\,du}{e^{2x}} = \\frac{u\\,du}{u^2 - 1}$$\nChanging limits:\n- When $x = 0$: $u = \\sqrt{1 + e^0} = \\sqrt{2}$\n- When $x = 1$: $u = \\sqrt{1 + e^2}$\n\n**Step 4: Evaluate the transformed integral**\n$$s = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\frac{u^2}{u^2 - 1}\\,du = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\left(1 + \\frac{1}{u^2 - 1}\\right)du$$\n$$s = \\left[u + \\frac{1}{2}\\ln\\left|\\frac{u - 1}{u + 1}\\right|\\right]_{\\sqrt{2}}^{\\sqrt{1+e^2}}$$\nEvaluating at the limits:\n$$s = \\left(\\sqrt{1+e^2} - \\sqrt{2}\\right) + \\frac{1}{2}\\ln\\left(\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} \\cdot \\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\right)$$\nRationalizing denominators ($\\frac{\\sqrt{u^2}-1}{\\sqrt{u^2}+1} = \\frac{(\\sqrt{u^2}-1)^2}{u^2-1}$):\n$$\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} = \\frac{(\\sqrt{1+e^2}-1)^2}{e^2}, \\qquad \\frac{\\sqrt{2}+1}{\\sqrt{2}-1} = (\\sqrt{2}+1)^2$$\nTaking the half-logarithm simplifies the expression cleanly:\n$$s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right) \\approx 2.0035$$\n\n**Final Answer:** $s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right)$ (approx. $2.0035$ units).",
+          "commonMistakes": "Do not attempt to substitute $u = e^x$ without including $dx = du / u$; use $u = \\sqrt{1 + e^{2x}}$ so the integral simplifies to $\\int \\frac{u^2}{u^2 - 1}\\,du$."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Cauchy-Euler Differential Equations",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Solve the following Cauchy linear differential equation: $(x^2 D^2 + xD - 1)y = \\frac{x^3}{1 + x^2}$, where $D = \\frac{d}{dx}$.",
+          "solutionMarkdown": "**Step 1: Transform the Cauchy-Euler equation using $x = e^t$**\nLet $x = e^t$ so $t = \\ln x$ (for $x > 0$), and let $\\theta = \\frac{d}{dt}$. Then:\n$$xD = \\theta, \\qquad x^2 D^2 = \\theta(\\theta - 1)$$\nSubstituting into the ODE:\n$$\\left[\\theta(\\theta - 1) + \\theta - 1\\right]y = \\frac{e^{3t}}{1 + e^{2t}} \\implies (\\theta^2 - 1)y = \\frac{e^{3t}}{1 + e^{2t}}$$\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $m^2 - 1 = 0 \\implies m = 1, -1$.\n$$y_c = C_1 e^t + C_2 e^{-t} = C_1 x + \\frac{C_2}{x}$$\n\n**Step 3: Find the Particular Integral ($y_p$) by operator partial fractions**\n$$y_p = \\frac{1}{\\theta^2 - 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = \\frac{1}{2}\\left(\\frac{1}{\\theta - 1} - \\frac{1}{\\theta + 1}\\right)\\frac{e^{3t}}{1 + e^{2t}}$$\nRecall $\\frac{1}{\\theta - a} f(t) = e^{at} \\int e^{-at} f(t)\\,dt$:\n\n1. First part:\n$$\\frac{1}{\\theta - 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = e^t \\int \\frac{e^{2t}}{1 + e^{2t}}\\,dt = \\frac{1}{2}e^t \\ln(1 + e^{2t}) = \\frac{x}{2}\\ln(1 + x^2)$$\n\n2. Second part (put $u = e^t = x$, $du = e^t\\,dt$):\n$$\\frac{1}{\\theta + 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = e^{-t} \\int \\frac{e^{4t}}{1 + e^{2t}}\\,dt = e^{-t} \\int \\frac{u^3}{1 + u^2}\\,du$$\n$$= e^{-t} \\int \\left(u - \\frac{u}{1 + u^2}\\right)du = e^{-t}\\left(\\frac{u^2}{2} - \\frac{1}{2}\\ln(1 + u^2)\\right) = \\frac{x}{2} - \\frac{1}{2x}\\ln(1 + x^2)$$\n\n**Step 4: Combine to get $y_p$ and the General Solution**\n$$y_p = \\frac{1}{2}\\left[\\frac{x}{2}\\ln(1 + x^2) - \\frac{x}{2} + \\frac{1}{2x}\\ln(1 + x^2)\\right] = \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2) - \\frac{x}{4}$$\nSince $-\\frac{x}{4}$ can be absorbed into $C_1 x$ (or kept explicitly), the general solution is:\n$$y = C_1 x + \\frac{C_2}{x} + \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2) - \\frac{x}{4}$$\n\n**Final Answer:** $y = C_1 x + \\frac{C_2}{x} + \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2)$ (absorbing $-\\frac{x}{4}$ into $C_1 x$).",
+          "commonMistakes": "Remember $x^2 D^2 = \\theta(\\theta - 1)$, not $\\theta^2$, and split $\\frac{1}{\\theta^2 - 1} = \\frac{1}{2}\\left(\\frac{1}{\\theta - 1} - \\frac{1}{\\theta + 1}\\right)$ before integrating."
+        }
+      ]
+    },
+    {
+      "clusterId": "calculus_c4",
+      "representativeDriveId": "1lrpvjyM_42jtLRZHTrUkex2Lp4DD7Ias",
+      "driveIds": [
+        "1lrpvjyM_42jtLRZHTrUkex2Lp4DD7Ias"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Calculus",
+      "courseCode": "0707220201",
+      "examDate": "2025-05-19",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Short Answer type questions. All questions are compulsory.",
+          "totalMarks": 9
+        },
+        {
+          "name": "Section - B",
+          "rule": "Long answer type questions. All questions are compulsory.",
+          "totalMarks": 36
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Multivariable Limits",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\lim_{(x,y) \\to (0,0)} \\frac{x^2 y}{x^4 + y^2}$.",
+          "solutionMarkdown": "**Step 1: Check the form at $(0, 0)$**\nDirect substitution gives the indeterminate form $\\frac{0}{0}$. We test limits along different paths approaching $(0, 0)$.\n\n**Step 2: Approach along straight lines $y = mx$**\nFor any real slope $m$:\n$$\\lim_{x \\to 0} \\frac{x^2(mx)}{x^4 + (mx)^2} = \\lim_{x \\to 0} \\frac{m x^3}{x^2(x^2 + m^2)} = \\lim_{x \\to 0} \\frac{mx}{x^2 + m^2}$$\n- If $m \\neq 0$, the limit is $\\frac{0}{m^2} = 0$.\n- Along the coordinate axes ($y = 0$ or $x = 0$), the function is identically $0$, so the limit is also $0$.\n\n**Step 3: Approach along the parabolic path $y = x^2$**\n$$\\lim_{x \\to 0} \\frac{x^2(x^2)}{x^4 + (x^2)^2} = \\lim_{x \\to 0} \\frac{x^4}{2x^4} = \\frac{1}{2}$$\n\n**Step 4: Conclude**\nSince the limit along $y = mx$ is $0$ while along $y = x^2$ it is $\\frac{1}{2} \\neq 0$, the limit depends on the path of approach.\n\n**Final Answer:** The limit does not exist.",
+          "commonMistakes": "Do not conclude the limit is $0$ after testing only straight-line paths $y = mx$; always check curved paths matching denominator degree balances such as $y = x^2$."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Reduction Formulae",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\int \\sin^2 x \\cos^4 x\\,dx$, by using the reduction formula.",
+          "solutionMarkdown": "**Step 1: Apply the reduction formula for $I_{m,n} = \\int \\sin^m x \\cos^n x\\,dx$**\n$$I_{m,n} = -\\frac{\\sin^{m-1} x \\cos^{n+1} x}{m + n} + \\frac{m - 1}{m + n} I_{m-2, n}$$\nFor $m = 2, n = 4$:\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{1}{6} I_{0,4}$$\n\n**Step 2: Reduce $I_{0,4} = \\int \\cos^4 x\\,dx$**\nUsing $I_{0,n} = \\frac{\\sin x \\cos^{n-1} x}{n} + \\frac{n - 1}{n} I_{0, n-2}$:\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3}{4} I_{0,2}$$\n$$I_{0,2} = \\frac{\\sin x \\cos x}{2} + \\frac{1}{2}\\int dx = \\frac{\\sin x \\cos x}{2} + \\frac{x}{2}$$\nSo:\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3\\sin x \\cos x}{8} + \\frac{3x}{8}$$\n\n**Step 3: Substitute back into $I_{2,4}$**\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{1}{6}\\left(\\frac{\\sin x \\cos^3 x}{4} + \\frac{3\\sin x \\cos x}{8} + \\frac{3x}{8}\\right) + C$$\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16} + C$$\n\n**Final Answer:** $-\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16} + C$.",
+          "commonMistakes": "Ensure the denominator in the first step is $m + n = 2 + 4 = 6$, and remember the constant of integration $+C$ for indefinite integrals."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Higher-Order Linear ODEs",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Solve $(D^4 - 6D^3 + 12D^2 - 8D)y = 0$, where $D = \\frac{d}{dx}$.",
+          "solutionMarkdown": "**Step 1: Form and factor the Auxiliary Equation**\n$$m^4 - 6m^3 + 12m^2 - 8m = 0$$\nFactor out $m$ and recognize the binomial cube $(m - 2)^3 = m^3 - 6m^2 + 12m - 8$:\n$$m(m - 2)^3 = 0 \\implies m = 0, 2, 2, 2$$\n\n**Step 2: Write the Complementary Function (General Solution)**\nSince $m = 0$ is simple ($e^{0x} = 1$) and $m = 2$ has multiplicity $3$:\n$$y = C_1 + (C_2 + C_3 x + C_4 x^2)e^{2x}$$\n\n**Final Answer:** $y = C_1 + (C_2 + C_3 x + C_4 x^2)e^{2x}$.",
+          "commonMistakes": "Do not overlook the root $m = 0$ after factoring out $m$, and make sure the repeated root $m = 2$ of multiplicity $3$ carries $(C_2 + C_3 x + C_4 x^2)e^{2x}$."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Euler's Theorem & Partial Derivatives",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If $u = \\sin^{-1}\\left(\\frac{x}{y}\\right) + \\tan^{-1}\\left(\\frac{y}{x}\\right)$, then find the value of $x \\frac{\\partial u}{\\partial x} + y \\frac{\\partial u}{\\partial y} = 1$. *(Note: `= 1` is printed on the paper.)*",
+          "solutionMarkdown": "> **Note on Question Paper Typo:** The paper prints `$\\dots = 1$` at the end of the prompt. Because $u$ is homogeneous of degree $0$, the true value of $x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y}$ is **$0$** (not $1$).\n\n**Method 1: Euler's Theorem on Homogeneous Functions**\nFor any $k > 0$:\n$$u(kx, ky) = \\sin^{-1}\\left(\\frac{kx}{ky}\\right) + \\tan^{-1}\\left(\\frac{ky}{kx}\\right) = k^0 u(x, y)$$\nThus $u$ is homogeneous of degree $n = 0$. By Euler's Theorem:\n$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 0 \\cdot u = 0$$\n\n**Method 2: Direct Verification (for $y > 0$, $|x| < y$, $x \\neq 0$)**\n$$\\frac{\\partial u}{\\partial x} = \\frac{1}{\\sqrt{1 - (x/y)^2}}\\cdot\\frac{1}{y} + \\frac{1}{1 + (y/x)^2}\\left(-\\frac{y}{x^2}\\right) = \\frac{1}{\\sqrt{y^2 - x^2}} - \\frac{y}{x^2 + y^2}$$\n$$\\frac{\\partial u}{\\partial y} = \\frac{1}{\\sqrt{1 - (x/y)^2}}\\left(-\\frac{x}{y^2}\\right) + \\frac{1}{1 + (y/x)^2}\\cdot\\frac{1}{x} = -\\frac{x}{y\\sqrt{y^2 - x^2}} + \\frac{x}{x^2 + y^2}$$\nComputing $x u_x + y u_y$:\n$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = \\left(\\frac{x}{\\sqrt{y^2 - x^2}} - \\frac{xy}{x^2 + y^2}\\right) + \\left(-\\frac{x}{\\sqrt{y^2 - x^2}} + \\frac{xy}{x^2 + y^2}\\right) = 0$$\n*(For $y < 0$, $\\sqrt{y^2} = -y$ flips the sign of both $\\frac{x}{\\sqrt{y^2-x^2}}$ terms simultaneously, so they still sum to $0$.)*\n\n**Final Answer:** $x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 0$ (correcting the printed typo `= 1`).",
+          "commonMistakes": "Recognize that both $\\sin^{-1}(x/y)$ and $\\tan^{-1}(y/x)$ have degree $0$, so $x u_x + y u_y = 0$ regardless of the `= 1` misprint on the question paper."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Two-Variable Taylor Series",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the expansion for $f(x, y) = \\cos x \\cos y$ in powers of $x, y$ up to $4^{\\text{th}}$ order terms by using Taylor's theorem.",
+          "solutionMarkdown": "**Step 1: Recall Taylor's expansion about $(0, 0)$ up to order $4$**\n$$f(x, y) = \\sum_{k=0}^{4} \\frac{1}{k!}\\left(x\\frac{\\partial}{\\partial x} + y\\frac{\\partial}{\\partial y}\\right)^k f(0, 0) + \\cdots$$\n\n**Step 2: Evaluate partial derivatives at $(0, 0)$**\nSince $\\sin(0) = 0$ and $\\cos(0) = 1$, every partial derivative containing an odd number of $x$-derivatives or an odd number of $y$-derivatives vanishes at $(0, 0)$:\n- Order $0$: $f(0, 0) = \\cos 0 \\cos 0 = 1$\n- Order $1$: $f_x(0, 0) = 0, \\; f_y(0, 0) = 0$\n- Order $2$: $f_{xx}(0, 0) = -\\cos 0\\cos 0 = -1, \\; f_{xy}(0, 0) = 0, \\; f_{yy}(0, 0) = -\\cos 0\\cos 0 = -1$\n- Order $3$: $f_{xxx} = f_{xxy} = f_{xyy} = f_{yyy} = 0$ at $(0, 0)$\n- Order $4$: $f_{xxxx}(0, 0) = 1, \\; f_{xxyy}(0, 0) = 1, \\; f_{yyyy}(0, 0) = 1$, while $f_{xxxy}(0, 0) = f_{xyyy}(0, 0) = 0$\n\n**Step 3: Assemble the expansion up to 4th order terms**\n$$\\cos x \\cos y = 1 + \\frac{1}{2!}(-x^2 - y^2) + \\frac{1}{4!}\\left(x^4 + \\binom{4}{2}x^2 y^2 + y^4\\right) + \\cdots$$\n$$\\cos x \\cos y = 1 - \\frac{x^2 + y^2}{2} + \\frac{x^4 + 6x^2 y^2 + y^4}{24} + \\cdots$$\n\n**Final Answer:** $\\cos x \\cos y = 1 - \\frac{x^2 + y^2}{2} + \\frac{x^4 + 6x^2 y^2 + y^4}{24} + \\cdots$.",
+          "commonMistakes": "Do not forget the binomial coefficient $\\binom{4}{2} = 6$ on the mixed $x^2 y^2$ term inside $\\frac{1}{4!}(x\\partial_x + y\\partial_y)^4 f$."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Beta and Gamma Functions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Prove that $\\Gamma(n)\\Gamma\\left(\\frac{1-n}{2}\\right) = \\frac{\\sqrt{\\pi}\\,\\Gamma\\left(\\frac{n}{2}\\right)}{2^{1-p}\\cos\\frac{n\\pi}{2}}$. *(Note: `2^{1-p}` is printed on the paper for $2^{1-n}$.)*",
+          "solutionMarkdown": "> **Note on Question Paper Typo:** The printed paper has $2^{1-p}$ in the denominator; the exact mathematical identity has **$2^{1-n}$**.\n\n**Step 1: Apply Legendre's Duplication Formula**\nRecall the duplication formula:\n$$\\Gamma\\left(\\frac{n}{2}\\right)\\Gamma\\left(\\frac{n+1}{2}\\right) = \\frac{\\sqrt{\\pi}}{2^{n-1}}\\Gamma(n) \\implies \\Gamma(n) = \\frac{2^{n-1}}{\\sqrt{\\pi}}\\Gamma\\left(\\frac{n}{2}\\right)\\Gamma\\left(\\frac{n+1}{2}\\right)$$\n\n**Step 2: Multiply both sides by $\\Gamma\\left(\\frac{1 - n}{2}\\right)$**\n$$\\Gamma(n)\\Gamma\\left(\\frac{1 - n}{2}\\right) = \\frac{2^{n-1}}{\\sqrt{\\pi}}\\Gamma\\left(\\frac{n}{2}\\right)\\left[\\Gamma\\left(\\frac{1 - n}{2}\\right)\\Gamma\\left(\\frac{1 + n}{2}\\right)\\right]$$\n\n**Step 3: Apply Euler's Reflection Formula**\nUsing $\\Gamma(z)\\Gamma(1 - z) = \\frac{\\pi}{\\sin(\\pi z)}$ with $z = \\frac{1 - n}{2}$ (so $1 - z = \\frac{1 + n}{2}$):\n$$\\Gamma\\left(\\frac{1 - n}{2}\\right)\\Gamma\\left(\\frac{1 + n}{2}\\right) = \\frac{\\pi}{\\sin\\left(\\frac{\\pi}{2} - \\frac{n\\pi}{2}\\right)} = \\frac{\\pi}{\\cos\\left(\\frac{n\\pi}{2}\\right)}$$\n\n**Step 4: Substitute back and simplify powers of $2$ and $\\pi$**\n$$\\Gamma(n)\\Gamma\\left(\\frac{1 - n}{2}\\right) = \\frac{2^{n-1}}{\\sqrt{\\pi}}\\Gamma\\left(\\frac{n}{2}\\right) \\cdot \\frac{\\pi}{\\cos\\left(\\frac{n\\pi}{2}\\right)} = \\frac{\\sqrt{\\pi}\\,\\Gamma\\left(\\frac{n}{2}\\right)}{2^{1-n}\\cos\\left(\\frac{n\\pi}{2}\\right)}$$\n\n**Final Answer:** $\\Gamma(n)\\Gamma\\left(\\frac{1-n}{2}\\right) = \\frac{\\sqrt{\\pi}\\,\\Gamma\\left(\\frac{n}{2}\\right)}{2^{1-n}\\cos\\frac{n\\pi}{2}}$ (where `2^{1-p}` on the printed paper is a typo for $2^{1-n}$).",
+          "commonMistakes": "Combine Legendre's duplication formula for $\\Gamma(n)$ with Euler's reflection formula on $z = \\frac{1-n}{2}$, and simplify $\\sin\\left(\\frac{\\pi}{2} - \\frac{n\\pi}{2}\\right) = \\cos\\frac{n\\pi}{2}$."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Volume of Solid of Revolution",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the volume of the solid formed by the revolution of the curve $xy^2 = a^2(a - x)$ through four right angles about the $y$-axis.",
+          "solutionMarkdown": "**Step 1: Analyze the curve and express $x$ in terms of $y$**\nFrom $xy^2 = a^2(a - x)$ ($a > 0$):\n$$x(y^2 + a^2) = a^3 \\implies x = \\frac{a^3}{a^2 + y^2}$$\nNotice $0 < x \\le a$ and as $x \\to 0^+$, $y \\to \\pm\\infty$ (so the $y$-axis is an asymptote). Revolving through four right angles ($2\\pi$ radians) about the $y$-axis gives:\n$$V = \\pi \\int_{-\\infty}^{\\infty} x^2\\,dy = 2\\pi \\int_0^{\\infty} \\frac{a^6}{(a^2 + y^2)^2}\\,dy$$\n\n**Step 2: Evaluate via trigonometric substitution $y = a\\tan\\theta$**\nLet $y = a\\tan\\theta$, so $dy = a\\sec^2\\theta\\,d\\theta$. Limits become $\\theta = 0$ to $\\theta = \\frac{\\pi}{2}$:\n$$V = 2\\pi \\int_0^{\\pi/2} \\frac{a^6 \\cdot a\\sec^2\\theta}{a^4 \\sec^4\\theta}\\,d\\theta = 2\\pi a^3 \\int_0^{\\pi/2} \\cos^2\\theta\\,d\\theta$$\n\n**Step 3: Compute the definite integral**\nUsing $\\int_0^{\\pi/2} \\cos^2\\theta\\,d\\theta = \\frac{\\pi}{4}$:\n$$V = 2\\pi a^3 \\cdot \\frac{\\pi}{4} = \\frac{\\pi^2 a^3}{2}$$\n\n**Final Answer:** $V = \\frac{\\pi^2 a^3}{2}$ cubic units.",
+          "commonMistakes": "Revolution about the $y$-axis integrates $\\pi\\int x^2\\,dy$ (not $\\pi\\int y^2\\,dx$), and $y$ spans $(-\\infty, \\infty)$ because the $y$-axis is a vertical asymptote."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Exact Differential Equations",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve the following exact differential equation: $\\left(x\\sqrt{1 - x^2 y^2} - y\\right)dy + \\left(x + y\\sqrt{1 - x^2 y^2}\\right)dx = 0$.",
+          "solutionMarkdown": "**Step 1: Write in standard form $M\\,dx + N\\,dy = 0$ and verify exactness**\nHere:\n$$M = x + y\\sqrt{1 - x^2 y^2}, \\qquad N = x\\sqrt{1 - x^2 y^2} - y$$\nCompute partial derivatives:\n$$\\frac{\\partial M}{\\partial y} = \\sqrt{1 - x^2 y^2} + y\\cdot\\frac{-2x^2 y}{2\\sqrt{1 - x^2 y^2}} = \\frac{1 - 2x^2 y^2}{\\sqrt{1 - x^2 y^2}}$$\n$$\\frac{\\partial N}{\\partial x} = \\sqrt{1 - x^2 y^2} + x\\cdot\\frac{-2x y^2}{2\\sqrt{1 - x^2 y^2}} = \\frac{1 - 2x^2 y^2}{\\sqrt{1 - x^2 y^2}}$$\nSince $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$, the equation is exact.\n\n**Step 2: Integrate $M$ with respect to $x$ (treating $y$ as constant)**\n$$\\int M\\,dx = \\int \\left(x + y\\sqrt{1 - (xy)^2}\\right)dx = \\frac{x^2}{2} + \\int \\sqrt{1 - u^2}\\,du \\quad (u = xy, \\; du = y\\,dx)$$\nUsing $\\int \\sqrt{1 - u^2}\\,du = \\frac{u}{2}\\sqrt{1 - u^2} + \\frac{1}{2}\\sin^{-1} u$:\n$$\\int M\\,dx = \\frac{x^2}{2} + \\frac{xy}{2}\\sqrt{1 - x^2 y^2} + \\frac{1}{2}\\sin^{-1}(xy)$$\n\n**Step 3: Add integral of terms in $N$ free from $x$**\nThe term in $N$ free from $x$ is $-y$, whose integral wrt $y$ is $-\\frac{y^2}{2}$. Hence:\n$$\\frac{x^2 - y^2}{2} + \\frac{xy}{2}\\sqrt{1 - x^2 y^2} + \\frac{1}{2}\\sin^{-1}(xy) = C$$\nMultiplying by $2$ (letting $C_1 = 2C$):\n$$x^2 - y^2 + xy\\sqrt{1 - x^2 y^2} + \\sin^{-1}(xy) = C_1$$\n\n**Final Answer:** $x^2 - y^2 + xy\\sqrt{1 - x^2 y^2} + \\sin^{-1}(xy) = C$.",
+          "commonMistakes": "Watch the order of terms: $dy$ comes first and $dx$ second in the question, so identify $M$ as the coefficient of $dx$ and $N$ as the coefficient of $dy$."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Method of Variation of Parameters",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve $(D^2 - 1)y = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$ by using the method of variation of parameters.",
+          "solutionMarkdown": "**Step 1: Find the Complementary Function ($y_c$)**\nThe homogeneous equation is $(D^2 - 1)y = 0$. Its auxiliary equation is:\n$$m^2 - 1 = 0 \\implies m = 1, -1$$\nHence:\n$$y_c = C_1 e^x + C_2 e^{-x}$$\nTake $y_1 = e^x$, $y_2 = e^{-x}$, and $R(x) = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$.\n\n**Step 2: Compute the Wronskian $W$**\n$$W = \\begin{vmatrix} y_1 & y_2 \\\\ y_1' & y_2' \\end{vmatrix} = \\begin{vmatrix} e^x & e^{-x} \\\\ e^x & -e^{-x} \\end{vmatrix} = -1 - 1 = -2$$\n\n**Step 3: Set up Particular Integral $y_p = u y_1 + v y_2$**\nBy Variation of Parameters, $u = -\\int \\frac{y_2 R(x)}{W}\\,dx$ and $v = \\int \\frac{y_1 R(x)}{W}\\,dx$.\n\n**Step 4: Evaluate $u$**\n$$u = -\\int \\frac{e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\,dx = \\frac{1}{2}\\int e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]dx$$\nLet $t = e^{-x}$, so $dt = -e^{-x}\\,dx$ (i.e., $e^{-x}\\,dx = -dt$):\n$$u = -\\frac{1}{2}\\int (t\\sin t + \\cos t)\\,dt$$\nUsing integration by parts on $\\int t\\sin t\\,dt = -t\\cos t + \\sin t$:\n$$u = -\\frac{1}{2}\\left(-t\\cos t + \\sin t + \\sin t\\right) = \\frac{1}{2}t\\cos t - \\sin t = \\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})$$\n\n**Step 5: Evaluate $v$**\n$$v = \\int \\frac{e^x\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\,dx = -\\frac{1}{2}\\int \\left[\\sin(e^{-x}) + e^x\\cos(e^{-x})\\right]dx$$\nObserve the exact derivative $\\frac{d}{dx}\\left[e^x \\cos(e^{-x})\\right] = e^x\\cos(e^{-x}) + e^x(-\\sin(e^{-x}))(-e^{-x}) = e^x\\cos(e^{-x}) + \\sin(e^{-x})$. Therefore:\n$$v = -\\frac{1}{2}e^x\\cos(e^{-x})$$\n\n**Step 6: Combine $y_p$ and write the General Solution**\n$$y_p = u e^x + v e^{-x} = \\left[\\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})\\right]e^x - \\frac{1}{2}e^x\\cos(e^{-x})e^{-x}$$\n$$y_p = \\frac{1}{2}\\cos(e^{-x}) - e^x\\sin(e^{-x}) - \\frac{1}{2}\\cos(e^{-x}) = -e^x\\sin(e^{-x})$$\nGeneral solution $y = y_c + y_p$:\n$$y = C_1 e^x + C_2 e^{-x} - e^x\\sin(e^{-x})$$\n\n**Final Answer:** $y = C_1 e^x + C_2 e^{-x} - e^x\\sin(e^{-x})$.",
+          "commonMistakes": "Spot that $\\frac{d}{dx}[e^x\\cos(e^{-x})] = e^x\\cos(e^{-x}) + \\sin(e^{-x})$ when finding $v$, which cancels the cosine term in $y_p$ cleanly."
+        }
+      ]
+    },
+    {
+      "clusterId": "calculus_c5",
+      "representativeDriveId": "1esquQ_r9RGATbffOsaufR56vOONL7QWY",
+      "driveIds": [
+        "1esquQ_r9RGATbffOsaufR56vOONL7QWY"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Calculus",
+      "courseCode": "0707220201",
+      "examDate": "2025-03-17",
+      "maximumMarks": 15,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 15
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Partial Derivatives & Identities",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "If $u = (1 - 2xy + y^2)^{-\\frac{1}{2}}$, then prove that $x \\frac{\\partial u}{\\partial x} - x \\frac{\\partial u}{\\partial y} = y^2 u^3$. *(Note: `- x \\frac{\\partial u}{\\partial y}` is printed on the paper for $- y \\frac{\\partial u}{\\partial y}$.)*",
+          "solutionMarkdown": "> **Note on Question Paper Typo:** The printed paper writes $- x\\frac{\\partial u}{\\partial y}$, which would yield $(2xy - x^2)u^3$. The standard intended identity is **$x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = y^2 u^3$**, proved below.\n\n**Step 1: Compute $\\frac{\\partial u}{\\partial x}$ and $\\frac{\\partial u}{\\partial y}$**\nGiven $u = (1 - 2xy + y^2)^{-1/2}$:\n$$\\frac{\\partial u}{\\partial x} = -\\frac{1}{2}(1 - 2xy + y^2)^{-3/2}(-2y) = y(1 - 2xy + y^2)^{-3/2} = y u^3$$\n$$\\frac{\\partial u}{\\partial y} = -\\frac{1}{2}(1 - 2xy + y^2)^{-3/2}(-2x + 2y) = (x - y)(1 - 2xy + y^2)^{-3/2} = (x - y) u^3$$\n\n**Step 2: Form the required linear combination $x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y}$**\n$$x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = x(y u^3) - y((x - y) u^3)$$\n$$= (xy - xy + y^2)u^3 = y^2 u^3$$\n\n**Final Answer:** $x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = y^2 u^3$ (hence proved).",
+          "commonMistakes": "Notice the typo $-x\\frac{\\partial u}{\\partial y}$ in the second term on this Unit Test paper; the intended coefficient of $\\frac{\\partial u}{\\partial y}$ is $-y$."
+        },
+        {
+          "qNo": "Q2",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Differentiation Under Integral Sign",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Evaluate the following integral: $\\int_0^\\infty \\frac{e^{-x} \\sin bx}{x}\\,dx$.",
+          "solutionMarkdown": "**Step 1: Define $I(b)$ and differentiate under the integral sign**\nLet:\n$$I(b) = \\int_0^\\infty \\frac{e^{-x} \\sin(bx)}{x}\\,dx, \\qquad I(0) = 0$$\nDifferentiating with respect to parameter $b$ (valid by Leibniz's rule because $e^{-x}\\cos(bx)$ converges uniformly):\n$$I'(b) = \\int_0^\\infty \\frac{e^{-x}}{x} \\cdot x\\cos(bx)\\,dx = \\int_0^\\infty e^{-x}\\cos(bx)\\,dx$$\n\n**Step 2: Evaluate the Laplace-type cosine integral**\nUsing $\\int e^{ax}\\cos(bx)\\,dx = \\frac{e^{ax}(a\\cos bx + b\\sin bx)}{a^2 + b^2}$ with $a = -1$:\n$$I'(b) = \\left[\\frac{e^{-x}(-\\cos bx + b\\sin bx)}{1 + b^2}\\right]_0^\\infty = 0 - \\frac{-1}{1 + b^2} = \\frac{1}{1 + b^2}$$\n\n**Step 3: Integrate with respect to $b$ and find the constant**\n$$I(b) = \\int \\frac{db}{1 + b^2} = \\tan^{-1} b + C$$\nUsing $I(0) = 0$: $\\tan^{-1}(0) + C = 0 \\implies C = 0$.\n\n**Final Answer:** $\\int_0^\\infty \\frac{e^{-x}\\sin(bx)}{x}\\,dx = \\tan^{-1} b$.",
+          "commonMistakes": "Do not forget to determine the integration constant $C$ using the boundary condition $I(0) = 0$."
+        },
+        {
+          "qNo": "Q3",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Maxima and Minima (Two Variables)",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Examine $f(x, y) = x^3 + y^3 - 3axy$ for maximum and minimum values.",
+          "solutionMarkdown": "**Step 1: Find first-order partial derivatives and critical points**\nGiven $f(x, y) = x^3 + y^3 - 3axy$:\n$$p = f_x = 3x^2 - 3ay, \\qquad q = f_y = 3y^2 - 3ax$$\nSetting $p = 0$ and $q = 0$ (assuming $a \\neq 0$):\n$$x^2 = ay \\implies y = \\frac{x^2}{a}, \\qquad y^2 = ax$$\nSubstituting $y = \\frac{x^2}{a}$ into $y^2 = ax$:\n$$\\frac{x^4}{a^2} = ax \\implies x(x^3 - a^3) = 0 \\implies x = 0 \\text{ or } x = a$$\n- For $x = 0$, $y = 0$ $\\implies (0, 0)$\n- For $x = a$, $y = a$ $\\implies (a, a)$\n\n**Step 2: Compute second-order partial derivatives**\n$$r = f_{xx} = 6x, \\qquad s = f_{xy} = -3a, \\qquad t = f_{yy} = 6y$$\n\n**Step 3: Classify each critical point using $rt - s^2$**\n\n| Critical Point | $r$ | $s$ | $t$ | $rt - s^2$ | Classification |\n|---|---|---|---|---|---|\n| $(0, 0)$ | $0$ | $-3a$ | $0$ | $-9a^2 < 0$ | Saddle point (no extremum) |\n| $(a, a)$ | $6a$ | $-3a$ | $6a$ | $27a^2 > 0$ | Local min if $a > 0$; Local max if $a < 0$ |\n\n**Step 4: Evaluate the extreme value at $(a, a)$**\n$$f(a, a) = a^3 + a^3 - 3a^3 = -a^3$$\n- If $a > 0$: $r = 6a > 0$, so $f$ has a **local minimum** at $(a, a)$ with value $-a^3$.\n- If $a < 0$: $r = 6a < 0$, so $f$ has a **local maximum** at $(a, a)$ with value $-a^3$.\n- (If $a = 0$, $f(x, y) = x^3 + y^3$ has no extremum at $(0, 0)$.)\n\n**Final Answer:** Saddle point at $(0, 0)$; local minimum $-a^3$ at $(a, a)$ for $a > 0$ (or local maximum $-a^3$ at $(a, a)$ for $a < 0$).",
+          "commonMistakes": "Evaluate $rt - s^2$ at both $(0, 0)$ (saddle) and $(a, a)$, and distinguish $a > 0$ (local min) vs $a < 0$ (local max)."
+        },
+        {
+          "qNo": "Q4",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Arc Length of Curves",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the length of the arc of the curve $y = \\log(\\sec x)$ from $x = 0$ to $x = 3$. *(Note: `3` is printed across the line break for $\\frac{\\pi}{3}$.)*",
+          "solutionMarkdown": "> **Note on Question Paper Typo:** The curve $y = \\ln(\\sec x)$ has a vertical asymptote at $x = \\frac{\\pi}{2} \\approx 1.5708$ and is undefined over $\\mathbb{R}$ where $\\sec x < 0$ (including near $x = 3$). The printed upper limit `3` is a line-break truncation of **$\\frac{\\pi}{3}$**, solved below.\n\n**Step 1: Compute $\\frac{dy}{dx}$ and simplify $\\sqrt{1 + (dy/dx)^2}$**\nGiven $y = \\ln(\\sec x)$ for $x \\in [0, \\frac{\\pi}{3}]$:\n$$\\frac{dy}{dx} = \\frac{\\sec x \\tan x}{\\sec x} = \\tan x$$\n$$\\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2} = \\sqrt{1 + \\tan^2 x} = \\sec x \\quad \\left(\\text{since } \\sec x > 0 \\text{ on } \\left[0, \\frac{\\pi}{3}\\right]\\right)$$\n\n**Step 2: Integrate from $x = 0$ to $x = \\frac{\\pi}{3}$**\n$$s = \\int_0^{\\pi/3} \\sec x\\,dx = \\left[\\ln(\\sec x + \\tan x)\\right]_0^{\\pi/3}$$\n$$s = \\ln\\left(\\sec\\frac{\\pi}{3} + \\tan\\frac{\\pi}{3}\\right) - \\ln(\\sec 0 + \\tan 0) = \\ln(2 + \\sqrt{3}) - \\ln(1) = \\ln(2 + \\sqrt{3})$$\n\n**Final Answer:** $s = \\ln(2 + \\sqrt{3})$ units (for the intended upper limit $x = \\frac{\\pi}{3}$).",
+          "commonMistakes": "Recognize that $\\ln(\\sec x)$ blows up at $x = \\pi/2$, so $x = 3$ is physically/mathematically invalid and represents a truncated $\\pi/3$."
+        },
+        {
+          "qNo": "Q5",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Multivariable Limits",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\lim_{(x,y) \\to (0,0)} \\frac{x^2 y}{x^4 + y^2}$.",
+          "solutionMarkdown": "**Step 1: Check the form at $(0, 0)$**\nDirect substitution gives the indeterminate form $\\frac{0}{0}$. We test limits along different paths approaching $(0, 0)$.\n\n**Step 2: Approach along straight lines $y = mx$**\nFor any real slope $m$:\n$$\\lim_{x \\to 0} \\frac{x^2(mx)}{x^4 + (mx)^2} = \\lim_{x \\to 0} \\frac{m x^3}{x^2(x^2 + m^2)} = \\lim_{x \\to 0} \\frac{mx}{x^2 + m^2}$$\n- If $m \\neq 0$, the limit is $\\frac{0}{m^2} = 0$.\n- Along the coordinate axes ($y = 0$ or $x = 0$), the function is identically $0$, so the limit is also $0$.\n\n**Step 3: Approach along the parabolic path $y = x^2$**\n$$\\lim_{x \\to 0} \\frac{x^2(x^2)}{x^4 + (x^2)^2} = \\lim_{x \\to 0} \\frac{x^4}{2x^4} = \\frac{1}{2}$$\n\n**Step 4: Conclude**\nSince the limit along $y = mx$ is $0$ while along $y = x^2$ it is $\\frac{1}{2} \\neq 0$, the limit depends on the path of approach.\n\n**Final Answer:** The limit does not exist.",
+          "commonMistakes": "Test the parabolic path $y = x^2$ in addition to lines $y = mx$; finding $0$ along $y = mx$ alone is insufficient."
+        }
+      ]
+    },
+    {
+      "clusterId": "calculus_c6",
+      "representativeDriveId": "1FXhHltdN-hp5hJlCLBygsQPorut4cj3r",
+      "driveIds": [
+        "1FXhHltdN-hp5hJlCLBygsQPorut4cj3r"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Backlog",
+      "courseTitle": "Calculus (Nov 2025)",
+      "courseCode": "0707220201",
+      "examDate": "2025-11-24",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Short answer type questions. All questions are compulsory.",
+          "totalMarks": 9
+        },
+        {
+          "name": "Section - B",
+          "rule": "Long answer type questions. All questions are compulsory.",
+          "totalMarks": 36
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Multivariable Limits",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\lim_{(x,y) \\to (1,2)} \\frac{3x^2 y}{x^2 + y^2 + 5}$.",
+          "solutionMarkdown": "**Step 1: Check continuity at $(1, 2)$**\nThe denominator $x^2 + y^2 + 5$ evaluated at $(1, 2)$ is $1^2 + 2^2 + 5 = 10 \\neq 0$, so the rational function is continuous at $(1, 2)$.\n\n**Step 2: Direct substitution**\n$$\\lim_{(x,y) \\to (1,2)} \\frac{3x^2 y}{x^2 + y^2 + 5} = \\frac{3(1)^2(2)}{1^2 + 2^2 + 5} = \\frac{6}{10} = \\frac{3}{5}$$\n\n**Final Answer:** $\\frac{3}{5}$.",
+          "commonMistakes": "Do not search for path-dependence when the denominator is non-zero at the limit point—direct substitution applies immediately."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Differentiation Under Integral Sign",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\int_0^1 \\frac{x^\\alpha - 1}{\\log x}\\,dx, \\; \\alpha \\ge 0$.",
+          "solutionMarkdown": "**Step 1: Define $I(\\alpha)$ and differentiate wrt $\\alpha$**\nLet:\n$$I(\\alpha) = \\int_0^1 \\frac{x^\\alpha - 1}{\\ln x}\\,dx, \\qquad I(0) = \\int_0^1 0\\,dx = 0$$\nDifferentiating under the integral sign with respect to $\\alpha$:\n$$I'(\\alpha) = \\int_0^1 \\frac{\\partial}{\\partial \\alpha}\\left(\\frac{x^\\alpha - 1}{\\ln x}\\right)dx = \\int_0^1 \\frac{x^\\alpha \\ln x}{\\ln x}\\,dx = \\int_0^1 x^\\alpha\\,dx$$\n\n**Step 2: Evaluate the integral and integrate wrt $\\alpha$**\n$$I'(\\alpha) = \\left[\\frac{x^{\\alpha + 1}}{\\alpha + 1}\\right]_0^1 = \\frac{1}{\\alpha + 1}$$\nIntegrating with respect to $\\alpha$:\n$$I(\\alpha) = \\ln(\\alpha + 1) + C$$\n\n**Step 3: Determine $C$**\nUsing $I(0) = 0$: $\\ln(1) + C = 0 \\implies C = 0$.\n\n**Final Answer:** $\\ln(\\alpha + 1)$.",
+          "commonMistakes": "Differentiate wrt the parameter $\\alpha$ (treating $x$ as constant, so $\\frac{\\partial}{\\partial\\alpha}(x^\\alpha) = x^\\alpha \\ln x$) rather than wrt $x$."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Higher-Order Linear ODEs",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Solve $(D^4 + 4D^2)y = 0$.",
+          "solutionMarkdown": "**Step 1: Solve the Auxiliary Equation**\n$$m^4 + 4m^2 = 0 \\implies m^2(m^2 + 4) = 0 \\implies m = 0, 0, \\pm 2i$$\n\n**Step 2: Write the General Solution**\n- Repeated root $m = 0, 0$ gives $C_1 + C_2 x$\n- Complex conjugate pair $m = 0 \\pm 2i$ gives $C_3 \\cos 2x + C_4 \\sin 2x$\n$$y = C_1 + C_2 x + C_3 \\cos 2x + C_4 \\sin 2x$$\n\n**Final Answer:** $y = C_1 + C_2 x + C_3 \\cos 2x + C_4 \\sin 2x$.",
+          "commonMistakes": "Remember $m^2 = 0$ yields two roots ($0, 0$), giving $C_1 + C_2 x$ rather than only $C_1$."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Partial Derivatives & Identities",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If $u = (1 - 2xy + y^2)^{-\\frac{1}{2}}$, then prove that $x \\frac{\\partial u}{\\partial x} - y \\frac{\\partial u}{\\partial y} = y^2 u^3$.",
+          "solutionMarkdown": "**Step 1: Compute $\\frac{\\partial u}{\\partial x}$ and $\\frac{\\partial u}{\\partial y}$**\nGiven $u = (1 - 2xy + y^2)^{-1/2}$:\n$$\\frac{\\partial u}{\\partial x} = -\\frac{1}{2}(1 - 2xy + y^2)^{-3/2}(-2y) = y(1 - 2xy + y^2)^{-3/2} = y u^3$$\n$$\\frac{\\partial u}{\\partial y} = -\\frac{1}{2}(1 - 2xy + y^2)^{-3/2}(-2x + 2y) = (x - y)(1 - 2xy + y^2)^{-3/2} = (x - y) u^3$$\n\n**Step 2: Form the required linear combination $x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y}$**\n$$x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = x(y u^3) - y((x - y) u^3)$$\n$$= (xy - xy + y^2)u^3 = y^2 u^3$$\n\n**Final Answer:** $x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = y^2 u^3$ (hence proved).",
+          "commonMistakes": "Factor $(1 - 2xy + y^2)^{-3/2}$ cleanly as $u^3$ right after computing $u_x$ and $u_y$ so the algebra simplifies immediately."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Maxima and Minima (Two Variables)",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Examine $f(x, y) = x^3 + y^3 - 3axy$ for maximum and minimum values.",
+          "solutionMarkdown": "**Step 1: Find first-order partial derivatives and critical points**\nGiven $f(x, y) = x^3 + y^3 - 3axy$:\n$$p = f_x = 3x^2 - 3ay, \\qquad q = f_y = 3y^2 - 3ax$$\nSetting $p = 0$ and $q = 0$ (assuming $a \\neq 0$):\n$$x^2 = ay \\implies y = \\frac{x^2}{a}, \\qquad y^2 = ax$$\nSubstituting $y = \\frac{x^2}{a}$ into $y^2 = ax$:\n$$\\frac{x^4}{a^2} = ax \\implies x(x^3 - a^3) = 0 \\implies x = 0 \\text{ or } x = a$$\n- For $x = 0$, $y = 0$ $\\implies (0, 0)$\n- For $x = a$, $y = a$ $\\implies (a, a)$\n\n**Step 2: Compute second-order partial derivatives**\n$$r = f_{xx} = 6x, \\qquad s = f_{xy} = -3a, \\qquad t = f_{yy} = 6y$$\n\n**Step 3: Classify each critical point using $rt - s^2$**\n\n| Critical Point | $r$ | $s$ | $t$ | $rt - s^2$ | Classification |\n|---|---|---|---|---|---|\n| $(0, 0)$ | $0$ | $-3a$ | $0$ | $-9a^2 < 0$ | Saddle point (no extremum) |\n| $(a, a)$ | $6a$ | $-3a$ | $6a$ | $27a^2 > 0$ | Local min if $a > 0$; Local max if $a < 0$ |\n\n**Step 4: Evaluate the extreme value at $(a, a)$**\n$$f(a, a) = a^3 + a^3 - 3a^3 = -a^3$$\n- If $a > 0$: $r = 6a > 0$, so $f$ has a **local minimum** at $(a, a)$ with value $-a^3$.\n- If $a < 0$: $r = 6a < 0$, so $f$ has a **local maximum** at $(a, a)$ with value $-a^3$.\n- (If $a = 0$, $f(x, y) = x^3 + y^3$ has no extremum at $(0, 0)$.)\n\n**Final Answer:** Saddle point at $(0, 0)$; local minimum $-a^3$ at $(a, a)$ for $a > 0$ (or local maximum $-a^3$ at $(a, a)$ for $a < 0$).",
+          "commonMistakes": "Verify both critical points $(0, 0)$ and $(a, a)$, and clearly state the dependence on the sign of $a$."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Beta and Gamma Functions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Evaluate $\\int_0^3 \\frac{x^{\\frac{3}{2}}}{\\sqrt{3 - x}}\\,dx \\cdot \\int_0^1 \\frac{dx}{\\sqrt{1 - x^{\\frac{1}{4}}}}$.",
+          "solutionMarkdown": "**Step 1: Evaluate the first integral $I_1 = \\int_0^3 x^{3/2}(3 - x)^{-1/2}\\,dx$**\nSubstitute $x = 3t$ ($dx = 3\\,dt$, limits $t = 0$ to $1$):\n$$I_1 = \\int_0^1 (3t)^{3/2}(3 - 3t)^{-1/2}(3\\,dt) = 3^{3/2 - 1/2 + 1}\\int_0^1 t^{3/2}(1 - t)^{-1/2}\\,dt = 9\\,B\\left(\\frac{5}{2}, \\frac{1}{2}\\right)$$\nConverting to Gamma functions:\n$$I_1 = 9\\,\\frac{\\Gamma\\left(\\frac{5}{2}\\right)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma(3)} = 9\\,\\frac{\\left(\\frac{3}{2}\\cdot\\frac{1}{2}\\sqrt{\\pi}\\right)\\sqrt{\\pi}}{2!} = 9 \\cdot \\frac{3\\pi}{8} = \\frac{27\\pi}{8}$$\n\n**Step 2: Evaluate the second integral $I_2 = \\int_0^1 (1 - x^{1/4})^{-1/2}\\,dx$**\nSubstitute $x^{1/4} = t \\implies x = t^4$, $dx = 4t^3\\,dt$ (limits $t = 0$ to $1$):\n$$I_2 = 4\\int_0^1 t^3 (1 - t)^{-1/2}\\,dt = 4\\,B\\left(4, \\frac{1}{2}\\right)$$\nConverting to Gamma functions:\n$$I_2 = 4\\,\\frac{\\Gamma(4)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma\\left(\\frac{9}{2}\\right)} = 4\\,\\frac{3!\\,\\sqrt{\\pi}}{\\frac{7}{2}\\cdot\\frac{5}{2}\\cdot\\frac{3}{2}\\cdot\\frac{1}{2}\\sqrt{\\pi}} = \\frac{4 \\cdot 6 \\cdot 16}{105} = \\frac{128}{35}$$\n\n**Step 3: Multiply $I_1 \\cdot I_2$**\n$$I_1 \\cdot I_2 = \\frac{27\\pi}{8} \\cdot \\frac{128}{35} = \\frac{27 \\cdot 16}{35}\\pi = \\frac{432\\pi}{35}$$\n\n**Final Answer:** $\\frac{432\\pi}{35}$.",
+          "commonMistakes": "Normalize the upper limit $[0, 3]$ to $[0, 1]$ using $x = 3t$ before matching the Beta function integral, and track all powers of $3$ from $(3-3t)^{-1/2}$ and $dx = 3\\,dt$."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Arc Length of Curves",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the length of the arc of the curve $y = e^x$ from the point $(0, 1)$ to $(1, e)$.",
+          "solutionMarkdown": "**Step 1: Recall the Cartesian arc length formula**\nFor a smooth curve $y = f(x)$ from $x = a$ to $x = b$:\n$$s = \\int_a^b \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}\\,dx$$\n\n**Step 2: Compute $\\frac{dy}{dx}$ and set up the integral**\nGiven $y = e^x$ from $(0, 1)$ to $(1, e)$, the limits are $x = 0$ to $x = 1$ and $\\frac{dy}{dx} = e^x$. Thus:\n$$s = \\int_0^1 \\sqrt{1 + e^{2x}}\\,dx$$\n\n**Step 3: Substitute $u = \\sqrt{1 + e^{2x}}$**\nSquaring both sides gives $u^2 = 1 + e^{2x}$, so $e^{2x} = u^2 - 1$. Differentiating gives:\n$$2u\\,du = 2e^{2x}\\,dx \\implies dx = \\frac{u\\,du}{e^{2x}} = \\frac{u\\,du}{u^2 - 1}$$\nChanging limits:\n- When $x = 0$: $u = \\sqrt{1 + e^0} = \\sqrt{2}$\n- When $x = 1$: $u = \\sqrt{1 + e^2}$\n\n**Step 4: Evaluate the transformed integral**\n$$s = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\frac{u^2}{u^2 - 1}\\,du = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\left(1 + \\frac{1}{u^2 - 1}\\right)du$$\n$$s = \\left[u + \\frac{1}{2}\\ln\\left|\\frac{u - 1}{u + 1}\\right|\\right]_{\\sqrt{2}}^{\\sqrt{1+e^2}}$$\nEvaluating at the limits:\n$$s = \\left(\\sqrt{1+e^2} - \\sqrt{2}\\right) + \\frac{1}{2}\\ln\\left(\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} \\cdot \\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\right)$$\nRationalizing denominators ($\\frac{\\sqrt{u^2}-1}{\\sqrt{u^2}+1} = \\frac{(\\sqrt{u^2}-1)^2}{u^2-1}$):\n$$\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} = \\frac{(\\sqrt{1+e^2}-1)^2}{e^2}, \\qquad \\frac{\\sqrt{2}+1}{\\sqrt{2}-1} = (\\sqrt{2}+1)^2$$\nTaking the half-logarithm simplifies the expression cleanly:\n$$s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right) \\approx 2.0035$$\n\n**Final Answer:** $s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right)$ (approx. $2.0035$ units).",
+          "commonMistakes": "Use $u = \\sqrt{1 + e^{2x}}$ and replace $dx = \\frac{u\\,du}{u^2 - 1}$ carefully."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Exact Differential Equations",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve the following exact differential equation: $(2xy \\cos(x^2) - 2xy + 1)dx + (\\sin(x^2) - x^2)dy = 0$.",
+          "solutionMarkdown": "**Step 1: Verify exactness**\nHere $M = 2xy\\cos(x^2) - 2xy + 1$ and $N = \\sin(x^2) - x^2$:\n$$\\frac{\\partial M}{\\partial y} = 2x\\cos(x^2) - 2x, \\qquad \\frac{\\partial N}{\\partial x} = 2x\\cos(x^2) - 2x$$\nSince $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$, the equation is exact.\n\n**Step 2: Integrate $M$ with respect to $x$ (treating $y$ as constant)**\n$$\\int M\\,dx = \\int \\left(2xy\\cos(x^2) - 2xy + 1\\right)dx = y\\sin(x^2) - x^2 y + x$$\n\n**Step 3: Check terms in $N$ free from $x$**\nBoth $\\sin(x^2)$ and $-x^2$ contain $x$, so there are $0$ terms in $N$ free from $x$.\n\n**Final Answer:** $y(\\sin(x^2) - x^2) + x = C$.",
+          "commonMistakes": "Note the arguments $\\cos(x^2)$ and $\\sin(x^2)$ carefully (not $\\cos x$ / $\\sin x$), and do not integrate $N$ wrt $y$ redundantly—only integrate terms of $N$ independent of $x$."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Legendre Linear Differential Equations",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve the following Legendre type of differential equation: $(2 + 3x)^2 \\frac{d^2 y}{dx^2} + 3(2 + 3x) \\frac{dy}{dx} - 36y = 3x^2 + 4x + 1$.",
+          "solutionMarkdown": "**Step 1: Apply Legendre's substitution $2 + 3x = e^t$**\nFor $2 + 3x > 0$, let $2 + 3x = e^t$, so $x = \\frac{e^t - 2}{3}$ and $\\theta = \\frac{d}{dt}$. Using the chain rule with scale factor $b = 3$:\n$$(2 + 3x)\\frac{dy}{dx} = 3\\theta y, \\qquad (2 + 3x)^2\\frac{d^2 y}{dx^2} = 3^2 \\theta(\\theta - 1)y = 9\\theta(\\theta - 1)y$$\nTransform the LHS:\n$$\\left[9\\theta(\\theta - 1) + 3(3\\theta) - 36\\right]y = 9(\\theta^2 - 4)y$$\nTransform the RHS:\n$$3\\left(\\frac{e^t - 2}{3}\\right)^2 + 4\\left(\\frac{e^t - 2}{3}\\right) + 1 = \\frac{1}{3}(e^{2t} - 4e^t + 4) + \\frac{4}{3}e^t - \\frac{8}{3} + 1 = \\frac{1}{3}e^{2t} - \\frac{1}{3}$$\nThus the transformed ODE is:\n$$(\\theta^2 - 4)y = \\frac{1}{27}(e^{2t} - 1)$$\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $m^2 - 4 = 0 \\implies m = 2, -2$.\n$$y_c = C_1 e^{2t} + C_2 e^{-2t} = C_1(2 + 3x)^2 + \\frac{C_2}{(2 + 3x)^2}$$\n\n**Step 3: Find the Particular Integral ($y_p$)**\n- For $\\frac{1}{27}e^{2t}$ (case of failure since $2^2 - 4 = 0$):\n$$\\text{PI}_1 = \\frac{1}{(\\theta - 2)(\\theta + 2)}\\left(\\frac{1}{27}e^{2t}\\right) = \\frac{1}{27}\\cdot\\frac{1}{2 + 2}\\cdot t e^{2t} = \\frac{1}{108}t e^{2t} = \\frac{1}{108}(2 + 3x)^2 \\ln(2 + 3x)$$\n- For $-\\frac{1}{27}e^{0t}$:\n$$\\text{PI}_2 = \\frac{-1}{27(0^2 - 4)} = \\frac{1}{108}$$\n\n**Step 4: Write the General Solution**\n$$y = C_1(2 + 3x)^2 + \\frac{C_2}{(2 + 3x)^2} + \\frac{1}{108}(2 + 3x)^2 \\ln(2 + 3x) + \\frac{1}{108}$$\n\n**Final Answer:** $y = C_1(2 + 3x)^2 + \\frac{C_2}{(2 + 3x)^2} + \\frac{1}{108}(2 + 3x)^2 \\ln(2 + 3x) + \\frac{1}{108}$.",
+          "commonMistakes": "Do not omit the inner coefficient $b = 3$ when converting $(2+3x)^n D^n$ into $3^n \\theta(\\theta-1)\\cdots(\\theta-n+1)$, and catch the resonance at $e^{2t}$ in the PI."
+        }
+      ]
+    },
+    {
+      "clusterId": "calculus_c7",
+      "representativeDriveId": "1Dm3xeO7N-FoWzMi94T-YlZhUc3OwkRg4",
+      "driveIds": [
+        "1Dm3xeO7N-FoWzMi94T-YlZhUc3OwkRg4"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Backlog",
+      "courseTitle": "Calculus (June 2026)",
+      "courseCode": "0707220201",
+      "examDate": "2026-06-08",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All questions are compulsory. (3 x 6 = 18 Marks)",
+          "totalMarks": 18
+        },
+        {
+          "name": "Section - B",
+          "rule": "All questions are compulsory. (3 x 9 = 27 Marks)",
+          "totalMarks": 27
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Partial Derivatives & Laplace Equation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If $u = z \\tan^{-1}\\left(\\frac{x}{y}\\right)$, find the value of $\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} + \\frac{\\partial^2 u}{\\partial z^2}$.",
+          "solutionMarkdown": "**Step 1: Compute first-order partial derivatives**\nGiven $u = z\\tan^{-1}\\left(\\frac{x}{y}\\right)$:\n$$\\frac{\\partial u}{\\partial x} = z \\cdot \\frac{1}{1 + (x/y)^2} \\cdot \\frac{1}{y} = \\frac{yz}{x^2 + y^2}$$\n$$\\frac{\\partial u}{\\partial y} = z \\cdot \\frac{1}{1 + (x/y)^2} \\cdot \\left(-\\frac{x}{y^2}\\right) = -\\frac{xz}{x^2 + y^2}$$\n$$\\frac{\\partial u}{\\partial z} = \\tan^{-1}\\left(\\frac{x}{y}\\right)$$\n\n**Step 2: Compute second-order partial derivatives**\n$$\\frac{\\partial^2 u}{\\partial x^2} = yz \\cdot \\frac{-(2x)}{(x^2 + y^2)^2} = -\\frac{2xyz}{(x^2 + y^2)^2}$$\n$$\\frac{\\partial^2 u}{\\partial y^2} = -xz \\cdot \\frac{-(2y)}{(x^2 + y^2)^2} = \\frac{2xyz}{(x^2 + y^2)^2}$$\n$$\\frac{\\partial^2 u}{\\partial z^2} = 0$$\n\n**Step 3: Sum all three second derivatives**\n$$\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} + \\frac{\\partial^2 u}{\\partial z^2} = -\\frac{2xyz}{(x^2+y^2)^2} + \\frac{2xyz}{(x^2+y^2)^2} + 0 = 0$$\n\n**Final Answer:** $0$.",
+          "commonMistakes": "Remember $\\frac{d}{du}(\\tan^{-1} u) = \\frac{1}{1+u^2}$ and multiply numerator and denominator by $y^2$ before differentiating a second time to avoid messy quotient algebra."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Reduction Formulae",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Evaluate the following integral by using reduction formulae: $\\int \\sin^4 x \\cos^4 x\\,dx$",
+          "solutionMarkdown": "**Step 1: State the reduction formula for $I_{m,n} = \\int \\sin^m x \\cos^n x\\,dx$**\nUsing integration by parts (or connecting $\\sin^{m-1} x \\cos^{n+1} x$):\n$$I_{m,n} = -\\frac{\\sin^{m-1} x \\cos^{n+1} x}{m + n} + \\frac{m - 1}{m + n} I_{m-2, n}$$\nAnd for $I_{0,n} = \\int \\cos^n x\\,dx$:\n$$I_{0,n} = \\frac{\\sin x \\cos^{n-1} x}{n} + \\frac{n - 1}{n} I_{0, n-2}$$\n\n**Step 2: Reduce $m$ from $4$ to $0$**\nFor $m = 4, n = 4$:\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} + \\frac{3}{8} I_{2,4}$$\nFor $m = 2, n = 4$:\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{1}{6} I_{0,4}$$\n\n**Step 3: Evaluate $I_{0,4} = \\int \\cos^4 x\\,dx$ by reduction**\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3}{4} I_{0,2}$$\n$$I_{0,2} = \\frac{\\sin x \\cos x}{2} + \\frac{1}{2}\\int 1\\,dx = \\frac{\\sin x \\cos x}{2} + \\frac{x}{2}$$\nThus:\n$$I_{0,4} = \\frac{\\sin x \\cos^3 x}{4} + \\frac{3\\sin x \\cos x}{8} + \\frac{3x}{8}$$\n\n**Step 4: Back-substitute to obtain $I_{4,4}$**\n$$I_{2,4} = -\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16}$$\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} + \\frac{3}{8}\\left(-\\frac{\\sin x \\cos^5 x}{6} + \\frac{\\sin x \\cos^3 x}{24} + \\frac{\\sin x \\cos x}{16} + \\frac{x}{16}\\right) + C$$\n$$I_{4,4} = -\\frac{\\sin^3 x \\cos^5 x}{8} - \\frac{\\sin x \\cos^5 x}{16} + \\frac{\\sin x \\cos^3 x}{64} + \\frac{3\\sin x \\cos x}{128} + \\frac{3}{128}x + C$$\n*(Equivalently, $\\frac{3}{128}x - \\frac{1}{128}\\sin 4x + \\frac{1}{1024}\\sin 8x + C$.)*\n\n**Final Answer:** $-\\frac{\\sin^3 x \\cos^5 x}{8} - \\frac{\\sin x \\cos^5 x}{16} + \\frac{\\sin x \\cos^3 x}{64} + \\frac{3\\sin x \\cos x}{128} + \\frac{3}{128}x + C$.",
+          "commonMistakes": "Do not use Wallis' definite-integral formula $\\frac{(m-1)!!(n-1)!!}{(m+n)!!}\\frac{\\pi}{2}$ here because this is an indefinite integral with no limits $[0, \\pi/2]$, and explicitly use reduction formulae as instructed."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Higher-Order Linear ODEs",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Solve the following non-homogeneous linear differential equation: $(D^6 - 64)y = e^x \\cosh 2x$, where $D = \\frac{d}{dx}$.",
+          "solutionMarkdown": "**Step 1: Solve the Auxiliary Equation for $y_c$**\n$$m^6 - 64 = 0 \\implies (m^3 - 8)(m^3 + 8) = 0$$\nFactoring each cubic:\n- $m^3 - 8 = (m - 2)(m^2 + 2m + 4) = 0 \\implies m = 2, \\; m = -1 \\pm i\\sqrt{3}$\n- $m^3 + 8 = (m + 2)(m^2 - 2m + 4) = 0 \\implies m = -2, \\; m = 1 \\pm i\\sqrt{3}$\n\nHence the complementary function is:\n$$y_c = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}\\left(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x\\right) + e^{x}\\left(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x\\right)$$\n\n**Step 2: Rewrite the RHS in exponential form**\n$$e^x \\cosh 2x = e^x \\left(\\frac{e^{2x} + e^{-2x}}{2}\\right) = \\frac{1}{2}e^{3x} + \\frac{1}{2}e^{-x}$$\n\n**Step 3: Compute the Particular Integral ($y_p$)**\nUsing $\\frac{1}{f(D)}e^{ax} = \\frac{1}{f(a)}e^{ax}$ when $f(a) \\neq 0$:\n- For $a = 3$: $3^6 - 64 = 729 - 64 = 665 \\neq 0$:\n$$\\text{PI}_1 = \\frac{1}{2(665)}e^{3x} = \\frac{e^{3x}}{1330}$$\n- For $a = -1$: $(-1)^6 - 64 = 1 - 64 = -63 \\neq 0$:\n$$\\text{PI}_2 = \\frac{1}{2(-63)}e^{-x} = -\\frac{e^{-x}}{126}$$\n\n**Step 4: Combine $y_c$ and $y_p$**\n$$y = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}\\left(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x\\right) + e^{x}\\left(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x\\right) + \\frac{e^{3x}}{1330} - \\frac{e^{-x}}{126}$$\n\n**Final Answer:** $y = C_1 e^{2x} + C_2 e^{-2x} + e^{-x}(C_3 \\cos\\sqrt{3}x + C_4 \\sin\\sqrt{3}x) + e^{x}(C_5 \\cos\\sqrt{3}x + C_6 \\sin\\sqrt{3}x) + \\frac{e^{3x}}{1330} - \\frac{e^{-x}}{126}$.",
+          "commonMistakes": "Do not forget the four complex roots $\\pm 1 \\pm i\\sqrt{3}$ of $m^6 - 64 = 0$ by writing only $m = \\pm 2$, and expand $\\cosh 2x = \\frac{e^{2x} + e^{-2x}}{2}$ before applying the $D$-operator."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - B",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Multivariable Calculus & Extrema",
+          "topic": "Two-Variable Taylor Series",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Expand the function $f(x, y) = e^x \\cos y$ near the point $\\left(1, \\frac{\\pi}{4}\\right)$ by using Taylor's theorem.",
+          "solutionMarkdown": "**Step 1: Recall Taylor's Theorem in two variables about $(a, b)$**\nLet $h = x - a$ and $k = y - b$, where $a = 1$ and $b = \\frac{\\pi}{4}$:\n$$f(x, y) = f(a, b) + \\left(h f_x + k f_y\\right)_{(a,b)} + \\frac{1}{2!}\\left(h^2 f_{xx} + 2hk f_{xy} + k^2 f_{yy}\\right)_{(a,b)} + \\frac{1}{3!}\\left(h^3 f_{xxx} + 3h^2 k f_{xxy} + 3h k^2 f_{xyy} + k^3 f_{yyy}\\right)_{(a,b)} + \\cdots$$\n\n**Step 2: Evaluate partial derivatives at $\\left(1, \\frac{\\pi}{4}\\right)$**\nNote that $\\cos\\frac{\\pi}{4} = \\sin\\frac{\\pi}{4} = \\frac{1}{\\sqrt{2}}$. Let $K = \\frac{e}{\\sqrt{2}}$.\n\n| Derivative | Expression | Value at $(1, \\pi/4)$ |\n|---|---|---|\n| $f$ | $e^x\\cos y$ | $K$ |\n| $f_x$ | $e^x\\cos y$ | $K$ |\n| $f_y$ | $-e^x\\sin y$ | $-K$ |\n| $f_{xx}$ | $e^x\\cos y$ | $K$ |\n| $f_{xy}$ | $-e^x\\sin y$ | $-K$ |\n| $f_{yy}$ | $-e^x\\cos y$ | $-K$ |\n| $f_{xxx}$ | $e^x\\cos y$ | $K$ |\n| $f_{xxy}$ | $-e^x\\sin y$ | $-K$ |\n| $f_{xyy}$ | $-e^x\\cos y$ | $-K$ |\n| $f_{yyy}$ | $e^x\\sin y$ | $K$ |\n\n**Step 3: Substitute into Taylor's series up to 3rd degree terms**\nWith $h = x - 1$ and $k = y - \\frac{\\pi}{4}$:\n$$f(x, y) = \\frac{e}{\\sqrt{2}}\\left[1 + \\left((x-1) - \\left(y - \\frac{\\pi}{4}\\right)\\right) + \\frac{1}{2!}\\left((x-1)^2 - 2(x-1)\\left(y - \\frac{\\pi}{4}\\right) - \\left(y - \\frac{\\pi}{4}\\right)^2\\right) + \\frac{1}{3!}\\left((x-1)^3 - 3(x-1)^2\\left(y - \\frac{\\pi}{4}\\right) - 3(x-1)\\left(y - \\frac{\\pi}{4}\\right)^2 + \\left(y - \\frac{\\pi}{4}\\right)^3\\right) + \\cdots\\right]$$\n\n**Final Answer:** $f(x, y) = \\frac{e}{\\sqrt{2}}\\left[1 + (x-1) - \\left(y - \\frac{\\pi}{4}\\right) + \\frac{1}{2}\\left((x-1)^2 - 2(x-1)\\left(y - \\frac{\\pi}{4}\\right) - \\left(y - \\frac{\\pi}{4}\\right)^2\\right) + \\frac{1}{6}\\left((x-1)^3 - 3(x-1)^2\\left(y - \\frac{\\pi}{4}\\right) - 3(x-1)\\left(y - \\frac{\\pi}{4}\\right)^2 + \\left(y - \\frac{\\pi}{4}\\right)^3\\right) + \\cdots\\right]$.",
+          "commonMistakes": "Expand in powers of $(x - 1)$ and $(y - \\pi/4)$ rather than $x$ and $y$, and track signs carefully when differentiating $\\cos y$ and $\\sin y$."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - B",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+          "topic": "Arc Length of Curves",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Find the length of the arc of the curve $y = e^x$ from the point $(0, 1)$ to $(1, e)$.",
+          "solutionMarkdown": "**Step 1: Recall the Cartesian arc length formula**\nFor a smooth curve $y = f(x)$ from $x = a$ to $x = b$:\n$$s = \\int_a^b \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}\\,dx$$\n\n**Step 2: Compute $\\frac{dy}{dx}$ and set up the integral**\nGiven $y = e^x$ from $(0, 1)$ to $(1, e)$, the limits are $x = 0$ to $x = 1$ and $\\frac{dy}{dx} = e^x$. Thus:\n$$s = \\int_0^1 \\sqrt{1 + e^{2x}}\\,dx$$\n\n**Step 3: Substitute $u = \\sqrt{1 + e^{2x}}$**\nSquaring both sides gives $u^2 = 1 + e^{2x}$, so $e^{2x} = u^2 - 1$. Differentiating gives:\n$$2u\\,du = 2e^{2x}\\,dx \\implies dx = \\frac{u\\,du}{e^{2x}} = \\frac{u\\,du}{u^2 - 1}$$\nChanging limits:\n- When $x = 0$: $u = \\sqrt{1 + e^0} = \\sqrt{2}$\n- When $x = 1$: $u = \\sqrt{1 + e^2}$\n\n**Step 4: Evaluate the transformed integral**\n$$s = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\frac{u^2}{u^2 - 1}\\,du = \\int_{\\sqrt{2}}^{\\sqrt{1+e^2}} \\left(1 + \\frac{1}{u^2 - 1}\\right)du$$\n$$s = \\left[u + \\frac{1}{2}\\ln\\left|\\frac{u - 1}{u + 1}\\right|\\right]_{\\sqrt{2}}^{\\sqrt{1+e^2}}$$\nEvaluating at the limits:\n$$s = \\left(\\sqrt{1+e^2} - \\sqrt{2}\\right) + \\frac{1}{2}\\ln\\left(\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} \\cdot \\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\right)$$\nRationalizing denominators ($\\frac{\\sqrt{u^2}-1}{\\sqrt{u^2}+1} = \\frac{(\\sqrt{u^2}-1)^2}{u^2-1}$):\n$$\\frac{\\sqrt{1+e^2}-1}{\\sqrt{1+e^2}+1} = \\frac{(\\sqrt{1+e^2}-1)^2}{e^2}, \\qquad \\frac{\\sqrt{2}+1}{\\sqrt{2}-1} = (\\sqrt{2}+1)^2$$\nTaking the half-logarithm simplifies the expression cleanly:\n$$s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right) \\approx 2.0035$$\n\n**Final Answer:** $s = \\sqrt{1+e^2} - \\sqrt{2} + \\ln\\left(\\frac{(\\sqrt{1+e^2} - 1)(\\sqrt{2} + 1)}{e}\\right)$ (approx. $2.0035$ units).",
+          "commonMistakes": "Do not attempt to substitute $u = e^x$ without including $dx = du / u$; use $u = \\sqrt{1 + e^{2x}}$ so the integral simplifies to $\\int \\frac{u^2}{u^2 - 1}\\,du$."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Ordinary Differential Equations",
+          "topic": "Cauchy-Euler Differential Equations",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Solve the following Cauchy linear differential equation: $(x^2 D^2 + xD - 1)y = \\frac{x^3}{1 + x^2}$, where $D = \\frac{d}{dx}$.",
+          "solutionMarkdown": "**Step 1: Transform the Cauchy-Euler equation using $x = e^t$**\nLet $x = e^t$ so $t = \\ln x$ (for $x > 0$), and let $\\theta = \\frac{d}{dt}$. Then:\n$$xD = \\theta, \\qquad x^2 D^2 = \\theta(\\theta - 1)$$\nSubstituting into the ODE:\n$$\\left[\\theta(\\theta - 1) + \\theta - 1\\right]y = \\frac{e^{3t}}{1 + e^{2t}} \\implies (\\theta^2 - 1)y = \\frac{e^{3t}}{1 + e^{2t}}$$\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $m^2 - 1 = 0 \\implies m = 1, -1$.\n$$y_c = C_1 e^t + C_2 e^{-t} = C_1 x + \\frac{C_2}{x}$$\n\n**Step 3: Find the Particular Integral ($y_p$) by operator partial fractions**\n$$y_p = \\frac{1}{\\theta^2 - 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = \\frac{1}{2}\\left(\\frac{1}{\\theta - 1} - \\frac{1}{\\theta + 1}\\right)\\frac{e^{3t}}{1 + e^{2t}}$$\nRecall $\\frac{1}{\\theta - a} f(t) = e^{at} \\int e^{-at} f(t)\\,dt$:\n\n1. First part:\n$$\\frac{1}{\\theta - 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = e^t \\int \\frac{e^{2t}}{1 + e^{2t}}\\,dt = \\frac{1}{2}e^t \\ln(1 + e^{2t}) = \\frac{x}{2}\\ln(1 + x^2)$$\n\n2. Second part (put $u = e^t = x$, $du = e^t\\,dt$):\n$$\\frac{1}{\\theta + 1}\\left(\\frac{e^{3t}}{1 + e^{2t}}\\right) = e^{-t} \\int \\frac{e^{4t}}{1 + e^{2t}}\\,dt = e^{-t} \\int \\frac{u^3}{1 + u^2}\\,du$$\n$$= e^{-t} \\int \\left(u - \\frac{u}{1 + u^2}\\right)du = e^{-t}\\left(\\frac{u^2}{2} - \\frac{1}{2}\\ln(1 + u^2)\\right) = \\frac{x}{2} - \\frac{1}{2x}\\ln(1 + x^2)$$\n\n**Step 4: Combine to get $y_p$ and the General Solution**\n$$y_p = \\frac{1}{2}\\left[\\frac{x}{2}\\ln(1 + x^2) - \\frac{x}{2} + \\frac{1}{2x}\\ln(1 + x^2)\\right] = \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2) - \\frac{x}{4}$$\nSince $-\\frac{x}{4}$ can be absorbed into $C_1 x$ (or kept explicitly), the general solution is:\n$$y = C_1 x + \\frac{C_2}{x} + \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2) - \\frac{x}{4}$$\n\n**Final Answer:** $y = C_1 x + \\frac{C_2}{x} + \\frac{1}{4}\\left(x + \\frac{1}{x}\\right)\\ln(1 + x^2)$ (absorbing $-\\frac{x}{4}$ into $C_1 x$).",
+          "commonMistakes": "Remember $x^2 D^2 = \\theta(\\theta - 1)$, not $\\theta^2$, and split $\\frac{1}{\\theta^2 - 1} = \\frac{1}{2}\\left(\\frac{1}{\\theta - 1} - \\frac{1}{\\theta + 1}\\right)$ before integrating."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "calculus_v1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Multivariable Limits",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Examine whether $\\lim_{(x, y) \\to (0, 0)} \\frac{x^3 y}{x^6 + y^2}$ exists, and justify your answer.",
+      "solutionMarkdown": "**Step 1: Approach $(0, 0)$ along straight lines $y = mx$**\nFor any slope $m \\in \\mathbb{R}$ ($m \\neq 0$):\n$$\\lim_{x \\to 0} \\frac{x^3(mx)}{x^6 + (mx)^2} = \\lim_{x \\to 0} \\frac{m x^4}{x^2(x^4 + m^2)} = \\lim_{x \\to 0} \\frac{m x^2}{x^4 + m^2} = 0$$\nAlong $x = 0$ or $y = 0$, the expression is identically $0$.\n\n**Step 2: Approach $(0, 0)$ along the cubic curve $y = x^3$**\n$$\\lim_{x \\to 0} \\frac{x^3(x^3)}{x^6 + (x^3)^2} = \\lim_{x \\to 0} \\frac{x^6}{2x^6} = \\frac{1}{2}$$\n\n**Step 3: Compare path limits**\nSince $0 \\neq \\frac{1}{2}$, the limit depends on the path of approach.\n\n**Final Answer:** The limit does not exist.",
+      "commonMistakes": "Match the denominator degrees by testing $y = x^3$ (not $y = x^2$, which gives $0$ here because $x^6$ dominates $x^4$)."
+    },
+    {
+      "id": "calculus_v2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Differentiation Under Integral Sign",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Evaluate $\\int_0^\\infty \\frac{e^{-ax} - e^{-bx}}{x}\\,dx$ (where $a, b > 0$) by using differentiation under the integral sign.",
+      "solutionMarkdown": "**Step 1: Define $I(a)$ keeping $b > 0$ fixed**\nLet:\n$$I(a) = \\int_0^\\infty \\frac{e^{-ax} - e^{-bx}}{x}\\,dx, \\qquad I(b) = 0$$\n\n**Step 2: Differentiate with respect to $a$**\n$$I'(a) = \\int_0^\\infty \\frac{-x e^{-ax}}{x}\\,dx = -\\int_0^\\infty e^{-ax}\\,dx = -\\left[\\frac{e^{-ax}}{-a}\\right]_0^\\infty = -\\frac{1}{a}$$\n\n**Step 3: Integrate and apply $I(b) = 0$**\n$$I(a) = -\\ln a + C$$\nAt $a = b$: $0 = -\\ln b + C \\implies C = \\ln b$. Hence:\n$$I(a) = \\ln b - \\ln a = \\ln\\left(\\frac{b}{a}\\right)$$\n\n**Final Answer:** $\\ln\\left(\\frac{b}{a}\\right)$.",
+      "commonMistakes": "Differentiate with respect to $a$ (leaving $b$ constant) and use $I(b) = 0$ to fix $C$, rather than setting $a = 0$ where the integral diverges."
+    },
+    {
+      "id": "calculus_v3",
+      "unit": "Unit 4: Ordinary Differential Equations",
+      "topic": "Legendre Linear Differential Equations",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Solve the Legendre linear differential equation: $(1 + 2x)^2 \\frac{d^2 y}{dx^2} - 6(1 + 2x)\\frac{dy}{dx} + 16y = 8(1 + 2x)^2$.",
+      "solutionMarkdown": "**Step 1: Substitute $1 + 2x = e^t$**\nFor $1 + 2x > 0$, put $1 + 2x = e^t$ ($t = \\ln(1 + 2x)$) and $\\theta = \\frac{d}{dt}$. With $b = 2$:\n$$(1 + 2x)D = 2\\theta, \\qquad (1 + 2x)^2 D^2 = 4\\theta(\\theta - 1)$$\nThe ODE transforms to:\n$$\\left[4\\theta(\\theta - 1) - 6(2\\theta) + 16\\right]y = 8e^{2t}$$\n$$4(\\theta^2 - 4\\theta + 4)y = 8e^{2t} \\implies (\\theta - 2)^2 y = 2e^{2t}$$\n\n**Step 2: Find the Complementary Function ($y_c$)**\nAuxiliary equation: $(m - 2)^2 = 0 \\implies m = 2, 2$.\n$$y_c = (C_1 + C_2 t)e^{2t} = \\left[C_1 + C_2 \\ln(1 + 2x)\\right](1 + 2x)^2$$\n\n**Step 3: Find the Particular Integral ($y_p$)**\nSince $a = 2$ is a double root of the auxiliary equation:\n$$y_p = \\frac{1}{(\\theta - 2)^2}(2e^{2t}) = 2 \\cdot \\frac{t^2}{2!}e^{2t} = t^2 e^{2t} = (1 + 2x)^2 \\left[\\ln(1 + 2x)\\right]^2$$\n\n**Step 4: Write the General Solution**\n$$y = \\left[C_1 + C_2 \\ln(1 + 2x) + (\\ln(1 + 2x))^2\\right](1 + 2x)^2$$\n\n**Final Answer:** $y = \\left[C_1 + C_2\\ln(1 + 2x) + \\{\\ln(1 + 2x)\\}^2\\right](1 + 2x)^2$.",
+      "commonMistakes": "Include the factor $2^2 = 4$ in $(1+2x)^2 D^2 = 4\\theta(\\theta - 1)$ and $2$ in $(1+2x)D = 2\\theta$; omitting them gives the wrong roots."
+    },
+    {
+      "id": "calculus_v4",
+      "unit": "Unit 1: Single-Variable Differential Calculus",
+      "topic": "Successive Differentiation",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Find the $n$th derivative $y_n$ of $y = \\frac{x^2}{(x - 1)(x - 2)(x - 3)}$.",
+      "solutionMarkdown": "**Step 1: Check degree and resolve into partial fractions**\nSince $\\deg(\\text{num}) = 2 < \\deg(\\text{den}) = 3$, the fraction is proper:\n$$\\frac{x^2}{(x - 1)(x - 2)(x - 3)} = \\frac{A}{x - 1} + \\frac{B}{x - 2} + \\frac{C}{x - 3}$$\nUsing the cover-up method:\n- $A = \\frac{1^2}{(1 - 2)(1 - 3)} = \\frac{1}{2}$\n- $B = \\frac{2^2}{(2 - 1)(2 - 3)} = -4$\n- $C = \\frac{3^2}{(3 - 1)(3 - 2)} = \\frac{9}{2}$\nThus:\n$$y = \\frac{1}{2(x - 1)} - \\frac{4}{x - 2} + \\frac{9}{2(x - 3)}$$\n\n**Step 2: Differentiate $n$ times**\nUsing $\\frac{d^n}{dx^n}(x - a)^{-1} = \\frac{(-1)^n n!}{(x - a)^{n+1}}$:\n$$y_n = (-1)^n n! \\left[\\frac{1}{2(x - 1)^{n+1}} - \\frac{4}{(x - 2)^{n+1}} + \\frac{9}{2(x - 3)^{n+1}}\\right]$$\n\n**Final Answer:** $y_n = \\frac{(-1)^n n!}{2}\\left[\\frac{1}{(x - 1)^{n+1}} - \\frac{8}{(x - 2)^{n+1}} + \\frac{9}{(x - 3)^{n+1}}\\right]$.",
+      "commonMistakes": "Double check signs in the cover-up evaluation: at $x = 2$, $(2 - 1)(2 - 3) = -1$ makes $B = -4$, not $+4$."
+    },
+    {
+      "id": "calculus_v5",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Beta and Gamma Functions",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Evaluate $\\int_0^1 \\frac{dx}{\\sqrt{1 - x^3}} \\times \\int_0^1 \\frac{x\\,dx}{\\sqrt{1 - x^3}}$ using Beta and Gamma functions.",
+      "solutionMarkdown": "**Step 1: Transform both integrals using $x^3 = t$**\nLet $x^3 = t$, so $x = t^{1/3}$ and $dx = \\frac{1}{3}t^{-2/3}\\,dt$ (limits remain $0$ to $1$).\n\n**Step 2: Write each integral as a Beta function**\n$$I_1 = \\int_0^1 (1 - x^3)^{-1/2}\\,dx = \\frac{1}{3}\\int_0^1 t^{-2/3}(1 - t)^{-1/2}\\,dt = \\frac{1}{3}B\\left(\\frac{1}{3}, \\frac{1}{2}\\right) = \\frac{1}{3}\\frac{\\Gamma\\left(\\frac{1}{3}\\right)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma\\left(\\frac{5}{6}\\right)}$$\n$$I_2 = \\int_0^1 x(1 - x^3)^{-1/2}\\,dx = \\frac{1}{3}\\int_0^1 t^{-1/3}(1 - t)^{-1/2}\\,dt = \\frac{1}{3}B\\left(\\frac{2}{3}, \\frac{1}{2}\\right) = \\frac{1}{3}\\frac{\\Gamma\\left(\\frac{2}{3}\\right)\\Gamma\\left(\\frac{1}{2}\\right)}{\\Gamma\\left(\\frac{7}{6}\\right)}$$\n\n**Step 3: Multiply and simplify with Euler's Reflection Formula**\nNote that $\\Gamma\\left(\\frac{7}{6}\\right) = \\frac{1}{6}\\Gamma\\left(\\frac{1}{6}\\right)$ and $\\Gamma\\left(\\frac{1}{2}\\right) = \\sqrt{\\pi}$:\n$$I_1 \\times I_2 = \\frac{1}{9} \\cdot \\frac{\\pi \\left[\\Gamma\\left(\\frac{1}{3}\\right)\\Gamma\\left(\\frac{2}{3}\\right)\\right]}{\\frac{1}{6}\\left[\\Gamma\\left(\\frac{5}{6}\\right)\\Gamma\\left(\\frac{1}{6}\\right)\\right]}$$\nApply $\\Gamma(z)\\Gamma(1 - z) = \\frac{\\pi}{\\sin(\\pi z)}$:\n- $\\Gamma\\left(\\frac{1}{3}\\right)\\Gamma\\left(\\frac{2}{3}\\right) = \\frac{\\pi}{\\sin(\\pi/3)} = \\frac{2\\pi}{\\sqrt{3}}$\n- $\\Gamma\\left(\\frac{1}{6}\\right)\\Gamma\\left(\\frac{5}{6}\\right) = \\frac{\\pi}{\\sin(\\pi/6)} = 2\\pi$\n\nSubstituting:\n$$I_1 \\times I_2 = \\frac{6}{9} \\cdot \\frac{\\pi \\cdot (2\\pi / \\sqrt{3})}{2\\pi} = \\frac{2}{3} \\cdot \\frac{\\pi}{\\sqrt{3}} = \\frac{2\\pi}{3\\sqrt{3}}$$\n\n**Final Answer:** $\\frac{2\\pi}{3\\sqrt{3}}$ (or $\\frac{2\\sqrt{3}\\pi}{9}$).",
+      "commonMistakes": "Use $\\Gamma\\left(\\frac{7}{6}\\right) = \\frac{1}{6}\\Gamma\\left(\\frac{1}{6}\\right)$ so the denominator pairs $\\Gamma(1/6)\\Gamma(5/6)$ via Euler's reflection formula."
+    },
+    {
+      "id": "calculus_v6",
+      "unit": "Unit 5: Complex Differentiation & Contour Integration",
+      "topic": "Cauchy's Integral Formula",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Evaluate $\\oint_C \\frac{z^2 + 1}{z(z - 1)(z + 2)}\\,dz$ using Cauchy's Integral Formula, where $C$ is the positively oriented circle $|z| = \\frac{3}{2}$.",
+      "solutionMarkdown": "**Step 1: Identify poles inside $C: |z| = \\frac{3}{2}$**\nThe poles are $z = 0, 1, -2$:\n- $z = 0$: $|0| = 0 < \\frac{3}{2}$ (inside $C$)\n- $z = 1$: $|1| = 1 < \\frac{3}{2}$ (inside $C$)\n- $z = -2$: $|-2| = 2 > \\frac{3}{2}$ (outside $C$)\n\n**Step 2: Decompose into partial fractions (or separate contours around $0$ and $1$)**\nLet $\\frac{z^2 + 1}{z(z - 1)(z + 2)} = \\frac{A}{z} + \\frac{B}{z - 1} + \\frac{C_0}{z + 2}$:\n- $A = \\left.\\frac{z^2 + 1}{(z - 1)(z + 2)}\\right|_{z = 0} = \\frac{1}{(-1)(2)} = -\\frac{1}{2}$\n- $B = \\left.\\frac{z^2 + 1}{z(z + 2)}\\right|_{z = 1} = \\frac{2}{(1)(3)} = \\frac{2}{3}$\n- $C_0 = \\left.\\frac{z^2 + 1}{z(z - 1)}\\right|_{z = -2} = \\frac{5}{(-2)(-3)} = \\frac{5}{6}$\n\n**Step 3: Apply Cauchy's Integral Formula and Cauchy's Theorem**\n$$\\oint_C \\frac{z^2 + 1}{z(z - 1)(z + 2)}\\,dz = -\\frac{1}{2}\\oint_C \\frac{dz}{z} + \\frac{2}{3}\\oint_C \\frac{dz}{z - 1} + \\frac{5}{6}\\oint_C \\frac{dz}{z + 2}$$\n- By Cauchy's Integral Formula, $\\oint_C \\frac{dz}{z} = 2\\pi i$ and $\\oint_C \\frac{dz}{z - 1} = 2\\pi i$.\n- By Cauchy's Theorem, $\\oint_C \\frac{dz}{z + 2} = 0$ because $z = -2$ lies outside $C$.\n\nSumming:\n$$\\oint_C \\frac{z^2 + 1}{z(z - 1)(z + 2)}\\,dz = -\\frac{1}{2}(2\\pi i) + \\frac{2}{3}(2\\pi i) + 0 = \\left(-1 + \\frac{4}{3}\\right)\\pi i = \\frac{\\pi i}{3}$$\n\n**Final Answer:** $\\frac{\\pi i}{3}$.",
+      "commonMistakes": "Check $|-2| = 2 > \\frac{3}{2}$ before summing poles; the pole at $z = -2$ lies outside $|z| = 3/2$ and contributes $0$."
+    }
+  ]
+}

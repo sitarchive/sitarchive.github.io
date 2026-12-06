@@ -1,0 +1,125 @@
+{
+  "driveId": "1wDYiRcKfGzexdfZZcEGGMMabVAv6Qwli",
+  "clusterId": "probability-and-random-processes_c2",
+  "subjectSlug": "probability-and-random-processes",
+  "subjectTitle": "Probability and Random Processes",
+  "courseTitle": "Probability and Random Processes",
+  "courseCode": "0707220301",
+  "examType": "End-Sem",
+  "examDate": "2025-11-24",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary. Use of calculators is allowed, however sharing of the calculators is not allowed during the exam.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Probability & Bayes' Theorem",
+      "topic": "Independent Events Probability",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "$A$ can hit a target $3$ times in $5$ shots, $B$ $2$ times in $5$ shots and $C$ $3$ times in $4$ shots. All of them fire one shot each simultaneously at the target. Determine the probability that $2$ shots hit the target.",
+      "solutionMarkdown": "Let $A, B, C$ denote the independent events that shooters $A, B, C$ hit the target:\n- $P(A) = \\frac{3}{5} \\implies P(\\bar{A}) = \\frac{2}{5}$\n- $P(B) = \\frac{2}{5} \\implies P(\\bar{B}) = \\frac{3}{5}$\n- $P(C) = \\frac{3}{4} \\implies P(\\bar{C}) = \\frac{1}{4}$\n\nExactly $2$ shots hit the target in three mutually exclusive ways:\n$$P(\\text{exactly 2 hits}) = P(A)P(B)P(\\bar{C}) + P(A)P(\\bar{B})P(C) + P(\\bar{A})P(B)P(C)$$\n$$= \\left(\\frac{3}{5}\\cdot\\frac{2}{5}\\cdot\\frac{1}{4}\\right) + \\left(\\frac{3}{5}\\cdot\\frac{3}{5}\\cdot\\frac{3}{4}\\right) + \\left(\\frac{2}{5}\\cdot\\frac{2}{5}\\cdot\\frac{3}{4}\\right)$$\n$$= \\frac{6 + 27 + 12}{100} = \\frac{45}{100} = \\frac{9}{20} = 0.45$$\n\n**Final Answer:** $P(\\text{2 shots hit}) = \\frac{9}{20} = 0.45$.",
+      "commonMistakes": "Include all three combinations where exactly two hit and the third misses (AB C', A B' C, A' BC), not just one pair."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Probability & Bayes' Theorem",
+      "topic": "Bayes' Theorem Three Urns",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Three urns contain $6$ red, $4$ black; $4$ red, $6$ black; and $5$ red, $5$ black balls respectively. One of the urns is selected at random and a ball is drawn from it. If the ball drawn is red, find the probability that it is from the first urn.",
+      "solutionMarkdown": "Let $U_1, U_2, U_3$ denote selecting Urn 1, Urn 2, Urn 3, and $R$ denote drawing a red ball.\n- **Equal priors:** $P(U_1) = P(U_2) = P(U_3) = \\frac{1}{3}$\n- **Conditional probabilities of drawing Red:**\n  - $P(R \\mid U_1) = \\frac{6}{6+4} = \\frac{6}{10} = 0.6$\n  - $P(R \\mid U_2) = \\frac{4}{4+6} = \\frac{4}{10} = 0.4$\n  - $P(R \\mid U_3) = \\frac{5}{5+5} = \\frac{5}{10} = 0.5$\n\n### 1. Total Probability of Drawing Red\n$$P(R) = \\sum_{i=1}^3 P(U_i)P(R \\mid U_i) = \\frac{1}{3}\\left(\\frac{6}{10} + \\frac{4}{10} + \\frac{5}{10}\\right) = \\frac{1}{3}\\cdot\\frac{15}{10} = \\frac{1}{2}$$\n\n### 2. Bayes' Theorem for $P(U_1 \\mid R)$\n$$P(U_1 \\mid R) = \\frac{P(U_1)P(R \\mid U_1)}{P(R)} = \\frac{\\frac{1}{3} \\cdot \\frac{6}{10}}{\\frac{1}{2}} = \\frac{6/30}{1/2} = \\frac{2}{5} = 0.4$$\n\n**Final Answer:** $P(U_1 \\mid R) = \\frac{2}{5} = 0.4$.",
+      "commonMistakes": "Remember to multiply by the urn selection priors P(Ui) = 1/3 in both the numerator and denominator (here they cancel cleanly because all 3 urns are equally likely and hold 10 balls each)."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Probability Distributions",
+      "topic": "Binomial Distribution Pass Probability",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "The overall percentage of failures in a certain examination is $20$. If six candidates appear in the examination, what is the probability that at least five candidates pass the examination.",
+      "solutionMarkdown": "Let $X$ be the number of candidates who **pass** out of $n = 6$ trials.\n- Failure probability $q = 0.20 \\implies$ Pass probability $p = 1 - 0.20 = 0.80$.\n- $X \\sim \\text{Binomial}(n = 6,\\, p = 0.80)$, with PMF $P(X = k) = \\binom{6}{k}(0.8)^k(0.2)^{6-k}$.\n\nFor at least five candidates to pass ($X \\ge 5$):\n$$P(X \\ge 5) = P(X = 5) + P(X = 6)$$\n- $P(X = 5) = \\binom{6}{5}(0.8)^5(0.2)^1 = 6 \\times 0.32768 \\times 0.2 = 0.393216$\n- $P(X = 6) = \\binom{6}{6}(0.8)^6(0.2)^0 = 1 \\times 0.262144 = 0.262144$\n\n$$P(X \\ge 5) = 0.393216 + 0.262144 = 0.65536 = \\frac{2048}{3125}$$\n\n**Final Answer:** $P(X \\ge 5) = 0.65536$ (or $\\frac{2048}{3125}$).",
+      "commonMistakes": "Use p = 0.80 for passing (since 20% fail) and add both k = 5 and k = 6."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Probability Distributions",
+      "topic": "Poisson Approximation to Binomial",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "If the probability that an individual suffers a bad reaction from a certain injection is $0.001$, determine the probability that out of $2000$ individuals\na. Exactly $3$ individuals will suffer a bad reaction. (2 Marks)\nb. More than $2$ individuals will suffer a bad reaction. (4 Marks)",
+      "solutionMarkdown": "Here $n = 2000$ is large and $p = 0.001$ is very small, so we apply the **Poisson approximation** to the Binomial distribution with mean:\n$$\\lambda = np = 2000 \\times 0.001 = 2$$\nThus $X \\sim \\text{Poisson}(\\lambda = 2)$ with $P(X = k) = \\frac{e^{-2} 2^k}{k!}$ (where $e^{-2} \\approx 0.135335$).\n\n### a. Exactly $3$ individuals suffer a bad reaction (2 Marks)\n$$P(X = 3) = \\frac{e^{-2}\\, 2^3}{3!} = \\frac{8 e^{-2}}{6} = \\frac{4}{3}e^{-2} \\approx \\frac{4}{3}(0.135335) \\approx 0.1804$$\n\n### b. More than $2$ individuals suffer a bad reaction (4 Marks)\n$$P(X > 2) = 1 - P(X \\le 2) = 1 - \\big[P(X=0) + P(X=1) + P(X=2)\\big]$$\n- $P(X = 0) = \\frac{e^{-2} 2^0}{0!} = e^{-2}$\n- $P(X = 1) = \\frac{e^{-2} 2^1}{1!} = 2e^{-2}$\n- $P(X = 2) = \\frac{e^{-2} 2^2}{2!} = 2e^{-2}$\n\n$$P(X > 2) = 1 - (1 + 2 + 2)e^{-2} = 1 - 5e^{-2} \\approx 1 - 5(0.135335) = 1 - 0.676676 \\approx 0.3233$$\n\n**Final Answer:** a. $P(X = 3) = \\frac{4}{3}e^{-2} \\approx 0.1804$; b. $P(X > 2) = 1 - 5e^{-2} \\approx 0.3233$.",
+      "commonMistakes": "For 'more than 2' (X > 2), use the complement 1 - [P(0) + P(1) + P(2)], making sure to include X = 2 inside the subtracted sum."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "topic": "Contingency Table Marginals & Probability",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Suppose we have a contingency table on smoking behaviour $X$ ($1=$ never smoking, $2=$ smoking sometimes, and $3=$ smoking regularly) and education level $Y$ ($1=$ primary education, $2=$ secondary education, and $3=$ tertiary education). Find the Marginal distributions of $X$ and $Y$; and evaluate $P((X + Y) \\ge 3)$.\n\n| $X \\backslash Y$ | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: |\n| **$1$** | $0.10$ | $0.20$ | $0.3$ |\n| **$2$** | $0.10$ | $0.10$ | $0.1$ |\n| **$3$** | $0.08$ | $0.01$ | $0.01$ |",
+      "solutionMarkdown": "### 1. Marginal Distributions of $X$ and $Y$\n| $X \\backslash Y$ | $1$ | $2$ | $3$ | **$p_X(x)$** |\n| :---: | :---: | :---: | :---: | :---: |\n| **$1$** | $0.10$ | $0.20$ | $0.30$ | **$0.60$** |\n| **$2$** | $0.10$ | $0.10$ | $0.10$ | **$0.30$** |\n| **$3$** | $0.08$ | $0.01$ | $0.01$ | **$0.10$** |\n| **$p_Y(y)$** | **$0.28$** | **$0.31$** | **$0.41$** | **$1.00$** |\n\n- $P(X=1)=0.60,\\ P(X=2)=0.30,\\ P(X=3)=0.10$.\n- $P(Y=1)=0.28,\\ P(Y=2)=0.31,\\ P(Y=3)=0.41$.\n\n### 2. Evaluate $P((X + Y) \\ge 3)$\nAmong $(x, y) \\in \\{1,2,3\\}^2$, only $(1, 1)$ has $X + Y < 3$:\n$$P((X + Y) \\ge 3) = 1 - P(X = 1,\\, Y = 1) = 1 - 0.10 = 0.90$$\n\n**Final Answer:** $p_X = \\{0.60, 0.30, 0.10\\}$, $p_Y = \\{0.28, 0.31, 0.41\\}$, and $P((X + Y) \\ge 3) = 0.90$.",
+      "commonMistakes": "Check that both marginal probability distributions sum to 1.00 and use 1 - P(1,1) for P(X + Y >= 3)."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "topic": "Continuous Joint PDF Constant & Region Probability",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Consider two continuous random variables $X$ and $Y$ with joint probability distribution function $$f(x, y) = \\begin{cases} \\dfrac{2}{81} x^2 y, & 0 < x < K,\\, 0 < y < K \\\\ 0, & \\text{otherwise} \\end{cases}$$ a. Evaluate the value of $K$ so that $f(x, y)$ is a valid joint probability distribution function. (3 Marks)\nb. Find $P(X > 3Y)$. (5 Marks)",
+      "solutionMarkdown": "### a. Value of $K$ for a Valid Joint PDF (3 Marks)\nThe total probability over $[0, K] \\times [0, K]$ must equal $1$:\n$$\\int_0^K \\int_0^K \\frac{2}{81} x^2 y \\, dy \\, dx = 1$$\n$$\\frac{2}{81} \\left(\\int_0^K x^2\\,dx\\right)\\left(\\int_0^K y\\,dy\\right) = \\frac{2}{81}\\left(\\frac{K^3}{3}\\right)\\left(\\frac{K^2}{2}\\right) = \\frac{K^5}{243} = 1$$\n$$K^5 = 243 = 3^5 \\implies K = 3$$\n*(Note that $f(x, y) \\ge 0$ everywhere for $0 < x, y < 3$, satisfying non-negativity.)*\n\n### b. Evaluate $P(X > 3Y)$ (5 Marks)\nInside the square $0 < x < 3,\\ 0 < y < 3$, the condition $X > 3Y$ gives $0 < y < \\frac{x}{3}$ as $x$ varies from $0$ to $3$ (note that at $x=3$, $y=1 < 3$, so the upper limit of $y$ never hits $3$):\n$$P(X > 3Y) = \\int_0^3 \\int_0^{x/3} \\frac{2}{81} x^2 y \\, dy \\, dx$$\n$$= \\frac{2}{81} \\int_0^3 x^2 \\left[\\frac{y^2}{2}\\right]_0^{x/3} dx = \\frac{1}{81} \\int_0^3 x^2 \\cdot \\frac{x^2}{9}\\,dx = \\frac{1}{729} \\int_0^3 x^4\\,dx$$\n$$= \\frac{1}{729} \\left[\\frac{x^5}{5}\\right]_0^3 = \\frac{243}{729 \\times 5} = \\frac{1}{3 \\times 5} = \\frac{1}{15} \\approx 0.0667$$\n\n**Final Answer:** a. $K = 3$; b. $P(X > 3Y) = \\frac{1}{15} \\approx 0.0667$.",
+      "commonMistakes": "In P(X > 3Y), ensure y integrates from 0 to x/3 (NOT x to 3y without matching the outer x limits 0 to 3)."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 10,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Markov Chains & Random Processes",
+      "topic": "Transition Matrix & Stationary Distribution",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Customers are classified into the following three states by an e-commerce portal:\nState 1: Low frequency customer, State 2: Medium frequency customer, State 3: High frequency customer. At the starting, the number of customers in three states is given as $500$, $250$, and $250$ in State $1$, State $2$, and State $3$ respectively. The following transitions were observed from three states between week $1$ and week $2$.\n\n| States | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: |\n| **$1$** | $300$ | $50$ | $150$ |\n| **$2$** | $100$ | $100$ | $50$ |\n| **$3$** | $50$ | $50$ | $150$ |\n\na. Construct a one-step transition probability matrix. (3 Marks)\nb. Determine whether the Markov chain corresponding to these states has a stationary state distribution? If yes then find the stationary state distribution. (7 Marks)",
+      "solutionMarkdown": "### a. One-Step Transition Probability Matrix $P$ (3 Marks)\nDivide each row of observed transitions by its row total (initial state count: $500, 250, 250$):\n- **Row 1 (total $= 300+50+150 = 500$):** $\\left(\\frac{300}{500},\\, \\frac{50}{500},\\, \\frac{150}{500}\\right) = (0.6,\\, 0.1,\\, 0.3)$\n- **Row 2 (total $= 100+100+50 = 250$):** $\\left(\\frac{100}{250},\\, \\frac{100}{250},\\, \\frac{50}{250}\\right) = (0.4,\\, 0.4,\\, 0.2)$\n- **Row 3 (total $= 50+50+150 = 250$):** $\\left(\\frac{50}{250},\\, \\frac{50}{250},\\, \\frac{150}{250}\\right) = (0.2,\\, 0.2,\\, 0.6)$\n\n$$P = \\begin{pmatrix} 0.6 & 0.1 & 0.3 \\\\ 0.4 & 0.4 & 0.2 \\\\ 0.2 & 0.2 & 0.6 \\end{pmatrix}$$\n\n### b. Existence & Computation of Stationary Distribution (7 Marks)\nSince all entries $P_{ij} > 0$, the finite 3-state Markov chain is **irreducible and aperiodic (ergodic/regular)**, so **yes**, it possesses a **unique stationary state distribution** $\\pi = (\\pi_1, \\pi_2, \\pi_3)$ satisfying $\\pi P = \\pi$ and $\\pi_1 + \\pi_2 + \\pi_3 = 1$:\n\n1. $0.6\\pi_1 + 0.4\\pi_2 + 0.2\\pi_3 = \\pi_1 \\implies -0.4\\pi_1 + 0.4\\pi_2 + 0.2\\pi_3 = 0$\n2. $0.1\\pi_1 + 0.4\\pi_2 + 0.2\\pi_3 = \\pi_2 \\implies 0.1\\pi_1 - 0.6\\pi_2 + 0.2\\pi_3 = 0$\n3. $0.3\\pi_1 + 0.2\\pi_2 + 0.6\\pi_3 = \\pi_3$\n4. $\\pi_1 + \\pi_2 + \\pi_3 = 1$\n\nSubtracting (2) from (1):\n$$-0.5\\pi_1 + 1.0\\pi_2 = 0 \\implies \\pi_1 = 2\\pi_2$$\n\nSubstituting $\\pi_1 = 2\\pi_2$ into (2):\n$$0.1(2\\pi_2) - 0.6\\pi_2 + 0.2\\pi_3 = 0 \\implies -0.4\\pi_2 + 0.2\\pi_3 = 0 \\implies \\pi_3 = 2\\pi_2$$\n\nSubstituting into normalization condition (4):\n$$2\\pi_2 + \\pi_2 + 2\\pi_2 = 1 \\implies 5\\pi_2 = 1 \\implies \\pi_2 = 0.2$$\nThus $\\pi_1 = 0.4$ and $\\pi_3 = 0.4$.\n\n**Final Answer:** a. $P = \\begin{pmatrix} 0.6 & 0.1 & 0.3 \\\\ 0.4 & 0.4 & 0.2 \\\\ 0.2 & 0.2 & 0.6 \\end{pmatrix}$; b. Yes (irreducible, aperiodic finite chain), with stationary distribution $\\pi = (0.4,\\, 0.2,\\, 0.4)$.",
+      "commonMistakes": "Normalize each row by its starting row count (500, 250, 250), and explain why a stationary distribution exists (strictly positive P implies irreducible and aperiodic)."
+    }
+  ]
+}

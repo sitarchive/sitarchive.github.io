@@ -1,0 +1,172 @@
+{
+  "driveId": "1-SoekMXAuZSo0G0aPPMYiywWVnk5wVEY",
+  "clusterId": "mathematics-ii_c3",
+  "subjectSlug": "mathematics-ii",
+  "subjectTitle": "Mathematics II",
+  "courseTitle": "Mathematics II (Nov 2025)",
+  "courseCode": "0707210201",
+  "examType": "Backlog",
+  "examDate": "2025-11-24",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 60,
+  "durationMinutes": 150,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (4 x 5 = 20 Marks)",
+      "totalMarks": 20
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (5 x 8 = 40 Marks)",
+      "totalMarks": 40
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Vector Calculus",
+      "topic": "Divergence, Curl, Solenoidal & Irrotational Fields",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Prove that the vector $(y^2 - z^2 + 3yz - 2x)\\hat{i} + (3xz + 2xy)\\hat{j} + (3xy - 2xz + 2z)\\hat{k}$ is both Solenoidal and Irrotational.",
+      "solutionMarkdown": "Let $\\vec{F} = F_1\\hat{i} + F_2\\hat{j} + F_3\\hat{k}$, where:\n- $F_1 = y^2 - z^2 + 3yz - 2x$\n- $F_2 = 3xz + 2xy$\n- $F_3 = 3xy - 2xz + 2z$\n\n### 1. Prove $\\vec{F}$ is Solenoidal ($\\nabla \\cdot \\vec{F} = 0$)\n$$\\nabla \\cdot \\vec{F} = \\frac{\\partial F_1}{\\partial x} + \\frac{\\partial F_2}{\\partial y} + \\frac{\\partial F_3}{\\partial z}$$\n$$= (-2) + (2x) + (-2x + 2) = 0$$\nSince $\\nabla \\cdot \\vec{F} = 0$, $\\vec{F}$ is **solenoidal**.\n\n### 2. Prove $\\vec{F}$ is Irrotational ($\\nabla \\times \\vec{F} = \\vec{0}$)\n$$\\nabla \\times \\vec{F} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ \\frac{\\partial}{\\partial x} & \\frac{\\partial}{\\partial y} & \\frac{\\partial}{\\partial z} \\\\ y^2 - z^2 + 3yz - 2x & 3xz + 2xy & 3xy - 2xz + 2z \\end{vmatrix}$$\n\nCompute each component:\n- $\\hat{i}$ component: $\\frac{\\partial F_3}{\\partial y} - \\frac{\\partial F_2}{\\partial z} = 3x - 3x = 0$\n- $\\hat{j}$ component: $-\\left(\\frac{\\partial F_3}{\\partial x} - \\frac{\\partial F_1}{\\partial z}\\right) = \\frac{\\partial F_1}{\\partial z} - \\frac{\\partial F_3}{\\partial x} = (-2z + 3y) - (3y - 2z) = 0$\n- $\\hat{k}$ component: $\\frac{\\partial F_2}{\\partial x} - \\frac{\\partial F_1}{\\partial y} = (3z + 2y) - (2y + 3z) = 0$\n\nThus $\\nabla \\times \\vec{F} = 0\\hat{i} + 0\\hat{j} + 0\\hat{k} = \\vec{0}$, so $\\vec{F}$ is **irrotational**.\n\n**Final Answer:** $\\nabla \\cdot \\vec{F} = 0$ and $\\nabla \\times \\vec{F} = \\vec{0}$, proving the vector field is both solenoidal and irrotational.",
+      "commonMistakes": "Do not mix up the conditions: solenoidal means zero divergence ($\\nabla \\cdot \\vec{F} = 0$), while irrotational means zero curl ($\\nabla \\times \\vec{F} = \\vec{0}$)."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Infinite Series & Fourier Series",
+      "topic": "Fourier Series Expansion",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the Fourier series of the function $f(x) = x^2$ in the interval $(0, 2\\pi)$.",
+      "solutionMarkdown": "Since $f(x) = x^2$ is defined on $(0, 2\\pi)$ of length $2\\pi$, its Fourier series is:\n$$f(x) = \\frac{a_0}{2} + \\sum_{n=1}^{\\infty} (a_n \\cos nx + b_n \\sin nx)$$\n\n### 1. Compute $a_0$\n$$a_0 = \\frac{1}{\\pi} \\int_0^{2\\pi} x^2\\, dx = \\frac{1}{\\pi} \\left[\\frac{x^3}{3}\\right]_0^{2\\pi} = \\frac{8\\pi^3}{3\\pi} = \\frac{8\\pi^2}{3}$$\n\n### 2. Compute $a_n$ ($n \\ge 1$)\nUsing integration by parts (tabular/Bernoulli form):\n$$a_n = \\frac{1}{\\pi} \\int_0^{2\\pi} x^2 \\cos nx\\, dx = \\frac{1}{\\pi} \\left[ x^2 \\left(\\frac{\\sin nx}{n}\\right) - 2x \\left(-\\frac{\\cos nx}{n^2}\\right) + 2 \\left(-\\frac{\\sin nx}{n^3}\\right) \\right]_0^{2\\pi}$$\nSince $\\sin(2n\\pi) = \\sin 0 = 0$ and $\\cos(2n\\pi) = 1$:\n$$a_n = \\frac{1}{\\pi} \\left[ 0 + \\frac{2(2\\pi)(1)}{n^2} - 0 - (0 + 0 - 0) \\right] = \\frac{4\\pi}{\\pi n^2} = \\frac{4}{n^2}$$\n\n### 3. Compute $b_n$ ($n \\ge 1$)\n$$b_n = \\frac{1}{\\pi} \\int_0^{2\\pi} x^2 \\sin nx\\, dx = \\frac{1}{\\pi} \\left[ x^2 \\left(-\\frac{\\cos nx}{n}\\right) - 2x \\left(-\\frac{\\sin nx}{n^2}\\right) + 2 \\left(\\frac{\\cos nx}{n^3}\\right) \\right]_0^{2\\pi}$$\nEvaluating at the limits using $\\cos(2n\\pi) = \\cos 0 = 1$ and $\\sin(2n\\pi) = \\sin 0 = 0$:\n$$b_n = \\frac{1}{\\pi} \\left[ \\left(-\\frac{4\\pi^2}{n} + 0 + \\frac{2}{n^3}\\right) - \\left(0 - 0 + \\frac{2}{n^3}\\right) \\right] = -\\frac{4\\pi}{n}$$\n\n### 4. Assemble the Fourier Series\n$$x^2 = \\frac{4\\pi^2}{3} + \\sum_{n=1}^{\\infty} \\left( \\frac{4}{n^2}\\cos nx - \\frac{4\\pi}{n}\\sin nx \\right), \\quad 0 < x < 2\\pi$$\n\n**Final Answer:** $f(x) = \\frac{4\\pi^2}{3} + 4 \\sum_{n=1}^{\\infty} \\left( \\frac{\\cos nx}{n^2} - \\frac{\\pi \\sin nx}{n} \\right)$ for $x \\in (0, 2\\pi)$.",
+      "commonMistakes": "Do not treat $x^2$ on $(0, 2\\pi)$ as an even function ($b_n$ is NOT zero because the interval is $(0, 2\\pi)$, not $(-\\pi, \\pi)$), and remember the constant term is $\\frac{a_0}{2} = \\frac{4\\pi^2}{3}$, not $a_0$."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Higher-Order Linear Differential Equations",
+      "topic": "Non-Homogeneous Constant-Coefficient ODEs",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve $(D^2 + 3D + 2)y = \\sin 2x$.",
+      "solutionMarkdown": "### 1. Complementary Function ($y_c$)\nThe auxiliary equation is:\n$$m^2 + 3m + 2 = 0 \\implies (m + 1)(m + 2) = 0 \\implies m = -1, -2$$\nTherefore:\n$$y_c = c_1 e^{-x} + c_2 e^{-2x}$$\n\n### 2. Particular Integral ($y_p$)\n$$y_p = \\frac{1}{D^2 + 3D + 2} \\sin 2x$$\nSubstitute $D^2 = -a^2 = -2^2 = -4$:\n$$y_p = \\frac{1}{-4 + 3D + 2} \\sin 2x = \\frac{1}{3D - 2} \\sin 2x$$\nMultiply numerator and denominator by $(3D + 2)$:\n$$y_p = \\frac{3D + 2}{9D^2 - 4} \\sin 2x$$\nAgain substitute $D^2 = -4$:\n$$y_p = \\frac{3D + 2}{9(-4) - 4} \\sin 2x = \\frac{3D(\\sin 2x) + 2\\sin 2x}{-40} = -\\frac{6\\cos 2x + 2\\sin 2x}{40} = -\\frac{3\\cos 2x + \\sin 2x}{20}$$\n\n### 3. General Solution\n$$y = y_c + y_p = c_1 e^{-x} + c_2 e^{-2x} - \\frac{3\\cos 2x + \\sin 2x}{20}$$\n\n**Final Answer:** $y = c_1 e^{-x} + c_2 e^{-2x} - \\frac{1}{20}(3\\cos 2x + \\sin 2x)$.",
+      "commonMistakes": "Only replace $D^2$ by $-a^2 = -4$ (never replace $D$ directly by $-2$ or $2i$); use the conjugate factor $(3D + 2)$ to clear $D$ from the denominator."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Analytic Functions & Complex Integration",
+      "topic": "Harmonic Functions & Harmonic Conjugates",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the Harmonic Conjugate of the function $u(x, y) = 2x(1 - y)$.",
+      "solutionMarkdown": "Given $u(x, y) = 2x - 2xy$, compute its first partial derivatives:\n$$u_x = 2 - 2y, \\quad u_y = -2x$$\n*(Quick harmonic check: $u_{xx} + u_{yy} = 0 + 0 = 0$, so $u$ is harmonic.)*\n\nLet $v(x, y)$ be the harmonic conjugate of $u(x, y)$, so that $f(z) = u + iv$ satisfies the **Cauchy-Riemann equations**:\n$$v_y = u_x = 2 - 2y, \\quad v_x = -u_y = 2x$$\n\n### Integrate to Find $v(x, y)$\nIntegrate $v_y = 2 - 2y$ with respect to $y$ (treating $x$ as constant):\n$$v(x, y) = 2y - y^2 + \\phi(x)$$\n\nDifferentiate with respect to $x$ and equate to $v_x = 2x$:\n$$\\frac{\\partial v}{\\partial x} = \\phi'(x) = 2x \\implies \\phi(x) = x^2 + C$$\nwhere $C \\in \\mathbb{R}$ is an arbitrary real constant.\n\nHence:\n$$v(x, y) = x^2 - y^2 + 2y + C$$\n\n**Final Answer:** The harmonic conjugate is $v(x, y) = x^2 - y^2 + 2y + C$ (for any real constant $C$).",
+      "commonMistakes": "Remember the sign in $v_x = -u_y$ (not $+u_y$), and include the arbitrary real constant $C$ in the final harmonic conjugate."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Vector Calculus",
+      "topic": "Surface Integrals & Gauss's Divergence Theorem",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Show that $\\iint_S \\vec{F} \\cdot \\hat{n}\\, ds = \\frac{3}{2}$, where $\\vec{F} = 4xz\\hat{i} - y^2\\hat{j} + yz\\hat{k}$ and $S$ is the surface bounded by the planes $x = 0$, $x = 1$, $y = 0$, $y = 1$, $z = 0$, $z = 1$.",
+      "solutionMarkdown": "Since $S$ is the closed boundary of the unit cube $V = [0, 1] \\times [0, 1] \\times [0, 1]$, we can apply **Gauss's Divergence Theorem**:\n$$\\iint_S \\vec{F} \\cdot \\hat{n}\\, ds = \\iiint_V (\\nabla \\cdot \\vec{F})\\, dV$$\n\n### 1. Compute Divergence $\\nabla \\cdot \\vec{F}$\nGiven $\\vec{F} = F_1\\hat{i} + F_2\\hat{j} + F_3\\hat{k}$ with $F_1 = 4xz$, $F_2 = -y^2$, and $F_3 = yz$:\n$$\\nabla \\cdot \\vec{F} = \\frac{\\partial (4xz)}{\\partial x} + \\frac{\\partial (-y^2)}{\\partial y} + \\frac{\\partial (yz)}{\\partial z} = 4z - 2y + y = 4z - y$$\n\n### 2. Evaluate Triple Integral over $V$\n$$\\iint_S \\vec{F} \\cdot \\hat{n}\\, ds = \\int_0^1 \\int_0^1 \\int_0^1 (4z - y)\\, dx\\, dy\\, dz$$\nIntegrating with respect to $x$ from $0$ to $1$:\n$$= \\int_0^1 \\int_0^1 (4z - y)\\, dy\\, dz$$\nIntegrating with respect to $y$ from $0$ to $1$:\n$$= \\int_0^1 \\left[4zy - \\frac{y^2}{2}\\right]_0^1 dz = \\int_0^1 \\left(4z - \\frac{1}{2}\\right) dz$$\nIntegrating with respect to $z$ from $0$ to $1$:\n$$= \\left[2z^2 - \\frac{1}{2}z\\right]_0^1 = 2 - \\frac{1}{2} = \\frac{3}{2}$$\n\n(Alternatively, summing the direct flux integrals across the six faces $x=0,1$, $y=0,1$, $z=0,1$ yields $2 - 1 + \\frac{1}{2} = \\frac{3}{2}$, confirming the theorem.)\n\n**Final Answer:** $\\iint_S \\vec{F} \\cdot \\hat{n}\\, ds = \\frac{3}{2}$ (hence proved).",
+      "commonMistakes": "Check signs when computing $\\frac{\\partial (-y^2)}{\\partial y} = -2y$, and use Gauss's Divergence Theorem rather than evaluating six separate face integrals unless asked to verify."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Infinite Series & Fourier Series",
+      "topic": "D'Alembert's Ratio & Raabe's Test",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Test the convergence of the series $\\sum \\frac{1 \\cdot 3 \\cdot 5 \\cdots (2n - 1) x^{2n+1}}{2 \\cdot 4 \\cdot 6 \\cdots 2n (2n + 1)}$ by using D'Alemberts Ratio test and Raabe's test.",
+      "solutionMarkdown": "Let the $n$-th term ($n \\ge 1$) be:\n$$u_n = \\frac{1 \\cdot 3 \\cdot 5 \\cdots (2n - 1)}{2 \\cdot 4 \\cdot 6 \\cdots (2n)\\,(2n + 1)} x^{2n+1}$$\nReplacing $n$ by $n + 1$:\n$$u_{n+1} = \\frac{1 \\cdot 3 \\cdot 5 \\cdots (2n - 1)(2n + 1)}{2 \\cdot 4 \\cdot 6 \\cdots (2n)(2n + 2)\\,(2n + 3)} x^{2n+3}$$\n\n### 1. Apply D'Alembert's Ratio Test\nFor $x \\neq 0$:\n$$\\left|\\frac{u_n}{u_{n+1}}\\right| = \\frac{(2n + 2)(2n + 3)}{(2n + 1)(2n + 1)\\, x^2} = \\frac{4n^2 + 10n + 6}{(4n^2 + 4n + 1) x^2}$$\nTaking the limit as $n \\to \\infty$:\n$$\\lim_{n\\to\\infty} \\left|\\frac{u_n}{u_{n+1}}\\right| = \\frac{4}{4x^2} = \\frac{1}{x^2}$$\n\nBy D'Alembert's Ratio Test:\n- If $\\frac{1}{x^2} > 1 \\iff x^2 < 1$ ($|x| < 1$), the series **converges** (absolutely).\n- If $\\frac{1}{x^2} < 1 \\iff x^2 > 1$ ($|x| > 1$), the series **diverges**.\n- The Ratio Test fails when $x^2 = 1$ ($x = \\pm 1$).\n\n### 2. Apply Raabe's Test at $x^2 = 1$ ($x = \\pm 1$)\nFor the series of positive terms $\\sum |u_n|$ at $x^2 = 1$:\n$$\\frac{|u_n|}{|u_{n+1}|} = \\frac{4n^2 + 10n + 6}{4n^2 + 4n + 1}$$\nCompute Raabe's quantity:\n$$n\\left(\\frac{|u_n|}{|u_{n+1}|} - 1\\right) = n\\left(\\frac{4n^2 + 10n + 6 - (4n^2 + 4n + 1)}{4n^2 + 4n + 1}\\right) = \\frac{6n^2 + 5n}{4n^2 + 4n + 1}$$\nTaking the limit as $n \\to \\infty$:\n$$\\lim_{n\\to\\infty} n\\left(\\frac{|u_n|}{|u_{n+1}|} - 1\\right) = \\frac{6}{4} = \\frac{3}{2} > 1$$\n\nSince the limit $\\frac{3}{2} > 1$, $\\sum |u_n|$ **converges** by Raabe's Test at $x^2 = 1$, meaning the series converges absolutely at both $x = 1$ and $x = -1$ (and trivially at $x = 0$).\n\n**Final Answer:** The series **converges** for $x^2 \\le 1$ (i.e., $-1 \\le x \\le 1$) and **diverges** for $x^2 > 1$ ($|x| > 1$).",
+      "commonMistakes": "Remember the factor $(2n+1)$ from the denominator of $u_n$ combines with the new odd factor $(2n+1)$ in the numerator of $u_{n+1}$, giving $(2n+1)^2$ in the denominator of $u_n / u_{n+1}$."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Higher-Order Linear Differential Equations",
+      "topic": "Cauchy-Euler Differential Equations",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Solve the following higher order linear differential equation: $(4x^2 D^2 + 1)y = 19\\cos(\\log x) + 22\\sin(\\log x)$.",
+      "solutionMarkdown": "This is a Cauchy-Euler (homogeneous linear) differential equation. Substitute $x = e^z \\iff z = \\log x$, and let $\\theta = \\frac{d}{dz}$. Then:\n$$xD = \\theta, \\quad x^2 D^2 = \\theta(\\theta - 1)$$\n\nSubstituting into the equation gives:\n$$\\left[4\\theta(\\theta - 1) + 1\\right]y = 19\\cos z + 22\\sin z$$\n$$(4\\theta^2 - 4\\theta + 1)y = 19\\cos z + 22\\sin z$$\n\n### 1. Complementary Function ($y_c$)\nThe auxiliary equation is:\n$$4m^2 - 4m + 1 = 0 \\implies (2m - 1)^2 = 0 \\implies m = \\frac{1}{2}, \\frac{1}{2}$$\nFor repeated roots in $z$:\n$$y_c = (c_1 + c_2 z)e^{z/2} = \\sqrt{x}\\left(c_1 + c_2 \\log x\\right)$$\n\n### 2. Particular Integral ($y_p$)\n$$y_p = \\frac{1}{4\\theta^2 - 4\\theta + 1}(19\\cos z + 22\\sin z)$$\nSubstitute $\\theta^2 = -1^2 = -1$:\n$$y_p = \\frac{1}{4(-1) - 4\\theta + 1}(19\\cos z + 22\\sin z) = \\frac{1}{-(4\\theta + 3)}(19\\cos z + 22\\sin z)$$\nMultiply numerator and denominator by $(4\\theta - 3)$:\n$$y_p = -\\frac{4\\theta - 3}{16\\theta^2 - 9}(19\\cos z + 22\\sin z)$$\nSubstitute $\\theta^2 = -1$ into the denominator ($16(-1) - 9 = -25$):\n$$y_p = -\\frac{4\\theta - 3}{-25}(19\\cos z + 22\\sin z) = \\frac{1}{25}(4\\theta - 3)(19\\cos z + 22\\sin z)$$\nEvaluate the operator on the trigonometric terms:\n$$4\\theta(19\\cos z + 22\\sin z) = -76\\sin z + 88\\cos z$$\n$$-3(19\\cos z + 22\\sin z) = -57\\cos z - 66\\sin z$$\nAdding both expressions:\n$$y_p = \\frac{1}{25}\\left[(88 - 57)\\cos z + (-76 - 66)\\sin z\\right] = \\frac{31\\cos z - 142\\sin z}{25}$$\n\nSubstituting back $z = \\log x$:\n$$y_p = \\frac{1}{25}\\left[31\\cos(\\log x) - 142\\sin(\\log x)\\right]$$\n\n### 3. General Solution\n$$y = y_c + y_p = \\sqrt{x}(c_1 + c_2 \\log x) + \\frac{1}{25}\\left[31\\cos(\\log x) - 142\\sin(\\log x)\\right]$$\n\n**Final Answer:** $y = \\sqrt{x}(c_1 + c_2 \\log x) + \\frac{31}{25}\\cos(\\log x) - \\frac{142}{25}\\sin(\\log x)$.",
+      "commonMistakes": "Remember $x^2 D^2 = \\theta(\\theta - 1)$, NOT $\\theta^2$; forgetting the $-\\theta$ term turns the auxiliary equation into $4m^2 + 1 = 0$ instead of $(2m - 1)^2 = 0$."
+    },
+    {
+      "qNo": "8a",
+      "part": "Section - B",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Analytic Functions & Complex Integration",
+      "topic": "Cauchy's Integral Formula & Higher Derivatives",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int_C \\frac{e^{3z}}{(z - \\log 2)^4}\\, dz$, where $C$ is the square with vertices $\\pm 1, \\pm i$.",
+      "solutionMarkdown": "Here the integrand is $\\frac{f(z)}{(z - a)^4}$ where:\n- $f(z) = e^{3z}$ is entire (analytic everywhere in $\\mathbb{C}$)\n- The pole is at $a = \\log 2 \\approx 0.6931$\n\nCheck whether $a = \\log 2$ lies inside the square $C$ with vertices $1, i, -1, -i$ (defined by $|x| + |y| = 1$, and likewise inside $[-1, 1] \\times [-1, 1]$):\nSince $0 < \\log 2 < 1$, the point $z = \\log 2$ lies strictly **inside** $C$.\n\nBy **Cauchy's Integral Formula for the $n$-th derivative** ($n + 1 = 4 \\implies n = 3$):\n$$\\int_C \\frac{f(z)}{(z - a)^{n+1}}\\, dz = \\frac{2\\pi i}{n!} f^{(n)}(a)$$\n\nCompute $f^{(3)}(z)$ for $f(z) = e^{3z}$:\n$$f'(z) = 3e^{3z}, \\quad f''(z) = 9e^{3z}, \\quad f'''(z) = 27e^{3z}$$\n\nEvaluate at $a = \\log 2$:\n$$f'''(\\log 2) = 27 e^{3\\log 2} = 27 \\cdot e^{\\log(2^3)} = 27 \\cdot 8 = 216$$\n\nTherefore:\n$$\\int_C \\frac{e^{3z}}{(z - \\log 2)^4}\\, dz = \\frac{2\\pi i}{3!} \\cdot 216 = \\frac{2\\pi i}{6} \\cdot 216 = 72\\pi i$$\n\n**Final Answer:** $\\int_C \\frac{e^{3z}}{(z - \\log 2)^4}\\, dz = 72\\pi i$.",
+      "commonMistakes": "Divide by $n! = 3! = 6$ (not $4!$) and remember that $e^{3\\log 2} = 2^3 = 8$, not $6$."
+    },
+    {
+      "qNo": "8b",
+      "part": "Section - B",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Analytic Functions & Complex Integration",
+      "topic": "Cauchy's Integral Formula & Higher Derivatives",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Prove that $\\int_C \\frac{z}{(z^2 - 3z + 2)}\\, dz = 4\\pi i$, where $C$ is the circle $|z - 2| = \\frac{1}{2}$.",
+      "solutionMarkdown": "Factor the denominator of the integrand:\n$$z^2 - 3z + 2 = (z - 1)(z - 2)$$\nSo the integrand has simple poles at $z = 1$ and $z = 2$.\n\nCheck which poles lie inside the circle $C$: $|z - 2| = \\frac{1}{2}$ (center $2$, radius $\\frac{1}{2}$):\n- For $z = 2$: $|2 - 2| = 0 < \\frac{1}{2} \\implies$ **inside** $C$.\n- For $z = 1$: $|1 - 2| = 1 > \\frac{1}{2} \\implies$ **outside** $C$.\n\nRewrite the integral by grouping the analytic factor $f(z) = \\frac{z}{z - 1}$ (analytic inside and on $C$):\n$$\\int_C \\frac{z}{z^2 - 3z + 2}\\, dz = \\int_C \\frac{\\left(\\frac{z}{z - 1}\\right)}{z - 2}\\, dz$$\n\nApplying **Cauchy's Integral Formula** $\\int_C \\frac{f(z)}{z - a}\\, dz = 2\\pi i\\, f(a)$ with $a = 2$:\n$$\\int_C \\frac{z}{z^2 - 3z + 2}\\, dz = 2\\pi i \\cdot f(2) = 2\\pi i \\cdot \\left(\\frac{2}{2 - 1}\\right) = 4\\pi i$$\n\n**Final Answer:** $\\int_C \\frac{z}{z^2 - 3z + 2}\\, dz = 4\\pi i$ (hence proved).",
+      "commonMistakes": "Always test which poles lie inside the given contour $|z - 2| = \\frac{1}{2}$ before applying Cauchy's Integral Formula; including the residue at $z = 1$ (which is outside $C$) yields the wrong value $2\\pi i$."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Conformal Mapping & Bilinear Transformations",
+      "topic": "Bilinear (Möbius) Transformation & Image Mapping",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the bilinear transformation which maps the points $z = 0, -1, i$ into the points $w = i, 0, \\infty$. Also find the image of the unit circle $|z| = 1$.",
+      "solutionMarkdown": "### 1. Determine the Bilinear Transformation\nLet $(z_1, z_2, z_3) = (0, -1, i)$ map to $(w_1, w_2, w_3) = (i, 0, \\infty)$.\nUsing the cross-ratio formula:\n$$\\frac{(w - w_1)(w_2 - w_3)}{(w - w_3)(w_2 - w_1)} = \\frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)}$$\nSince $w_3 = \\infty$, take the limit $\\lim_{w_3 \\to \\infty} \\frac{w_2 - w_3}{w - w_3} = 1$:\n$$\\frac{w - w_1}{w_2 - w_1} = \\frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)}$$\n\nSubstitute the given points:\n$$\\frac{w - i}{0 - i} = \\frac{(z - 0)(-1 - i)}{(z - i)(-1 - 0)} = \\frac{z(-1 - i)}{-(z - i)} = \\frac{z(1 + i)}{z - i}$$\nMultiply both sides by $-i$:\n$$w - i = -i(1 + i)\\frac{z}{z - i} = (1 - i)\\frac{z}{z - i}$$\n$$w = i + \\frac{(1 - i)z}{z - i} = \\frac{iz - i^2 + z - iz}{z - i} = \\frac{z + 1}{z - i}$$\n\n**Verification:**\n- $z = 0 \\implies w = \\frac{1}{-i} = i$\n- $z = -1 \\implies w = \\frac{0}{-1 - i} = 0$\n- $z = i \\implies w = \\frac{i + 1}{0} = \\infty$\n\n### 2. Find the Image of the Unit Circle $|z| = 1$\nSolve $w = \\frac{z + 1}{z - i}$ for $z$ in terms of $w$:\n$$w(z - i) = z + 1 \\implies z(w - 1) = iw + 1 \\implies z = \\frac{iw + 1}{w - 1}$$\n\nImpose $|z| = 1$:\n$$\\left|\\frac{iw + 1}{w - 1}\\right| = 1 \\implies |iw + 1| = |w - 1|$$\nLet $w = u + iv$ ($u, v \\in \\mathbb{R}$), so $iw + 1 = (1 - v) + iu$ and $w - 1 = (u - 1) + iv$:\n$$(1 - v)^2 + u^2 = (u - 1)^2 + v^2$$\n$$1 - 2v + v^2 + u^2 = u^2 - 2u + 1 + v^2$$\n$$-2v = -2u \\implies v = u$$\n\n*(Geometrically, because $z = i$ lies on $|z| = 1$ and maps to $w = \\infty$, the unit circle $|z| = 1$ maps to a straight line; checking $z = -1 \\mapsto w = 0$ and $z = 1 \\mapsto w = \\frac{2}{1 - i} = 1 + i$ confirms the line $u = v$.)*\n\n**Final Answer:** The bilinear transformation is $w = \\frac{z + 1}{z - i}$, and the unit circle $|z| = 1$ maps to the straight line $u = v$ (i.e., $\\operatorname{Re}(w) = \\operatorname{Im}(w)$).",
+      "commonMistakes": "Handle $w_3 = \\infty$ by taking the limit $\\frac{w_2 - w_3}{w - w_3} \\to 1$ instead of substituting $\\infty$ directly, and check that $z = -1 \\mapsto w = 0$ and $z = 1 \\mapsto w = 1 + i$ both lie on your image curve $u = v$."
+    }
+  ]
+}

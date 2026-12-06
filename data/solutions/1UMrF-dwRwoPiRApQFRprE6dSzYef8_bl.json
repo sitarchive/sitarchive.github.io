@@ -1,0 +1,139 @@
+{
+  "driveId": "1UMrF-dwRwoPiRApQFRprE6dSzYef8_bl",
+  "clusterId": "linear-algebra_c4",
+  "subjectSlug": "linear-algebra",
+  "subjectTitle": "Linear Algebra",
+  "courseTitle": "Linear Algebra",
+  "courseCode": "0707220101",
+  "examType": "End-Sem",
+  "examDate": "2024-12-16",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Inverse via Elementary Operations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "For a given matrix $A = \\begin{bmatrix} 1 & -1 & 1 \\\\ 2 & 1 & -3 \\\\ 1 & 1 & 1 \\end{bmatrix}$, using elementary column-operations find a matrix $B$ such that $AB = BA = I$.",
+      "solutionMarkdown": "We seek $B = A^{-1}$. Write $A = A I$ and apply elementary **column operations** simultaneously to $A$ and the right-hand $I$, i.e., reduce $\\begin{bmatrix} A \\\\ \\hline I \\end{bmatrix} \\to \\begin{bmatrix} I \\\\ \\hline B \\end{bmatrix}$:\n$$\\begin{bmatrix} 1 & -1 & 1 \\\\ 2 & 1 & -3 \\\\ 1 & 1 & 1 \\\\ \\hline 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$$\n\n### Step 1: Clear Row 1 entries to the right of $(1,1)$\nApply $C_2 \\leftarrow C_2 + C_1$ and $C_3 \\leftarrow C_3 - C_1$:\n$$\\sim \\begin{bmatrix} 1 & 0 & 0 \\\\ 2 & 3 & -5 \\\\ 1 & 2 & 0 \\\\ \\hline 1 & 1 & -1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$$\n\n### Step 2: Create pivot $1$ at $(2,2)$ and clear $(2,3)$\nApply $C_2 \\leftarrow 2C_2 + C_3$, then $C_3 \\leftarrow C_3 + 5C_2$:\n$$\\xrightarrow{C_2 \\leftarrow 2C_2 + C_3} \\begin{bmatrix} 1 & 0 & 0 \\\\ 2 & 1 & -5 \\\\ 1 & 4 & 0 \\\\ \\hline 1 & 1 & -1 \\\\ 0 & 2 & 0 \\\\ 0 & 1 & 1 \\end{bmatrix} \\xrightarrow{C_3 \\leftarrow C_3 + 5C_2} \\begin{bmatrix} 1 & 0 & 0 \\\\ 2 & 1 & 0 \\\\ 1 & 4 & 20 \\\\ \\hline 1 & 1 & 4 \\\\ 0 & 2 & 10 \\\\ 0 & 1 & 6 \\end{bmatrix}$$\n\n### Step 3: Normalize Column 3 and clear Row 3 and Column 1\nApply $C_3 \\leftarrow \\frac{1}{20}C_3$, then $C_2 \\leftarrow C_2 - 4C_3$ and $C_1 \\leftarrow C_1 - 2C_2 - C_3$:\n$$\\xrightarrow{C_3 \\leftarrow \\frac{1}{20}C_3} \\begin{bmatrix} 1 & 0 & 0 \\\\ 2 & 1 & 0 \\\\ 1 & 4 & 1 \\\\ \\hline 1 & 1 & 1/5 \\\\ 0 & 2 & 1/2 \\\\ 0 & 1 & 3/10 \\end{bmatrix} \\xrightarrow{\\substack{C_2 \\leftarrow C_2 - 4C_3 \\\\ C_1 \\leftarrow C_1 - 2C_2 - C_3}} \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ \\hline 2/5 & 1/5 & 1/5 \\\\ -1/2 & 0 & 1/2 \\\\ 1/10 & -1/5 & 3/10 \\end{bmatrix}$$\n\n**Final Answer:**\n$$B = A^{-1} = \\begin{bmatrix} 2/5 & 1/5 & 1/5 \\\\ -1/2 & 0 & 1/2 \\\\ 1/10 & -1/5 & 3/10 \\end{bmatrix}$$",
+      "commonMistakes": "Read the prompt carefully: it specifies *elementary column-operations* ($A = AI$ with column ops on $A$ and the $I$ on the right), NOT row operations."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Matrix Rank & Echelon Form",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Using the elementary row-operations determine the rank of the matrix $$M = \\begin{bmatrix} 1 & 1 & 1 & 1 \\\\ -1 & 1 & 1 & -1 \\\\ 1 & 0 & 1 & 1 \\\\ 1 & 1 & 0 & 1 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Clear column 1 below $(1,1)$\nApply $R_2 \\leftarrow R_2 + R_1$, $R_3 \\leftarrow R_3 - R_1$, $R_4 \\leftarrow R_4 - R_1$:\n$$M \\sim \\begin{bmatrix} 1 & 1 & 1 & 1 \\\\ 0 & 2 & 2 & 0 \\\\ 0 & -1 & 0 & 0 \\\\ 0 & 0 & -1 & 0 \\end{bmatrix}$$\n\n### Step 2: Clear column 2 below $(2,2)$\nApply $R_2 \\leftarrow \\frac{1}{2}R_2$, then $R_3 \\leftarrow R_3 + R_2$:\n$$M \\sim \\begin{bmatrix} 1 & 1 & 1 & 1 \\\\ 0 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 0 \\\\ 0 & 0 & -1 & 0 \\end{bmatrix}$$\n\n### Step 3: Clear column 3 below $(3,3)$\nApply $R_4 \\leftarrow R_4 + R_3$:\n$$M \\sim \\begin{bmatrix} 1 & 1 & 1 & 1 \\\\ 0 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 0 \\\\ 0 & 0 & 0 & 0 \\end{bmatrix}$$\n\nThere are **3 non-zero rows** in the row-echelon form.\n\n**Final Answer:** $\\operatorname{rank}(M) = 3$.",
+      "commonMistakes": "Notice that columns 1 and 4 of $M$ are identical, which immediately implies $\\det(M) = 0$ and $\\operatorname{rank}(M) \\le 3$."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Parametric Linear Systems",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Determine the value of $\\lambda$ and $\\mu$ for which the system of equations $x + 2y + z = 6$, $x + 4y + 3z = 10$, $x + 4y + \\lambda z = \\mu$ has: a) A unique solution (3 Marks), b) No solution (1 Mark), c) Infinite number of solutions (1 Mark).",
+      "solutionMarkdown": "### Step 1: Reduce the augmented matrix $[A \\mid B]$\n$$[A \\mid B] = \\begin{bmatrix} 1 & 2 & 1 & \\big| & 6 \\\\ 1 & 4 & 3 & \\big| & 10 \\\\ 1 & 4 & \\lambda & \\big| & \\mu \\end{bmatrix}$$\nApply $R_2 \\leftarrow R_2 - R_1$ and $R_3 \\leftarrow R_3 - R_1$:\n$$\\sim \\begin{bmatrix} 1 & 2 & 1 & \\big| & 6 \\\\ 0 & 2 & 2 & \\big| & 4 \\\\ 0 & 2 & \\lambda - 1 & \\big| & \\mu - 6 \\end{bmatrix}$$\nApply $R_3 \\leftarrow R_3 - R_2$:\n$$\\sim \\begin{bmatrix} 1 & 2 & 1 & \\big| & 6 \\\\ 0 & 2 & 2 & \\big| & 4 \\\\ 0 & 0 & \\lambda - 3 & \\big| & \\mu - 10 \\end{bmatrix}$$\n\n### Step 2: Classify all three cases using Rouché–Capelli\n- **(a) Unique solution:** Requires $\\operatorname{rank}(A) = \\operatorname{rank}([A \\mid B]) = 3$, which holds iff $\\lambda - 3 \\neq 0$, i.e., **$\\lambda \\neq 3$** and **$\\mu \\in \\mathbb{R}$ (any real value)**.\n- **(b) No solution:** Requires $\\operatorname{rank}(A) < \\operatorname{rank}([A \\mid B])$, which holds when $\\lambda - 3 = 0$ and $\\mu - 10 \\neq 0$, i.e., **$\\lambda = 3$** and **$\\mu \\neq 10$**.\n- **(c) Infinite number of solutions:** Requires $\\operatorname{rank}(A) = \\operatorname{rank}([A \\mid B]) < 3$, which holds when $\\lambda - 3 = 0$ and $\\mu - 10 = 0$, i.e., **$\\lambda = 3$** and **$\\mu = 10$**.\n\n**Final Answer:**\n- **a) Unique solution:** $\\lambda \\neq 3$, $\\mu \\in \\mathbb{R}$ (any value).\n- **b) No solution:** $\\lambda = 3$, $\\mu \\neq 10$.\n- **c) Infinite solutions:** $\\lambda = 3$, $\\mu = 10$.",
+      "commonMistakes": "In case (a) remember to state that $\\mu$ can be *any* real number when $\\lambda \\neq 3$; students often forget to mention $\\mu$."
+    },
+    {
+      "qNo": "Q.4a",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Basis & Dimension",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Let $V$ be the vector space of all $2 \\times 2$ real matrices, then show that $S = \\left\\{ \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}, \\begin{bmatrix} 1 & 1 \\\\ 0 & 0 \\end{bmatrix}, \\begin{bmatrix} 1 & 1 \\\\ 1 & 0 \\end{bmatrix}, \\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix} \\right\\}$ is a basis of $V$.",
+      "solutionMarkdown": "Let $E_1 = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix},\\ E_2 = \\begin{bmatrix} 1 & 1 \\\\ 0 & 0 \\end{bmatrix},\\ E_3 = \\begin{bmatrix} 1 & 1 \\\\ 1 & 0 \\end{bmatrix},\\ E_4 = \\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}$.\n\n### Step 1: Linear independence of $S$\nSuppose $c_1 E_1 + c_2 E_2 + c_3 E_3 + c_4 E_4 = \\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$:\n$$\\begin{bmatrix} c_1 + c_2 + c_3 + c_4 & c_2 + c_3 + c_4 \\\\ c_3 + c_4 & c_4 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$$\nEquating corresponding entries from bottom-right upward:\n- $c_4 = 0$\n- $c_3 + c_4 = 0 \\implies c_3 = 0$\n- $c_2 + c_3 + c_4 = 0 \\implies c_2 = 0$\n- $c_1 + c_2 + c_3 + c_4 = 0 \\implies c_1 = 0$\nHence $S$ is **linearly independent**.\n\n### Step 2: Spanning $V = M_2(\\mathbb{R})$\nFor an arbitrary matrix $M = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix} \\in V$, solve $c_1 E_1 + c_2 E_2 + c_3 E_3 + c_4 E_4 = M$:\n$$c_4 = d,\\quad c_3 = c - d,\\quad c_2 = b - c,\\quad c_1 = a - b$$\nThus every $2 \\times 2$ matrix is a unique linear combination of $S$: $\\operatorname{Span}(S) = V$. *(Alternatively, $\\dim(M_2(\\mathbb{R})) = 4$ and $S$ has 4 linearly independent matrices.)*\n\n**Final Answer:** Since $S$ is linearly independent and spans $M_2(\\mathbb{R})$, $S$ is a **basis** of $V$.",
+      "commonMistakes": "Show *both* linear independence and spanning (or linear independence + $|S| = \\dim(V) = 4$); proving only one property leaves half the marks on the table."
+    },
+    {
+      "qNo": "Q.4b",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Subspaces of Vector Spaces",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Determine whether the set $W = \\{(x, y, z) : x = 2y = 3z\\}$ is a subspace or not of the vector space $\\mathbb{R}^3(\\mathbb{R})$.",
+      "solutionMarkdown": "### Step 1: Parameterize $W$ and check $0 \\in W$\nNotice $x = 2y = 3z$ means $y = \\frac{x}{2}$ and $z = \\frac{x}{3}$ (or setting $x = 6t$ gives $y = 3t,\\ z = 2t$ for $t \\in \\mathbb{R}$).\n- Taking $x = y = z = 0$ satisfies $0 = 2(0) = 3(0)$, so $(0, 0, 0) \\in W$.\n\n### Step 2: Check closure under addition and scalar multiplication\nLet $u = (x_1, y_1, z_1) \\in W$ and $v = (x_2, y_2, z_2) \\in W$, so $x_1 = 2y_1 = 3z_1$ and $x_2 = 2y_2 = 3z_2$.\nFor any scalars $\\alpha, \\beta \\in \\mathbb{R}$:\n$$\\alpha u + \\beta v = (\\alpha x_1 + \\beta x_2,\\ \\alpha y_1 + \\beta y_2,\\ \\alpha z_1 + \\beta z_2)$$\nCheck the defining relation:\n- $\\alpha x_1 + \\beta x_2 = \\alpha(2y_1) + \\beta(2y_2) = 2(\\alpha y_1 + \\beta y_2)$\n- $\\alpha x_1 + \\beta x_2 = \\alpha(3z_1) + \\beta(3z_2) = 3(\\alpha z_1 + \\beta z_2)$\nHence $\\alpha u + \\beta v \\in W$.\n\n**Final Answer:** **Yes**, $W$ is a **subspace** of $\\mathbb{R}^3(\\mathbb{R})$ (it is the 1-dimensional line $\\operatorname{Span}\\{(6, 3, 2)\\}$).",
+      "commonMistakes": "Writing $W = \\operatorname{Span}\\{(6,3,2)\\}$ is a great verification, and checking $\\alpha u + \\beta v \\in W$ directly guarantees full credit."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Quadratic Forms & Canonical Reduction",
+      "topic": "Canonical Reduction (Orthogonal)",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Reduce the quadratic form $Q = 6x^2 + 3y^2 + 3z^2 - 4xy + 4xz - 2yz$ into canonical form.",
+      "solutionMarkdown": "### Step 1: Matrix of the quadratic form and eigenvalues\n$$A = \\begin{bmatrix} 6 & -2 & 2 \\\\ -2 & 3 & -1 \\\\ 2 & -1 & 3 \\end{bmatrix}$$\nComputing $|A - \\lambda I| = 0$:\n$$\\begin{vmatrix} 6-\\lambda & -2 & 2 \\\\ -2 & 3-\\lambda & -1 \\\\ 2 & -1 & 3-\\lambda \\end{vmatrix} = -(\\lambda - 2)^2(\\lambda - 8) = 0 \\implies \\lambda = 2, 2, 8$$\n\n### Step 2: Find pairwise orthogonal unit eigenvectors\n1. **For $\\lambda = 8$:** $(A - 8I)X = 0 \\implies \\begin{bmatrix} -2 & -2 & 2 \\\\ -2 & -5 & -1 \\\\ 2 & -1 & -5 \\end{bmatrix} X = 0 \\implies x = 2z,\\ y = -z$.\n   Unit eigenvector: $u_3 = \\frac{1}{\\sqrt{6}}\\begin{bmatrix} 2 \\\\ -1 \\\\ 1 \\end{bmatrix}$.\n2. **For $\\lambda = 2$ (multiplicity 2):** $(A - 2I)X = 0$ gives the single independent equation $2x - y + z = 0$.\n   - Pick $v_1 = (0, 1, 1)^T$ (satisfies $0 - 1 + 1 = 0$), normalized: $u_1 = \\frac{1}{\\sqrt{2}}\\begin{bmatrix} 0 \\\\ 1 \\\\ 1 \\end{bmatrix}$.\n   - Pick $v_2 = (a, b, c)^T$ in the eigenspace orthogonal to $v_1$: $2a - b + c = 0$ and $b + c = 0 \\implies c = -b,\\ a = b$. Taking $b = 1$ gives $v_2 = (1, 1, -1)^T$, normalized: $u_2 = \\frac{1}{\\sqrt{3}}\\begin{bmatrix} 1 \\\\ 1 \\\\ -1 \\end{bmatrix}$.\n\n### Step 3: Orthogonal matrix $P$ and canonical form\n$$P = \\begin{bmatrix} 0 & 1/\\sqrt{3} & 2/\\sqrt{6} \\\\ 1/\\sqrt{2} & 1/\\sqrt{3} & -1/\\sqrt{6} \\\\ 1/\\sqrt{2} & -1/\\sqrt{3} & 1/\\sqrt{6} \\end{bmatrix}$$\nSince $P^T P = I$, under the orthogonal change of variables $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix} = P \\begin{bmatrix} y_1 \\\\ y_2 \\\\ y_3 \\end{bmatrix}$:\n$$Q = 2y_1^2 + 2y_2^2 + 8y_3^2$$\n*(Rank $= 3$, Index $= 3$, Signature $= 3$, Positive definite.)*\n\n**Final Answer:** Canonical form is $Q = 2y_1^2 + 2y_2^2 + 8y_3^2$ (via orthogonal matrix $P = [u_1\\ u_2\\ u_3]$).",
+      "commonMistakes": "For the repeated eigenvalue $\\lambda = 2$, make sure the two eigenvectors $v_1, v_2$ are orthogonal to each other (not just linearly independent) before normalizing!"
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 3: Eigenvalues, Eigenvectors & Diagonalization",
+      "topic": "Matrix Diagonalization & Modal Matrix",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the matrix $A$ whose Eigenvalues are $1, -1, 2$ and Eigenvectors corresponding to these Eigenvalues are $(1, 1, 0)^T$, $(1, 0, 1)^T$ and $(3, 1, 1)^T$ respectively.",
+      "solutionMarkdown": "### Step 1: Set up the diagonalization equation $A = P D P^{-1}$\nForm the modal matrix $P$ using the eigenvectors as columns, and $D$ with the corresponding eigenvalues:\n$$P = \\begin{bmatrix} 1 & 1 & 3 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 1 \\end{bmatrix},\\qquad D = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & -1 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix}$$\n\n### Step 2: Compute $P^{-1}$\n$$\\det(P) = 1(0 - 1) - 1(1 - 0) + 3(1 - 0) = -1 - 1 + 3 = 1$$\nComputing the adjugate matrix $\\operatorname{adj}(P) = (\\text{cofactor matrix})^T$:\n$$\\operatorname{adj}(P) = \\begin{bmatrix} -1 & -1 & 1 \\\\ 2 & 1 & -1 \\\\ 1 & 2 & -1 \\end{bmatrix}^T = \\begin{bmatrix} -1 & 2 & 1 \\\\ -1 & 1 & 2 \\\\ 1 & -1 & -1 \\end{bmatrix}$$\nSince $\\det(P) = 1$, $P^{-1} = \\begin{bmatrix} -1 & 2 & 1 \\\\ -1 & 1 & 2 \\\\ 1 & -1 & -1 \\end{bmatrix}$.\n\n### Step 3: Multiply $A = P D P^{-1}$\nFirst compute $PD$:\n$$PD = \\begin{bmatrix} 1 & 1 & 3 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & -1 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 & 6 \\\\ 1 & 0 & 2 \\\\ 0 & -1 & 2 \\end{bmatrix}$$\nNow multiply $(PD)P^{-1}$:\n$$A = \\begin{bmatrix} 1 & -1 & 6 \\\\ 1 & 0 & 2 \\\\ 0 & -1 & 2 \\end{bmatrix}\\begin{bmatrix} -1 & 2 & 1 \\\\ -1 & 1 & 2 \\\\ 1 & -1 & -1 \\end{bmatrix} = \\begin{bmatrix} 6 & -5 & -7 \\\\ 1 & 0 & -1 \\\\ 3 & -3 & -4 \\end{bmatrix}$$\n*(Verification: $A(1,1,0)^T = (1,1,0)^T$, $A(1,0,1)^T = (-1,0,-1)^T = -(1,0,1)^T$, $A(3,1,1)^T = (6,2,2)^T = 2(3,1,1)^T$.)*\n\n**Final Answer:**\n$$A = \\begin{bmatrix} 6 & -5 & -7 \\\\ 1 & 0 & -1 \\\\ 3 & -3 & -4 \\end{bmatrix}$$",
+      "commonMistakes": "Remember the formula is $A = P D P^{-1}$ (not $P^{-1} D P$); always verify $A v_i = \\lambda_i v_i$ on the three given eigenvectors at the end!"
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO6",
+      "unit": "Unit 5: Linear Transformations",
+      "topic": "Kernel, Range & Rank-Nullity",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Let $T: \\mathbb{R}^3 \\to \\mathbb{R}^3$ be a linear transformation defined as: $T(x, y, z) = (x + y,\\ z,\\ x - y)$, then find the $\\ker(T)$, $\\operatorname{range}(T)$, and their dimensions.",
+      "solutionMarkdown": "### Step 1: Find $\\ker(T)$ and $\\dim(\\ker(T))$\nBy definition, $\\ker(T) = \\{(x, y, z) \\in \\mathbb{R}^3 : T(x, y, z) = (0, 0, 0)\\}$:\n$$x + y = 0,\\quad z = 0,\\quad x - y = 0$$\nAdding $x + y = 0$ and $x - y = 0$ yields $2x = 0 \\implies x = 0 \\implies y = 0$, and $z = 0$.\nTherefore:\n$$\\ker(T) = \\{(0, 0, 0)\\},\\qquad \\dim(\\ker(T)) = \\operatorname{nullity}(T) = 0$$\n\n### Step 2: Find $\\operatorname{range}(T)$ and $\\dim(\\operatorname{range}(T))$\nEvaluate $T$ on the standard basis $e_1 = (1,0,0),\\ e_2 = (0,1,0),\\ e_3 = (0,0,1)$:\n$$T(1, 0, 0) = (1, 0, 1),\\quad T(0, 1, 0) = (1, 0, -1),\\quad T(0, 0, 1) = (0, 1, 0)$$\nThus $\\operatorname{range}(T) = \\operatorname{Span}\\{(1, 0, 1),\\ (1, 0, -1),\\ (0, 1, 0)\\}$.\nCheck the determinant of the matrix formed by these image vectors:\n$$\\det \\begin{bmatrix} 1 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 1 & -1 & 0 \\end{bmatrix} = -1(-1 - 1) = 2 \\neq 0$$\nSince the 3 image vectors are linearly independent in $\\mathbb{R}^3$, they span all of $\\mathbb{R}^3$:\n$$\\operatorname{range}(T) = \\mathbb{R}^3,\\qquad \\dim(\\operatorname{range}(T)) = \\operatorname{rank}(T) = 3$$\n*(Rank-Nullity check: $\\dim(\\ker(T)) + \\dim(\\operatorname{range}(T)) = 0 + 3 = 3 = \\dim(\\mathbb{R}^3)$.)*\n\n**Final Answer:**\n- $\\ker(T) = \\{(0, 0, 0)\\}$ with $\\dim(\\ker(T)) = 0$.\n- $\\operatorname{range}(T) = \\mathbb{R}^3$ (basis $\\{(1, 0, 1), (1, 0, -1), (0, 1, 0)\\}$ or standard basis) with $\\dim(\\operatorname{range}(T)) = 3$.",
+      "commonMistakes": "Do not write $\\dim(\\{(0,0,0)\\}) = 1$; the zero vector space has dimension $0$ and empty basis $\\emptyset$, so Rank-Nullity gives $0 + 3 = 3$."
+    }
+  ]
+}

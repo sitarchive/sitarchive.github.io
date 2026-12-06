@@ -1,0 +1,97 @@
+{
+  "driveId": "1hSCHwnQojw_weTzxa9s9GHLUqKEnmsaI",
+  "clusterId": "microcontrollers-and-sensors_c1",
+  "subjectSlug": "microcontrollers-and-sensors",
+  "subjectTitle": "Microcontrollers and Sensors",
+  "courseTitle": "Microcontrollers and Sensors",
+  "courseCode": "0707210202",
+  "examType": "End-Sem",
+  "examDate": "2026-06-09",
+  "batch": "2025-29",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "Answer all the questions. Each question carries equal marks (6 marks each).",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Semiconductor Devices & Sensors",
+      "topic": "NPN Transistor Operation & Configurations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the operation of an NPN transistor. Identify the different transistor configurations and illustrate each configuration with neat diagrams.",
+      "solutionMarkdown": "### 1. Structure & Active-Mode Operation of an NPN Transistor\nAn **NPN Bipolar Junction Transistor (BJT)** consists of a thin, lightly doped **P-type Base (B)** sandwiched between a heavily doped **N-type Emitter (E)** and a moderately doped, physically larger **N-type Collector (C)**.\n\n- **Biasing for Amplification (Active Region):**\n  - **Emitter-Base (E-B) junction:** Forward-biased ($V_{BE} \\approx 0.7\\text{ V}$).\n  - **Collector-Base (C-B) junction:** Reverse-biased ($V_{CB} > 0$).\n- **Current Flow Mechanism:**\n  1. Forward bias injects large numbers of **electrons** from the heavily doped N-Emitter into the P-Base.\n  2. Because the Base is very thin and lightly doped, $< 2\\%$ of electrons recombine with holes (forming small base current $I_B$).\n  3. Over $98\\%$ diffuse across the Base and are swept into the Collector by the reverse-biased C-B depletion field, forming collector current $I_C$.\n  4. By KCL: $I_E = I_B + I_C$, with DC gains $\\alpha = \\frac{I_C}{I_E} \\approx 0.98\\text{–}0.995$ and $\\beta = \\frac{I_C}{I_B} = \\frac{\\alpha}{1-\\alpha} \\approx 50\\text{–}300$.\n\n### 2. Three Transistor Configurations (with Diagrams)\nSince a BJT has 3 terminals, one terminal is kept **common** to both input and output ports:\n\n```text\n1. Common Base (CB)            2. Common Emitter (CE)          3. Common Collector (CC / Emitter Follower)\n   E ----|>---- C                 C (Out)                          C (+Vcc)\n         |                              |                                |\n     Vin |  Vout               Vin --> [B]  NPN                 Vin --> [B]  NPN\n         |                              |                                |\n        [B] (Common GND)               [E] (Common GND)                 [E] ---> Vout\n                                                                         |\n                                                                        [Re] --> GND\n```\n\n| Configuration | Input / Output | Voltage Gain | Current Gain | Phase Shift | Primary Application |\n| :--- | :--- | :---: | :---: | :---: | :--- |\n| **Common Base (CB)** | $E \\to C$ (Base common) | High | $< 1$ ($\\alpha$) | $0^\\circ$ | High-frequency RF amplifiers |\n| **Common Emitter (CE)** | $B \\to C$ (Emitter common) | High | High ($\\beta$) | $180^\\circ$ | General-purpose voltage/audio amplifiers & switches |\n| **Common Collector (CC)** | $B \\to E$ (Collector AC-common) | $\\approx 1$ | High ($\\beta+1$) | $0^\\circ$ | Impedance-matching buffer (high $Z_{\\text{in}}$, low $Z_{\\text{out}}$) |\n\n**Final Answer:** In an **NPN transistor** (active mode), forward biasing E-B injects electrons across a thin P-base into the reverse-biased Collector ($I_E = I_B + I_C$); its three configurations are **Common Base (CB)**, **Common Emitter (CE)**, and **Common Collector (CC)**.",
+      "commonMistakes": "Remember the NPN emitter arrow points **outward** from Base to Emitter, and include the biasing polarities (E-B forward, C-B reverse) in your explanation."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Semiconductor Devices & Sensors",
+      "topic": "Inductive & Capacitive Proximity Sensors",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the working principles of inductive and capacitive proximity sensors and summarize their applications.",
+      "solutionMarkdown": "### 1. Inductive Proximity Sensor\n- **Internal Blocks:** Ferrite-core sensing coil, high-frequency LC **oscillator**, **Schmitt trigger / demodulator**, and **output driver**.\n- **Working Principle (Eddy Current Damping):**\n  1. The oscillator generates a high-frequency alternating electromagnetic field radiating from the sensor face.\n  2. When a **metallic target** enters this field, **eddy currents** are induced in the metal surface (Lenz's law).\n  3. Eddy currents absorb energy from the tank circuit, **damping/reducing oscillation amplitude**.\n  4. The trigger circuit detects this amplitude drop below a threshold and switches the output (`ON`).\n- **Key Trait:** Detects **metals only** (greatest sensing distance for ferrous steel); completely immune to dirt, oil, plastic, and moisture.\n\n### 2. Capacitive Proximity Sensor\n- **Internal Blocks:** Open-plate concentric sensing electrodes, RC/relaxation **oscillator**, **detector**, and **output stage**.\n- **Working Principle (Dielectric Capacitance Change):**\n  1. The sensing face forms one plate of an open capacitor ($C = \\frac{\\varepsilon_0 \\varepsilon_r A}{d}$), with the surrounding air as initial dielectric ($\\varepsilon_r \\approx 1$).\n  2. When any **metallic or non-metallic target** ($\u000barepsilon_r > 1$) enters the electrostatic field, capacitance **$C$ increases**.\n  3. Increased capacitance triggers/shifts oscillator amplitude above a threshold, switching the output state.\n- **Key Trait:** Detects **both conductive and non-conductive materials** (liquids, plastics, glass, wood, grain) and can sense liquids through thin non-metallic tank walls.\n\n### 3. Comparison & Applications Summary\n\n| Sensor Type | Sensing Principle | Detectable Targets | Common Applications |\n| :--- | :--- | :--- | :--- |\n| **Inductive** | Electromagnetic **eddy-current** loss | **Metals only** (ferrous & non-ferrous) | CNC tool positioning, gear-tooth RPM counting, automotive assembly lines, metal-part detection in oily/dusty factories. |\n| **Capacitive** | Electrostatic **dielectric / capacitance** shift | **Metals & non-metals** (liquids, plastic, wood, powder) | Liquid level sensing in plastic/glass tanks, grain/hopper fill monitoring, paper stack counting, touchless buttons. |\n\n**Final Answer:** **Inductive proximity sensors** detect **metallic** targets via electromagnetic **eddy-current damping** (ideal for harsh industrial metal sensing), whereas **capacitive proximity sensors** detect **both metals and non-metals** via **dielectric capacitance change** (ideal for liquids, plastics, and bulk level sensing).",
+      "commonMistakes": "Clearly tie **eddy currents** to inductive sensors (metals only) and **dielectric constant $\\varepsilon_r$** to capacitive sensors (metals and non-metals)."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Display Technologies & Serial Communication Protocols",
+      "topic": "OLED Construction & Working Principle",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Demonstrate the construction and working principle of an OLED with neat diagrams.",
+      "solutionMarkdown": "An **Organic Light-Emitting Diode (OLED)** is a self-emissive solid-state display technology whose organic thin films emit visible light directly when an electric current is applied (**electroluminescence**), requiring no external backlight.\n\n### 1. Construction (Multi-Layer Stack Diagram)\n```text\n         (-) Cathode (Low work-function metal: Ca / Mg-Ag / Al)\n      =============================================================\n         Electron Transport Layer (ETL)   <-- carries electrons e-\n      -------------------------------------------------------------\n         Emissive Layer (EML)             <-- e- + h+ recombine -> LIGHT\n      -------------------------------------------------------------\n         Hole Transport Layer (HTL)       <-- carries holes h+\n      =============================================================\n         (+) Anode (Transparent Indium Tin Oxide - ITO)\n      -------------------------------------------------------------\n         Transparent Substrate (Glass or Flexible Plastic)\n                       |   |   |  (Light Emitted Outward)\n                       v   v   v\n```\n1. **Substrate:** Glass or flexible polymer (polyimide) supporting the device.\n2. **Anode (ITO):** Transparent Indium Tin Oxide injecting holes ($h^+$) and letting emitted light exit.\n3. **Hole Transport Layer (HTL):** Organic film facilitating hole mobility toward the EML.\n4. **Emissive Layer (EML):** Organic dye/polymer layer where recombination emits R, G, or B photons.\n5. **Electron Transport Layer (ETL):** Organic film facilitating electron transport from the cathode.\n6. **Cathode:** Low work-function metal injecting electrons ($e^-$).\n\n### 2. Working Principle (Electroluminescence)\n1. Applying a forward DC voltage ($3\\text{–}10\\text{ V}$) between Anode ($+$) and Cathode ($-$) injects **electrons** from the cathode into the ETL and **holes** from the ITO anode into the HTL.\n2. Driven by the electric field, electrons and holes migrate into the **Emissive Layer (EML)**.\n3. Inside the EML, an electron and hole bind electrostatically to form a bound excited state called an **exciton**.\n4. When the exciton decays radiatively from the LUMO to HOMO energy level, it emits a **photon** ($h\\nu \\approx E_{\\text{gap}}$) whose color depends on the organic emitter material, exiting through the transparent ITO anode.\n\n### 3. Key Advantages\n- True blacks and infinite contrast ratio (individual pixels turn completely off), ultra-fast response ($< 0.1\\text{ ms}$), thin/flexible form factor, and wide viewing angles ($> 170^\\circ$).\n\n**Final Answer:** An **OLED** stacks a transparent ITO **anode**, **HTL**, organic **EML**, **ETL**, and metallic **cathode** on a substrate; forward voltage injects holes and electrons that recombine as **excitons** in the EML, emitting self-illuminated light directly without a backlight.",
+      "commonMistakes": "Include both **HTL** and **ETL** flanking the **Emissive Layer (EML)** and mention **exciton recombination** rather than generic semiconductor p-n junction wording."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Display Technologies & Serial Communication Protocols",
+      "topic": "I2C Communication Protocol (Read vs. Write)",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Analyze the I2C communication protocol and differentiate between read and write operations with neat diagrams.",
+      "solutionMarkdown": "### 1. Architecture of the I2C Protocol\n**Inter-Integrated Circuit (I2C)** is a synchronous, multi-master, multi-slave, half-duplex **two-wire** serial bus using **open-drain** lines pulled high via resistors $R_p$ to $V_{CC}$:\n- **SDA (Serial Data):** Bidirectional data line.\n- **SCL (Serial Clock):** Clock line driven by the active master.\n- **Control Conditions:**\n  - **START (`S`):** `SDA` transitions `HIGH -> LOW` while `SCL` is `HIGH`.\n  - **STOP (`P`):** `SDA` transitions `LOW -> HIGH` while `SCL` is `HIGH`.\n  - **Data Validity:** `SDA` changes only when `SCL = LOW` and is sampled when `SCL = HIGH`.\n  - **ACK / NACK (9th bit):** Receiver pulls `SDA LOW` (`0`) for ACK or leaves it `HIGH` (`1`) for NACK.\n\n### 2. I2C Write vs. Read Frame Diagrams\n```text\nI2C WRITE OPERATION (Master -> Slave):\n+---+-----------+-----+---+----------+---+----------+---+---+\n| S | 7b Addr   | W=0 | A | Reg Addr | A | DataByte | A | P |\n+---+-----------+-----+---+----------+---+----------+---+---+\n  M     M          M    S      M       S      M       S   M\n\nI2C READ OPERATION (Combined Register Read, Slave -> Master):\n+---+---------+-----+---+---------+---+----+---------+-----+---+----------+------+---+\n| S | 7b Addr | W=0 | A | RegAddr | A | Sr | 7b Addr | R=1 | A | DataByte | NACK | P |\n+---+---------+-----+---+---------+---+----+---------+-----+---+----------+------+---+\n  M      M       M    S      M      S   M       M       M    S      S        M     M\n  (M = Driven by Master, S = Driven by Slave, Sr = Repeated START)\n```\n\n### 3. Key Differences Between I2C Read and Write Operations\n\n| Feature | I2C Write Operation | I2C Read Operation |\n| :--- | :--- | :--- |\n| **R/W Control Bit (Bit 0)** | **`0` (Write)** after 7-bit address. | **`1` (Read)** after 7-bit address (often preceded by a dummy write + Repeated `Sr` to set register address). |\n| **Data Direction** | Master drives `SDA` during data bytes; Slave reads. | **Slave** drives `SDA` during data bytes; Master reads. |\n| **ACK/NACK Owner on Data** | **Slave** sends `ACK` (`0`) after every received byte. | **Master** sends `ACK` for intermediate bytes and **`NACK` (`1`)** on the final byte before `STOP`. |\n| **Framing Overhead** | Single START (`S`) and STOP (`P`). | Typically uses **Repeated START (`Sr`)** between pointer write and data read. |\n\n**Final Answer:** **I2C** communicates synchronously over open-drain `SDA`/`SCL` lines using 7-bit addressing and 9th-bit `ACK/NACK`; **Write** sets `R/W = 0` with the master transmitting and slave acknowledging, whereas **Read** sets `R/W = 1` with the slave transmitting and the master ending the final byte with `NACK` before `STOP`.",
+      "commonMistakes": "Show the exact **Repeated START (`Sr`)** register-read sequence and mark clearly which device (Master vs. Slave) drives the `ACK/NACK` bit in each phase."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 3: Internet of Things (IoT) Architecture & Applications",
+      "topic": "IoT Conceptual Framework & Healthcare Application",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define IoT. Explain the IoT conceptual framework and demonstrate one healthcare application of IoT.",
+      "solutionMarkdown": "### 1. Definition of IoT\nThe **Internet of Things (IoT)** is a network of uniquely identifiable physical objects (*\"things\"*) embedded with sensors, actuators, microcontrollers, software, and network connectivity that sense, exchange, and act upon real-world data autonomously over the Internet.\n\n### 2. IoT Conceptual Framework\nFollowing the standard **conceptual equation** ($\\text{Physical Object} + \\text{Controller, Sensors \\& Actuators} + \\text{Internet} = \\text{IoT}$) and 4-layer architecture:\n\n```text\n[1. Perception / Sensing Layer]  --> Sensors, RFID, Actuators capture physical signals\n               |\n               v\n[2. Network / Gateway Layer]     --> Wi-Fi, BLE, Zigbee, LoRaWAN, 4G/5G + MQTT/HTTP\n               |\n               v\n[3. Processing / Cloud Layer]    --> Data ingestion, filtering, ML analytics, storage\n               |\n               v\n[4. Application Layer]           --> Dashboards, alerts, automated actuation\n```\n\n1. **Perception / Device Layer:** Physical environment, transducers (temperature, ECG, proximity), ADC/signal conditioning, and edge microcontroller (ESP32/ARM).\n2. **Network / Connectivity Layer:** Short-range wireless (BLE, Zigbee, Wi-Fi) and WAN gateways routing telemetry securely (MQTT/CoAP over TLS).\n3. **Cloud / Data Processing Layer:** Time-series storage, rule engines, anomaly detection, and device twin management.\n4. **Application Layer:** Domain-specific dashboards, smartphone notifications, and automated closed-loop feedback.\n\n### 3. Healthcare Application Demonstration: Smart Remote Cardiac & Vital-Signs Monitor\n- **Problem:** High-risk cardiac or elderly patients require continuous monitoring outside hospital ICUs.\n- **End-to-End IoT Flow:**\n  1. **Sensing:** Wearable chest patch and finger clip measure **ECG** (analog front-end), **blood oxygen ($\\text{SpO}_2$) / heart rate** (MAX30102 via I2C), and **skin temperature**.\n  2. **Edge Controller:** An ultra-low-power **ESP32/BLE MCU** samples waveforms, runs lightweight peak-detection filtering, and alerts locally via buzzer/OLED if thresholds break.\n  3. **Gateway & Cloud:** Telemetry streams over BLE/Wi-Fi using **MQTT over TLS** to a cloud clinical analytics engine.\n  4. **Application & Action:** If tachycardia, arrhythmia, or hypoxia ($\\text{SpO}_2 < 90\\%$) is detected, the system pushes real-time alerts with ECG snippets to the cardiologist's dashboard and dispatches emergency contacts.\n\n**Final Answer:** **IoT** connects sensor-equipped physical things to cloud intelligence via the 4-layer **Perception -> Network -> Cloud Processing -> Application** framework, enabling real-time healthcare applications like **wearable cardiac/SpO2 remote patient monitoring**.",
+      "commonMistakes": "Walk through *every* architectural layer in your healthcare example (specific sensors -> MCU -> communication protocol -> cloud analytics -> clinician alert) instead of giving a vague overview."
+    }
+  ]
+}

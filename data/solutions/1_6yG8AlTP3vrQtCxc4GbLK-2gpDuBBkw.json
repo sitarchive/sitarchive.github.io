@@ -1,0 +1,159 @@
+{
+  "driveId": "1_6yG8AlTP3vrQtCxc4GbLK-2gpDuBBkw",
+  "clusterId": "mathematics-ii_c1",
+  "subjectSlug": "mathematics-ii",
+  "subjectTitle": "Mathematics II",
+  "courseTitle": "Mathematics II",
+  "courseCode": "0707210201",
+  "examType": "End-Sem",
+  "examDate": "2025-05-19",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 60,
+  "durationMinutes": 150,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (4 x 5 = 20 Marks)",
+      "totalMarks": 20
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (5 x 8 = 40 Marks)",
+      "totalMarks": 40
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Vector Calculus",
+      "topic": "Gradient & Unit Normal Vector",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the unit normal vector to the surface $xy^3 z^2 = 4$ at $(-1, -1, 2)$.",
+      "solutionMarkdown": "Let the surface be defined by $\\phi(x, y, z) = xy^3 z^2 - 4 = 0$.\n\n### 1. Compute the Gradient $\\nabla \\phi$\n$$\\nabla \\phi = \\frac{\\partial \\phi}{\\partial x}\\hat{i} + \\frac{\\partial \\phi}{\\partial y}\\hat{j} + \\frac{\\partial \\phi}{\\partial z}\\hat{k} = y^3 z^2 \\hat{i} + 3xy^2 z^2 \\hat{j} + 2xy^3 z \\hat{k}$$\n\n### 2. Evaluate at $P(-1, -1, 2)$\n- $\\frac{\\partial \\phi}{\\partial x}\\big|_P = (-1)^3 (2)^2 = -1 \\cdot 4 = -4$\n- $\\frac{\\partial \\phi}{\\partial y}\\big|_P = 3(-1)(-1)^2 (2)^2 = -3 \\cdot 1 \\cdot 4 = -12$\n- $\\frac{\\partial \\phi}{\\partial z}\\big|_P = 2(-1)(-1)^3 (2) = 2 \\cdot 1 \\cdot 2 = 4$\n\nThus:\n$$\\nabla \\phi\\big|_{(-1,-1,2)} = -4\\hat{i} - 12\\hat{j} + 4\\hat{k}$$\n\n### 3. Compute Magnitude and Unit Normal Vector\n$$\\|\\nabla \\phi\\| = \\sqrt{(-4)^2 + (-12)^2 + 4^2} = \\sqrt{16 + 144 + 16} = \\sqrt{176} = 4\\sqrt{11}$$\n\nHence, the unit normal vector $\\hat{n}$ (up to orientation $\\pm$) is:\n$$\\hat{n} = \\pm \\frac{\\nabla \\phi}{\\|\\nabla \\phi\\|} = \\pm \\frac{-4\\hat{i} - 12\\hat{j} + 4\\hat{k}}{4\\sqrt{11}} = \\pm \\frac{-\\hat{i} - 3\\hat{j} + \\hat{k}}{\\sqrt{11}}$$\n\n**Final Answer:** $\\hat{n} = \\pm \\frac{1}{\\sqrt{11}}(-\\hat{i} - 3\\hat{j} + \\hat{k})$.",
+      "commonMistakes": "Check signs carefully when raising negative coordinates ($x = -1, y = -1$) to even vs. odd powers, and remember to divide by the magnitude $\\|\\nabla \\phi\\|$."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Infinite Series & Fourier Series",
+      "topic": "Comparison Test for Infinite Series",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Test the convergence of the series $\\sum \\left[(n + 1)^{\\frac{1}{3}} - n^{\\frac{1}{3}}\\right]$ by using comparison test.",
+      "solutionMarkdown": "Let the $n$-th term of the given series be:\n$$u_n = (n + 1)^{\\frac{1}{3}} - n^{\\frac{1}{3}}$$\n\nNotice that $\\lim_{n\\to\\infty} u_n = 0$, so the $n$-th term divergence test is inconclusive. Rationalize the numerator using the identity $a - b = \\frac{a^3 - b^3}{a^2 + ab + b^2}$ with $a = (n+1)^{1/3}$ and $b = n^{1/3}$:\n$$u_n = \\frac{(n + 1) - n}{(n + 1)^{\\frac{2}{3}} + (n + 1)^{\\frac{1}{3}} n^{\\frac{1}{3}} + n^{\\frac{2}{3}}}$$\n$$u_n = \\frac{1}{n^{\\frac{2}{3}} \\left[ \\left(1 + \\frac{1}{n}\\right)^{\\frac{2}{3}} + \\left(1 + \\frac{1}{n}\\right)^{\\frac{1}{3}} + 1 \\right]}$$\n\nChoose the auxiliary comparison series $\\sum v_n$ where:\n$$v_n = \\frac{1}{n^{\\frac{2}{3}}}$$\n\nNow compute the limit ratio:\n$$\\lim_{n\\to\\infty} \\frac{u_n}{v_n} = \\lim_{n\\to\\infty} \\frac{1}{\\left(1 + \\frac{1}{n}\\right)^{\\frac{2}{3}} + \\left(1 + \\frac{1}{n}\\right)^{\\frac{1}{3}} + 1} = \\frac{1}{1 + 1 + 1} = \\frac{1}{3}$$\n\nSince $\\frac{1}{3}$ is finite and non-zero, both $\\sum u_n$ and $\\sum v_n$ behave alike by the **Limit Comparison Test**.\nHowever, $\\sum v_n = \\sum \\frac{1}{n^{2/3}}$ is a $p$-series with $p = \\frac{2}{3} \\le 1$, which **diverges**.\n\nTherefore, $\\sum u_n$ also **diverges**.\n\n**Final Answer:** The given series $\\sum \\left[(n + 1)^{\\frac{1}{3}} - n^{\\frac{1}{3}}\\right]$ **diverges** (by the Limit Comparison Test against $\\sum n^{-2/3}$, $p = \\frac{2}{3} \\le 1$).",
+      "commonMistakes": "Do not conclude convergence merely because $\\lim_{n\\to\\infty} u_n = 0$; always rationalize using $a^3 - b^3$ to reveal the asymptotic $n^{-2/3}$ decay before applying the $p$-series test."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Higher-Order Linear Differential Equations",
+      "topic": "Non-Homogeneous Constant-Coefficient ODEs",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Solve $(D^2 + 6D + 9)y = 5^x - \\log 2$, where $D = \\frac{d}{dx}$.",
+      "solutionMarkdown": "### 1. Complementary Function ($y_c$)\nThe auxiliary equation is:\n$$m^2 + 6m + 9 = 0 \\implies (m + 3)^2 = 0 \\implies m = -3, -3$$\nSince the roots are real and repeated:\n$$y_c = (c_1 + c_2 x)e^{-3x}$$\n\n### 2. Particular Integral ($y_p$)\n$$y_p = \\frac{1}{(D + 3)^2}\\left(5^x - \\log 2\\right) = \\frac{1}{(D + 3)^2} 5^x - \\frac{1}{(D + 3)^2}(\\log 2 \\cdot e^{0x})$$\n\n- **First term:** Write $5^x = e^{x \\log 5}$ (where $\\log$ denotes the natural logarithm $\\ln$). Substituting $D = \\log 5$:\n  $$y_{p1} = \\frac{5^x}{(\\log 5 + 3)^2}$$\n- **Second term:** Since $\\log 2$ is a constant ($\\log 2 \\cdot e^{0x}$), substitute $D = 0$:\n  $$y_{p2} = -\\frac{\\log 2}{(0 + 3)^2} = -\\frac{\\log 2}{9}$$\n\n### 3. General Solution\n$$y = y_c + y_p = (c_1 + c_2 x)e^{-3x} + \\frac{5^x}{(\\log 5 + 3)^2} - \\frac{\\log 2}{9}$$\n\n**Final Answer:** $y = (c_1 + c_2 x)e^{-3x} + \\frac{5^x}{(3 + \\log 5)^2} - \\frac{\\log 2}{9}$.",
+      "commonMistakes": "Convert $5^x$ to $e^{x \\log 5}$ so you substitute $D = \\log 5$ (not $D = 5$), and treat $\\log 2$ as a constant term ($e^{0x}$), not a function of $x$."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Analytic Functions & Complex Integration",
+      "topic": "Harmonic Functions & Harmonic Conjugates",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Prove that $u = x^2 - y^2$ and $v = \\frac{y}{x^2 + y^2}$ are harmonic function of $(x, y)$, but are not harmonic conjugates.",
+      "solutionMarkdown": "### 1. Show $u(x, y) = x^2 - y^2$ is Harmonic\nCompute second-order partial derivatives:\n$$u_x = 2x \\implies u_{xx} = 2$$\n$$u_y = -2y \\implies u_{yy} = -2$$\nSince:\n$$u_{xx} + u_{yy} = 2 + (-2) = 0$$\n$u$ satisfies Laplace's equation everywhere in $\\mathbb{R}^2$, so $u$ is harmonic.\n\n### 2. Show $v(x, y) = \\frac{y}{x^2 + y^2}$ is Harmonic (for $(x, y) \\neq (0, 0)$)\nCompute partial derivatives with respect to $x$:\n$$v_x = \\frac{-2xy}{(x^2 + y^2)^2}$$\n$$v_{xx} = \\frac{-2y(x^2 + y^2)^2 - (-2xy) \\cdot 2(x^2 + y^2)(2x)}{(x^2 + y^2)^4} = \\frac{-2y(x^2 + y^2) + 8x^2 y}{(x^2 + y^2)^3} = \\frac{6x^2 y - 2y^3}{(x^2 + y^2)^3}$$\n\nCompute partial derivatives with respect to $y$:\n$$v_y = \\frac{(x^2 + y^2)(1) - y(2y)}{(x^2 + y^2)^2} = \\frac{x^2 - y^2}{(x^2 + y^2)^2}$$\n$$v_{yy} = \\frac{-2y(x^2 + y^2)^2 - (x^2 - y^2) \\cdot 2(x^2 + y^2)(2y)}{(x^2 + y^2)^4} = \\frac{-2y(x^2 + y^2) - 4y(x^2 - y^2)}{(x^2 + y^2)^3} = \\frac{-6x^2 y + 2y^3}{(x^2 + y^2)^3}$$\n\nAdding them:\n$$v_{xx} + v_{yy} = \\frac{(6x^2 y - 2y^3) + (-6x^2 y + 2y^3)}{(x^2 + y^2)^3} = 0$$\nThus $v$ is also harmonic (away from the origin).\n\n### 3. Show $u$ and $v$ are NOT Harmonic Conjugates\nFor $v$ to be a harmonic conjugate of $u$, $f(z) = u + iv$ must be analytic, i.e., the **Cauchy-Riemann equations** $u_x = v_y$ and $u_y = -v_x$ must hold identically:\n- $u_x = 2x$, whereas $v_y = \\frac{x^2 - y^2}{(x^2 + y^2)^2} \\implies u_x \\neq v_y$\n- $u_y = -2y$, whereas $-v_x = \\frac{2xy}{(x^2 + y^2)^2} \\implies u_y \\neq -v_x$\n\nBecause the Cauchy-Riemann equations fail, $f = u + iv$ is not analytic, so $u$ and $v$ are not harmonic conjugates.\n\n**Final Answer:** Both $u_{xx} + u_{yy} = 0$ and $v_{xx} + v_{yy} = 0$ hold (so $u$ and $v$ are harmonic), but $u_x \\neq v_y$ and $u_y \\neq -v_x$, proving they are not harmonic conjugates.",
+      "commonMistakes": "Satisfying Laplace's equation individually only proves $u$ and $v$ are harmonic; you must explicitly check the Cauchy-Riemann equations ($u_x = v_y$, $u_y = -v_x$) to test whether they are harmonic conjugates."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Vector Calculus",
+      "topic": "Line Integrals & Green's Theorem",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Verify Green's theorem in the $xy-\\text{plane}$ for $\\oint_C [(2xy - x^2)dx + (x^2 + y^2)dy]$, where $C$ is the boundary of the region enclosed by $y = x^2$ and $y^2 = x$.",
+      "solutionMarkdown": "Green's Theorem states:\n$$\\oint_C (M\\, dx + N\\, dy) = \\iint_R \\left(\\frac{\\partial N}{\\partial x} - \\frac{\\partial M}{\\partial y}\\right) dx\\, dy$$\nHere $M = 2xy - x^2$ and $N = x^2 + y^2$.\nThe bounding curves $y = x^2$ and $y^2 = x$ intersect at $(0, 0)$ and $(1, 1)$, enclosing the region $R$: $0 \\le x \\le 1$, $x^2 \\le y \\le \\sqrt{x}$.\n\n### 1. Evaluate the Double Integral (RHS)\n$$\\frac{\\partial N}{\\partial x} = 2x, \\quad \\frac{\\partial M}{\\partial y} = 2x$$\nTherefore:\n$$\\iint_R \\left(\\frac{\\partial N}{\\partial x} - \\frac{\\partial M}{\\partial y}\\right) dx\\, dy = \\iint_R (2x - 2x)\\, dx\\, dy = 0$$\n\n### 2. Evaluate the Line Integral (LHS)\nTraverse the closed boundary $C$ positively (counter-clockwise) as $C = C_1 \\cup C_2$:\n\n- **Along $C_1$: $y = x^2$ from $(0, 0)$ to $(1, 1)$**\n  Here $dy = 2x\\, dx$ and $x$ varies from $0$ to $1$:\n  $$I_1 = \\int_0^1 \\left[(2x(x^2) - x^2)\\, dx + (x^2 + x^4)(2x\\, dx)\\right] = \\int_0^1 (2x^5 + 4x^3 - x^2)\\, dx$$\n  $$I_1 = \\left[\\frac{2x^6}{6} + x^4 - \\frac{x^3}{3}\\right]_0^1 = \\frac{1}{3} + 1 - \\frac{1}{3} = 1$$\n\n- **Along $C_2$: $y^2 = x$ ($x = y^2$) from $(1, 1)$ back to $(0, 0)$**\n  Here $dx = 2y\\, dy$ and $y$ varies from $1$ to $0$:\n  $$I_2 = \\int_1^0 \\left[(2y^2 \\cdot y - y^4)(2y\\, dy) + (y^4 + y^2)\\, dy\\right] = \\int_1^0 (-2y^5 + 5y^4 + y^2)\\, dy$$\n  $$I_2 = \\left[-\\frac{y^6}{3} + y^5 + \\frac{y^3}{3}\\right]_1^0 = 0 - \\left(-\\frac{1}{3} + 1 + \\frac{1}{3}\\right) = -1$$\n\nSumming the two segments:\n$$\\oint_C (M\\, dx + N\\, dy) = I_1 + I_2 = 1 + (-1) = 0$$\n\nSince $\\text{LHS} = \\text{RHS} = 0$, Green's Theorem is verified.\n\n**Final Answer:** $\\oint_C [(2xy - x^2)dx + (x^2 + y^2)dy] = 0 = \\iint_R \\left(\\frac{\\partial N}{\\partial x} - \\frac{\\partial M}{\\partial y}\\right) dA$, verifying Green's Theorem.",
+      "commonMistakes": "Traverse the upper curve $y = \\sqrt{x}$ backward from $(1, 1)$ to $(0, 0)$ for counter-clockwise orientation; integrating from $0$ to $1$ on both segments flips the sign of $I_2$ and breaks verification."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Infinite Series & Fourier Series",
+      "topic": "D'Alembert's Ratio & Raabe's Test",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Test the convergence of the series $\\sum \\frac{4 \\cdot 7 \\cdots (3n + 1) x^n}{n!}$ by using D'Alemberts Ratio test and Raabe's test.",
+      "solutionMarkdown": "Let the $n$-th term be ($n \\ge 1$):\n$$u_n = \\frac{4 \\cdot 7 \\cdot 10 \\cdots (3n + 1)}{n!} x^n$$\nReplacing $n$ by $n + 1$:\n$$u_{n+1} = \\frac{4 \\cdot 7 \\cdot 10 \\cdots (3n + 1)(3n + 4)}{(n + 1)!} x^{n+1}$$\n\n### 1. Apply D'Alembert's Ratio Test\nAssuming $x > 0$ (or considering $|u_n / u_{n+1}|$ for general $x \\neq 0$):\n$$\\frac{u_n}{u_{n+1}} = \\frac{n + 1}{(3n + 4)x} = \\frac{1 + \\frac{1}{n}}{\\left(3 + \\frac{4}{n}\\right)x}$$\nTaking the limit as $n \\to \\infty$:\n$$\\lim_{n\\to\\infty} \\left|\\frac{u_n}{u_{n+1}}\\right| = \\frac{1}{3|x|}$$\n\nBy D'Alembert's Ratio Test:\n- If $\\frac{1}{3|x|} > 1 \\iff |x| < \\frac{1}{3}$ (for $x > 0$: $0 < x < \\frac{1}{3}$), the series **converges** (absolutely).\n- If $\\frac{1}{3|x|} < 1 \\iff |x| > \\frac{1}{3}$ (for $x > 0$: $x > \\frac{1}{3}$), the series **diverges**.\n- The Ratio Test fails when $|x| = \\frac{1}{3}$.\n\n### 2. Apply Raabe's Test at $x = \\frac{1}{3}$\nWhen $x = \\frac{1}{3}$:\n$$\\frac{u_n}{u_{n+1}} = \\frac{3(n + 1)}{3n + 4} = \\frac{3n + 3}{3n + 4}$$\nCompute Raabe's expression:\n$$n\\left(\\frac{u_n}{u_{n+1}} - 1\\right) = n\\left(\\frac{3n + 3 - (3n + 4)}{3n + 4}\\right) = \\frac{-n}{3n + 4}$$\nTaking the limit as $n \\to \\infty$:\n$$\\lim_{n\\to\\infty} n\\left(\\frac{u_n}{u_{n+1}} - 1\\right) = \\lim_{n\\to\\infty} \\frac{-1}{3 + \\frac{4}{n}} = -\\frac{1}{3} < 1$$\nBy Raabe's Test, the series **diverges** at $x = \\frac{1}{3}$.\n*(Note: Even at $x = -\\frac{1}{3}$, $|u_n| = \\frac{4\\cdot 7\\cdots(3n+1)}{3^n n!} = \\prod_{k=1}^n \\left(1 + \\frac{1}{3k}\\right) > 1 \\not\\to 0$, so the series diverges at $x = -\\frac{1}{3}$ as well; trivially converges at $x = 0$.)*\n\n**Final Answer:** The series **converges** for $|x| < \\frac{1}{3}$ (or $0 \\le x < \\frac{1}{3}$ for positive terms) and **diverges** for $|x| \\ge \\frac{1}{3}$ ($x \\ge \\frac{1}{3}$).",
+      "commonMistakes": "Do not confuse D'Alembert's ratio forms: if you evaluate $\\lim (u_n / u_{n+1}) = L$, convergence requires $L > 1$ (whereas $\\lim (u_{n+1}/u_n) < 1$); then at $L = 1$, Raabe's test uses $\\lim n(u_n / u_{n+1} - 1) > 1$ for convergence."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Higher-Order Linear Differential Equations",
+      "topic": "Method of Variation of Parameters",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Solve $(D^2 - 1)y = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$ by using the method of variation of parameters.",
+      "solutionMarkdown": "### 1. Complementary Function ($y_c$)\nThe auxiliary equation is $m^2 - 1 = 0 \\implies m = 1, -1$.\nThus the two linearly independent homogeneous solutions are $y_1 = e^x$ and $y_2 = e^{-x}$:\n$$y_c = c_1 e^x + c_2 e^{-x}$$\n\n### 2. Compute the Wronskian ($W$)\n$$W = \\begin{vmatrix} y_1 & y_2 \\\\ y_1' & y_2' \\end{vmatrix} = \\begin{vmatrix} e^x & e^{-x} \\\\ e^x & -e^{-x} \\end{vmatrix} = -1 - 1 = -2$$\n\n### 3. Particular Integral via Variation of Parameters\nLet $y_p = u_1(x) y_1 + u_2(x) y_2$ with $R(x) = e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})$.\n\n#### Compute $u_1(x)$:\n$$u_1 = -\\int \\frac{y_2 R(x)}{W}\\, dx = -\\int \\frac{e^{-x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\, dx = \\frac{1}{2} \\int \\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right] e^{-x}\\, dx$$\nSubstitute $t = e^{-x}$, so $dt = -e^{-x}\\, dx$:\n$$u_1 = -\\frac{1}{2} \\int (t \\sin t + \\cos t)\\, dt$$\nIntegrating $t\\sin t$ by parts ($\\int t\\sin t\\, dt = -t\\cos t + \\sin t$):\n$$u_1 = -\\frac{1}{2}\\left[(-t\\cos t + \\sin t) + \\sin t\\right] = \\frac{1}{2} t \\cos t - \\sin t = \\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})$$\n\n#### Compute $u_2(x)$:\n$$u_2 = \\int \\frac{y_1 R(x)}{W}\\, dx = \\int \\frac{e^{x}\\left[e^{-x}\\sin(e^{-x}) + \\cos(e^{-x})\\right]}{-2}\\, dx$$\nAgain let $t = e^{-x}$, so $e^x\\, dx = -\\frac{dt}{t^2}$:\n$$u_2 = \\frac{1}{2} \\int \\frac{t\\sin t + \\cos t}{t^2}\\, dt$$\nObserve that $\\frac{d}{dt}\\left(-\\frac{\\cos t}{t}\\right) = \\frac{t\\sin t + \\cos t}{t^2}$, so:\n$$u_2 = -\\frac{\\cos t}{2t} = -\\frac{1}{2} e^x \\cos(e^{-x})$$\n\n#### Combine for $y_p$:\n$$y_p = u_1 e^x + u_2 e^{-x} = \\left[\\frac{1}{2}e^{-x}\\cos(e^{-x}) - \\sin(e^{-x})\\right]e^x + \\left[-\\frac{1}{2}e^x\\cos(e^{-x})\\right]e^{-x}$$\n$$y_p = \\frac{1}{2}\\cos(e^{-x}) - e^x \\sin(e^{-x}) - \\frac{1}{2}\\cos(e^{-x}) = -e^x \\sin(e^{-x})$$\n\n### 4. General Solution\n$$y = y_c + y_p = c_1 e^x + c_2 e^{-x} - e^x \\sin(e^{-x})$$\n\n**Final Answer:** $y = c_1 e^x + c_2 e^{-x} - e^x \\sin(e^{-x})$.",
+      "commonMistakes": "Remember the minus sign in $u_1 = -\\int \\frac{y_2 R}{W}\\, dx$ and use the substitution $t = e^{-x}$ carefully so $e^x\\, dx = -dt / t^2$ when integrating $u_2$."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Analytic Functions & Complex Integration",
+      "topic": "Contour Integration & Cauchy's Theorem",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int_C (z - a)^n\\, dz$, where $C$ is the circle with center $a$ and radius $r$. Discuss the case when $n = -1$.",
+      "solutionMarkdown": "Assuming $n$ is an integer and $C$ is positively (counter-clockwise) oriented, the circle $|z - a| = r$ can be parametrized as:\n$$z - a = r e^{i\\theta} \\implies z = a + r e^{i\\theta}, \\quad dz = i r e^{i\\theta}\\, d\\theta, \\quad 0 \\le \\theta \\le 2\\pi$$\n\nSubstituting into the contour integral:\n$$\\int_C (z - a)^n\\, dz = \\int_0^{2\\pi} (r e^{i\\theta})^n \\cdot (i r e^{i\\theta})\\, d\\theta = i r^{n+1} \\int_0^{2\\pi} e^{i(n+1)\\theta}\\, d\\theta$$\n\n### Case 1: $n \\neq -1$ ($n \\in \\mathbb{Z}$)\nSince $n + 1 \\neq 0$:\n$$\\int_C (z - a)^n\\, dz = i r^{n+1} \\left[\\frac{e^{i(n+1)\\theta}}{i(n+1)}\\right]_0^{2\\pi} = \\frac{r^{n+1}}{n+1} \\left(e^{i2\\pi(n+1)} - 1\\right)$$\nBecause $n + 1$ is a non-zero integer, $e^{i2\\pi(n+1)} = \\cos(2\\pi(n+1)) + i\\sin(2\\pi(n+1)) = 1$, so:\n$$\\int_C (z - a)^n\\, dz = 0 \\quad (n \\neq -1)$$\n*(Note: For $n \\ge 0$, $(z-a)^n$ is analytic everywhere inside and on $C$, so the zero value also follows directly from Cauchy's Integral Theorem.)*\n\n### Case 2: $n = -1$\nWhen $n = -1$, $e^{i(n+1)\\theta} = e^0 = 1$ and $r^{n+1} = r^0 = 1$:\n$$\\int_C (z - a)^{-1}\\, dz = \\int_C \\frac{dz}{z - a} = i \\int_0^{2\\pi} 1\\, d\\theta = 2\\pi i$$\nNotice that for $n = -1$, the integral equals $2\\pi i$ regardless of the radius $r > 0$ or the center $a$, which aligns with Cauchy's Integral Formula ($2\\pi i \\cdot f(a)$ for $f(z) = 1$).\n\n**Final Answer:** $\\int_C (z - a)^n\\, dz = \\begin{cases} 0, & n \\neq -1 \\text{ (integer)} \\\\ 2\\pi i, & n = -1 \\end{cases}$.",
+      "commonMistakes": "Never plug $n = -1$ into $\\frac{e^{i(n+1)\\theta}}{i(n+1)}$; handle $n = -1$ separately before integrating because division by $n + 1 = 0$ is undefined."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Conformal Mapping & Bilinear Transformations",
+      "topic": "Bilinear (Möbius) Transformation & Image Mapping",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the bilinear transformation which maps the points $z = 1, i, -1$ into the points $w = i, 0, -i$. Hence find the image of $|z| < 1$.",
+      "solutionMarkdown": "### 1. Determine the Bilinear Transformation\nLet $(z_1, z_2, z_3) = (1, i, -1)$ map to $(w_1, w_2, w_3) = (i, 0, -i)$. By invariance of the cross-ratio:\n$$\\frac{(w - w_1)(w_2 - w_3)}{(w - w_3)(w_2 - w_1)} = \\frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)}$$\n\nSubstitute the given points:\n$$\\frac{(w - i)(0 - (-i))}{(w - (-i))(0 - i)} = \\frac{(z - 1)(i - (-1))}{(z - (-1))(i - 1)}$$\n$$\\frac{(w - i)(i)}{(w + i)(-i)} = \\frac{(z - 1)(i + 1)}{(z + 1)(i - 1)}$$\n\nSimplify the left-hand side ($\\frac{i}{-i} = -1$) and simplify $\\frac{i + 1}{i - 1} = \\frac{(1 + i)(-1 - i)}{(-1)^2 + 1^2} = \\frac{-2i}{2} = -i$:\n$$-\\frac{w - i}{w + i} = -i \\frac{z - 1}{z + 1} \\implies \\frac{w - i}{w + i} = i \\frac{z - 1}{z + 1}$$\n\nAlternatively, applying componendo and dividendo (or cross-multiplying):\n$$(w - i)(z + 1) = i(z - 1)(w + i)$$\n$$wz + w - iz - i = iwz - z - iw + 1$$\n$$w(z + 1 - iz + i) = iz + i - z + 1$$\nNote that $z(1 - i) + (1 + i) = (1 - i)(z + i)$ (since $(1-i)i = i + 1$) and $z(-1 + i) + (1 + i) = (1 - i)(-z + i)$ (since $(1-i)i = 1+i$):\n$$w = \\frac{i - z}{i + z} = \\frac{-z + i}{z + i}$$\n\n**Verification:**\n- $z = 1 \\implies w = \\frac{i - 1}{i + 1} = \\frac{(i-1)(1-i)}{2} = i$\n- $z = i \\implies w = \\frac{i - i}{2i} = 0$\n- $z = -1 \\implies w = \\frac{i + 1}{i - 1} = -i$\n\n### 2. Find the Image of $|z| < 1$\nSolve $w = \\frac{i - z}{i + z}$ for $z$ in terms of $w$:\n$$w(i + z) = i - z \\implies z(w + 1) = i(1 - w) \\implies z = i\\frac{1 - w}{1 + w}$$\n\nImpose $|z| < 1$:\n$$\\left|i\\frac{1 - w}{1 + w}\\right| < 1 \\implies |1 - w| < |1 + w|$$\nLet $w = u + iv$ ($u, v \\in \\mathbb{R}$):\n$$(1 - u)^2 + v^2 < (1 + u)^2 + v^2$$\n$$1 - 2u + u^2 + v^2 < 1 + 2u + u^2 + v^2 \\implies -4u < 0 \\implies u > 0$$\n\nThus, the open unit disk $|z| < 1$ maps to the open right half-plane $\\operatorname{Re}(w) > 0$.\n\n**Final Answer:** The required bilinear transformation is $w = \\frac{i - z}{i + z}$, and the image of $|z| < 1$ is the right half-plane $\\operatorname{Re}(w) > 0$ ($u > 0$).",
+      "commonMistakes": "Always verify all three mapped points $z_1, z_2, z_3$ after solving for $w(z)$, and invert to express $z$ in terms of $w$ before substituting into $|z| < 1$."
+    }
+  ]
+}

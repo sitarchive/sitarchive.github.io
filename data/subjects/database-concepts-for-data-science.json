@@ -1,0 +1,363 @@
+{
+  "slug": "database-concepts-for-data-science",
+  "title": "Database Concepts for Data Science",
+  "branches": [
+    "AIML"
+  ],
+  "codes": [
+    "0707220305"
+  ],
+  "distinctPaperCount": 2,
+  "totalFileRefs": 2,
+  "observedFormats": [
+    30
+  ],
+  "defaultTargetMarks": 30,
+  "overview": "Database Concepts for Data Science at SIT Hyderabad spans DBMS architecture and data models, Entity-Relationship (E-R) modeling with cardinality ratios, relational algebra and SQL aggregation queries (JOIN, GROUP BY, HAVING, subqueries), functional-dependency analysis and Third Normal Form (3NF) verification, and NoSQL document queries in MongoDB. Both End-Sem and Backlog 30-mark papers enforce an identical five-question, 6-marks-per-question CO1-CO5 blueprint.",
+  "units": [
+    {
+      "unit": "Unit 1: DBMS Fundamentals & Architecture",
+      "summary": "Covers advantages of DBMS over traditional file-processing systems, the ANSI-SPARC three-schema architecture (External, Conceptual, Internal) with logical/physical data independence, internal DBMS components (Query Processor and Storage Manager), and classic data models including the Hierarchical data model.",
+      "keyFormulas": [
+        "\\text{Three-Schema Levels: External (User Views)} \\leftrightarrow \\text{Conceptual (Logical)} \\leftrightarrow \\text{Internal (Physical)}",
+        "\\text{Data Independence} = \\{\\text{Logical (External/Conceptual)},\\ \\text{Physical (Conceptual/Internal)}\\}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Entity-Relationship (E-R) Modeling",
+      "summary": "Covers conceptual database design from problem statements, identifying strong/weak entity sets, key/composite/multivalued attributes, relationships, and mapping 1:1, 1:N, and M:N cardinality ratios with participation constraints.",
+      "keyFormulas": [
+        "\\text{Cardinality Ratios: } 1:1,\\ 1:N,\\ N:1,\\ M:N",
+        "M:N\\text{ relationship} \\implies \\text{requires junction/associative table in relational schema}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Relational Algebra & SQL Queries",
+      "summary": "Covers relational algebra operators (selection, projection, equi-join, and grouping/aggregation) and translating analytical requirements into equivalent SQL queries using correlated subqueries, JOIN, GROUP BY, and HAVING.",
+      "keyFormulas": [
+        "\\sigma_{\\text{cond}}(R)\\ (\\text{Selection}),\\quad \\pi_{\\text{attrs}}(R)\\ (\\text{Projection}),\\quad R \\bowtie_{\\text{cond}} S\\ (\\text{Join})",
+        "{}_{G}\\mathcal{G}_{\\text{AGG}(A)}(R) \\equiv \\texttt{SELECT } G, \\texttt{AGG}(A) \\texttt{ FROM } R \\texttt{ GROUP BY } G",
+        "\\text{SQL Execution Order: FROM/JOIN} \\to \\text{WHERE} \\to \\text{GROUP BY} \\to \\text{HAVING} \\to \\text{SELECT} \\to \\text{ORDER BY}"
+      ]
+    },
+    {
+      "unit": "Unit 4: Normalization & Functional Dependencies",
+      "summary": "Covers functional dependencies (FDs), attribute closure computation, candidate key discovery, 1NF/2NF/3NF testing, detecting partial and transitive dependencies, and lossless dependency-preserving 3NF decomposition.",
+      "keyFormulas": [
+        "X \\to Y \\text{ satisfies 3NF} \\iff X \\text{ is a superkey OR every } A \\in Y \\setminus X \\text{ is prime}",
+        "\\text{Transitive Dependency: } K \\to A \\text{ and } A \\to B \\ (A \\text{ non-superkey},\\ B \\text{ non-prime}) \\implies \\text{violates 3NF}"
+      ]
+    },
+    {
+      "unit": "Unit 5: NoSQL Databases & MongoDB",
+      "summary": "Covers document-oriented NoSQL storage in MongoDB, database/collection creation (`use`, `insertMany`/`insertOne`), and querying documents with `find()` filters and comparison operators (`$gt`, `$lt`, `$gte`, `$eq`).",
+      "keyFormulas": [
+        "\\texttt{db.collection.find(\\{ field: value \\})}",
+        "\\texttt{db.collection.find(\\{ field: \\{ \\$gt: threshold \\} \\})}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "DBMS Architecture & Fundamentals (CO1)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "6M CO1 question in 100% of papers: DBMS architecture (End-Sem) and DBMS vs. file system + Hierarchical model (Backlog).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Scenario-Based E-R Diagram Design (CO2)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "6M CO2 question in both papers requiring entities, attributes, relationships, and cardinality ratios (Food Delivery System and University Management System).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Relational Algebra & Grouped SQL Queries (CO3)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "6M CO3 question in both papers pairing equivalent Relational Algebra expressions and SQL queries using JOIN, GROUP BY, HAVING, and AVG/COUNT.",
+      "tier": "medium"
+    },
+    {
+      "concept": "3NF Verification via Functional Dependencies (CO4)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "6M CO4 question in both papers giving a 6-7 attribute relation with 3 transitive FDs (EMP and STUDENT) and asking to check 3NF.",
+      "tier": "medium"
+    },
+    {
+      "concept": "MongoDB Schema Creation & Filtered Queries (CO5)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "6M CO5 question in both papers requiring MongoDB database/collection creation plus two find() queries (equality filter + $gt threshold filter).",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "database-concepts-for-data-science_c1",
+      "representativeDriveId": "1RYs8HpLD92kYjcgp-HNBNpwCoxv8uGR4",
+      "driveIds": [
+        "1RYs8HpLD92kYjcgp-HNBNpwCoxv8uGR4"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "End-Sem",
+      "courseTitle": "Database Concepts for Data Science",
+      "courseCode": "0707220305",
+      "examDate": "2025-11-26",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "1. Answer all questions\n2. All questions carry equal marks",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DBMS Fundamentals & Architecture",
+          "topic": "DBMS Architecture",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss the architecture of DBMS.",
+          "solutionMarkdown": "A **Database Management System (DBMS)** architecture can be understood from two complementary perspectives: the **ANSI-SPARC Three-Schema Architecture** (abstraction levels) and the **Internal System Components** (runtime engine).\n\n### 1. ANSI-SPARC Three-Schema Architecture\n```text\n  [ User View 1 ]   [ User View 2 ]   (External Level)\n         \\                 /\n          v               v\n    +---------------------------+\n    |     Conceptual Schema     |     (Logical Level)\n    +-------------+-------------+\n                  |\n                  v\n    +---------------------------+\n    |      Internal Schema      |     (Physical Level)\n    +-------------+-------------+\n                  v\n        [ Physical Database ]\n```\n- **External Level (View Level):** Closest to end users; exposes customized views while hiding sensitive columns.\n- **Conceptual Level (Logical Level):** Describes all database entities, relationships, data types, and integrity constraints.\n- **Internal Level (Physical Level):** Defines low-level file layouts, indexes (B+ trees), and block storage on disk.\n- **Data Independence:** External–conceptual mapping ensures *logical data independence*, while conceptual–internal mapping ensures *physical data independence*.\n\n### 2. Core Functional Components of DBMS\n1. **Query Processor:**\n   - *DDL Interpreter & DML Compiler:* Translates schema definitions and SQL queries into low-level evaluation instructions.\n   - *Query Optimizer & Evaluation Engine:* Selects the lowest-cost execution plan and executes relational operators.\n2. **Storage Manager:**\n   - *Authorization & Integrity Manager:* Enforces user privileges and constraints.\n   - *Transaction & Recovery Manager:* Ensures ACID properties, concurrency control (locks), and crash recovery via logs.\n   - *Buffer & File Manager:* Manages memory buffer pages and disk block allocation.\n3. **Disk Storage Structures:** Stores Data Files, Data Dictionary (metadata), Indices, and Statistical Data.\n\n**Final Answer:** DBMS architecture combines the **Three-Schema Abstraction** (External, Conceptual, and Internal levels providing logical/physical data independence) with the **Query Processor**, **Storage Manager** (transaction, buffer, file, integrity), and **Disk Storage** components.",
+          "commonMistakes": "Cover both the 3-level ANSI-SPARC abstraction (with data independence) and the internal Query Processor + Storage Manager engine blocks for full 6-mark credit."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Entity-Relationship (E-R) Modeling",
+          "topic": "E-R Diagram Design",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "A startup is developing an Online Food Delivery System. Each customer can place many orders, but each order is placed by one customer. A restaurant can serve many orders, but each order belongs to one restaurant. Each order is assigned to one delivery person, while a delivery person can deliver multiple orders.\nAnalyze this scenario and design a complete E-R diagram showing entities, attributes, relationships, and cardinality ratios.",
+          "solutionMarkdown": "### 1. Scenario Analysis: Entities & Attributes\n1. **`CUSTOMER`**: `<u>Customer_ID</u>` (PK), `Name`, `Phone`, `Email`, `Address`\n2. **`RESTAURANT`**: `<u>Restaurant_ID</u>` (PK), `Rest_Name`, `Location`, `Rating`, `Phone`\n3. **`ORDER`**: `<u>Order_ID</u>` (PK), `Order_Date`, `Total_Amount`, `Delivery_Address`, `Order_Status`\n4. **`DELIVERY_PERSON`**: `<u>Delivery_ID</u>` (PK), `Name`, `Phone`, `Vehicle_No`, `Availability`\n\n### 2. Relationships & Cardinality Ratios\n\n| Relationship | Participating Entities | Cardinality Ratio | Participation Constraint |\n| :--- | :--- | :---: | :--- |\n| **`PLACES`** | `CUSTOMER` — `ORDER` | **$1 : N$** | Partial on `CUSTOMER`, Total on `ORDER` (every order has 1 customer) |\n| **`SERVES`** | `RESTAURANT` — `ORDER` | **$1 : N$** | Partial on `RESTAURANT`, Total on `ORDER` (every order belongs to 1 restaurant) |\n| **`DELIVERS`** | `DELIVERY_PERSON` — `ORDER` | **$1 : N$** | Partial on `DELIVERY_PERSON`, Total on `ORDER` (every order assigned to 1 driver) |\n\n### 3. Complete E-R Diagram\n```text\n (Customer_ID*) (Name) (Phone) (Address)\n        \\          |       |       /\n      +----------------------------------+\n      |             CUSTOMER             |\n      +----------------------------------+\n                       | 1\n                       |\n                   < PLACES >\n                       ||\n                       || N (Total)\n                       v\n +----------------+  1          N (Total)  +-------------------+  N (Total)    1  +-----------------+\n |   RESTAURANT   |----< SERVES >==========|       ORDER       |====< DELIVERS >--| DELIVERY_PERSON |\n +----------------+                        +-------------------+                  +-----------------+\n  /      |       \\                          /     |      |     \\                   /       |       \\\n(Rest_ID*)(Name)(Location)        (Order_ID*)(Date)(Amount)(Status)      (Delivery_ID*)(Name)(Vehicle_No)\n```\n\n**Final Answer:** The Online Food Delivery E-R design models four entities (`CUSTOMER`, `RESTAURANT`, `ORDER`, `DELIVERY_PERSON`) linked through three $1:N$ relationships (`PLACES`, `SERVES`, and `DELIVERS`), with `ORDER` on the $N$-side of all three.",
+          "commonMistakes": "Do not make `PLACES` or `SERVES` M:N—the problem explicitly states each order is placed by ONE customer, belongs to ONE restaurant, and is assigned to ONE delivery person (all three are 1:N centered on ORDER)."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Relational Algebra & SQL Queries",
+          "topic": "SQL & Relational Algebra",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write SQL queries and their equivalent relational-algebra expressions to:\n(a) Display employee names who earn more than the average salary of their department.\n(b) List departments and their total salary expenditure using GROUP BY and HAVING.",
+          "solutionMarkdown": "*Assumed Schema:* `EMPLOYEE(Emp_ID, Emp_Name, Dept_ID, Salary)` and `DEPARTMENT(Dept_ID, Dept_Name)`.\n\n### (a) Employees Earning More Than Their Department's Average Salary\n\n**SQL Query (Correlated Subquery):**\n```sql\nSELECT E.Emp_Name\nFROM EMPLOYEE E\nWHERE E.Salary > (\n    SELECT AVG(E2.Salary)\n    FROM EMPLOYEE E2\n    WHERE E2.Dept_ID = E.Dept_ID\n);\n```\n*(Equivalently via derived-table join: `JOIN (SELECT Dept_ID, AVG(Salary) AS Avg_Sal FROM EMPLOYEE GROUP BY Dept_ID) D ON E.Dept_ID = D.Dept_ID WHERE E.Salary > D.Avg_Sal`.)*\n\n**Equivalent Relational Algebra:**\n1. Compute per-department average salary using aggregation $\\mathcal{G}$:\n   $$\\text{DeptAvg}(\\text{Dept\\_ID}, \\text{Avg\\_Sal}) \\leftarrow {}_{\\text{Dept\\_ID}}\\mathcal{G}_{\\text{AVG}(\\text{Salary}) \\text{ as Avg\\_Sal}}(\\text{EMPLOYEE})$$\n2. Join with `EMPLOYEE`, filter `Salary > Avg_Sal`, and project `Emp_Name`:\n   $$\\pi_{\\text{Emp\\_Name}}\\Big(\\sigma_{\\text{EMPLOYEE.Salary} > \\text{DeptAvg.Avg\\_Sal}}\\bigl(\\text{EMPLOYEE} \\bowtie_{\\text{EMPLOYEE.Dept\\_ID} = \\text{DeptAvg.Dept\\_ID}} \\text{DeptAvg}\\bigr)\\Big)$$\n\n### (b) Departments and Total Salary Expenditure Using `GROUP BY` and `HAVING`\n\n**SQL Query** *(filtering departments with expenditure above a sample threshold, e.g., `100000`, to demonstrate `HAVING`; use `HAVING SUM(E.Salary) > 0` to retain all non-zero departments)*:\n```sql\nSELECT D.Dept_ID, D.Dept_Name, SUM(E.Salary) AS Total_Salary\nFROM DEPARTMENT D\nJOIN EMPLOYEE E ON D.Dept_ID = E.Dept_ID\nGROUP BY D.Dept_ID, D.Dept_Name\nHAVING SUM(E.Salary) > 100000;\n```\n\n**Equivalent Relational Algebra:**\n$$G \\leftarrow {}_{\\text{D.Dept\\_ID}, \\text{D.Dept\\_Name}}\\mathcal{G}_{\\text{SUM}(\\text{E.Salary}) \\text{ as Total\\_Salary}}\\bigl(\\text{DEPARTMENT } D \\bowtie_{\\text{D.Dept\\_ID} = \\text{E.Dept\\_ID}} \\text{EMPLOYEE } E\\bigr)$$\n$$\\sigma_{\\text{Total\\_Salary} > 100000}(G)$$\n\n**Final Answer:** Part (a) uses a correlated `AVG()` subquery (or `DeptAvg` join in relational algebra), and Part (b) groups joined department-employee rows by department with `SUM(Salary)` filtered by `HAVING` (and selection $\\sigma$ after $\\mathcal{G}$ in relational algebra).",
+          "commonMistakes": "In (a), make sure the inner AVG subquery is correlated by `E2.Dept_ID = E.Dept_ID` (comparing against the *department* average, not the global company average)."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Normalization & Functional Dependencies",
+          "topic": "Normalization & 3NF Checking",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Consider the relation $\\text{EMP}(\\text{EMP\\_ID}, \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{DEPT\\_NAME}, \\text{LOCATION}, \\text{PROJECT\\_ID}, \\text{PROJECT\\_NAME})$ with functional dependencies:\n- $\\text{EMP\\_ID} \\rightarrow \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{PROJECT\\_ID}$\n- $\\text{DEPT\\_ID} \\rightarrow \\text{DEPT\\_NAME}, \\text{LOCATION}$\n- $\\text{PROJECT\\_ID} \\rightarrow \\text{PROJECT\\_NAME}$\n\nCheck if the relation is in Third Normal Form (3NF)",
+          "solutionMarkdown": "### 1. Identify Candidate Key\nCompute attribute closure of `EMP_ID`:\n- From $\\text{EMP\\_ID} \\to \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{PROJECT\\_ID}$, we have $\\{\\text{EMP\\_ID}, \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{PROJECT\\_ID}\\}$.\n- From $\\text{DEPT\\_ID} \\to \\text{DEPT\\_NAME}, \\text{LOCATION}$, add $\\{\\text{DEPT\\_NAME}, \\text{LOCATION}\\}$.\n- From $\\text{PROJECT\\_ID} \\to \\text{PROJECT\\_NAME}$, add $\\{\\text{PROJECT\\_NAME}\\}$.\n\n$$(\\text{EMP\\_ID})^+ = \\{\\text{EMP\\_ID}, \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{DEPT\\_NAME}, \\text{LOCATION}, \\text{PROJECT\\_ID}, \\text{PROJECT\\_NAME}\\}$$\nSince `EMP_ID` does not appear on the RHS of any FD, **`EMP_ID` is the only Candidate Key**.\n- **Prime Attribute:** `EMP_ID`\n- **Non-Prime Attributes:** `EMP_NAME`, `DEPT_ID`, `DEPT_NAME`, `LOCATION`, `PROJECT_ID`, `PROJECT_NAME`\n\n### 2. Normal Form Evaluation (1NF, 2NF, 3NF)\n- **1NF & 2NF:** Assuming atomic attribute values, `EMP` is in 1NF. Since the sole candidate key `EMP_ID` is a single attribute, no partial dependency can exist; hence `EMP` is in **2NF**.\n- **3NF Rule:** For every non-trivial FD $X \\to Y$, either $X$ is a **superkey** OR every attribute in $Y \\setminus X$ is **prime**.\n\n| Functional Dependency | Is LHS a Superkey? | Are RHS Attributes Prime? | 3NF Status |\n| :--- | :---: | :---: | :--- |\n| $\\text{EMP\\_ID} \\to \\text{EMP\\_NAME}, \\text{DEPT\\_ID}, \\text{PROJECT\\_ID}$ | **Yes** (`EMP_ID` is CK) | No | **Satisfies 3NF** |\n| $\\text{DEPT\\_ID} \\to \\text{DEPT\\_NAME}, \\text{LOCATION}$ | **No** | **No** (`DEPT_NAME`, `LOCATION` non-prime) | **Violates 3NF** (Transitive FD) |\n| $\\text{PROJECT\\_ID} \\to \\text{PROJECT\\_NAME}$ | **No** | **No** (`PROJECT_NAME` non-prime) | **Violates 3NF** (Transitive FD) |\n\n### 3. Recommended 3NF Decomposition (for completeness)\n- `EMP_DETAILS(EMP_ID, EMP_NAME, DEPT_ID, PROJECT_ID)`\n- `DEPARTMENT(DEPT_ID, DEPT_NAME, LOCATION)`\n- `PROJECT(PROJECT_ID, PROJECT_NAME)`\n\n**Final Answer:** **No, the relation `EMP` is NOT in 3NF** (it is in 2NF) because of two transitive dependencies on non-superkeys: $\\text{EMP\\_ID} \\to \\text{DEPT\\_ID} \\to \\{\\text{DEPT\\_NAME}, \\text{LOCATION}\\}$ and $\\text{EMP\\_ID} \\to \\text{PROJECT\\_ID} \\to \\text{PROJECT\\_NAME}$.",
+          "commonMistakes": "Explicitly prove that `EMP_ID` is the candidate key and show both conditions of the 3NF definition (superkey LHS OR prime RHS) failing on the two transitive FDs."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: NoSQL Databases & MongoDB",
+          "topic": "MongoDB CRUD & Queries",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Create a simple database in MongoDB for a student record system that stores information such as student name, department, and marks.\nWrite two MongoDB queries on this database:\n(a) To display all students belonging to a specific department.\n(b) To find students scoring marks above 80.",
+          "solutionMarkdown": "### 1. Creating the MongoDB Database, Collection & Sample Documents\n```javascript\n// Create or switch to the student record database\nuse student_records_db;\n\n// Insert sample student documents into the 'students' collection\ndb.students.insertMany([\n  { student_name: \"Aarav\",  department: \"AIML\", marks: 88 },\n  { student_name: \"Diya\",   department: \"CSE\",  marks: 92 },\n  { student_name: \"Rohan\",  department: \"AIML\", marks: 74 },\n  { student_name: \"Sneha\",  department: \"ECE\",  marks: 85 }\n]);\n```\n\n### 2. Required MongoDB Queries\n\n**(a) Display all students belonging to a specific department (e.g., `\"AIML\"`):**\n```javascript\ndb.students.find({ department: \"AIML\" });\n```\n*Output:* Returns documents for Aarav (`88`) and Rohan (`74`).\n\n**(b) Find students scoring marks above `80`:**\n```javascript\ndb.students.find({ marks: { $gt: 80 } });\n```\n*Output:* Returns documents for Aarav (`88`), Diya (`92`), and Sneha (`85`).\n\n**Final Answer:** Create `student_records_db` with `use student_records_db` and `db.students.insertMany([...])`, then query by department with `db.students.find({ department: \"AIML\" })` and marks above 80 with `db.students.find({ marks: { $gt: 80 } })`.",
+          "commonMistakes": "Use `$gt` (strictly greater than) rather than `$gte` for 'marks above 80', and remember to include database creation (`use ...`) and document insertion before the two queries."
+        }
+      ]
+    },
+    {
+      "clusterId": "database-concepts-for-data-science_c2",
+      "representativeDriveId": "1lK_z2Nq9ZzNIVsVQw1maad3mApEyvvPE",
+      "driveIds": [
+        "1lK_z2Nq9ZzNIVsVQw1maad3mApEyvvPE"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "Backlog",
+      "courseTitle": "Database Concepts for Data Science",
+      "courseCode": "0707220305",
+      "examDate": "2026-06-12",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "1. Answer all questions",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: DBMS Fundamentals & Architecture",
+          "topic": "DBMS Advantages & Data Models",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "(a) Discuss the advantages of DBMS over a file system.\n(b) Explain the Hierarchical data model",
+          "solutionMarkdown": "### (a) Advantages of DBMS over Traditional File Systems\n1. **Reduced Data Redundancy & Inconsistency:** Centralized schema eliminates duplicate files across departments and keeps updates consistent.\n2. **Data Sharing & Concurrency Control:** Multiple users/applications access data simultaneously with ACID transaction locking preventing lost updates.\n3. **Data Integrity & Constraints:** Enforces primary/foreign keys, domain types, and `CHECK` constraints automatically.\n4. **Enhanced Security & Authorization:** Role-based access permissions control which users view or modify specific tables/columns.\n5. **Backup, Crash Recovery & Data Independence:** Transaction logs recover cleanly from failures, and applications remain insulated from physical storage changes.\n\n### (b) Hierarchical Data Model\n- **Definition:** One of the earliest database models (e.g., IBM IMS) that organizes records in an **inverted tree structure** of parent–child relationships.\n- **Key Rules:**\n  - A single **root** node sits at the top.\n  - Each **parent** record can have **many children** ($1:N$), but every **child** record has **at most one parent**.\n  - Deleting a parent node cascades to its child subtree.\n```text\n           [ University ]          (Root)\n            /          \\\n     [ CSE Dept ]   [ AIML Dept ]  (Parents)\n       /      \\           \\\n [Student1] [Student2] [Student3]  (Children)\n```\n- **Pros & Cons:** Fast top-down pointer traversal for $1:N$ hierarchies, but rigid schema and cannot directly represent $M:N$ relationships without duplicating records.\n\n**Final Answer:** DBMS improves on file systems through redundancy control, integrity, security, concurrency, and recovery; the **Hierarchical data model** stores data as a strict $1:N$ parent-child tree rooted at a single node.",
+          "commonMistakes": "Include at least 4-5 clear DBMS advantages in (a) and draw a small parent-child tree in (b) noting the single-parent restriction."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Entity-Relationship (E-R) Modeling",
+          "topic": "E-R Diagram Design",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "A University Management System needs to store information about students, courses, and instructors. Each student can enroll in many courses, and each course can have many students (many-to-many). Each course is taught by exactly one instructor, but an instructor can teach many courses (one-to-many). Based on this scenario, draw an E–R diagram showing entities, attributes, relationships, and cardinality ratios.",
+          "solutionMarkdown": "### 1. Entities & Attributes\n- **`STUDENT`**: `<u>Stud_ID</u>` (PK), `Stud_Name`, `Email`, `Semester`, `Branch`\n- **`COURSE`**: `<u>Course_ID</u>` (PK), `Course_Name`, `Credits`, `Department`\n- **`INSTRUCTOR`**: `<u>Instructor_ID</u>` (PK), `Instructor_Name`, `Designation`, `Email`\n\n### 2. Relationships & Cardinality Ratios\n- **`ENROLLS_IN` (`STUDENT` $M : N$ `COURSE`):** Each student can enroll in many courses, and each course can have many students. *(Optional descriptive attribute on relationship: `Enrollment_Date`, `Grade`.)*\n- **`TEACHES` (`INSTRUCTOR` $1 : N$ `COURSE`):** One instructor teaches many courses; each course is taught by exactly one instructor (total participation on `COURSE`).\n\n### 3. Complete E-R Diagram\n```text\n(Stud_ID*) (Stud_Name) (Branch)        (Course_ID*) (Course_Name) (Credits)      (Instructor_ID*) (Instructor_Name)\n     \\          |        /                  \\            |          /                  \\               |\n   +-----------------------+   M         N  +------------------------+  N (Total)    1  +-----------------------+\n   |        STUDENT        |---< ENROLLS >--|         COURSE         |====< TEACHES >---|      INSTRUCTOR       |\n   +-----------------------+        |       +------------------------+                  +-----------------------+\n                                (Grade/Date)                                                      |\n                                                                                            (Designation)\n```\n\n**Final Answer:** The University Management System E-R diagram comprises `STUDENT`, `COURSE`, and `INSTRUCTOR` entities with primary keys underlined, an **$M:N$ `ENROLLS`** relationship between `STUDENT` and `COURSE`, and a **$1:N$ `TEACHES`** relationship from `INSTRUCTOR` to `COURSE`.",
+          "commonMistakes": "Double-check the direction of 1:N on `TEACHES`—the `1` sits on `INSTRUCTOR` and the `N` sits on `COURSE` (each course has exactly one instructor)."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Relational Algebra & SQL Queries",
+          "topic": "SQL & Relational Algebra",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "(a) Write a relational-algebra expression to list department names having more than three employees earning above ₹50,000.\n(b) Convert it into equivalent SQL queries using JOIN, GROUP BY, and HAVING.",
+          "solutionMarkdown": "*Assumed Schema:* `EMPLOYEE(Emp_ID, Emp_Name, Salary, Dept_ID)` and `DEPARTMENT(Dept_ID, Dept_Name)`.\n\n### (a) Relational-Algebra Expression\n1. **Filter employees earning above ₹50,000:**\n   $$E_{50} \\leftarrow \\sigma_{\\text{Salary} > 50000}(\\text{EMPLOYEE})$$\n2. **Join with `DEPARTMENT` on `Dept_ID`:**\n   $$J \\leftarrow E_{50} \\bowtie_{E_{50}.\\text{Dept\\_ID} = \\text{DEPARTMENT}.\\text{Dept\\_ID}} \\text{DEPARTMENT}$$\n3. **Group by `(Dept_ID, Dept_Name)` and count qualifying employees:**\n   $$G \\leftarrow {}_{\\text{Dept\\_ID}, \\text{Dept\\_Name}}\\mathcal{G}_{\\text{COUNT}(\\text{Emp\\_ID}) \\text{ as Emp\\_Count}}(J)$$\n4. **Select groups with more than 3 such employees and project `Dept_Name`:**\n   $$\\pi_{\\text{Dept\\_Name}}\\bigl(\\sigma_{\\text{Emp\\_Count} > 3}(G)\\bigr)$$\n\n*Combined single-line form:*\n$$\\pi_{\\text{Dept\\_Name}}\\Big(\\sigma_{\\text{Emp\\_Count} > 3}\\bigl({}_{\\text{Dept\\_ID}, \\text{Dept\\_Name}}\\mathcal{G}_{\\text{COUNT}(\\text{Emp\\_ID}) \\text{ as Emp\\_Count}}(\\sigma_{\\text{Salary} > 50000}(\\text{EMPLOYEE}) \\bowtie \\text{DEPARTMENT})\\bigr)\\Big)$$\n\n### (b) Equivalent SQL Query (`JOIN`, `GROUP BY`, `HAVING`)\n```sql\nSELECT D.Dept_Name\nFROM DEPARTMENT D\nJOIN EMPLOYEE E ON D.Dept_ID = E.Dept_ID\nWHERE E.Salary > 50000\nGROUP BY D.Dept_ID, D.Dept_Name\nHAVING COUNT(E.Emp_ID) > 3;\n```\n\n**Final Answer:** Filter `Salary > 50000` before grouping (using $\\sigma$ before $\\mathcal{G}$ in relational algebra and `WHERE E.Salary > 50000` before `GROUP BY` in SQL), then filter `Emp_Count > 3` via `HAVING COUNT(E.Emp_ID) > 3` and project `Dept_Name`.",
+          "commonMistakes": "Apply the row-level condition `Salary > 50000` in WHERE *before* grouping, and apply the group-level count condition `COUNT(E.Emp_ID) > 3` in HAVING *after* GROUP BY."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Normalization & Functional Dependencies",
+          "topic": "Normalization & 3NF Checking",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Given the relation $\\text{STUDENT}(\\text{STUD\\_ID}, \\text{STUD\\_NAME}, \\text{COURSE\\_ID}, \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}, \\text{INSTRUCTOR\\_NAME})$ with dependencies:\n- $\\text{STUD\\_ID} \\rightarrow \\text{STUD\\_NAME}, \\text{COURSE\\_ID}$\n- $\\text{COURSE\\_ID} \\rightarrow \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}$\n- $\\text{INSTRUCTOR\\_ID} \\rightarrow \\text{INSTRUCTOR\\_NAME}$\n\nCheck if the relation is in Third Normal Form (3NF)",
+          "solutionMarkdown": "### 1. Identify Candidate Key\nCompute attribute closure of `STUD_ID`:\n- From $\\text{STUD\\_ID} \\to \\text{STUD\\_NAME}, \\text{COURSE\\_ID}$, add `STUD_NAME`, `COURSE_ID`.\n- From $\\text{COURSE\\_ID} \\to \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}$, add `COURSE_NAME`, `INSTRUCTOR_ID`.\n- From $\\text{INSTRUCTOR\\_ID} \\to \\text{INSTRUCTOR\\_NAME}$, add `INSTRUCTOR_NAME`.\n\n$$(\\text{STUD\\_ID})^+ = \\{\\text{STUD\\_ID}, \\text{STUD\\_NAME}, \\text{COURSE\\_ID}, \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}, \\text{INSTRUCTOR\\_NAME}\\}$$\nSince `STUD_ID` does not appear on the RHS of any FD, **`STUD_ID` is the sole Candidate Key**.\n- **Prime Attribute:** `STUD_ID`\n- **Non-Prime Attributes:** `STUD_NAME`, `COURSE_ID`, `COURSE_NAME`, `INSTRUCTOR_ID`, `INSTRUCTOR_NAME`\n\n### 2. Normal Form Evaluation (1NF, 2NF, 3NF)\n- **1NF & 2NF:** With atomic attributes and a single-attribute candidate key (`STUD_ID`), there are no partial dependencies, so `STUDENT` is in **2NF**.\n- **3NF Rule:** For every non-trivial FD $X \\to Y$, either $X$ is a **superkey** OR every attribute in $Y \\setminus X$ is **prime**.\n\n| Functional Dependency | Is LHS a Superkey? | Are RHS Attributes Prime? | 3NF Status |\n| :--- | :---: | :---: | :--- |\n| $\\text{STUD\\_ID} \\to \\text{STUD\\_NAME}, \\text{COURSE\\_ID}$ | **Yes** (`STUD_ID` is CK) | No | **Satisfies 3NF** |\n| $\\text{COURSE\\_ID} \\to \\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}$ | **No** | **No** | **Violates 3NF** (Transitive FD) |\n| $\\text{INSTRUCTOR\\_ID} \\to \\text{INSTRUCTOR\\_NAME}$ | **No** | **No** | **Violates 3NF** (Transitive FD) |\n\n### 3. Equivalent 3NF Decomposition\n- `STUDENT_1(STUD_ID, STUD_NAME, COURSE_ID)`\n- `COURSE(COURSE_ID, COURSE_NAME, INSTRUCTOR_ID)`\n- `INSTRUCTOR(INSTRUCTOR_ID, INSTRUCTOR_NAME)`\n\n**Final Answer:** **No, the relation `STUDENT` is NOT in 3NF** (it is in 2NF) due to the chained transitive dependencies $\\text{STUD\\_ID} \\to \\text{COURSE\\_ID} \\to \\{\\text{COURSE\\_NAME}, \\text{INSTRUCTOR\\_ID}\\}$ and $\\text{COURSE\\_ID} \\to \\text{INSTRUCTOR\\_ID} \\to \\text{INSTRUCTOR\\_NAME}$.",
+          "commonMistakes": "Do not miss the second-hop transitive violation (`INSTRUCTOR_ID -> INSTRUCTOR_NAME`); both `COURSE_ID` and `INSTRUCTOR_ID` are non-superkeys determining non-prime attributes."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: NoSQL Databases & MongoDB",
+          "topic": "MongoDB CRUD & Queries",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Create a simple database in MongoDB for a product inventory system containing product name, category, and price.\nWrite two MongoDB queries on this database, for example:\n1. To list all products in the \"Electronics\" category.\n2. To display products with price greater than ₹10,000.",
+          "solutionMarkdown": "### 1. Creating the MongoDB Database, Collection & Sample Documents\n```javascript\n// Create or switch to the inventory database\nuse product_inventory_db;\n\n// Insert sample product documents into the 'products' collection\ndb.products.insertMany([\n  { product_name: \"Smartphone\",     category: \"Electronics\", price: 24999 },\n  { product_name: \"Wireless Mouse\", category: \"Electronics\", price: 1200 },\n  { product_name: \"Office Chair\",   category: \"Furniture\",   price: 11500 },\n  { product_name: \"LED Monitor\",    category: \"Electronics\", price: 14500 }\n]);\n```\n\n### 2. Required MongoDB Queries\n\n**1. List all products in the `\"Electronics\"` category:**\n```javascript\ndb.products.find({ category: \"Electronics\" });\n```\n*Output:* Returns Smartphone, Wireless Mouse, and LED Monitor.\n\n**2. Display products with price greater than ₹10,000:**\n```javascript\ndb.products.find({ price: { $gt: 10000 } });\n```\n*Output:* Returns Smartphone (`24999`), Office Chair (`11500`), and LED Monitor (`14500`).\n\n**Final Answer:** Create `product_inventory_db` using `use product_inventory_db` and `db.products.insertMany([...])`, then execute `db.products.find({ category: \"Electronics\" })` and `db.products.find({ price: { $gt: 10000 } })`.",
+          "commonMistakes": "Store `price` as a numeric integer (10000, not a currency string like \"₹10,000\") so MongoDB's `$gt` numeric comparison works properly."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "db_var_1",
+      "unit": "Unit 1: DBMS Fundamentals & Architecture",
+      "topic": "DBMS Architecture & Data Models",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Explain the **ANSI-SPARC Three-Schema Architecture** of a DBMS with a neat diagram, and distinguish between **logical data independence** and **physical data independence**.",
+      "solutionMarkdown": "### 1. ANSI-SPARC Three-Schema Architecture\n```text\n  +---------------+    +---------------+    +---------------+\n  | External View1|    | External View2|    | External ViewN|\n  +-------+-------+    +-------+-------+    +-------+-------+\n          |                    |                    |\n          +------------+-------+------------+-------+\n                       | (External/Conceptual Mapping)\n                       v\n           +-----------------------+\n           |   Conceptual Schema   |  <-- Logical structure of whole DB\n           +-----------+-----------+\n                       | (Conceptual/Internal Mapping)\n                       v\n           +-----------------------+\n           |    Internal Schema    |  <-- Physical storage & indexes\n           +-----------+-----------+\n                       v\n              [ Stored Database ]\n```\n1. **External Level (View Level):** Exposes tailored subsets of the database to specific user groups while hiding sensitive or irrelevant columns.\n2. **Conceptual Level (Logical Level):** Describes all entities, data types, relationships, and integrity constraints across the entire database independently of storage details.\n3. **Internal Level (Physical Level):** Specifies low-level file organization, B+ tree/hash indexes, compression, and disk block placement.\n\n### 2. Data Independence\n- **Logical Data Independence:** Capacity to modify the **conceptual schema** (e.g., adding a column or splitting a table) without rewriting existing **external views** or application queries.\n- **Physical Data Independence:** Capacity to alter the **internal schema** (e.g., adding an index, switching SSD storage, or changing file structures) without altering the **conceptual schema**.\n\n**Final Answer:** The Three-Schema Architecture separates External, Conceptual, and Internal levels to isolate user views from logical design (logical data independence) and logical design from physical storage (physical data independence).",
+      "commonMistakes": "Logical data independence sits between External and Conceptual schemas (harder to achieve), whereas physical data independence sits between Conceptual and Internal schemas."
+    },
+    {
+      "id": "db_var_2",
+      "unit": "Unit 2: Entity-Relationship (E-R) Modeling",
+      "topic": "E-R Diagram Design",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Design a complete **E-R diagram** for a **Hospital Management System**: A patient can book multiple appointments, each appointment is with exactly one doctor and belongs to one patient, and each doctor belongs to exactly one department (which employs many doctors). Show entities, attributes (with primary keys), relationships, and cardinality ratios.",
+      "solutionMarkdown": "### 1. Entities and Attributes\n- **`PATIENT`**: `<u>Patient_ID</u>` (PK), `Name`, `DOB`, `Phone`, `Blood_Group`\n- **`APPOINTMENT`**: `<u>Appt_ID</u>` (PK), `Appt_Date`, `Time_Slot`, `Status`\n- **`DOCTOR`**: `<u>Doctor_ID</u>` (PK), `Name`, `Specialization`, `Phone`\n- **`DEPARTMENT`**: `<u>Dept_ID</u>` (PK), `Dept_Name`, `Floor`\n\n### 2. Relationships & Cardinality Ratios\n- **`BOOKS` (`PATIENT` $1 : N$ `APPOINTMENT`):** One patient books many appointments; each appointment belongs to one patient.\n- **`ATTENDS` (`DOCTOR` $1 : N$ `APPOINTMENT`):** One doctor handles many appointments; each appointment is assigned to one doctor.\n- **`WORKS_IN` (`DEPARTMENT` $1 : N$ `DOCTOR`):** One department has many doctors; each doctor belongs to one department.\n\n### 3. E-R Diagram (Chen-Style Text Schematic)\n```text\n(Patient_ID*) (Name) (Phone)      (Appt_ID*) (Appt_Date) (Status)\n      \\         |      /                \\        |        /\n     +------------------+   1       N   +--------------------+\n     |     PATIENT      |---< BOOKS >===|    APPOINTMENT     |\n     +------------------+               +--------------------+\n                                                  ||\n                                                  || N (Total)\n     +------------------+   1       N        < ATTENDS >\n     |    DEPARTMENT    |---< WORKS_IN >===+      |\n     +------------------+                  |      | 1\n      /       |       \\                 +--+------+----------+\n(Dept_ID*) (Dept_Name)(Floor)           |       DOCTOR       |\n                                        +--------------------+\n                                         /        |         \\\n                                  (Doctor_ID*) (Name) (Specialization)\n```\n\n**Final Answer:** The E-R model links `PATIENT` ($1:N$) `APPOINTMENT` ($N:1$) `DOCTOR` ($N:1$) `DEPARTMENT` via `BOOKS`, `ATTENDS`, and `WORKS_IN` relationships with underlined primary keys.",
+      "commonMistakes": "Always underline primary key attributes in every entity and clearly mark the 1 and N cardinality sides (plus double lines for total participation where every appointment must have a patient and doctor)."
+    },
+    {
+      "id": "db_var_3",
+      "unit": "Unit 3: Relational Algebra & SQL Queries",
+      "topic": "SQL & Relational Algebra",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Given `PRODUCT(Prod_ID, Prod_Name, Cat_ID, Price)` and `CATEGORY(Cat_ID, Cat_Name)`, write **both Relational Algebra** and **SQL queries** to:\n(a) List category names whose average product price exceeds ₹5,000.\n(b) Display product names priced higher than the overall average price of all products.",
+      "solutionMarkdown": "### (a) Categories with Average Product Price $> ₹5,000$\n- **Relational Algebra:**\n  $$J \\leftarrow \\text{PRODUCT} \\bowtie_{\\text{PRODUCT.Cat\\_ID} = \\text{CATEGORY.Cat\\_ID}} \\text{CATEGORY}$$\n  $$G \\leftarrow {}_{\\text{Cat\\_ID}, \\text{Cat\\_Name}}\\mathcal{G}_{\\text{AVG}(\\text{Price}) \\text{ as Avg\\_Price}}(J)$$\n  $$\\pi_{\\text{Cat\\_Name}}\\bigl(\\sigma_{\\text{Avg\\_Price} > 5000}(G)\\bigr)$$\n- **SQL Query:**\n  ```sql\n  SELECT C.Cat_Name\n  FROM CATEGORY C\n  JOIN PRODUCT P ON C.Cat_ID = P.Cat_ID\n  GROUP BY C.Cat_ID, C.Cat_Name\n  HAVING AVG(P.Price) > 5000;\n  ```\n\n### (b) Products Priced Above Overall Average Price\n- **Relational Algebra:**\n  $$\\text{OverallAvg}(\\text{AvgP}) \\leftarrow \\mathcal{G}_{\\text{AVG}(\\text{Price}) \\text{ as AvgP}}(\\text{PRODUCT})$$\n  $$\\pi_{\\text{Prod\\_Name}}\\bigl(\\sigma_{\\text{Price} > \\text{AvgP}}(\\text{PRODUCT} \\times \\text{OverallAvg})\\bigr)$$\n- **SQL Query:**\n  ```sql\n  SELECT Prod_Name\n  FROM PRODUCT\n  WHERE Price > (SELECT AVG(Price) FROM PRODUCT);\n  ```\n\n**Final Answer:** Query (a) joins `CATEGORY` and `PRODUCT`, groups by category, and filters with `HAVING AVG(P.Price) > 5000`; Query (b) compares each `Price` against the scalar subquery `(SELECT AVG(Price) FROM PRODUCT)`.",
+      "commonMistakes": "Use HAVING (not WHERE) to filter aggregate averages after GROUP BY, and remember that relational algebra must materialize aggregate results before applying selection sigma."
+    },
+    {
+      "id": "db_var_4",
+      "unit": "Unit 4: Normalization & Functional Dependencies",
+      "topic": "Normalization & 3NF Checking",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Consider the relation $R(\\text{Order\\_ID}, \\text{Cust\\_ID}, \\text{Cust\\_Name}, \\text{City}, \\text{Item\\_ID}, \\text{Item\\_Price})$ with FDs:\n- $\\text{Order\\_ID} \\to \\text{Cust\\_ID}, \\text{Item\\_ID}$\n- $\\text{Cust\\_ID} \\to \\text{Cust\\_Name}, \\text{City}$\n- $\\text{Item\\_ID} \\to \\text{Item\\_Price}$\n\nDetermine the candidate key, verify whether $R$ is in **3NF**, and if not, decompose $R$ into a lossless, dependency-preserving **3NF** schema.",
+      "solutionMarkdown": "### 1. Candidate Key Determination\nCompute the attribute closure of `Order_ID`:\n$$(\\text{Order\\_ID})^+ = \\{\\text{Order\\_ID}, \\text{Cust\\_ID}, \\text{Item\\_ID}, \\text{Cust\\_Name}, \\text{City}, \\text{Item\\_Price}\\} = R$$\nSince `Order_ID` does not appear on the RHS of any FD, **`Order_ID` is the unique Candidate Key**. Prime attribute $= \\{\\text{Order\\_ID}\\}$; all other five attributes are non-prime.\n\n### 2. 3NF Verification\nA relation is in **3NF** iff for every non-trivial FD $X \\to Y$, either $X$ is a superkey OR every attribute in $Y \\setminus X$ is prime:\n1. $\\text{Order\\_ID} \\to \\text{Cust\\_ID}, \\text{Item\\_ID}$: LHS `Order_ID` is a superkey $\\implies$ **Satisfies 3NF**.\n2. $\\text{Cust\\_ID} \\to \\text{Cust\\_Name}, \\text{City}$: LHS `Cust_ID` is **not** a superkey, and `Cust_Name`, `City` are **non-prime** $\\implies$ **Violates 3NF** (transitive dependency).\n3. $\\text{Item\\_ID} \\to \\text{Item\\_Price}$: LHS `Item_ID` is **not** a superkey, and `Item_Price` is **non-prime** $\\implies$ **Violates 3NF** (transitive dependency).\n\nThus, $R$ is in 2NF (no partial dependencies on single-attribute key) but **NOT in 3NF**.\n\n### 3. Lossless, Dependency-Preserving 3NF Decomposition\nCreate one relation per FD in the minimal cover (candidate key `Order_ID` is already included in `ORDERS`):\n- $R_1(\\underline{\\text{Order\\_ID}}, \\text{Cust\\_ID}, \\text{Item\\_ID})$\n- $R_2(\\underline{\\text{Cust\\_ID}}, \\text{Cust\\_Name}, \\text{City})$\n- $R_3(\\underline{\\text{Item\\_ID}}, \\text{Item\\_Price})$\n\n**Final Answer:** Candidate key is `Order_ID`; $R$ is **NOT in 3NF** due to transitive FDs on `Cust_ID` and `Item_ID`, and decomposes into $R_1(\\text{Order\\_ID}, \\text{Cust\\_ID}, \\text{Item\\_ID})$, $R_2(\\text{Cust\\_ID}, \\text{Cust\\_Name}, \\text{City})$, and $R_3(\\text{Item\\_ID}, \\text{Item\\_Price})$.",
+      "commonMistakes": "Always compute attribute closure to prove the candidate key first—3NF cannot be checked reliably without knowing which attributes are superkeys and which are prime."
+    },
+    {
+      "id": "db_var_5",
+      "unit": "Unit 5: NoSQL Databases & MongoDB",
+      "topic": "MongoDB CRUD & Queries",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "In a MongoDB `hospital_db` database with collection `patients(name, ward, age, bill)`, write MongoDB shell commands to:\n(a) Insert two patient documents.\n(b) Display patients in the `\"Cardiology\"` ward with `bill` greater than `25000`, projecting only `name` and `bill`.",
+      "solutionMarkdown": "```javascript\n// Switch to or create database\nuse hospital_db;\n\n// (a) Insert two patient documents\ndb.patients.insertMany([\n  { name: \"Vikram\", ward: \"Cardiology\", age: 54, bill: 42000 },\n  { name: \"Meera\",  ward: \"Orthopedics\", age: 38, bill: 18500 }\n]);\n\n// (b) Query Cardiology patients with bill > 25000 (project name and bill)\ndb.patients.find(\n  { ward: \"Cardiology\", bill: { $gt: 25000 } },\n  { _id: 0, name: 1, bill: 1 }\n);\n```\n\n**Final Answer:** Use `insertMany([...])` to populate `db.patients` and `db.patients.find({ ward: \"Cardiology\", bill: { $gt: 25000 } }, { _id: 0, name: 1, bill: 1 })` to filter and project matching documents.",
+      "commonMistakes": "Remember that MongoDB returns `_id` by default unless `_id: 0` is explicitly specified in the second projection argument of `find()`."
+    },
+    {
+      "id": "db_var_6",
+      "unit": "Unit 1: DBMS Fundamentals & Architecture",
+      "topic": "DBMS Advantages & Data Models",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Compare the **Hierarchical**, **Network**, and **Relational** data models across structure, relationship support, and query flexibility.",
+      "solutionMarkdown": "| Feature | Hierarchical Model | Network Model | Relational Model |\n| :--- | :--- | :--- | :--- |\n| **Structure** | Inverted tree (parent-child nodes) | Directed graph (records & owner-member sets) | Tables (relations of rows & columns) |\n| **Cardinality** | Strictly $1:N$ (one parent per child) | Supports $1:N$ and $M:N$ via pointers | Supports $1:1$, $1:N$, and $M:N$ via foreign keys |\n| **Navigation / Queries** | Pointer-based rigid top-down traversal | Pointer-based graph traversal | Declarative non-procedural SQL |\n| **Data Independence** | Low | Low | High |\n\n**Final Answer:** The Hierarchical model organizes data as $1:N$ trees and the Network model as $M:N$ pointer graphs, whereas the Relational model stores data in normalized tables queried declaratively with SQL.",
+      "commonMistakes": "Do not claim the Hierarchical model natively supports many-to-many relationships—every child node in a strict tree can have at most one parent."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "driveId": "1xyvBZdF-zGGxEswHqVrl705jbdOugRRm",
+  "clusterId": "physics_c1",
+  "subjectSlug": "physics",
+  "subjectTitle": "Physics",
+  "courseTitle": "Physics",
+  "courseCode": "0707220202",
+  "examType": "End-Sem",
+  "examDate": "2025-05-20",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "1) All questions are compulsory. 2) Calculators are not allowed.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1a",
+      "part": "Section - A",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Oscillations, Damping & Waves",
+      "topic": "Diatomic Molecule Vibration & Energy",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Formulate the usual differential equation for the case of vibrating atoms in a diatomic molecule and hence show that the total energy is proportional to the square of the amplitude.",
+      "solutionMarkdown": "### 1. Differential Equation of a Vibrating Diatomic Molecule\nConsider two atoms of masses $m_1$ and $m_2$ located at instantaneous displacements $x_1$ and $x_2$ from their respective equilibrium positions along the bond axis, connected by an interatomic bond of force constant $k$. Let the bond extension be $x = x_2 - x_1$.\n\nBy Newton's second law:\n$$m_1 \\frac{d^2 x_1}{dt^2} = +k(x_2 - x_1), \\qquad m_2 \\frac{d^2 x_2}{dt^2} = -k(x_2 - x_1)$$\n\nDividing by $m_1$ and $m_2$ respectively and subtracting the first from the second:\n$$\\frac{d^2}{dt^2}(x_2 - x_1) = -\\left(\\frac{1}{m_1} + \\frac{1}{m_2}\\right) k (x_2 - x_1)$$\n\nDefining the **reduced mass** $\\mu = \\frac{m_1 m_2}{m_1 + m_2}$ and relative displacement $x = x_2 - x_1$:\n$$\\mu \\frac{d^2 x}{dt^2} + k x = 0 \\implies \\frac{d^2 x}{dt^2} + \\omega^2 x = 0, \\quad \\text{where } \\omega = \\sqrt{\\frac{k}{\\mu}}$$\n\n### 2. General Solution and Total Mechanical Energy\nThe general SHM solution for relative displacement is:\n$$x(t) = A\\sin(\\omega t + \\phi)$$\nwhere $A$ is the vibrational amplitude. The relative velocity is:\n$$v(t) = \\frac{dx}{dt} = A\\omega\\cos(\\omega t + \\phi)$$\n\n- **Kinetic Energy ($K$):** In the center-of-mass frame, $K = \\frac{1}{2}m_1\\dot{x}_1^2 + \\frac{1}{2}m_2\\dot{x}_2^2 = \\frac{1}{2}\\mu v^2$:\n  $$K = \\frac{1}{2}\\mu \\omega^2 A^2 \\cos^2(\\omega t + \\phi) = \\frac{1}{2}k A^2 \\cos^2(\\omega t + \\phi)$$\n- **Potential Energy ($U$):** Work stored in stretching/compressing the bond:\n  $$U = \\int_0^x k x'\\,dx' = \\frac{1}{2}k x^2 = \\frac{1}{2}k A^2 \\sin^2(\\omega t + \\phi)$$\n- **Total Energy ($E$):**\n  $$E = K + U = \\frac{1}{2}k A^2 \\big[\\cos^2(\\omega t + \\phi) + \\sin^2(\\omega t + \\phi)\\big] = \\frac{1}{2}k A^2 = \\frac{1}{2}\\mu \\omega^2 A^2$$\n\nSince $\\mu$ and $\\omega$ (or $k$) are constants for the molecule, $E \\propto A^2$.\n\n**Final Answer:** The differential equation is $\\frac{d^2 x}{dt^2} + \\frac{k}{\\mu}x = 0$ with $\\mu = \\frac{m_1 m_2}{m_1 + m_2}$, and total vibrational energy is $E = \\frac{1}{2}\\mu\\omega^2 A^2 \\propto A^2$.",
+      "commonMistakes": "Use the reduced mass mu = m1*m2/(m1 + m2) for the two-body diatomic oscillator rather than treating one mass as fixed."
+    },
+    {
+      "qNo": "1b",
+      "part": "Section - A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Oscillations, Damping & Waves",
+      "topic": "Damping Applications",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which damping condition is applicable for door closures and car suspension systems? Explain with reasons.",
+      "solutionMarkdown": "1. **Door Closures — Overdamped (or Critically Damped, $\\gamma \\ge \\omega_0$):**\n   Hydraulic door closers are typically designed to be **overdamped** (or heavily/critically damped) so that after being released, the door returns smoothly and steadily to its closed position without oscillating back and forth or slamming violently into the frame.\n2. **Car Suspension Systems — Critically Damped ($\\gamma = \\omega_0$):**\n   Automotive shock absorbers aim for **critical damping** so that when a wheel hits a bump, the suspension absorbs the shock and returns the vehicle body to equilibrium in the **shortest possible time** without bouncing (underdamping causes uncomfortable oscillations, while heavy overdamping makes the ride stiff and harsh).\n\n**Final Answer:** Door closures use **overdamping** (smooth closure without slamming or swinging), whereas car suspension shock absorbers use **critical damping** (fastest return to equilibrium without bouncing).",
+      "commonMistakes": "State both the exact damping regime AND the physical reason (avoiding slamming/oscillation vs fastest bounce-free recovery) for full 2 marks."
+    },
+    {
+      "qNo": "2a",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Band Theory, Semiconductors & Superconductors",
+      "topic": "Energy Bands & Solid Classification",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the formation of energy bands. In light of this distinguish between metals, semiconductors and insulators.",
+      "solutionMarkdown": "### 1. Formation of Energy Bands in Solids\n- In an isolated atom, electrons occupy discrete sharp energy levels ($1s, 2s, 2p, \\dots$).\n- When $N$ atoms are brought close together to form a crystal lattice, outer electron wavefunctions overlap. By the **Pauli Exclusion Principle**, each discrete atomic level splits into $N$ closely spaced sublevels, forming quasi-continuous **energy bands** separated by **forbidden energy gaps ($E_g$)**:\n  - **Valence Band (VB):** Highest energy band completely or partially filled at $0\\text{ K}$.\n  - **Conduction Band (CB):** Next higher allowed band where electrons can move freely under an electric field.\n\n### 2. Distinction Between Metals, Semiconductors, and Insulators\n| Property | Metals (Conductors) | Semiconductors | Insulators |\n| :--- | :--- | :--- | :--- |\n| **Band Gap ($E_g$)** | $E_g = 0$ (VB and CB **overlap**, or CB is partially filled) | Small gap ($E_g \\approx 0.7\\text{--}1.1\\text{ eV}$, e.g., Ge, Si) | Large gap ($E_g > 3\\text{--}5\\text{ eV}$, e.g., diamond, $\\text{SiO}_2$) |\n| **Carrier Excitation at $300\\text{ K}$** | Huge density of free conduction electrons always available | Thermal energy ($k_B T$) excites some electrons across $E_g$, leaving holes in VB | Negligible thermal excitation across $E_g$ |\n| **Conductivity ($\\sigma$)** | Very high ($10^6\\text{--}10^8\\text{ S/m}$) | Intermediate ($10^{-4}\\text{--}10^3\\text{ S/m}$), tunable by doping | Very low ($< 10^{-10}\\text{ S/m}$) |\n| **Temperature Effect on $\\sigma$** | Decreases as $T$ rises (more phonon scattering) | Increases exponentially as $T$ rises | Remains negligible at ordinary temperatures |\n\n**Final Answer:** Overlapping atomic orbitals split discrete levels into valence and conduction bands; metals have zero band gap (overlapping/partially filled bands), semiconductors have a narrow gap ($E_g \\sim 1\\text{ eV}$), and insulators have a wide forbidden gap ($E_g > 3\\text{ eV}$).",
+      "commonMistakes": "Explicitly connect band splitting to wavefunction overlap and the Pauli exclusion principle, and include typical Eg values for semiconductors (~1 eV) vs insulators (>3-5 eV)."
+    },
+    {
+      "qNo": "2b",
+      "part": "Section - A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Band Theory, Semiconductors & Superconductors",
+      "topic": "Meissner Effect & Perfect Diamagnetism",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is Meissner effect? Show that superconductors are perfectly diamagnetic?",
+      "solutionMarkdown": "### 1. The Meissner Effect\nDiscovered by W. Meissner and R. Ochsenfeld (1933), the **Meissner effect** is the complete **expulsion of magnetic flux lines** from the interior of a superconducting material when it is cooled below its critical temperature $T_c$ in the presence of a weak external magnetic field ($H < H_c$).\n- Unlike a hypothetical \"perfect conductor\" (which merely freezes existing flux inside via Lenz's law), a true superconductor actively expels interior flux regardless of whether the field was applied before or after cooling, making $\\mathbf{B} = 0$ inside (a reversible thermodynamic state).\n\n### 2. Proof of Perfect Diamagnetism\nInside any magnetic material, magnetic flux density $\\mathbf{B}$, magnetizing field $\\mathbf{H}$, and magnetization $\\mathbf{M}$ are related by:\n$$\\mathbf{B} = \\mu_0 (\\mathbf{H} + \\mathbf{M})$$\nBy the Meissner effect, inside a superconductor $\\mathbf{B} = 0$:\n$$0 = \\mu_0 (\\mathbf{H} + \\mathbf{M}) \\implies \\mathbf{M} = -\\mathbf{H}$$\nTherefore, the **magnetic susceptibility** $\\chi_m$ is:\n$$\\chi_m = \\frac{M}{H} = -1$$\nAnd the **relative permeability** $\\mu_r$ is:\n$$\\mu_r = 1 + \\chi_m = 1 + (-1) = 0$$\nSince $\\chi_m = -1$ (complete opposition to applied field) and $\\mu_r = 0$, superconductors behave as **perfect diamagnets**.\n\n**Final Answer:** The Meissner effect is the expulsion of interior magnetic flux ($\\mathbf{B} = 0$) below $T_c$; substituting $\\mathbf{B} = 0$ into $\\mathbf{B} = \\mu_0(\\mathbf{H}+\\mathbf{M})$ gives $\\chi_m = M/H = -1$ and $\\mu_r = 0$, proving superconductors are perfectly diamagnetic.",
+      "commonMistakes": "Show the algebraic derivation from B = mu_0(H + M) = 0 to chi_m = -1 rather than just stating that superconductors repel magnets."
+    },
+    {
+      "qNo": "3a",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Quantum Mechanics",
+      "topic": "Schrodinger Time-Independent Equation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Derive Schrodinger's time independent wave equation.",
+      "solutionMarkdown": "### 1. Classical Wave Function Form\nConsider a particle of mass $m$ moving in a time-independent potential $V(\\mathbf{r})$ with total energy $E$. Its de Broglie matter wave can be represented in separated spatial and temporal form:\n$$\\Psi(\\mathbf{r}, t) = \\psi(\\mathbf{r})\\, e^{-i\\omega t}$$\nwhere $\\psi(\\mathbf{r})$ is the spatial wave amplitude.\n\n### 2. Spatial Differential Equation\nFor a stationary wave of wavelength $\\lambda$ and wave number $k = 2\\pi/\\lambda$:\n$$\\nabla^2 \\psi + k^2 \\psi = 0$$\n*(In 1D: $\\frac{d^2\\psi}{dx^2} + k^2\\psi = 0$, obtained directly by differentiating a sinusoidal spatial wave $\\psi = \\psi_0 e^{ikx}$ twice.)*\n\n### 3. Substituting de Broglie & Energy Relations\nBy de Broglie's hypothesis, $\\lambda = \\frac{h}{p}$, so:\n$$k = \\frac{2\\pi}{\\lambda} = \\frac{2\\pi p}{h} = \\frac{p}{\\hbar} \\implies k^2 = \\frac{p^2}{\\hbar^2}$$\nThe total energy $E$ of the particle is the sum of kinetic energy $K = \\frac{p^2}{2m}$ and potential energy $V$:\n$$E = \\frac{p^2}{2m} + V \\implies p^2 = 2m(E - V)$$\nSubstituting $k^2 = \\frac{2m(E - V)}{\\hbar^2}$ into $\\nabla^2\\psi + k^2\\psi = 0$:\n$$\\nabla^2\\psi + \\frac{2m}{\\hbar^2}(E - V)\\psi = 0$$\n*(Or in 1D: $\\frac{d^2\\psi}{dx^2} + \\frac{2m}{\\hbar^2}(E - V)\\psi = 0$, equivalently $-\\frac{\\hbar^2}{2m}\\nabla^2\\psi + V\\psi = E\\psi$.)*\n\n**Final Answer:** Schrödinger's time-independent wave equation is $\\nabla^2\\psi + \\frac{2m}{\\hbar^2}(E - V)\\psi = 0$ (or in 1D, $\\frac{d^2\\psi}{dx^2} + \\frac{8\\pi^2 m}{h^2}(E - V)\\psi = 0$).",
+      "commonMistakes": "Note clearly that hbar = h/(2*pi), so 1/hbar^2 equals 4*pi^2 / h^2 and 2m/hbar^2 equals 8*pi^2*m / h^2."
+    },
+    {
+      "qNo": "3b",
+      "part": "Section - A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Quantum Mechanics",
+      "topic": "Expectation Value of Position",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "A particle moving along the $x$-axis has the wave function $\\psi = bx$ between $x = 0$ and $x = 1$ (printed as $= 1-$); and zero elsewhere. Find the expectation value of the particle's position.",
+      "solutionMarkdown": "*(Note: On the printed paper, the upper boundary appears as `= 1-;`, representing $x = 1$. If normalized first, $\\int_0^1 |b|^2 x^2\\,dx = 1 \\implies |b| = \\sqrt{3}$.)*\n\n### 1. Normalization Integral\n$$\\int_{-\\infty}^{\\infty} |\\psi(x)|^2 \\, dx = \\int_0^1 |b|^2 x^2 \\, dx = |b|^2 \\left[\\frac{x^3}{3}\\right]_0^1 = \\frac{|b|^2}{3}$$\n\n### 2. Expectation Value $\\langle x \\rangle$\n$$\\langle x \\rangle = \\frac{\\int_{-\\infty}^{\\infty} x\\, |\\psi(x)|^2 \\, dx}{\\int_{-\\infty}^{\\infty} |\\psi(x)|^2 \\, dx} = \\frac{\\int_0^1 x \\cdot |b|^2 x^2 \\, dx}{|b|^2 / 3} = \\frac{|b|^2 \\int_0^1 x^3 \\, dx}{|b|^2 / 3}$$\n$$\\langle x \\rangle = \\frac{\\left[\\frac{x^4}{4}\\right]_0^1}{1/3} = \\frac{1/4}{1/3} = \\frac{3}{4} = 0.75$$\n\n*(In general, for $\\psi = bx$ on $[0, L]$, $\\langle x \\rangle = \\frac{3}{4}L$; here $L = 1$ gives $\\frac{3}{4}$.)*\n\n**Final Answer:** $\\langle x \\rangle = \\frac{3}{4} = 0.75$ (with normalized constant $|b| = \\sqrt{3}$).",
+      "commonMistakes": "Always divide by the normalization integral int |psi|^2 dx (or normalize b = sqrt(3) first) before claiming <x> = int x |psi|^2 dx."
+    }
+  ]
+}

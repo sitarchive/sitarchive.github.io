@@ -1,0 +1,69 @@
+{
+  "driveId": "1YYpWGwnjfP4iMjmhAV8QRIiuPFmlR_p5",
+  "clusterId": "statistics-for-data-science_c3",
+  "subjectSlug": "statistics-for-data-science",
+  "subjectTitle": "Statistics for Data Science",
+  "courseTitle": "Statistics for Data Science",
+  "courseCode": "0707220209",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-24",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 15,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. The use of calculators is allowed without sharing.",
+      "totalMarks": 15
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Correlation & Regression Analysis",
+      "topic": "Bounds of Correlation Coefficient",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Prove that Karl-Pearson's coefficient of correlation lies between $-1$ and $1$.",
+      "solutionMarkdown": "Let $u_i = x_i - \\bar{x}$ and $v_i = y_i - \\bar{y}$ for $i = 1, 2, \\dots, n$. Karl Pearson's correlation coefficient is:\n$$r = \\frac{\\sum_{i=1}^n u_i v_i}{\\sqrt{\\sum_{i=1}^n u_i^2 \\cdot \\sum_{i=1}^n v_i^2}}$$\n\nFor any real number $k$, consider the non-negative sum of squares:\n$$\\sum_{i=1}^n (u_i - k v_i)^2 = \\sum u_i^2 - 2k\\sum u_i v_i + k^2\\sum v_i^2 \\ge 0$$\nSubstitute $k = \\frac{\\sum u_i v_i}{\\sum v_i^2}$ (assuming $\\sum v_i^2 > 0$):\n$$\\sum u_i^2 - \\frac{2(\\sum u_i v_i)^2}{\\sum v_i^2} + \\frac{(\\sum u_i v_i)^2}{\\sum v_i^2} \\ge 0$$\n$$\\implies \\sum u_i^2 \\cdot \\sum v_i^2 \\ge \\left(\\sum u_i v_i\\right)^2$$\nDividing both sides by $\\sum u_i^2 \\sum v_i^2 > 0$:\n$$r^2 = \\frac{\\left(\\sum u_i v_i\\right)^2}{\\sum u_i^2 \\sum v_i^2} \\le 1 \\implies -1 \\le r \\le 1$$\n\n**Final Answer:** By the Cauchy–Schwarz inequality, $r^2 \\le 1$, proving **$-1 \\le r \\le 1$**.",
+      "commonMistakes": "Define deviations u_i = x_i - x_bar and v_i = y_i - y_bar clearly and show why r^2 <= 1 implies -1 <= r <= 1."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Descriptive Statistics, Moments, Skewness & Kurtosis",
+      "topic": "Moments, Skewness & Kurtosis",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "The standard deviation of a symmetrical distribution is 5. What must be the value of the fourth moment about the mean in order that the distribution be (i) Leptokurtic, (ii) Mesokurtic, and (iii) Platykurtic.",
+      "solutionMarkdown": "Given $\\sigma = 5$, we have $\\mu_2 = \\sigma^2 = 25$ and $\\mu_2^2 = \\sigma^4 = 625$.\nUsing Pearson's kurtosis coefficient $\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{\\mu_4}{625}$:\n\n- **(i) Leptokurtic ($\\beta_2 > 3$):** $\\frac{\\mu_4}{625} > 3 \\implies \\mu_4 > 1875$\n- **(ii) Mesokurtic ($\\beta_2 = 3$):** $\\frac{\\mu_4}{625} = 3 \\implies \\mu_4 = 1875$\n- **(iii) Platykurtic ($\\beta_2 < 3$):** $\\frac{\\mu_4}{625} < 3 \\implies \\mu_4 < 1875$ (with $\\mu_4 \\ge 625$)\n\n**Final Answer:** (i) **$\\mu_4 > 1875$**, (ii) **$\\mu_4 = 1875$**, (iii) **$\\mu_4 < 1875$**.",
+      "commonMistakes": "Divide mu_4 by sigma^4 = 625, not sigma^2 = 25."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Correlation & Regression Analysis",
+      "topic": "Karl Pearson Correlation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Obtain the correlation coefficient for the following data:\n\n| $x$ | 68 | 64 | 15 | 50 | 64 | 80 | 75 | 40 | 55 | 64 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $y$ | 62 | 58 | 68 | 45 | 81 | 60 | 68 | 48 | 50 | 70 |",
+      "solutionMarkdown": "Here $n = 10$. Compute direct sums (or deviations from $A_x = 60, A_y = 60$):\n\n| $x$ | $y$ | $u = x - 60$ | $v = y - 60$ | $u^2$ | $v^2$ | $uv$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 68 | 62 | 8 | 2 | 64 | 4 | 16 |\n| 64 | 58 | 4 | -2 | 16 | 4 | -8 |\n| 15 | 68 | -45 | 8 | 2025 | 64 | -360 |\n| 50 | 45 | -10 | -15 | 100 | 225 | 150 |\n| 64 | 81 | 4 | 21 | 16 | 441 | 84 |\n| 80 | 60 | 20 | 0 | 400 | 0 | 0 |\n| 75 | 68 | 15 | 8 | 225 | 64 | 120 |\n| 40 | 48 | -20 | -12 | 400 | 144 | 240 |\n| 55 | 50 | -5 | -10 | 25 | 100 | 50 |\n| 64 | 70 | 4 | 10 | 16 | 100 | 40 |\n| **575** | **610** | **-25** | **10** | **3287** | **1146** | **332** |\n\n**Apply Karl Pearson's Formula:**\n- $n\\sum uv - (\\sum u)(\\sum v) = 10(332) - (-25)(10) = 3320 + 250 = 3570$\n- $n\\sum u^2 - (\\sum u)^2 = 10(3287) - (-25)^2 = 32870 - 625 = 32245$\n- $n\\sum v^2 - (\\sum v)^2 = 10(1146) - 10^2 = 11460 - 100 = 11360$\n\n$$r = \\frac{3570}{\\sqrt{32245 \\times 11360}} = \\frac{3570}{\\sqrt{366303200}} = \\frac{3570}{19139.0491} \\approx 0.1865$$\n\n**Final Answer:** Karl Pearson's correlation coefficient is **$r \\approx 0.1865$** (weak positive linear correlation).",
+      "commonMistakes": "Note this paper asks for the correlation coefficient (Karl Pearson r = 0.1865), unlike the CSE/CST Unit Test on the same data which asked for Spearman rank correlation."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "driveId": "1sCpcoKlSdiZ9-XIMekI8oV18pTCINRoM",
+  "clusterId": "beee_c8",
+  "subjectSlug": "beee",
+  "subjectTitle": "Basic Electrical & Electronics Engineering",
+  "courseTitle": "Basic Electrical and Electronics Engineering",
+  "courseCode": "0707240204",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-20",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Use of non-programmable calculators is allowed.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1a",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "AC Input Impedance Analysis",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Evaluate the expression $Z_{in}$ given $\\omega=50\\text{ rad/sec}$",
+      "solutionMarkdown": "We need to find the input impedance $Z_{\\text{in}}$ at $\\omega = 50\\text{ rad/s}$:\n\n```text\n          C1 = 2 mF          L = 0.2 H\n  o--------||---------+------UUUUUU------+\n                      |                  |\n   Z_in              [ ] 3 Ω            [ ] 8 Ω\n   --->               |                  |\n                     === C2 = 10 mF      |\n                      |                  |\n  o-------------------+------------------+\n```\n\n**Step 1: Convert every reactive element to impedance at $\\omega = 50\\text{ rad/s}$**\n- Series capacitor $C_1 = 2\\text{ mF} = 2 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C1} = \\frac{1}{j\\omega C_1} = \\frac{-j}{50 \\times 2 \\times 10^{-3}} = \\frac{-j}{0.1} = -j10\\,\\Omega$$\n- Middle capacitor $C_2 = 10\\text{ mF} = 10 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C2} = \\frac{1}{j\\omega C_2} = \\frac{-j}{50 \\times 10 \\times 10^{-3}} = \\frac{-j}{0.5} = -j2\\,\\Omega$$\n- Inductor $L = 0.2\\text{ H}$:\n  $$Z_L = j\\omega L = j(50)(0.2) = j10\\,\\Omega$$\n\n**Step 2: Write the impedances of the two parallel branches**\n- Middle vertical branch ($3\\,\\Omega$ in series with $C_2$):\n  $$Z_1 = 3 - j2\\,\\Omega$$\n- Right branch ($8\\,\\Omega$ in series with $L$):\n  $$Z_2 = 8 + j10\\,\\Omega$$\n\n**Step 3: Combine the parallel branches $Z_p = Z_1 \\parallel Z_2$**\n$$Z_p = \\frac{Z_1 Z_2}{Z_1 + Z_2} = \\frac{(3 - j2)(8 + j10)}{(3 - j2) + (8 + j10)}$$\n- Numerator: $(3)(8) + j30 - j16 - j^2(20) = 24 + 20 + j14 = 44 + j14$\n- Denominator: $11 + j8$\n\nRationalize using the complex conjugate $(11 - j8)$:\n$$Z_p = \\frac{(44 + j14)(11 - j8)}{11^2 + 8^2} = \\frac{484 - j352 + j154 + 112}{121 + 64} = \\frac{596 - j198}{185} \\approx 3.2216 - j1.0703\\,\\Omega$$\n\n**Step 4: Add the series capacitor $Z_{C1}$**\n$$Z_{\\text{in}} = Z_{C1} + Z_p = -j10 + (3.2216 - j1.0703) = 3.2216 - j11.0703\\,\\Omega$$\n\nIn polar form:\n$$|Z_{\\text{in}}| = \\sqrt{3.2216^2 + (-11.0703)^2} \\approx 11.53\\,\\Omega, \\quad \\theta = \\tan^{-1}\\left(\\frac{-11.0703}{3.2216}\\right) \\approx -73.77^\\circ$$\n\n**Final Answer:** $Z_{\\text{in}} = 3.22 - j11.07\\,\\Omega$ (or $11.53\\angle -73.77^\\circ\\,\\Omega$).",
+      "commonMistakes": "Keep $\\omega = 50\\text{ rad/s}$ and $10^{-3}\\text{ F}$ consistent when computing $X_C = 1/(\\omega C)$ and $X_L = \\omega L$."
+    },
+    {
+      "qNo": "1b",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "Series-Parallel Equivalent Resistance",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Find $R_{eq}$ for the circuit shown",
+      "solutionMarkdown": "Let us trace the nodes and reduce the resistor network systematically:\n\n```text\n          8 Ω        20 Ω\n  a o---[\\/\\/\\/]--C--+---[\\/\\/\\/]---+--D\n                  |  |              |  |\n                  |  +---[\\/\\/\\/]---+  |\n               18 Ω\\       5 Ω        [ ] 1 Ω\n                /   \\ 20 Ω             |\n               /    |9 Ω  \\            |\n  b o---------+-----+------+--[\\/\\/\\/]-+--E\n                                2 Ω\n```\n\nNotice the node connectivity:\n- Node **C** is to the right of the $8\\,\\Omega$ resistor.\n- Between **C** and **D**, the $20\\,\\Omega$ (top) and $5\\,\\Omega$ (middle) resistors are in **parallel**.\n- From **D** to **E**, there is a $1\\,\\Omega$ vertical resistor.\n- Between **C** and **E**, the diagonal $20\\,\\Omega$ resistor goes directly in parallel with the (C–D–E) path.\n- From **E** back to the bottom wire (terminal **b**), there is a $2\\,\\Omega$ resistor.\n- Between **C** and **b**, the vertical $9\\,\\Omega$ and diagonal $18\\,\\Omega$ resistors connect directly in parallel.\n\n**Step 1: Parallel combination between C and D ($20\\,\\Omega \\parallel 5\\,\\Omega$)**\n$$R_{CD} = \\frac{20 \\times 5}{20 + 5} = \\frac{100}{25} = 4\\,\\Omega$$\n\n**Step 2: Series with $1\\,\\Omega$ to reach E, then parallel with the diagonal $20\\,\\Omega$**\n$$R_{CDE} = R_{CD} + 1 = 4 + 1 = 5\\,\\Omega$$\n$$R_{CE} = R_{CDE} \\parallel 20\\,\\Omega = \\frac{5 \\times 20}{5 + 20} = \\frac{100}{25} = 4\\,\\Omega$$\n\n**Step 3: Series with the bottom $2\\,\\Omega$ resistor to reach terminal b**\n$$R_{CEb} = R_{CE} + 2 = 4 + 2 = 6\\,\\Omega$$\n\n**Step 4: Combine $R_{CEb} = 6\\,\\Omega$, $9\\,\\Omega$, and $18\\,\\Omega$ in parallel between C and b**\n$$\\frac{1}{R_{Cb}} = \\frac{1}{6} + \\frac{1}{9} + \\frac{1}{18} = \\frac{3 + 2 + 1}{18} = \\frac{6}{18} = \\frac{1}{3} \\implies R_{Cb} = 3\\,\\Omega$$\n\n**Step 5: Add the input $8\\,\\Omega$ series resistor**\n$$R_{ab} = 8 + R_{Cb} = 8 + 3 = 11\\,\\Omega$$\n\n**Final Answer:** $R_{ab} = 11\\,\\Omega$.",
+      "commonMistakes": "Look closely at the node connections: the rightmost $20\\,\\Omega$ and $5\\,\\Omega$ are in parallel, and the diagonal $20\\,\\Omega$ bridges directly across $(20\\parallel 5)+1$."
+    },
+    {
+      "qNo": "2a",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "Zener Diode & Breakdown",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain how a Zener diode can be used as voltage regulator.",
+      "solutionMarkdown": "**Zener Diode as a Shunt Voltage Regulator:**\nA Zener diode regulates DC voltage by operating in its **reverse breakdown region**, where its terminal voltage remains nearly constant at $V_Z$ despite wide variations in input voltage or load current.\n\n**Circuit Diagram:**\n```text\n           Rs          Is     Iz         IL\n  +-----[\\/\\/\\/]--------+---------+------o (+)\n  |                     |         |\n( + )                  ---        |\n V_in                 / ^ \\ Dz   [ ] RL   V_out = V_Z\n( - )                 -----       |\n  |                     |         |\n  +---------------------+---------+------o (-)\n```\n\n**Working Principle:**\nThe series current-limiting resistor $R_s$ absorbs the excess input voltage $(V_{\\text{in}} - V_Z)$, while KCL at the output node gives:\n$$I_S = \\frac{V_{\\text{in}} - V_Z}{R_s} = I_Z + I_L$$\n\n1. **Line Regulation (Varying $V_{\\text{in}}$, constant $R_L$):**\n   - If $V_{\\text{in}}$ increases, $I_S$ increases. Since $V_L = V_Z$ holds $I_L = V_Z / R_L$ constant, the excess current flows through the Zener diode ($I_Z$ rises), dropping the extra voltage across $R_s$ and keeping $V_{\\text{out}} = V_Z$ steady.\n   - If $V_{\\text{in}}$ decreases (while staying above threshold), $I_Z$ decreases correspondingly to keep $V_{\\text{out}} = V_Z$.\n\n2. **Load Regulation (Varying $R_L$, constant $V_{\\text{in}}$):**\n   - Since $V_{\\text{in}}$ and $V_Z$ are constant, $I_S = (V_{\\text{in}} - V_Z)/R_s$ remains constant.\n   - If load resistance $R_L$ decreases ($I_L$ increases), $I_Z$ decreases by the same amount ($I_Z = I_S - I_L$), keeping $V_{\\text{out}} = V_Z$ constant as long as $I_Z \\ge I_{Z(\\min)}$.\n\n**Final Answer:** Connected in reverse bias parallel to the load with a series resistor $R_s$, the Zener diode maintains $V_{\\text{out}} = V_Z$ by absorbing changes in supply or load current ($I_Z = I_S - I_L$) within its breakdown region.",
+      "commonMistakes": "Draw the Zener diode reverse-biased in parallel with $R_L$ and explain both line regulation and load regulation via $I_S = I_Z + I_L$."
+    },
+    {
+      "qNo": "2b",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "Semiconductors & Diode Biasing",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain forward biasing of PN Junction diode with the help of appropriate diagrams.",
+      "solutionMarkdown": "**Forward Biasing of a PN Junction Diode:**\nA PN junction diode is **forward biased** when the **positive terminal** of an external DC source is connected to the **P-type** region (anode) and the **negative terminal** is connected to the **N-type** region (cathode).\n\n```text\n        +------[ R ]------+\n        |                 |\n      ( + )          [ P | N ]  (Narrow depletion layer)\n   V_DC |            ----> holes\n      ( - )          <---- electrons\n        |                 |\n        +-----------------+\n```\n\n**Step-by-step Physical Behavior:**\n1. **Reduction of Barrier Potential:** The applied voltage $V$ opposes the internal built-in barrier $V_0$ ($\\approx 0.7\\text{ V}$ for Si, $\\approx 0.3\\text{ V}$ for Ge), lowering the effective potential barrier to $(V_0 - V)$.\n2. **Narrowing of Depletion Region:** Majority carriers (holes in P, electrons in N) are pushed toward the junction, reducing the depletion width.\n3. **Exponential Current Rise:** Below the knee/cut-in voltage ($V_\\gamma \\approx 0.7\\text{ V}$ for Si), current is negligible. Once $V \\ge V_\\gamma$, majority-carrier diffusion increases sharply according to the Shockley diode equation:\n   $$I = I_0\\left(e^{V / \\eta V_T} - 1\\right)$$\n\n**Forward V-I Characteristic:**\n```text\n      I_F (mA)\n        ^        /  (Sharp rise beyond V_gamma ≈ 0.7 V for Si)\n        |       /\n        |     _/\n   -----+----/------------> V_F (V)\n        0   0.7 V\n```\n\n**Final Answer:** Connecting P to $+$ and N to $-$ forward biases the PN junction, narrowing the depletion region and lowering the barrier potential so large majority-carrier current flows above the cut-in voltage ($\\approx 0.7\\text{ V}$ for Si).",
+      "commonMistakes": "Label P-side connected to $+$, N-side to $-$, narrowed depletion layer, and the $\\sim 0.7\\text{ V}$ threshold on the V-I curve."
+    }
+  ]
+}

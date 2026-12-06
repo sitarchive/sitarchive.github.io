@@ -1,0 +1,632 @@
+{
+  "slug": "statistics-and-probability",
+  "title": "Statistics and Probability",
+  "branches": [
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210209",
+    "0707240209"
+  ],
+  "distinctPaperCount": 4,
+  "totalFileRefs": 7,
+  "observedFormats": [
+    10,
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "Covers foundational descriptive statistics (central tendency, dispersion, moments, skewness, kurtosis), bivariate correlation and linear regression, and core discrete/continuous probability distributions (Binomial, Poisson, Exponential, Normal) across CSE and CST Sem 2 assessments.",
+  "units": [
+    {
+      "unit": "Unit 1: Measures of Central Tendency",
+      "summary": "Covers arithmetic mean (direct and step-deviation methods), corrected mean for misread/removed entries, median and missing frequencies for grouped data, and mode of continuous distributions.",
+      "keyFormulas": [
+        "$\\bar{x} = A + \\frac{\\sum f_i d_i}{N} \\times h, \\quad d_i = \\frac{x_i - A}{h}$",
+        "$\\text{Corrected Mean} = \\frac{N\\bar{x} - \\sum x_{\\text{wrong}} + \\sum x_{\\text{correct}}}{N_{\\text{new}}}$",
+        "$\\text{Median} = L + \\left(\\frac{\\frac{N}{2} - cf}{f}\\right) \\times h$",
+        "$\\text{Mode} = L + \\left(\\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\\right) \\times h$",
+        "$\\text{Empirical Relation: } \\text{Mode} \\approx 3\\,\\text{Median} - 2\\,\\text{Mean}$"
+      ]
+    },
+    {
+      "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+      "summary": "Covers variance and standard deviation of grouped data, corrected variance/SD after data cleaning, raw-to-central moment conversions, and Pearson's skewness and kurtosis measures.",
+      "keyFormulas": [
+        "$\\sigma^2 = \\left[\\frac{\\sum f_i d_i^2}{N} - \\left(\\frac{\\sum f_i d_i}{N}\\right)^2\\right] h^2$",
+        "$\\sum x^2_{\\text{old}} = N(\\sigma^2_{\\text{old}} + \\bar{x}^2_{\\text{old}})$",
+        "$\\mu_2 = \\mu_2' - (\\mu_1')^2,\\quad \\mu_3 = \\mu_3' - 3\\mu_2'\\mu_1' + 2(\\mu_1')^3,\\quad \\mu_4 = \\mu_4' - 4\\mu_3'\\mu_1' + 6\\mu_2'(\\mu_1')^2 - 3(\\mu_1')^4$",
+        "$\\beta_1 = \\frac{\\mu_3^2}{\\mu_2^3}, \\quad \\gamma_1 = \\frac{\\mu_3}{\\mu_2^{3/2}} \\quad (\\text{Skewness})$",
+        "$\\beta_2 = \\frac{\\mu_4}{\\mu_2^2}, \\quad \\gamma_2 = \\beta_2 - 3 \\quad (\\text{Kurtosis})$"
+      ]
+    },
+    {
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "summary": "Covers Karl Pearson's correlation coefficient, proof of bounds -1 <= r <= 1, corrected correlation after entry errors, Spearman's rank correlation (with and without ties), and linear regression lines.",
+      "keyFormulas": [
+        "$r = \\frac{n\\sum XY - (\\sum X)(\\sum Y)}{\\sqrt{[n\\sum X^2 - (\\sum X)^2][n\\sum Y^2 - (\\sum Y)^2]}}, \\quad -1 \\le r \\le 1$",
+        "$\\rho = 1 - \\frac{6\\left(\\sum d_i^2 + \\sum \\frac{m_k^3 - m_k}{12}\\right)}{n(n^2 - 1)}$",
+        "$Y - \\bar{Y} = b_{YX}(X - \\bar{X}), \\quad b_{YX} = \\frac{n\\sum XY - \\sum X\\sum Y}{n\\sum X^2 - (\\sum X)^2}$",
+        "$r = \\pm\\sqrt{b_{YX} \\cdot b_{XY}}, \\quad \\text{with } b_{YX}\\cdot b_{XY} \\le 1$"
+      ]
+    },
+    {
+      "unit": "Unit 4: Probability Distributions",
+      "summary": "Covers discrete distributions (Binomial and Poisson, including sum of independent Poisson variables) and continuous distributions (Exponential lifetime/inter-arrival models and Normal curve area problems).",
+      "keyFormulas": [
+        "$\\text{Binomial: } P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}, \\quad \\mu = np,\\; \\sigma = \\sqrt{npq}$",
+        "$\\text{Poisson: } P(X = k) = \\frac{e^{-\\lambda}\\lambda^k}{k!}; \\quad X\\sim\\text{Pois}(\\lambda_1),\\, Y\\sim\\text{Pois}(\\lambda_2) \\implies X+Y\\sim\\text{Pois}(\\lambda_1+\\lambda_2)$",
+        "$\\text{Exponential: } f(x) = \\lambda e^{-\\lambda x}\\; (x \\ge 0), \\quad F(x) = 1 - e^{-\\lambda x}, \\quad P(X > x) = e^{-\\lambda x}, \\quad E[X] = \\frac{1}{\\lambda}$",
+        "$\\text{Normal standardization: } Z = \\frac{X - \\mu}{\\sigma} \\sim N(0, 1)$"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Karl Pearson Correlation & Two Regression Lines / Bounds",
+      "seenInCount": 4,
+      "outOfDistinct": 4,
+      "notes": "Appears in 100% of papers: regression estimate (c1 Q4), Cauchy-Schwarz proof -1 <= r <= 1 (c2 Q1), Karl Pearson r + two regression lines (c3 Q4, Q5), corrected r + two regression lines (c4 Q4, Q5).",
+      "tier": "long"
+    },
+    {
+      "concept": "Corrected Mean, Variance & Standard Deviation",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Appears in all 3 End-Sem/Backlog papers (c1 Q3 outlier removal, c3 Q1 misread items mean, c4 Q2 misreported scores mean & SD). Always recover sum(X) and sum(X^2) before adjusting.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Discrete & Continuous Probability Distributions (Binomial, Poisson, Exponential, Normal)",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Forms the entire CO4 block (13–14 marks) in every 45-mark paper: Binomial & Normal (c1 Q6, Q7), Exponential & Binomial (c3 Q6, Q7), Poisson sum & Exponential (c4 Q6, Q7).",
+      "tier": "long"
+    },
+    {
+      "concept": "Missing Frequencies from Given Mean or Median",
+      "seenInCount": 2,
+      "outOfDistinct": 4,
+      "notes": "Opens Question 1 (4M) in both May 2025 End-Sem (median=87, c1 Q1) and Nov 2025 Backlog (mean=1.46, c4 Q1). Set up two linear equations in f1 and f2 using N and the given statistic.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Mean, Variance & Standard Deviation of Grouped Data (Step-Deviation)",
+      "seenInCount": 2,
+      "outOfDistinct": 4,
+      "notes": "Tested in Unit Test (c2 Q2, mean & SD of 542 members) and June 2026 Backlog (c3 Q2 variance & Q3 step-deviation mean).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Spearman's Rank Correlation Coefficient (With & Without Ties)",
+      "seenInCount": 2,
+      "outOfDistinct": 4,
+      "notes": "Tested directly on given ranks (c1 Q5, 5M) and on raw tied scores requiring tie-correction CF = sum(m^3-m)/12 (c2 Q3, 3M).",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "statistics-and-probability_c1",
+      "representativeDriveId": "1jYy73D6tSudi6FqCpPYR-1xVasRyVWhb",
+      "driveIds": [
+        "1jYy73D6tSudi6FqCpPYR-1xVasRyVWhb",
+        "18hLRBYD_vQF2_qP2loZeEK_YeEwqEQnG"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Statistics and Probability",
+      "courseCode": "0707210209",
+      "examDate": "2025-05-23",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use of calculator is allowed without sharing.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Measures of Central Tendency",
+          "topic": "Missing Frequencies & Median",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The Expenditure details of 1000 families are given below:\n\n| Expenditure in Rs. | 40–60 | 60–80 | 80–100 | 100–120 | 120–140 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| No. of families | 50 | ? | 500 | ? | 50 |\n\nThe median of the distribution is Rs. 87. Determine the missing frequencies.",
+          "solutionMarkdown": "Let the missing frequencies for classes $60\\text{–}80$ and $100\\text{–}120$ be $f_1$ and $f_2$ respectively.\n\n**Step 1: Total frequency equation ($N = 1000$)**\n$$50 + f_1 + 500 + f_2 + 50 = 1000 \\implies f_1 + f_2 = 400 \\quad \\text{--- (1)}$$\n\n**Step 2: Locate median class and apply median formula**\nSince $\\text{Median} = 87$, it lies in the class **$80\\text{–}100$**:\n- $L = 80$, $h = 20$, $f = 500$, $\\frac{N}{2} = 500$\n- Cumulative frequency before median class: $cf = 50 + f_1$\n\n$$\\text{Median} = L + \\left(\\frac{\\frac{N}{2} - cf}{f}\\right) \\times h$$\n$$87 = 80 + \\left(\\frac{500 - (50 + f_1)}{500}\\right) \\times 20$$\n$$7 = \\frac{450 - f_1}{25} \\implies 450 - f_1 = 175 \\implies f_1 = 275$$\n\n**Step 3: Find $f_2$ from equation (1)**\n$$f_2 = 400 - 275 = 125$$\n\n**Final Answer:** The missing frequencies are **$275$** (for $60\\text{–}80$) and **$125$** (for $100\\text{–}120$).",
+          "commonMistakes": "Ensure the cumulative frequency cf used in the median formula is only the sum of frequencies strictly before the median class (50 + f1)."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+          "topic": "Moments, Skewness & Kurtosis",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "The first four moments of a frequency distribution about the value $4$ are $1$, $4$, $10$, and $45$. Discuss the skewness and kurtosis of the distribution.",
+          "solutionMarkdown": "**Given:** Moments about $A = 4$ are $\\mu_1' = 1,\\; \\mu_2' = 4,\\; \\mu_3' = 10,\\; \\mu_4' = 45$.\n\n**Step 1: Convert raw moments about $A=4$ to central moments**\n- $\\mu_1 = 0$\n- $\\mu_2 = \\mu_2' - (\\mu_1')^2 = 4 - 1^2 = 3$\n- $\\mu_3 = \\mu_3' - 3\\mu_2'\\mu_1' + 2(\\mu_1')^3 = 10 - 3(4)(1) + 2(1)^3 = 10 - 12 + 2 = 0$\n- $\\mu_4 = \\mu_4' - 4\\mu_3'\\mu_1' + 6\\mu_2'(\\mu_1')^2 - 3(\\mu_1')^4 = 45 - 4(10)(1) + 6(4)(1)^2 - 3(1)^4 = 45 - 40 + 24 - 3 = 26$\n\n**Step 2: Measure Skewness ($\\beta_1, \\gamma_1$)**\n$$\\beta_1 = \\frac{\\mu_3^2}{\\mu_2^3} = \\frac{0^2}{3^3} = 0, \\quad \\gamma_1 = \\sqrt{\\beta_1} = 0$$\nSince $\\mu_3 = 0$ and $\\beta_1 = 0$, the distribution is **symmetrical** (zero skewness).\n\n**Step 3: Measure Kurtosis ($\\beta_2, \\gamma_2$)**\n$$\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{26}{3^2} = \\frac{26}{9} \\approx 2.8889$$\n$$\\gamma_2 = \\beta_2 - 3 = \\frac{26}{9} - 3 = -\\frac{1}{9} \\approx -0.1111$$\nSince $\\beta_2 \\approx 2.8889 < 3$ ($\\gamma_2 < 0$), the distribution is **platykurtic** (slightly flatter peak than normal).\n\n**Final Answer:** Central moments are $\\mu_2 = 3,\\; \\mu_3 = 0,\\; \\mu_4 = 26$. The distribution is **symmetrical** ($\\beta_1 = 0$) and **platykurtic** ($\\beta_2 = 26/9 \\approx 2.889 < 3$, $\\gamma_2 \\approx -0.111$).",
+          "commonMistakes": "Remember to convert moments about 4 into central moments first; using mu_4'/mu_2'^2 directly instead of mu_4/mu_2^2 gives a wrong kurtosis value."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+          "topic": "Corrected Mean & Standard Deviation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The arithmetic mean and variance of a set of 10 figures are known to be 17 and 33 respectively. Of the 10 figures, one figure (i.e., 26) was subsequently found inaccurate, and was weeded out. What is the resulting arithmetic mean and standard deviation.",
+          "solutionMarkdown": "**Given:** $n = 10,\\; \\bar{x}_{\\text{old}} = 17,\\; \\sigma^2_{\\text{old}} = 33$, and observation $26$ is removed ($n_{\\text{new}} = 9$).\n\n**Step 1: Find original $\\sum x$ and $\\sum x^2$**\n$$\\sum x_{\\text{old}} = n \\cdot \\bar{x}_{\\text{old}} = 10 \\times 17 = 170$$\n$$\\sigma^2_{\\text{old}} = \\frac{\\sum x^2_{\\text{old}}}{n} - \\bar{x}^2_{\\text{old}} \\implies \\sum x^2_{\\text{old}} = 10(33 + 17^2) = 10(33 + 289) = 3220$$\n\n**Step 2: Remove the inaccurate observation $26$**\n$$\\sum x_{\\text{new}} = 170 - 26 = 144$$\n$$\\sum x^2_{\\text{new}} = 3220 - 26^2 = 3220 - 676 = 2544$$\n\n**Step 3: Compute the resulting arithmetic mean and standard deviation ($n_{\\text{new}} = 9$)**\n$$\\bar{x}_{\\text{new}} = \\frac{144}{9} = 16$$\n$$\\sigma^2_{\\text{new}} = \\frac{\\sum x^2_{\\text{new}}}{9} - \\bar{x}^2_{\\text{new}} = \\frac{2544}{9} - 16^2 = 282.6667 - 256 = 26.6667 = \\frac{80}{3}$$\n$$\\sigma_{\\text{new}} = \\sqrt{\\frac{80}{3}} \\approx 5.1640$$\n\n**Final Answer:** Resulting arithmetic mean $= \\mathbf{16}$ and resulting standard deviation $= \\mathbf{5.164}$ (variance $= 26.67$).",
+          "commonMistakes": "When an item is weeded out, divide the updated sums by 9 (not 10) and subtract 26^2 from sum(x^2) before computing the new variance."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Correlation & Regression Analysis",
+          "topic": "Linear Regression & Estimation",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "For 10 observations on price ($X$) and supply ($Y$) the following data were obtained: $\\sum X = 130$, $\\sum Y = 220$, $\\sum X^2 = 2288$, $\\sum Y^2 = 5506$, $\\sum XY = 3467$. Then estimate the value of supply when the price is 25 units.",
+          "solutionMarkdown": "To estimate supply ($Y$) for a given price ($X = 25$), we fit the **regression line of $Y$ on $X$**.\n\n**Step 1: Compute means ($n = 10$)**\n$$\\bar{X} = \\frac{130}{10} = 13, \\quad \\bar{Y} = \\frac{220}{10} = 22$$\n\n**Step 2: Compute regression coefficient $b_{YX}$**\n$$b_{YX} = \\frac{n\\sum XY - (\\sum X)(\\sum Y)}{n\\sum X^2 - (\\sum X)^2} = \\frac{10(3467) - (130)(220)}{10(2288) - 130^2}$$\n$$b_{YX} = \\frac{34670 - 28600}{22880 - 16900} = \\frac{6070}{5980} = \\frac{607}{598} \\approx 1.0151$$\n\n**Step 3: Form the regression equation of $Y$ on $X$**\n$$Y - \\bar{Y} = b_{YX}(X - \\bar{X})$$\n$$Y - 22 = 1.01505(X - 13) \\implies Y = 1.01505X + 8.8043$$\n\n**Step 4: Estimate supply $Y$ when price $X = 25$**\n$$\\hat{Y} = 22 + \\frac{607}{598}(25 - 13) = 22 + \\frac{7284}{598} \\approx 22 + 12.1806 = 34.1806$$\n\n**Final Answer:** The estimated supply when price is 25 units is **$34.18$ units**.",
+          "commonMistakes": "Use the regression line of Y on X (denominator n*sum(X^2) - (sum X)^2) to predict Y from X; using b_XY and solving for Y gives an incorrect estimate."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Correlation & Regression Analysis",
+          "topic": "Spearman Rank Correlation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The rankings of ten students in two subjects $A$ and $B$ are as follows:\n\n| $A$ | 3 | 5 | 8 | 4 | 7 | 10 | 2 | 1 | 6 | 9 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $B$ | 6 | 4 | 9 | 8 | 1 | 2 | 3 | 10 | 5 | 7 |\n\nEvaluate the rank correlation coefficient.",
+          "solutionMarkdown": "Here $n = 10$ and the ranks $R_A$ and $R_B$ are already given with no ties.\n\n| Student | $R_A$ | $R_B$ | $d = R_A - R_B$ | $d^2$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 3 | 6 | -3 | 9 |\n| 2 | 5 | 4 | 1 | 1 |\n| 3 | 8 | 9 | -1 | 1 |\n| 4 | 4 | 8 | -4 | 16 |\n| 5 | 7 | 1 | 6 | 36 |\n| 6 | 10 | 2 | 8 | 64 |\n| 7 | 2 | 3 | -1 | 1 |\n| 8 | 1 | 10 | -9 | 81 |\n| 9 | 6 | 5 | 1 | 1 |\n| 10 | 9 | 7 | 2 | 4 |\n| | | | **$\\sum d = 0$** | **$\\sum d^2 = 214$** |\n\n**Apply Spearman's formula:**\n$$\\rho = 1 - \\frac{6\\sum d^2}{n(n^2 - 1)} = 1 - \\frac{6 \\times 214}{10(10^2 - 1)} = 1 - \\frac{1284}{990} = 1 - 1.29697 = -0.29697$$\n\n**Final Answer:** The Spearman rank correlation coefficient is **$\\rho = -\\frac{49}{165} \\approx -0.297$** (weak negative rank correlation).",
+          "commonMistakes": "Since the values 1 to 10 are already ranks, do not re-rank them; always verify sum(d) = 0 as an arithmetic sanity check."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Probability Distributions",
+          "topic": "Binomial Distribution",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If on average 8 ships out of 10 arrive safely at ports, obtain mean and standard deviation of ships returning safely out of 25 ships.",
+          "solutionMarkdown": "Let $X$ denote the number of ships arriving safely out of $n = 25$ independent ships. Then $X \\sim \\text{Binomial}(n, p)$ where:\n- Probability of safe arrival (success): $p = \\frac{8}{10} = 0.8$\n- Probability of failure: $q = 1 - p = 0.2$\n- Number of trials: $n = 25$\n\n**Step 1: Mean of Binomial Distribution**\n$$\\mu = np = 25 \\times 0.8 = 20$$\n\n**Step 2: Variance and Standard Deviation**\n$$\\sigma^2 = npq = 25 \\times 0.8 \\times 0.2 = 4$$\n$$\\sigma = \\sqrt{npq} = \\sqrt{4} = 2$$\n\n**Final Answer:** Mean $= \\mathbf{20}$ ships and Standard Deviation $= \\mathbf{2}$ ships.",
+          "commonMistakes": "Do not forget to take the square root of variance (npq = 4) to obtain the standard deviation (2)."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 9,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Probability Distributions",
+          "topic": "Normal Distribution Applications",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "The average monthly sales of 5000 firms are normally distributed with mean and standard deviation Rs. 36000 and Rs. 10000 respectively. Evaluate:\na) The number of firms having sales over Rs. 40000. (3 Marks)\nb) The percentage of firms having sales between Rs. 38500 and Rs. 41000. (3 Marks)\nc) The number of firms having sales between Rs. 30000 and Rs. 40000. (3 Marks)\n\nThe relevant extract of the Area Table is given below:\n\n| $z$ | 0.25 | 0.40 | 0.5 | 0.6 |\n| :--- | :---: | :---: | :---: | :---: |\n| Area under the curve left to $z$ | 0.59871 | 0.65542 | 0.69146 | 0.72575 |",
+          "solutionMarkdown": "Let $X \\sim N(\\mu = 36000, \\sigma = 10000)$, with $N = 5000$ firms and $Z = \\frac{X - 36000}{10000}$.\n\n**a) Number of firms having sales over Rs. 40000**\n$$z = \\frac{40000 - 36000}{10000} = 0.40$$\nFrom the table, $\\Phi(0.40) = P(Z \\le 0.40) = 0.65542$.\n$$P(X > 40000) = P(Z > 0.40) = 1 - 0.65542 = 0.34458$$\nNumber of firms $= 5000 \\times 0.34458 = 1722.9 \\approx 1723$.\n\n**b) Percentage of firms having sales between Rs. 38500 and Rs. 41000**\n$$z_1 = \\frac{38500 - 36000}{10000} = 0.25, \\quad z_2 = \\frac{41000 - 36000}{10000} = 0.50$$\n$$P(38500 < X < 41000) = \\Phi(0.50) - \\Phi(0.25) = 0.69146 - 0.59871 = 0.09275$$\nPercentage $= 0.09275 \\times 100 = 9.275\\%$.\n\n**c) Number of firms having sales between Rs. 30000 and Rs. 40000**\n$$z_1 = \\frac{30000 - 36000}{10000} = -0.60, \\quad z_2 = \\frac{40000 - 36000}{10000} = 0.40$$\nBy symmetry, $\\Phi(-0.60) = 1 - \\Phi(0.60) = 1 - 0.72575 = 0.27425$.\n$$P(30000 < X < 40000) = \\Phi(0.40) - \\Phi(-0.60) = 0.65542 - 0.27425 = 0.38117$$\nNumber of firms $= 5000 \\times 0.38117 = 1905.85 \\approx 1906$.\n\n**Final Answer:** a) **$1723$ firms** ($1722.9$), b) **$9.275\\%$**, c) **$1906$ firms** ($1905.85$).",
+          "commonMistakes": "Pay attention that the table gives cumulative area LEFT of z (Phi(z)), not area from 0 to z; for negative z = -0.6, compute 1 - Phi(0.6)."
+        }
+      ]
+    },
+    {
+      "clusterId": "statistics-and-probability_c2",
+      "representativeDriveId": "1uWLag7jFTiTburyJFBGQrkABcG0ySGiu",
+      "driveIds": [
+        "1uWLag7jFTiTburyJFBGQrkABcG0ySGiu",
+        "1J5HQVsVX-ldOHyhwKExf9_MeO8oP4w4K"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Statistics and Probability",
+      "courseCode": "0707210209",
+      "examDate": "2025-03-24",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. The use of calculators is allowed without sharing.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Correlation & Regression Analysis",
+          "topic": "Bounds of Correlation Coefficient",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Prove that Karl-Pearson's coefficient of correlation lies between $-1$ and $1$.",
+          "solutionMarkdown": "**Step 1: Define deviations from the means**\nLet $u_i = x_i - \\bar{x}$ and $v_i = y_i - \\bar{y}$ for $i = 1, 2, \\dots, n$. Karl Pearson's correlation coefficient is:\n$$r = \\frac{\\sum_{i=1}^n u_i v_i}{\\sqrt{\\sum_{i=1}^n u_i^2 \\cdot \\sum_{i=1}^n v_i^2}}$$\n\n**Step 2: Apply the Cauchy–Schwarz inequality**\nFor any real constant $k$, consider the non-negative sum of squares:\n$$\\sum_{i=1}^n (u_i - k v_i)^2 \\ge 0$$\nExpanding gives a quadratic in $k$ that is always $\\ge 0$:\n$$k^2 \\sum v_i^2 - 2k \\sum u_i v_i + \\sum u_i^2 \\ge 0$$\nChoosing $k = \\frac{\\sum u_i v_i}{\\sum v_i^2}$ (assuming $\\sum v_i^2 > 0$):\n$$\\frac{(\\sum u_i v_i)^2}{\\sum v_i^2} - 2\\frac{(\\sum u_i v_i)^2}{\\sum v_i^2} + \\sum u_i^2 \\ge 0 \\implies (\\sum u_i v_i)^2 \\le \\left(\\sum u_i^2\\right)\\left(\\sum v_i^2\\right)$$\n\n**Step 3: Conclude the bounds on $r$**\nDividing both sides by $\\left(\\sum u_i^2\\right)\\left(\\sum v_i^2\\right) > 0$:\n$$r^2 = \\frac{(\\sum u_i v_i)^2}{\\left(\\sum u_i^2\\right)\\left(\\sum v_i^2\\right)} \\le 1 \\implies |r| \\le 1 \\implies -1 \\le r \\le 1$$\nEquality ($r = \\pm 1$) holds if and only if $u_i = k v_i$ for all $i$ (perfect linear relationship).\n\n**Final Answer:** By the Cauchy–Schwarz inequality, $r^2 \\le 1$, hence **$-1 \\le r \\le 1$**.",
+          "commonMistakes": "Remember to state what u_i and v_i represent (deviations from means) and address the equality condition r = +/-1."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+          "topic": "Mean & Standard Deviation",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Calculate the mean and standard deviation for the following table, giving the age distribution of 542 members:\n\n| Age in years | 20–30 | 30–40 | 40–50 | 50–60 | 60–70 | 70–80 | 80–90 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Number of members | 3 | 61 | 132 | 153 | 140 | 51 | 2 |",
+          "solutionMarkdown": "Use the step-deviation method with assumed mean $A = 55$ and class width $h = 10$, where $d_i = \\frac{x_i - 55}{10}$.\n\n| Age | Mid-point ($x_i$) | $f_i$ | $d_i$ | $f_i d_i$ | $f_i d_i^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 20–30 | 25 | 3 | -3 | -9 | 27 |\n| 30–40 | 35 | 61 | -2 | -122 | 244 |\n| 40–50 | 45 | 132 | -1 | -132 | 132 |\n| 50–60 | 55 | 153 | 0 | 0 | 0 |\n| 60–70 | 65 | 140 | 1 | 140 | 140 |\n| 70–80 | 75 | 51 | 2 | 102 | 204 |\n| 80–90 | 85 | 2 | 3 | 6 | 18 |\n| **Total** | | **$N = 542$** | | **$\\sum f_i d_i = -15$** | **$\\sum f_i d_i^2 = 765$** |\n\n**Step 1: Mean**\n$$\\bar{x} = A + \\frac{\\sum f_i d_i}{N} \\times h = 55 + \\frac{-15}{542} \\times 10 = 55 - 0.2768 = 54.7232 \\text{ years}$$\n\n**Step 2: Standard Deviation**\n$$\\sigma = h \\sqrt{\\frac{\\sum f_i d_i^2}{N} - \\left(\\frac{\\sum f_i d_i}{N}\\right)^2} = 10 \\sqrt{\\frac{765}{542} - \\left(\\frac{-15}{542}\\right)^2}$$\n$$\\sigma = 10 \\sqrt{1.411439 - 0.000766} = 10 \\sqrt{1.410673} \\approx 11.8772 \\text{ years}$$\n\n**Final Answer:** Mean $= \\mathbf{54.72\\text{ years}}$ and Standard Deviation $= \\mathbf{11.88\\text{ years}}$.",
+          "commonMistakes": "Do not forget to multiply by class width h = 10 inside/outside the square root when computing standard deviation via step-deviation."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Correlation & Regression Analysis",
+          "topic": "Spearman Rank Correlation",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Obtain the rank correlation coefficient for the following data:\n\n| $x$ | 68 | 64 | 15 | 50 | 64 | 80 | 75 | 40 | 55 | 64 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| $y$ | 62 | 58 | 68 | 45 | 81 | 60 | 68 | 48 | 50 | 70 |",
+          "solutionMarkdown": "Rank values in descending order ($1 =$ highest, $n = 10$):\n- In $x$: $64$ appears **3 times** (positions 4, 5, 6), so each gets average rank $\\frac{4+5+6}{3} = 5$. ($m_1 = 3$)\n- In $y$: $68$ appears **2 times** (positions 3, 4), so each gets average rank $\\frac{3+4}{2} = 3.5$. ($m_2 = 2$)\n\n| $x$ | $y$ | $R_x$ | $R_y$ | $d = R_x - R_y$ | $d^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 68 | 62 | 3 | 5 | -2.0 | 4.00 |\n| 64 | 58 | 5 | 7 | -2.0 | 4.00 |\n| 15 | 68 | 10 | 3.5 | 6.5 | 42.25 |\n| 50 | 45 | 8 | 10 | -2.0 | 4.00 |\n| 64 | 81 | 5 | 1 | 4.0 | 16.00 |\n| 80 | 60 | 1 | 6 | -5.0 | 25.00 |\n| 75 | 68 | 2 | 3.5 | -1.5 | 2.25 |\n| 40 | 48 | 9 | 9 | 0.0 | 0.00 |\n| 55 | 50 | 7 | 8 | -1.0 | 1.00 |\n| 64 | 70 | 5 | 2 | 3.0 | 9.00 |\n| | | | | **$\\sum d = 0$** | **$\\sum d^2 = 107.5$** |\n\n**Tie Correction Factor:**\n$$CF = \\frac{3^3 - 3}{12} + \\frac{2^3 - 2}{12} = 2 + 0.5 = 2.5$$\n\n**Spearman's Rank Correlation Formula:**\n$$\\rho = 1 - \\frac{6(\\sum d^2 + CF)}{n(n^2 - 1)} = 1 - \\frac{6(107.5 + 2.5)}{10(99)} = 1 - \\frac{660}{990} = 1 - \\frac{2}{3} = \\frac{1}{3} \\approx 0.3333$$\n*(Note: Exact Pearson correlation on midranks yields $0.3385$; the textbook tie-correction formula gives $1/3 = 0.3333$.)*\n\n**Final Answer:** The rank correlation coefficient is **$\\rho = \\frac{1}{3} \\approx 0.3333$**.",
+          "commonMistakes": "Spot the ties in BOTH variables (64 appears 3 times in x and 68 appears 2 times in y) and assign average ranks rather than arbitrary sequential ranks."
+        }
+      ]
+    },
+    {
+      "clusterId": "statistics-and-probability_c3",
+      "representativeDriveId": "1mU9QFUPWjTkSbyPfBcVDXAgjPatj-STp",
+      "driveIds": [
+        "1mU9QFUPWjTkSbyPfBcVDXAgjPatj-STp",
+        "1wjsriDezlfs15m21lPVtmjRvjBXi7Y75"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Backlog",
+      "courseTitle": "Statistics and Probability",
+      "courseCode": "0707210209",
+      "examDate": "2026-06-10",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use of calculator is allowed without sharing.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Measures of Central Tendency",
+          "topic": "Corrected Mean",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The Mean of 200 items was 50. Later on, it was discovered that two items were misread as 92 and 8 instead of 192 and 88. Determine the corrected mean.",
+          "solutionMarkdown": "**Step 1: Compute the incorrect sum of 200 items**\n$$\\sum x_{\\text{wrong}} = 200 \\times 50 = 10000$$\n\n**Step 2: Adjust for the misread items**\nSubtract wrong values $(92 + 8 = 100)$ and add correct values $(192 + 88 = 280)$:\n$$\\sum x_{\\text{correct}} = 10000 - (92 + 8) + (192 + 88) = 10000 - 100 + 280 = 10180$$\n\n**Step 3: Compute the corrected mean**\n$$\\bar{x}_{\\text{correct}} = \\frac{10180}{200} = 50.9$$\n\n**Final Answer:** The corrected mean is **$50.9$**.",
+          "commonMistakes": "Watch the phrasing 'misread as A instead of B': subtract A (the wrong recorded values 92, 8) and add B (the true values 192, 88)."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+          "topic": "Variance of Grouped Data",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "The following data represent the distribution of marks obtained by students in an examination:\n\n| Marks | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 | 50–60 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Frequency | 5 | 9 | 15 | 20 | 7 | 4 |\n\nBy applying the suitable formula, calculate the variance of the marks.",
+          "solutionMarkdown": "Using the step-deviation formula with assumed mean $A = 25$ and class width $h = 10$, where $d_i = \\frac{x_i - 25}{10}$:\n\n| Marks | Mid-point ($x_i$) | $f_i$ | $d_i$ | $f_i d_i$ | $f_i d_i^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 0–10 | 5 | 5 | -2 | -10 | 20 |\n| 10–20 | 15 | 9 | -1 | -9 | 9 |\n| 20–30 | 25 | 15 | 0 | 0 | 0 |\n| 30–40 | 35 | 20 | 1 | 20 | 20 |\n| 40–50 | 45 | 7 | 2 | 14 | 28 |\n| 50–60 | 55 | 4 | 3 | 12 | 36 |\n| **Total** | | **$N = 60$** | | **$\\sum f_i d_i = 27$** | **$\\sum f_i d_i^2 = 113$** |\n\n**Step 1: Mean (for verification)**\n$$\\bar{x} = 25 + \\frac{27}{60} \\times 10 = 29.5$$\n\n**Step 2: Variance ($\\sigma^2$)**\n$$\\sigma^2 = \\left[\\frac{\\sum f_i d_i^2}{N} - \\left(\\frac{\\sum f_i d_i}{N}\\right)^2\\right] h^2$$\n$$\\sigma^2 = \\left[\\frac{113}{60} - \\left(\\frac{27}{60}\\right)^2\\right] \\times 10^2 = (1.883333 - 0.2025) \\times 100 = 1.680833 \\times 100 = 168.0833$$\n*(Note: If sample variance with $N-1 = 59$ denominator is used, $s^2 = \\frac{10085}{59} \\approx 170.9322$.)*\n\n**Final Answer:** The variance of the marks is **$\\sigma^2 = \\frac{2017}{12} \\approx 168.08$** (with $\\text{SD} \\approx 12.96$).",
+          "commonMistakes": "Remember to multiply by h^2 = 100 (not h = 10) when converting step-deviation variance back to original units."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Measures of Central Tendency",
+          "topic": "Mean by Step Deviation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the arithmetic mean of the given data by step deviation method.\n\n| Class | 0–10 | 10–20 | 20–30 | 30–40 | 40–50 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Frequency | 7 | 8 | 20 | 10 | 5 |",
+          "solutionMarkdown": "Choose assumed mean $A = 25$ (mid-point of $20\\text{–}30$) and class width $h = 10$, with $d_i = \\frac{x_i - 25}{10}$.\n\n| Class | Mid-point ($x_i$) | Frequency ($f_i$) | $d_i = \\frac{x_i - 25}{10}$ | $f_i d_i$ |\n| :---: | :---: | :---: | :---: | :---: |\n| 0–10 | 5 | 7 | -2 | -14 |\n| 10–20 | 15 | 8 | -1 | -8 |\n| 20–30 | 25 | 20 | 0 | 0 |\n| 30–40 | 35 | 10 | 1 | 10 |\n| 40–50 | 45 | 5 | 2 | 10 |\n| **Total** | | **$N = 50$** | | **$\\sum f_i d_i = -2$** |\n\n**Apply the step-deviation formula:**\n$$\\bar{x} = A + \\frac{\\sum f_i d_i}{N} \\times h = 25 + \\frac{-2}{50} \\times 10 = 25 - 0.4 = 24.6$$\n\n**Final Answer:** The arithmetic mean is **$24.6$**.",
+          "commonMistakes": "The question explicitly specifies the step-deviation method; show the d_i = (x_i - A)/h column explicitly rather than computing sum(f_i x_i) directly."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Correlation & Regression Analysis",
+          "topic": "Karl Pearson Correlation",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Ten students got the following percentage of marks in Economics and Statistics.\n\n| Roll No. | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Marks in Economics ($X$) | 78 | 36 | 98 | 25 | 75 | 82 | 90 | 62 | 65 | 39 |\n| Marks in Statistics ($Y$) | 84 | 51 | 91 | 60 | 68 | 62 | 86 | 58 | 53 | 47 |\n\nUsing Karl Pearson's formula, calculate the coefficient of correlation.",
+          "solutionMarkdown": "First compute the means: $\\bar{X} = \\frac{650}{10} = 65$ and $\\bar{Y} = \\frac{660}{10} = 66$ (both exact integers!).\nUsing deviations $u = X - 65$ and $v = Y - 66$:\n\n| Roll No. | $X$ | $Y$ | $u = X-65$ | $v = Y-66$ | $u^2$ | $v^2$ | $uv$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | 78 | 84 | 13 | 18 | 169 | 324 | 234 |\n| 2 | 36 | 51 | -29 | -15 | 841 | 225 | 435 |\n| 3 | 98 | 91 | 33 | 25 | 1089 | 625 | 825 |\n| 4 | 25 | 60 | -40 | -6 | 1600 | 36 | 240 |\n| 5 | 75 | 68 | 10 | 2 | 100 | 4 | 20 |\n| 6 | 82 | 62 | 17 | -4 | 289 | 16 | -68 |\n| 7 | 90 | 86 | 25 | 20 | 625 | 400 | 500 |\n| 8 | 62 | 58 | -3 | -8 | 9 | 64 | 24 |\n| 9 | 65 | 53 | 0 | -13 | 0 | 169 | 0 |\n| 10 | 39 | 47 | -26 | -19 | 676 | 361 | 494 |\n| **Total** | **650** | **660** | **0** | **0** | **5398** | **2224** | **2704** |\n\n**Apply Karl Pearson's formula:**\n$$r = \\frac{\\sum uv}{\\sqrt{\\sum u^2 \\cdot \\sum v^2}} = \\frac{2704}{\\sqrt{5398 \\times 2224}} = \\frac{2704}{\\sqrt{12005152}} = \\frac{2704}{3464.8452} \\approx 0.7804$$\n\n**Final Answer:** Karl Pearson's coefficient of correlation is **$r \\approx 0.7804$** (strong positive correlation).",
+          "commonMistakes": "Since both X_bar = 65 and Y_bar = 66 are integers, taking deviations from the actual means makes sum(u)=0 and sum(v)=0 and avoids huge X^2 and Y^2 sums."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Correlation & Regression Analysis",
+          "topic": "Regression Lines & Correlation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the correlation coefficient between $x$ and $y$, when the lines of regression are: $2x - 9y + 6 = 0$ and $x - 2y + 1 = 0$.",
+          "solutionMarkdown": "**Step 1: Test which line is $Y$ on $X$ and which is $X$ on $Y$**\n- **Hypothesis A:** Assume $2x - 9y + 6 = 0$ is $Y$ on $X$ and $x - 2y + 1 = 0$ is $X$ on $Y$:\n  - $y = \\frac{2}{9}x + \\frac{6}{9} \\implies b_{yx} = \\frac{2}{9}$\n  - $x = 2y - 1 \\implies b_{xy} = 2$\n  - Product check: $b_{yx} \\cdot b_{xy} = \\frac{2}{9} \\times 2 = \\frac{4}{9} \\le 1$ (**Valid!**)\n\n- *(Check Hypothesis B: reversing gives $b_{yx} = \\frac{1}{2}$ and $b_{xy} = \\frac{9}{2} = 4.5$, so $b_{yx} \\cdot b_{xy} = \\frac{9}{4} > 1$, which violates $r^2 \\le 1$.)*\n\n**Step 2: Compute $r$**\nSince both $b_{yx} > 0$ and $b_{xy} > 0$, $r$ must be positive:\n$$r = +\\sqrt{b_{yx} \\cdot b_{xy}} = +\\sqrt{\\frac{4}{9}} = +\\frac{2}{3} \\approx 0.6667$$\n\n**Final Answer:** The correlation coefficient is **$r = \\frac{2}{3} \\approx 0.6667$**.",
+          "commonMistakes": "If your chosen assignment gives r^2 > 1, swap the roles of the two regression lines immediately."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Probability Distributions",
+          "topic": "Exponential Distribution",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The lifetime (in hours) of an electronic component follows an exponential distribution with parameter $\\lambda = 0.2$. Find:\ni) The probability that the component lasts more than 5 hours (3 Marks)\nii) The mean lifetime of the component. (2 Marks)",
+          "solutionMarkdown": "Let $X \\sim \\text{Exp}(\\lambda = 0.2)$, whose PDF is $f(x) = 0.2 e^{-0.2x}$ for $x \\ge 0$.\n\n**i) Probability that the component lasts more than 5 hours**\n$$P(X > 5) = \\int_5^{\\infty} 0.2 e^{-0.2x}\\,dx = \\left[-e^{-0.2x}\\right]_5^{\\infty} = e^{-0.2(5)} = e^{-1} \\approx 0.3679$$\n\n**ii) Mean lifetime of the component**\n$$E[X] = \\int_0^{\\infty} x \\cdot \\lambda e^{-\\lambda x}\\,dx = \\frac{1}{\\lambda} = \\frac{1}{0.2} = 5 \\text{ hours}$$\n\n**Final Answer:** i) **$e^{-1} \\approx 0.3679$**, ii) **$5\\text{ hours}$**.",
+          "commonMistakes": "Do not confuse rate parameter lambda with mean 1/lambda; for lambda = 0.2, the mean is 1/0.2 = 5, not 0.2."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Probability Distributions",
+          "topic": "Binomial Distribution",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "An underground mine has 5 pumps installed for pumping out storm water; the probability of a pump failing during the storm is $1/8$. Calculate the probability that during a particular storm,\n(i) At least 2 pumps will be working? (4 Marks)\n(ii) All the pumps will be working? (4 Marks)",
+          "solutionMarkdown": "Let $W$ be the number of pumps **working** out of $n = 5$ independent pumps.\n- Probability a pump fails: $q = \\frac{1}{8}$\n- Probability a pump works: $p = 1 - \\frac{1}{8} = \\frac{7}{8}$\n- Thus $W \\sim \\text{Binomial}\\left(n = 5,\\; p = \\frac{7}{8}\\right)$, with $P(W = k) = \\binom{5}{k}\\left(\\frac{7}{8}\\right)^k \\left(\\frac{1}{8}\\right)^{5-k}$.\n\n**(i) Probability that at least 2 pumps will be working ($P(W \\ge 2)$)**\nUsing the complement rule:\n$$P(W \\ge 2) = 1 - [P(W = 0) + P(W = 1)]$$\n- $P(W = 0) = \\binom{5}{0}\\left(\\frac{7}{8}\\right)^0\\left(\\frac{1}{8}\\right)^5 = \\frac{1}{32768} \\approx 0.0000305$\n- $P(W = 1) = \\binom{5}{1}\\left(\\frac{7}{8}\\right)^1\\left(\\frac{1}{8}\\right)^4 = \\frac{35}{32768} \\approx 0.0010681$\n$$P(W \\ge 2) = 1 - \\frac{36}{32768} = \\frac{32732}{32768} = \\frac{8183}{8192} \\approx 0.9989$$\n\n**(ii) Probability that all the pumps will be working ($P(W = 5)$)**\n$$P(W = 5) = \\binom{5}{5}\\left(\\frac{7}{8}\\right)^5\\left(\\frac{1}{8}\\right)^0 = \\frac{16807}{32768} \\approx 0.5129$$\n\n**Final Answer:** (i) **$\\frac{8183}{8192} \\approx 0.9989$**, (ii) **$\\frac{16807}{32768} \\approx 0.5129$**.",
+          "commonMistakes": "Note carefully that 1/8 is the probability of FAILING, whereas the questions ask about pumps WORKING (p = 7/8)."
+        }
+      ]
+    },
+    {
+      "clusterId": "statistics-and-probability_c4",
+      "representativeDriveId": "1Km1Rq648tMyXAml3QqjN9wUfYWJlw8sX",
+      "driveIds": [
+        "1Km1Rq648tMyXAml3QqjN9wUfYWJlw8sX"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Backlog",
+      "courseTitle": "Statistics and Probability (Nov 2025)",
+      "courseCode": "0707240209",
+      "examDate": "2025-11-27",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. Use of calculator is allowed without sharing.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Measures of Central Tendency",
+          "topic": "Missing Frequencies & Mean",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The mean of the following frequency distribution was found to be 1.46 accidents for 200 days.\n\n| Number of accidents ($x$) | 0 | 1 | 2 | 3 | 4 | 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Number of days ($f$) | 46 | ? | ? | 25 | 10 | 5 |\n\nCalculate the missing frequencies.",
+          "solutionMarkdown": "Let the missing frequencies for $x = 1$ and $x = 2$ be $f_1$ and $f_2$ respectively.\n\n**Step 1: Total frequency equation ($N = 200$)**\n$$46 + f_1 + f_2 + 25 + 10 + 5 = 200 \\implies f_1 + f_2 = 114 \\quad \\text{--- (1)}$$\n\n**Step 2: Mean equation ($\\bar{x} = 1.46$)**\n$$\\sum f_i x_i = 0(46) + 1(f_1) + 2(f_2) + 3(25) + 4(10) + 5(5) = 140 + f_1 + 2f_2$$\n$$\\bar{x} = \\frac{\\sum f_i x_i}{N} \\implies 1.46 = \\frac{140 + f_1 + 2f_2}{200}$$\n$$140 + f_1 + 2f_2 = 292 \\implies f_1 + 2f_2 = 152 \\quad \\text{--- (2)}$$\n\n**Step 3: Solve equations (1) and (2)**\nSubtracting (1) from (2): $f_2 = 152 - 114 = 38$.\nSubstituting into (1): $f_1 = 114 - 38 = 76$.\n\n**Final Answer:** The missing frequencies are **$f_1 = 76$** (for 1 accident) and **$f_2 = 38$** (for 2 accidents).",
+          "commonMistakes": "Remember to include 0 * 46 = 0 carefully and check that total frequency 46 + 76 + 38 + 25 + 10 + 5 = 200."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+          "topic": "Corrected Mean & Standard Deviation",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "The mean and standard deviation scores for a group of 200 candidates were 40 and 15, respectively. Later, it was discovered that scores 43 and 35 were misreported as 34 and 53, respectively. Find the corrected mean and standard deviation corresponding to the corrected figures.",
+          "solutionMarkdown": "**Given:** $N = 200,\\; \\bar{x}_{\\text{old}} = 40,\\; \\sigma_{\\text{old}} = 15$. Correct scores $(43, 35)$ were misreported as $(34, 53)$.\n\n**Step 1: Compute incorrect $\\sum x$ and $\\sum x^2$**\n$$\\sum x_{\\text{old}} = 200 \\times 40 = 8000$$\n$$\\sum x^2_{\\text{old}} = N(\\sigma^2_{\\text{old}} + \\bar{x}^2_{\\text{old}}) = 200(15^2 + 40^2) = 200(225 + 1600) = 365000$$\n\n**Step 2: Replace wrong values $(34, 53)$ with correct values $(43, 35)$**\n$$\\sum x_{\\text{correct}} = 8000 - (34 + 53) + (43 + 35) = 8000 - 87 + 78 = 7991$$\n$$\\sum x^2_{\\text{correct}} = 365000 - (34^2 + 53^2) + (43^2 + 35^2) = 365000 - (1156 + 2809) + (1849 + 1225)$$\n$$\\sum x^2_{\\text{correct}} = 365000 - 3965 + 3074 = 364109$$\n\n**Step 3: Compute corrected mean and standard deviation**\n$$\\bar{x}_{\\text{correct}} = \\frac{7991}{200} = 39.955$$\n$$\\sigma^2_{\\text{correct}} = \\frac{364109}{200} - (39.955)^2 = 1820.545 - 1596.402025 = 224.142975$$\n$$\\sigma_{\\text{correct}} = \\sqrt{224.142975} \\approx 14.9714$$\n\n**Final Answer:** Corrected mean $= \\mathbf{39.955}$ and corrected standard deviation $= \\mathbf{14.9714}$.",
+          "commonMistakes": "Pay close attention to which pair was misreported vs true: '43 and 35 were misreported as 34 and 53' means 34, 53 are subtracted and 43, 35 are added."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Measures of Central Tendency",
+          "topic": "Mode of Grouped Data",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The regional transport authority is concerned about the speed of motor bikes. College students are driving on a section of the road. Following are the speeds (in Km/h) of 45 drivers.\n\n| Speed | 15–24 | 25–34 | 35–44 | 45–54 | 55–64 | 65–74 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Frequency | 3 | 4 | 8 | 14 | 14 | 2 |\n\nDetermine the mode of the given data.",
+          "solutionMarkdown": "**Step 1: Convert inclusive classes to continuous boundaries** (subtract $0.5$ from lower limits, add $0.5$ to upper limits; width $h = 10$):\n\n| Continuous Speed | Mid-point ($x_i$) | Frequency ($f_i$) | $cf$ |\n| :---: | :---: | :---: | :---: |\n| 14.5–24.5 | 19.5 | 3 | 3 |\n| 24.5–34.5 | 29.5 | 4 | 7 |\n| 34.5–44.5 | 39.5 | 8 | 15 |\n| 44.5–54.5 | 49.5 | 14 | 29 |\n| 54.5–64.5 | 59.5 | 14 | 43 |\n| 64.5–74.5 | 69.5 | 2 | 45 |\n\n**Step 2: Observe bimodal tie and apply both modal formulas**\nThe highest frequency $14$ occurs in **two adjacent classes**: $44.5\\text{–}54.5$ and $54.5\\text{–}64.5$.\n\n**Method 1 (Standard grouped mode formula on either modal class):**\n- Using $44.5\\text{–}54.5$ ($L = 44.5,\\; f_1 = 14,\\; f_0 = 8,\\; f_2 = 14$):\n  $$\\text{Mode} = 44.5 + \\frac{14 - 8}{2(14) - 8 - 14} \\times 10 = 44.5 + \\frac{6}{6} \\times 10 = 54.5\\text{ Km/h}$$\n- Using $54.5\\text{–}64.5$ ($L = 54.5,\\; f_1 = 14,\\; f_0 = 14,\\; f_2 = 2$):\n  $$\\text{Mode} = 54.5 + \\frac{14 - 14}{2(14) - 14 - 2} \\times 10 = 54.5 + 0 = 54.5\\text{ Km/h}$$\nBoth yield the exact boundary **$54.5\\text{ Km/h}$**.\n\n**Method 2 (Empirical formula for ill-defined/bimodal mode):**\n- $\\bar{x} = \\frac{3(19.5)+4(29.5)+8(39.5)+14(49.5)+14(59.5)+2(69.5)}{45} = \\frac{2157.5}{45} \\approx 47.9444$\n- $\\text{Median} = 44.5 + \\frac{22.5 - 15}{14} \\times 10 = 44.5 + 5.3571 \\approx 49.8571$\n- $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean} = 3(49.8571) - 2(47.9444) \\approx 53.68\\text{ Km/h}$\n\n**Final Answer:** The mode is **$54.5\\text{ Km/h}$** by the grouped modal class formula (or **$53.68\\text{ Km/h}$** via the empirical relation $3\\,\\text{Median} - 2\\,\\text{Mean}$ due to the bimodal tie).",
+          "commonMistakes": "Always convert inclusive classes (15–24, 25–34, ...) to continuous limits (14.5–24.5, ...) first, and check for bimodal ties."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Correlation & Regression Analysis",
+          "topic": "Corrected Correlation Coefficient",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "A person while calculating correlation coefficient between two variables $x$ and $y$ obtained the results as: $n = 30$, $\\sum x = 120$, $\\sum x^2 = 600$, $\\sum y = 90$, $\\sum y^2 = 250$, and $\\sum xy = 356$. Data was observed in the form $(x, y)$. Later it was discovered that two pairs of observations $(8, 10)$ and $(12, 7)$ were wrongly entered instead of $(8, 12)$ and $(10, 8)$ respectively. Determine the correct correlation coefficient.",
+          "solutionMarkdown": "**Step 1: Correct each summation**\nWrong pairs: $(8, 10)$ and $(12, 7)$; Correct pairs: $(8, 12)$ and $(10, 8)$.\n\n- $\\sum x_{\\text{corr}} = 120 - (8 + 12) + (8 + 10) = 120 - 20 + 18 = 118$\n- $\\sum x^2_{\\text{corr}} = 600 - (8^2 + 12^2) + (8^2 + 10^2) = 600 - 208 + 164 = 556$\n- $\\sum y_{\\text{corr}} = 90 - (10 + 7) + (12 + 8) = 90 - 17 + 20 = 93$\n- $\\sum y^2_{\\text{corr}} = 250 - (10^2 + 7^2) + (12^2 + 8^2) = 250 - 149 + 208 = 309$\n- $\\sum xy_{\\text{corr}} = 356 - (8\\cdot 10 + 12\\cdot 7) + (8\\cdot 12 + 10\\cdot 8) = 356 - (80 + 84) + (96 + 80) = 356 - 164 + 176 = 368$\n\n**Step 2: Compute corrected centered sums ($n = 30$)**\n- $n\\sum x^2 - (\\sum x)^2 = 30(556) - 118^2 = 16680 - 13924 = 2756$\n- $n\\sum y^2 - (\\sum y)^2 = 30(309) - 93^2 = 9270 - 8649 = 621$\n- $n\\sum xy - (\\sum x)(\\sum y) = 30(368) - (118)(93) = 11040 - 10974 = 66$\n\n**Step 3: Compute corrected correlation coefficient**\n$$r = \\frac{66}{\\sqrt{2756 \\times 621}} = \\frac{66}{\\sqrt{1711476}} = \\frac{66}{1308.2339} \\approx 0.05045$$\n\n**Final Answer:** The correct correlation coefficient is **$r \\approx 0.0504$**.",
+          "commonMistakes": "Update ALL five summations (sum x, sum x^2, sum y, sum y^2, sum xy) before substituting into Karl Pearson's formula."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Correlation & Regression Analysis",
+          "topic": "Regression Lines & Correlation",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Find the means of $X$ and $Y$ variables and the coefficient of correlation between them from the following two regression equations: $2Y - X - 50 = 0$, and $3Y - 2X - 10 = 0$.",
+          "solutionMarkdown": "**Step 1: Find means $\\bar{X}$ and $\\bar{Y}$ (intersection of the two regression lines)**\nFrom $2Y - X - 50 = 0 \\implies X = 2Y - 50$. Substitute into $3Y - 2X - 10 = 0$:\n$$3Y - 2(2Y - 50) - 10 = 0 \\implies -Y + 90 = 0 \\implies \\bar{Y} = 90$$\n$$\\bar{X} = 2(90) - 50 = 130$$\n\n**Step 2: Identify regression lines and find $r$**\nAssume $2Y - X - 50 = 0$ is $Y$ on $X$ and $3Y - 2X - 10 = 0$ is $X$ on $Y$:\n- $Y = \\frac{1}{2}X + 25 \\implies b_{YX} = \\frac{1}{2} = 0.5$\n- $X = \\frac{3}{2}Y - 5 \\implies b_{XY} = \\frac{3}{2} = 1.5$\n- Product check: $b_{YX} \\cdot b_{XY} = \\frac{1}{2} \\times \\frac{3}{2} = \\frac{3}{4} = 0.75 \\le 1$ (**Valid!**)\n*(Reversing gives $\\frac{2}{3} \\times 2 = \\frac{4}{3} > 1$, invalid.)*\n\nSince both slopes are positive, $r > 0$:\n$$r = +\\sqrt{0.75} = \\frac{\\sqrt{3}}{2} \\approx 0.8660$$\n\n**Final Answer:** **$\\bar{X} = 130,\\; \\bar{Y} = 90$**, and **$r = \\frac{\\sqrt{3}}{2} \\approx 0.8660$**.",
+          "commonMistakes": "Check b_YX * b_XY <= 1 rather than assuming the first equation is always Y on X."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Probability Distributions",
+          "topic": "Poisson Distribution",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If the random variables $X$ and $Y$ are following the Poisson distribution with the mean $2$, and $3$ respectively. Then determine:\na) $P(X + Y = 0)$ (1 Mark)\nb) $P(X + Y \\le 2)$ (2 Marks)\nc) $P(X + Y = 1)$ (2 Marks)",
+          "solutionMarkdown": "Assuming $X \\sim \\text{Poisson}(\\lambda_1 = 2)$ and $Y \\sim \\text{Poisson}(\\lambda_2 = 3)$ are **independent**, by the reproductive property of the Poisson distribution, $Z = X + Y \\sim \\text{Poisson}(\\lambda = 2 + 3 = 5)$, with PMF:\n$$P(Z = k) = \\frac{e^{-5} 5^k}{k!}, \\quad e^{-5} \\approx 0.006738$$\n\n**a) $P(X + Y = 0)$**\n$$P(Z = 0) = \\frac{e^{-5} \\cdot 5^0}{0!} = e^{-5} \\approx 0.00674$$\n\n**c) $P(X + Y = 1)$** *(needed for part (b) as well)*\n$$P(Z = 1) = \\frac{e^{-5} \\cdot 5^1}{1!} = 5e^{-5} \\approx 0.03369$$\n\n**b) $P(X + Y \\le 2)$**\n$$P(Z = 2) = \\frac{e^{-5} \\cdot 5^2}{2!} = 12.5 e^{-5} \\approx 0.08422$$\n$$P(Z \\le 2) = P(Z = 0) + P(Z = 1) + P(Z = 2) = (1 + 5 + 12.5)e^{-5} = 18.5 e^{-5} \\approx 0.12465$$\n\n**Final Answer:** a) **$e^{-5} \\approx 0.00674$**, b) **$18.5 e^{-5} \\approx 0.1247$**, c) **$5 e^{-5} \\approx 0.03369$**.",
+          "commonMistakes": "You do not need a convolution sum over all (x, y) pairs; use the additive property X + Y ~ Poisson(lambda1 + lambda2) = Poisson(5)."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Probability Distributions",
+          "topic": "Exponential Distribution",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "The interval $X$ (in seconds) between cars passing a point on a road follows an exponential distribution with parameter $\\lambda = 2$.\ni) Show that the mean of the distribution is $0.5$. (3 Marks)\nii) Find the cumulative distribution function. (3 Marks)\niii) Calculate the probability that the interval until the next car passes is longer than $3$ seconds. (2 Marks)",
+          "solutionMarkdown": "The PDF of $X \\sim \\text{Exp}(\\lambda = 2)$ is $f(x) = 2e^{-2x}$ for $x \\ge 0$ (and $0$ for $x < 0$).\n\n**i) Show that the mean is $0.5$**\nUsing integration by parts ($u = x$, $dv = 2e^{-2x}dx \\implies v = -e^{-2x}$):\n$$E[X] = \\int_0^{\\infty} x \\cdot 2e^{-2x}\\,dx = \\left[-x e^{-2x}\\right]_0^{\\infty} + \\int_0^{\\infty} e^{-2x}\\,dx = 0 + \\left[-\\frac{1}{2}e^{-2x}\\right]_0^{\\infty} = \\frac{1}{2} = 0.5$$\n\n**ii) Cumulative Distribution Function (CDF)**\nFor $x < 0$, $F(x) = 0$. For $x \\ge 0$:\n$$F(x) = P(X \\le x) = \\int_0^x 2e^{-2t}\\,dt = \\left[-e^{-2t}\\right]_0^x = 1 - e^{-2x}$$\n$$F(x) = \\begin{cases} 0, & x < 0 \\\\ 1 - e^{-2x}, & x \\ge 0 \\end{cases}$$\n\n**iii) Probability that interval is longer than 3 seconds**\n$$P(X > 3) = 1 - F(3) = e^{-2(3)} = e^{-6} \\approx 0.002479$$\n\n**Final Answer:** i) $E[X] = 1/2 = \\mathbf{0.5}$ s, ii) **$F(x) = 1 - e^{-2x}$** for $x \\ge 0$ ($0$ for $x < 0$), iii) **$e^{-6} \\approx 0.00248$**.",
+          "commonMistakes": "When showing E[X] = 0.5 for 3 marks, derive it explicitly via integration by parts rather than merely quoting the formula 1/lambda."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "sp_var_1",
+      "unit": "Unit 1: Measures of Central Tendency",
+      "topic": "Corrected Mean",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "The arithmetic mean of 50 observations was calculated as 32. Later it was found that two observations were wrongly recorded as 28 and 14 instead of 38 and 44. Determine the corrected arithmetic mean.",
+      "solutionMarkdown": "**Step 1: Compute the incorrect sum of observations**\n$$\\sum x_{\\text{wrong}} = N \\cdot \\bar{x}_{\\text{wrong}} = 50 \\times 32 = 1600$$\n\n**Step 2: Adjust for the misread observations**\nSubtract the wrong values $(28 + 14 = 42)$ and add the correct values $(38 + 44 = 82)$:\n$$\\sum x_{\\text{correct}} = 1600 - (28 + 14) + (38 + 44) = 1600 - 42 + 82 = 1640$$\n\n**Step 3: Compute the corrected mean**\n$$\\bar{x}_{\\text{correct}} = \\frac{1640}{50} = 32.8$$\n\n**Final Answer:** The corrected arithmetic mean is **$32.8$**.",
+      "commonMistakes": "Do not change N = 50 when replacing wrong observations with correct ones; N changes only when observations are deleted or added."
+    },
+    {
+      "id": "sp_var_2",
+      "unit": "Unit 1: Measures of Central Tendency",
+      "topic": "Missing Frequencies & Median",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "The distribution of marks obtained by 100 students has a median of 48. Determine the missing frequencies $f_1$ and $f_2$:\n\n| Marks | 0–20 | 20–40 | 40–60 | 60–80 | 80–100 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| No. of students | 12 | $f_1$ | 35 | $f_2$ | 8 |",
+      "solutionMarkdown": "**Step 1: Use total frequency $N = 100$**\n$$12 + f_1 + 35 + f_2 + 8 = 100 \\implies f_1 + f_2 = 45 \\quad \\text{--- (1)}$$\n\n**Step 2: Identify the median class and cumulative frequencies**\nSince $\\text{Median} = 48$, it lies in the class **$40\\text{–}60$**. Thus:\n- $L = 40$, $h = 20$, $f = 35$, $\\frac{N}{2} = 50$\n- Cumulative frequency preceding median class: $cf = 12 + f_1$\n\n**Step 3: Apply the median formula**\n$$\\text{Median} = L + \\left(\\frac{\\frac{N}{2} - cf}{f}\\right) \\times h$$\n$$48 = 40 + \\left(\\frac{50 - (12 + f_1)}{35}\\right) \\times 20$$\n$$8 = \\frac{38 - f_1}{35} \\times 20 \\implies 38 - f_1 = \\frac{8 \\times 35}{20} = 14 \\implies f_1 = 24$$\n\n**Step 4: Solve for $f_2$ using equation (1)**\n$$f_2 = 45 - 24 = 21$$\n\n**Final Answer:** The missing frequencies are **$f_1 = 24$** and **$f_2 = 21$**.",
+      "commonMistakes": "Always use the cumulative frequency of the class immediately preceding the median class (12 + f1), not including the median class frequency 35."
+    },
+    {
+      "id": "sp_var_3",
+      "unit": "Unit 2: Dispersion, Moments, Skewness & Kurtosis",
+      "topic": "Moments, Skewness & Kurtosis",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "The first four moments of a distribution about the value $A = 4$ are $1$, $7$, $31$, and $157$ respectively. Compute the first four central moments and discuss the skewness and kurtosis of the distribution.",
+      "solutionMarkdown": "**Given:** $\\mu_1' = 1,\\; \\mu_2' = 7,\\; \\mu_3' = 31,\\; \\mu_4' = 157$ about $A = 4$.\n\n**Step 1: Compute the mean and central moments**\n- Mean: $\\bar{x} = A + \\mu_1' = 4 + 1 = 5$\n- $\\mu_1 = 0$\n- $\\mu_2 = \\mu_2' - (\\mu_1')^2 = 7 - 1^2 = 6$\n- $\\mu_3 = \\mu_3' - 3\\mu_2'\\mu_1' + 2(\\mu_1')^3 = 31 - 3(7)(1) + 2(1)^3 = 31 - 21 + 2 = 12$\n- $\\mu_4 = \\mu_4' - 4\\mu_3'\\mu_1' + 6\\mu_2'(\\mu_1')^2 - 3(\\mu_1')^4 = 157 - 4(31)(1) + 6(7)(1) - 3(1) = 157 - 124 + 42 - 3 = 72$\n\n**Step 2: Evaluate Skewness ($\\beta_1, \\gamma_1$)**\n$$\\beta_1 = \\frac{\\mu_3^2}{\\mu_2^3} = \\frac{12^2}{6^3} = \\frac{144}{216} = \\frac{2}{3} \\approx 0.6667$$\n$$\\gamma_1 = \\frac{\\mu_3}{\\mu_2^{3/2}} = \\frac{12}{6\\sqrt{6}} = \\sqrt{\\frac{2}{3}} \\approx +0.8165$$\nSince $\\mu_3 > 0$ and $\\gamma_1 > 0$, the distribution is **positively skewed** (right-tailed).\n\n**Step 3: Evaluate Kurtosis ($\\beta_2, \\gamma_2$)**\n$$\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{72}{6^2} = \\frac{72}{36} = 2$$\n$$\\gamma_2 = \\beta_2 - 3 = 2 - 3 = -1$$\nSince $\\beta_2 = 2 < 3$ ($\\gamma_2 < 0$), the distribution is **platykurtic** (flatter peak than the normal curve).\n\n**Final Answer:** Central moments are **$\\mu_1 = 0,\\; \\mu_2 = 6,\\; \\mu_3 = 12,\\; \\mu_4 = 72$**. The distribution is **positively skewed** ($\\beta_1 = 0.6667, \\gamma_1 = +0.8165$) and **platykurtic** ($\\beta_2 = 2, \\gamma_2 = -1$).",
+      "commonMistakes": "Do not plug raw moments mu_r' directly into beta_1 and beta_2; always convert moments about A into central moments mu_r about the mean first."
+    },
+    {
+      "id": "sp_var_4",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Regression Lines & Correlation",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "The two lines of regression obtained from bivariate data are $4x - 5y + 33 = 0$ and $20x - 9y - 107 = 0$. Find: (a) the mean values $\\bar{x}$ and $\\bar{y}$, (b) the correlation coefficient $r$, and (c) $\\sigma_y$ given $\\sigma_x = 3$.",
+      "solutionMarkdown": "**(a) Means $\\bar{x}$ and $\\bar{y}$ (intersection of both lines)**\nMultiply $4x - 5y + 33 = 0$ by 5: $20x - 25y + 165 = 0$. Subtract $20x - 9y - 107 = 0$:\n$$-16y + 272 = 0 \\implies \\bar{y} = 17$$\nSubstitute $y = 17$ into $4x - 5(17) + 33 = 0$: $4x = 52 \\implies \\bar{x} = 13$.\n\n**(b) Identify regression lines and compute $r$**\nAssume $4x - 5y + 33 = 0$ is $Y$ on $X$ and $20x - 9y - 107 = 0$ is $X$ on $Y$:\n- $y = \\frac{4}{5}x + \\frac{33}{5} \\implies b_{YX} = \\frac{4}{5} = 0.8$\n- $x = \\frac{9}{20}y + \\frac{107}{20} \\implies b_{XY} = \\frac{9}{20} = 0.45$\nCheck validity: $b_{YX} \\cdot b_{XY} = 0.8 \\times 0.45 = 0.36 \\le 1$ (valid!).\n(Reversing gives $1.25 \\times 2.222 = 2.78 > 1$, invalid.)\nSince both $b_{YX} > 0$ and $b_{XY} > 0$, $r$ is positive:\n$$r = +\\sqrt{0.36} = +0.6$$\n\n**(c) Standard deviation $\\sigma_y$ when $\\sigma_x = 3$**\n$$b_{YX} = r\\frac{\\sigma_y}{\\sigma_x} \\implies 0.8 = 0.6 \\cdot \\frac{\\sigma_y}{3} \\implies \\sigma_y = \\frac{2.4}{0.6} = 4$$\n\n**Final Answer:** **$\\bar{x} = 13,\\; \\bar{y} = 17,\\; r = 0.6,\\; \\sigma_y = 4$**.",
+      "commonMistakes": "Always check the product b_YX * b_XY <= 1 to verify which equation is Y on X and which is X on Y, and match the sign of r to the sign of the slopes."
+    },
+    {
+      "id": "sp_var_5",
+      "unit": "Unit 3: Correlation & Regression Analysis",
+      "topic": "Spearman Rank Correlation",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Compute Spearman's rank correlation coefficient for the following marks of 6 students:\n\n| $X$ | 40 | 50 | 50 | 60 | 70 | 80 |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| $Y$ | 55 | 60 | 75 | 70 | 80 | 90 |",
+      "solutionMarkdown": "**Step 1: Assign descending ranks (largest = 1, tied values get average rank)**\nIn $X$, value $50$ occurs twice at positions 4 and 5, so each gets rank $\\frac{4+5}{2} = 4.5$ (tie $m = 2$). No ties in $Y$.\n\n| $X$ | $Y$ | $R_X$ | $R_Y$ | $d = R_X - R_Y$ | $d^2$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 40 | 55 | 6 | 6 | 0 | 0 |\n| 50 | 60 | 4.5 | 5 | -0.5 | 0.25 |\n| 50 | 75 | 4.5 | 3 | 1.5 | 2.25 |\n| 60 | 70 | 3 | 4 | -1 | 1 |\n| 70 | 80 | 2 | 2 | 0 | 0 |\n| 80 | 90 | 1 | 1 | 0 | 0 |\n| | | | | **Total** | **$\\sum d^2 = 3.5$** |\n\n**Step 2: Apply tie-corrected Spearman formula ($n = 6$)**\nTie correction factor: $CF = \\frac{m^3 - m}{12} = \\frac{2^3 - 2}{12} = 0.5$.\n$$\\rho = 1 - \\frac{6(\\sum d^2 + CF)}{n(n^2 - 1)} = 1 - \\frac{6(3.5 + 0.5)}{6(35)} = 1 - \\frac{24}{210} = \\frac{31}{35} \\approx 0.8857$$\n\n**Final Answer:** Spearman's rank correlation coefficient is **$\\rho = \\frac{31}{35} \\approx 0.8857$**.",
+      "commonMistakes": "Forgetting to assign average ranks and add the tie-correction term (m^3 - m)/12 when identical scores appear."
+    },
+    {
+      "id": "sp_var_6",
+      "unit": "Unit 4: Probability Distributions",
+      "topic": "Normal Distribution Applications",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "The scores of 2000 applicants in an aptitude test are normally distributed with mean $\\mu = 70$ and standard deviation $\\sigma = 10$. Using $\\Phi(1.0) = 0.8413$ and $\\Phi(1.5) = 0.9332$ (area left of $z$), evaluate:\n(a) The number of applicants scoring above 85. (3 Marks)\n(b) The percentage of applicants scoring between 60 and 85. (3 Marks)\n(c) The number of applicants scoring below 55. (2 Marks)",
+      "solutionMarkdown": "Let $X \\sim N(70, 10^2)$ with $N = 2000$, and $Z = \\frac{X - 70}{10}$.\n\n**(a) Number of applicants scoring above 85**\n$$z = \\frac{85 - 70}{10} = 1.5$$\n$$P(X > 85) = P(Z > 1.5) = 1 - \\Phi(1.5) = 1 - 0.9332 = 0.0668$$\nNumber of applicants $= 2000 \\times 0.0668 = 133.6 \\approx 134$.\n\n**(b) Percentage of applicants scoring between 60 and 85**\n$$z_1 = \\frac{60 - 70}{10} = -1.0, \\quad z_2 = \\frac{85 - 70}{10} = 1.5$$\nBy symmetry, $\\Phi(-1.0) = 1 - \\Phi(1.0) = 1 - 0.8413 = 0.1587$.\n$$P(60 < X < 85) = \\Phi(1.5) - \\Phi(-1.0) = 0.9332 - 0.1587 = 0.7745 = 77.45\\%$$\n\n**(c) Number of applicants scoring below 55**\n$$z = \\frac{55 - 70}{10} = -1.5$$\n$$P(X < 55) = \\Phi(-1.5) = 1 - \\Phi(1.5) = 1 - 0.9332 = 0.0668$$\nNumber of applicants $= 2000 \\times 0.0668 = 133.6 \\approx 134$.\n\n**Final Answer:** (a) **$134$ applicants**, (b) **$77.45\\%$**, (c) **$134$ applicants**.",
+      "commonMistakes": "Standardize with sigma directly for individual observations X (not sigma/sqrt(n)), and check whether the given table gives area from 0 to z or area to the left of z."
+    }
+  ]
+}

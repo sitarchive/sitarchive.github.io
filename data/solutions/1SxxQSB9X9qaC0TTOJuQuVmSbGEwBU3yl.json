@@ -1,0 +1,125 @@
+{
+  "driveId": "1SxxQSB9X9qaC0TTOJuQuVmSbGEwBU3yl",
+  "clusterId": "database-management-systems_c2",
+  "subjectSlug": "database-management-systems",
+  "subjectTitle": "Database Management Systems",
+  "courseTitle": "Data Base Management Systems",
+  "courseCode": "0707210303",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-23",
+  "batch": "2025-29",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 16,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 16
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Database Fundamentals & ER Modeling",
+      "topic": "DBMS Definition & Advantages",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define a DBMS and state any two advantages of a DBMS over a file-processing system.",
+      "solutionMarkdown": "### Definition\nA **Database Management System (DBMS)** is a software system that enables users to define, create, store, query, update, and administer interrelated databases efficiently and securely (e.g., PostgreSQL, MySQL, Oracle).\n\n### Two Key Advantages Over File-Processing Systems\n1. **Reduced Data Redundancy & Inconsistency:** Centralized schema control eliminates duplicate copies scattered across separate application files, ensuring edits apply consistently everywhere.\n2. **Data Independence, Concurrency & Crash Recovery:** Applications remain insulated from physical storage changes, multiple users can access data safely using locking/ACID transactions, and logs protect against crashes.\n\n**Final Answer:** A DBMS is software for creating and managing structured databases; two major advantages over file systems are **minimized redundancy/inconsistency** and **built-in concurrency control, security, and recovery**.",
+      "commonMistakes": "Provide both a crisp definition and at least two clear comparative advantages over flat file-processing systems."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Database Fundamentals & ER Modeling",
+      "topic": "Entity vs Attribute",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between an entity and an attribute with one suitable example for each.",
+      "solutionMarkdown": "| Feature | Entity | Attribute |\n| :--- | :--- | :--- |\n| **Definition** | A real-world object, person, place, or concept with independent existence in the domain. | A property, characteristic, or field that describes an entity (or relationship). |\n| **ER Symbol** | **Rectangle** | **Oval / Ellipse** |\n| **Relational Mapping** | Becomes a **Table (Relation)** | Becomes a **Column (Field)** |\n| **Example** | `STUDENT` (e.g., a student named Anu) | `Student_ID`, `Name`, `GPA` describing `STUDENT` |\n\n**Final Answer:** An **entity** is a distinct domain object mapped to a table (e.g., `STUDENT`), whereas an **attribute** is a descriptive property mapped to a column (e.g., `Name` or `Student_ID`).",
+      "commonMistakes": "Give a distinct concrete example for each (`STUDENT` vs. `Student_ID`/`Name`)."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "Primary Key & Entity Integrity",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a primary key? State its role in maintaining entity integrity.",
+      "solutionMarkdown": "### Definition of Primary Key\nA **Primary Key (PK)** is a minimal attribute (or set of attributes) chosen to **uniquely identify every tuple (row)** in a relation (e.g., `Student_ID` in `STUDENT`).\n\n### Role in Entity Integrity\nThe **Entity Integrity Constraint** states that **no primary key attribute may take a `NULL` value** and every value must be **unique**. Because every row must be uniquely identifiable in order to be referenced or updated reliably, the primary key enforces non-nullability and uniqueness across the entire table.\n\n**Final Answer:** A primary key uniquely identifies each row in a table and enforces **entity integrity** by forbidding both `NULL` values and duplicate primary key entries.",
+      "commonMistakes": "Mention *both* uniqueness and `NOT NULL` when explaining how a primary key enforces entity integrity."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "SQL Query Filtering Salary",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write an SQL query to display the Name and Salary of employees whose salary is greater than 50,000.",
+      "solutionMarkdown": "Assuming table `EMPLOYEE(EID, Name, Salary)`:\n\n```sql\nSELECT Name, Salary\nFROM EMPLOYEE\nWHERE Salary > 50000;\n```\n\n**Final Answer:** `SELECT Name, Salary FROM EMPLOYEE WHERE Salary > 50000;`",
+      "commonMistakes": "Do not put commas inside numeric literals in SQL (`50000`, NOT `50,000`), and select only `Name, Salary` rather than `SELECT *`."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "SQL Join Definition & Types",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a join in SQL? Name any two types of joins.",
+      "solutionMarkdown": "### Definition\nAn **SQL `JOIN`** is a clause used to combine rows from two or more tables based on a related column (typically matching a foreign key to a primary key) in a single query result.\n\n### Two Types of Joins\n1. **`INNER JOIN`:** Returns only rows where the join condition matches in **both** tables.\n2. **`LEFT (OUTER) JOIN`:** Returns **all rows from the left table** along with matching rows from the right table (or `NULL` where no match exists).\n\n*(Other valid types: `RIGHT JOIN`, `FULL OUTER JOIN`, `CROSS JOIN`, `SELF JOIN`.)*\n\n**Final Answer:** An SQL Join combines tuples from multiple tables over a related column; two standard types are **`INNER JOIN`** and **`LEFT OUTER JOIN`**.",
+      "commonMistakes": "Distinguish what rows are kept in each named join type rather than just listing names."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "SQL Range Query with BETWEEN",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Consider STUDENT (Student_ID, Name, Marks). Write an SQL query to display students whose Marks are between 60 and 80.",
+      "solutionMarkdown": "In SQL, `BETWEEN 60 AND 80` is inclusive of both endpoints ($60 \\le \\text{Marks} \\le 80$):\n\n```sql\nSELECT Student_ID, Name, Marks\nFROM STUDENT\nWHERE Marks BETWEEN 60 AND 80;\n```\n*(Equivalent form using comparison operators: `SELECT Student_ID, Name, Marks FROM STUDENT WHERE Marks >= 60 AND Marks <= 80;`)*\n\n**Final Answer:** `SELECT Student_ID, Name, Marks FROM STUDENT WHERE Marks BETWEEN 60 AND 80;`",
+      "commonMistakes": "Remember `BETWEEN` requires `AND` (not `TO` or `,`), and `Marks BETWEEN 60 AND 80` includes 60 and 80."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Relational Algebra, Keys & SQL",
+      "topic": "Nested Subquery in SQL",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a nested query (subquery)? Write an SQL example to find employees whose salary is greater than the average salary.",
+      "solutionMarkdown": "### Definition\nA **nested query (subquery)** is an SQL query embedded inside another SQL statement (`SELECT`, `INSERT`, `UPDATE`, or `DELETE`), typically inside a `WHERE`, `FROM`, or `HAVING` clause. The inner query executes to supply values used by the outer query.\n\n### SQL Example (`Salary > Average Salary`)\nAssuming `EMPLOYEE(EID, Name, Salary)`:\n```sql\nSELECT EID, Name, Salary\nFROM EMPLOYEE\nWHERE Salary > (\n    SELECT AVG(Salary)\n    FROM EMPLOYEE\n);\n```\nHere, the inner scalar subquery computes `AVG(Salary)` first, and the outer query filters rows exceeding that scalar average.\n\n**Final Answer:** A nested query is a query inside another query; employees above average salary are found via `SELECT EID, Name, Salary FROM EMPLOYEE WHERE Salary > (SELECT AVG(Salary) FROM EMPLOYEE);`.",
+      "commonMistakes": "Do NOT write `WHERE Salary > AVG(Salary)` directly—SQL forbids aggregate functions in `WHERE`, so `AVG(Salary)` must sit inside a subquery."
+    }
+  ]
+}

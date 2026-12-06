@@ -176,12 +176,12 @@
                 </div>
                 <span class="text-lg sm:text-xl font-bold tracking-tight">SIT Archive</span>
             </a>
-            <div class="hidden md:flex items-center gap-8">
-                <div class="flex items-center gap-6">
+            <div class="hidden lg:flex items-center gap-5 xl:gap-8">
+                <div class="flex items-center gap-4 xl:gap-6 whitespace-nowrap">
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="index.html">Home</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="browse.html">Browse Papers</a>
+                    <a class="inline-flex items-center gap-1.5 text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="mocks.html"><span>Mocks</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="submit.html">Submit Papers</a>
-                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="contributors.html">Contributors</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="changelog.html">Changelog</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="donate.html">Donate</a>
                     <div class="relative" id="more-dropdown-wrap">
@@ -192,6 +192,7 @@
                         </button>
                         <div id="more-dropdown-menu"
                             class="hidden absolute right-0 mt-2 w-48 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary shadow-lg py-2 z-50">
+                            <a href="contributors.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Contributors</a>
                             <a href="collaborate.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Collaborate</a>
                             <a href="about.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">About Us</a>
                             <a href="faq.html" class="block px-4 py-2 text-sm font-semibold text-primary bg-primary/5">FAQ</a>
@@ -212,7 +213,7 @@
             </div>
             </div>
 
-            <div class="md:hidden flex items-center gap-2 sm:gap-3 ml-auto">
+            <div class="lg:hidden flex items-center gap-2 sm:gap-3 ml-auto">
                 <button onclick="toggleTheme()"
                     class="flex items-center justify-center w-10 h-10 rounded-lg bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark">
                     <span id="theme-icon-mobile" class="material-symbols-outlined text-[20px]">dark_mode</span>
@@ -226,18 +227,19 @@
         </div>
 
         <div id="mobile-menu"
-            class="hidden md:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
+            class="hidden lg:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
             <div class="px-4 py-4 space-y-3">
                 <!-- Auth slot (mobile menu) -->
                 <div id="nav-auth-slot-mobile" class="pb-2 border-b border-border-light dark:border-border-dark"></div>
 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="index.html">Home</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="browse.html">Browse Papers</a>
+                <a class="flex items-center gap-2 text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="mocks.html"><span>Mocks &amp; Solutions</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="submit.html">Submit Papers</a>
-                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="changelog.html">Changelog</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="donate.html">Donate</a>
                 <div class="pt-2 mt-2 border-t border-border-light dark:border-border-dark">
                     <p class="px-0 pb-1 text-xs font-bold uppercase tracking-wider text-text-light-muted dark:text-text-dark-muted">More</p>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="collaborate.html">Collaborate</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="about.html">About Us</a>
                     <a class="block text-sm font-semibold text-primary py-2" href="faq.html">FAQ</a>
@@ -431,6 +433,25 @@
                         </p>
                     </div>
                 </details>
+
+                <!-- Item 9 -->
+                <details
+                    class="group rounded-xl bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark open:border-primary/50 transition-all duration-300">
+                    <summary
+                        class="flex cursor-pointer items-center justify-between px-6 py-5 outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                        <h3 class="text-base sm:text-lg font-medium group-hover:text-primary transition-colors">
+                            How do Mock Question Papers and Worked Solutions work when past papers have different marks (e.g., 45M vs 60M)?
+                        </h3>
+                        <span
+                            class="material-symbols-outlined text-text-light-muted dark:text-text-dark-muted group-open:rotate-180 group-open:text-primary transition-transform duration-300">expand_more</span>
+                    </summary>
+                    <div class="px-6 pb-6 pt-0">
+                        <p
+                            class="text-text-light-muted dark:text-text-dark-muted font-body leading-relaxed border-t border-border-light dark:border-border-dark pt-4">
+                            In <a href="mocks.html" class="text-primary hover:underline font-medium">Mocks &amp; Solutions</a>, every distinct historical exam paper is normalized into unit/topic percentage shares rather than raw marks, so a 30M or 45M paper combines fairly with a 60M paper in the Pattern Radar. When you pick a preset or custom target mark total (10M to 120M), the adaptive builder selects PYQs and pattern-matched practice variants to hit your exact target marks with timed countdown, self-grading, and print/PDF modes. All step-by-step solutions are clearly labeled as AI-drafted study aids, support community upvote/helpful feedback and error reporting, and you can also contribute verified handwritten or typed walkthroughs via the <strong>Student Solution PDF</strong> option on <a href="submit.html" class="text-primary hover:underline font-medium">Submit Papers</a>.
+                        </p>
+                    </div>
+                </details>
             </div>
 
             <!-- Support CTA -->
@@ -474,6 +495,8 @@
                         href="index.html">Home</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors"
                         href="browse.html">Browse</a>
+                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors"
+                        href="mocks.html">Mocks &amp; Solutions</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors"
                         href="privacy.html">Privacy Policy</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors"

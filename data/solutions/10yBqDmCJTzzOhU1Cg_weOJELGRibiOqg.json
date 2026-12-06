@@ -1,0 +1,159 @@
+{
+  "driveId": "10yBqDmCJTzzOhU1Cg_weOJELGRibiOqg",
+  "clusterId": "java_c1",
+  "subjectSlug": "java",
+  "subjectTitle": "Java",
+  "courseTitle": "Java",
+  "courseCode": "T7499",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-09-30",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "PART - A",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 3
+    },
+    {
+      "name": "PART - B",
+      "rule": "Students must answer one complete question (both A and B parts) from Q.4 or Q.5, and one question from Q.6 or Q.7.",
+      "totalMarks": 7
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "PART - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Object-Oriented Programming in Java",
+      "topic": "Encapsulation & Abstraction",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "A bank application needs to hide the loan interest calculation logic from users but still allow them to get EMI details. Which OOP concept would you apply and why?",
+      "solutionMarkdown": "**Encapsulation** (supported by **Abstraction**) should be applied:\n\n- **Why:** By declaring internal interest rate fields and helper calculation methods as `private` while exposing a clean `public double getEMI()` method, the class **hides internal implementation details**, prevents unauthorized tampering with interest formulas, and allows internal rate updates without changing caller code.\n\n**Final Answer:** Apply **Encapsulation** (and **Abstraction**)—mark interest fields/formulas `private` and expose only a `public getEMI()` interface to protect internal logic while returning the required EMI.",
+      "commonMistakes": "Briefly explain *how* Java implements it (`private` data/helpers + `public` getter/EMI method) rather than naming the OOP concept alone."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "PART - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Java Fundamentals & Platform Independence",
+      "topic": "Java vs. C++ Platform Independence",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "You need to choose a programming language for developing a cross-platform mobile application. Which language, Java or C++, would you prefer and why?",
+      "solutionMarkdown": "**Java** is preferred over C++ for cross-platform mobile application development:\n\n1. **Platform Independence (WORA):** Java compiles to architecture-neutral **bytecode** (`.class`) executed on a JVM/runtime, whereas C++ compiles directly to OS/CPU-specific native binaries requiring separate builds.\n2. **Memory Safety & Productivity:** Java provides automatic garbage collection and eliminates raw pointer errors, accelerating safe mobile development.\n3. **Mobile Ecosystem:** Java is a foundational language for Android SDKs and cross-platform enterprise mobile tooling.\n\n**Final Answer:** **Java**, because JVM bytecode provides **Write Once, Run Anywhere** portability, automatic memory management, and rich mobile SDK support.",
+      "commonMistakes": "Focus on *bytecode + JVM portability* and *automatic memory management* as the primary reasons Java beats C++ for cross-platform mobile apps."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "PART - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Object-Oriented Programming in Java",
+      "topic": "Polymorphism & Method Overriding",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "In a drawing application, a `Shape` class has a method `draw()`. The subclasses `Circle` and `Rectangle` implement `draw()` differently. What OOP concept does this represent?",
+      "solutionMarkdown": "When subclasses (`Circle`, `Rectangle`) override a superclass method (`Shape.draw()`) to supply specialized behavior resolved at runtime via a `Shape` reference, it represents **Polymorphism** (specifically **Runtime Polymorphism / Dynamic Method Dispatch via Method Overriding**, built upon Inheritance).\n\n**Final Answer:** **Polymorphism** (specifically **Runtime Polymorphism / Method Overriding**).",
+      "commonMistakes": "Distinguish *Runtime Polymorphism (method overriding)* from compile-time polymorphism (method overloading)."
+    },
+    {
+      "qNo": "Q.4A",
+      "part": "PART - B",
+      "marks": 3,
+      "orGroup": "Q4A-Q5A",
+      "coTag": "CO2",
+      "unit": "Unit 2: Object-Oriented Programming in Java",
+      "topic": "Static Variables & Object Counter",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "A company wants to maintain a counter of how many employee objects are created. Write a Java program using a `static` variable to implement this.",
+      "solutionMarkdown": "Because a `static` variable belongs to the class rather than individual instances, incrementing it inside the constructor tracks every created `Employee` object:\n\n```java\nclass Employee {\n    private String name;\n    private static int employeeCount = 0; // Shared across all instances\n\n    public Employee(String name) {\n        this.name = name;\n        employeeCount++;\n    }\n\n    public static int getEmployeeCount() {\n        return employeeCount;\n    }\n}\n\npublic class EmployeeCounterDemo {\n    public static void main(String[] args) {\n        Employee e1 = new Employee(\"Ananya\");\n        Employee e2 = new Employee(\"Vikram\");\n        Employee e3 = new Employee(\"Neha\");\n\n        System.out.println(\"Total employees created: \" + Employee.getEmployeeCount());\n    }\n}\n```\n\n**Output:**\n```text\nTotal employees created: 3\n```\n\n**Final Answer:** Declaring `private static int employeeCount = 0;` and incrementing `employeeCount++` inside `Employee(...)` maintains a shared class-wide count across all instances.",
+      "commonMistakes": "If you forget the `static` keyword on the counter, every object gets its own copy initialized to `0` and always prints `1`."
+    },
+    {
+      "qNo": "Q.4B",
+      "part": "PART - B",
+      "marks": 1,
+      "orGroup": "Q4B-Q5B",
+      "coTag": "CO2",
+      "unit": "Unit 2: Object-Oriented Programming in Java",
+      "topic": "Static vs. Instance Variables",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain how `static` variables differ from instance variables.",
+      "solutionMarkdown": "| Feature | `static` (Class) Variable | Instance Variable |\n| :--- | :--- | :--- |\n| **Ownership & Sharing** | Belongs to the **class**; a single copy is shared by all objects. | Belongs to an **object**; each instance gets its own separate copy. |\n| **Memory Allocation** | Allocated once in the **Method Area (Metaspace)** when the class loads. | Allocated on the **Heap** each time `new` creates an object. |\n| **Access Syntax** | Accessed via `ClassName.var` (no object needed). | Accessed via an object reference `obj.var`. |\n| **Lifetime** | Lives as long as the class stays loaded in memory. | Lives until the object is garbage-collected. |\n\n**Final Answer:** A **`static` variable** is allocated once per class and shared by all instances, whereas an **instance variable** is allocated per object on the heap with independent values per object.",
+      "commonMistakes": "Contrast both memory sharing (single class copy vs. per-object copy) and access style (`ClassName.var` vs. `obj.var`)."
+    },
+    {
+      "qNo": "Q.5A",
+      "part": "PART - B",
+      "marks": 3,
+      "orGroup": "Q4A-Q5A",
+      "coTag": "CO2",
+      "unit": "Unit 2: Object-Oriented Programming in Java",
+      "topic": "Class Design & Parameterized Constructors",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Design a class `Book` with attributes `title`, `author`, and `price`. Write a constructor to initialize them and a method to display the details.",
+      "solutionMarkdown": "```java\nclass Book {\n    private String title;\n    private String author;\n    private double price;\n\n    // Parameterized constructor\n    public Book(String title, String author, double price) {\n        this.title = title;\n        this.author = author;\n        this.price = price;\n    }\n\n    public void displayDetails() {\n        System.out.println(\"Title : \" + title);\n        System.out.println(\"Author: \" + author);\n        System.out.printf(\"Price : %.2f%n\", price);\n    }\n}\n\npublic class BookDemo {\n    public static void main(String[] args) {\n        Book b1 = new Book(\"Effective Java\", \"Joshua Bloch\", 799.00);\n        b1.displayDetails();\n    }\n}\n```\n\n**Final Answer:** The `Book` class encapsulates `title`, `author`, and `price`, initializes them via a parameterized constructor using `this`, and prints them with `displayDetails()`.",
+      "commonMistakes": "Use `this.title = title;` when parameter names match field names—writing `title = title;` only reassigns the local parameter and leaves the field `null`."
+    },
+    {
+      "qNo": "Q.5B",
+      "part": "PART - B",
+      "marks": 1,
+      "orGroup": "Q4B-Q5B",
+      "coTag": "CO2",
+      "unit": "Unit 2: Object-Oriented Programming in Java",
+      "topic": "Role of `this` Keyword in Constructors",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the role of `this` keyword in constructors?",
+      "solutionMarkdown": "Inside a constructor, `this` holds a reference to the **current object being constructed** and serves two main roles:\n\n1. **Disambiguating Shadowed Fields:** Resolves naming collisions when constructor parameters have the same names as instance variables (e.g., `this.title = title;`).\n2. **Constructor Chaining (`this(...)`):** Calls another overloaded constructor in the same class to reuse initialization logic (must be the first statement in the constructor).\n\n**Final Answer:** The `this` keyword refers to the current instance to **disambiguate instance fields from constructor parameters** (`this.x = x`) and enable **same-class constructor chaining** (`this(...)`).",
+      "commonMistakes": "Note both disambiguation (`this.field = param`) and constructor chaining (`this(...)`) for a complete answer."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "PART - B",
+      "marks": 3,
+      "orGroup": "Q6-Q7",
+      "coTag": "CO2",
+      "unit": "Unit 2: Object-Oriented Programming in Java",
+      "topic": "Abstract Classes & Method Implementation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write a Java program to demonstrate the use of abstract class `Employee` with abstract method `calculateSalary()`. Create subclasses `PermanentEmployee` and `ContractEmployee` to implement the method.",
+      "solutionMarkdown": "```java\nabstract class Employee {\n    protected String name;\n\n    public Employee(String name) {\n        this.name = name;\n    }\n\n    public abstract double calculateSalary();\n}\n\nclass PermanentEmployee extends Employee {\n    private double basicPay, allowance;\n\n    public PermanentEmployee(String name, double basicPay, double allowance) {\n        super(name);\n        this.basicPay = basicPay;\n        this.allowance = allowance;\n    }\n\n    @Override\n    public double calculateSalary() {\n        return basicPay + allowance;\n    }\n}\n\nclass ContractEmployee extends Employee {\n    private double hourlyRate;\n    private int hoursWorked;\n\n    public ContractEmployee(String name, double hourlyRate, int hoursWorked) {\n        super(name);\n        this.hourlyRate = hourlyRate;\n        this.hoursWorked = hoursWorked;\n    }\n\n    @Override\n    public double calculateSalary() {\n        return hourlyRate * hoursWorked;\n    }\n}\n\npublic class SalaryDemo {\n    public static void main(String[] args) {\n        Employee e1 = new PermanentEmployee(\"Kavya\", 50000, 10000);\n        Employee e2 = new ContractEmployee(\"Arjun\", 800, 60);\n\n        System.out.println(e1.name + \" Salary: \" + e1.calculateSalary());\n        System.out.println(e2.name + \" Salary: \" + e2.calculateSalary());\n    }\n}\n```\n\n**Output:**\n```text\nKavya Salary: 60000.0\nArjun Salary: 48000.0\n```\n\n**Final Answer:** Declaring `abstract class Employee` with `abstract double calculateSalary()` forces `PermanentEmployee` and `ContractEmployee` to supply concrete salary implementations invoked polymorphically via `Employee` references.",
+      "commonMistakes": "Do not give `abstract double calculateSalary()` a `{ ... }` body in `Employee`, and remember concrete subclasses must implement all abstract methods."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "PART - B",
+      "marks": 3,
+      "orGroup": "Q6-Q7",
+      "coTag": "CO3",
+      "unit": "Unit 3: Arrays & Data Handling in Java",
+      "topic": "1D Array Average & Clearing",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the Java code to store the marks of students in an array, calculate the average marks, and then clear the array once processing is complete.",
+      "solutionMarkdown": "```java\nimport java.util.Arrays;\n\npublic class StudentMarks {\n    public static void main(String[] args) {\n        int[] marks = {82, 91, 76, 88, 95};\n\n        int sum = 0;\n        for (int m : marks) {\n            sum += m;\n        }\n\n        double average = (double) sum / marks.length;\n        System.out.println(\"Average Marks: \" + average);\n\n        // Clear array contents (reset elements to 0) and drop reference\n        Arrays.fill(marks, 0);\n        System.out.println(\"Cleared Array: \" + Arrays.toString(marks));\n        marks = null; // Eligible for garbage collection\n    }\n}\n```\n\n**Output:**\n```text\nAverage Marks: 86.4\nCleared Array: [0, 0, 0, 0, 0]\n```\n\n**Final Answer:** Traverse `marks[]` to compute `(double) sum / marks.length` (`86.4`), then clear elements using `Arrays.fill(marks, 0)` (and optionally `marks = null` for garbage collection).",
+      "commonMistakes": "Always cast `sum` to `(double)` before dividing by `marks.length`, and remember Java fixed arrays are cleared by resetting elements (`Arrays.fill`) or dereferencing (`= null`)."
+    }
+  ]
+}

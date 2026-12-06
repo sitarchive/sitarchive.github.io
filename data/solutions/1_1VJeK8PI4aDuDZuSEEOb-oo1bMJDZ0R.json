@@ -1,0 +1,125 @@
+{
+  "driveId": "1_1VJeK8PI4aDuDZuSEEOb-oo1bMJDZ0R",
+  "clusterId": "deep-learning_c1",
+  "subjectSlug": "deep-learning",
+  "subjectTitle": "Deep Learning",
+  "courseTitle": "Deep Learning",
+  "courseCode": "0707220503",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-22",
+  "batch": "2024-28",
+  "semester": "Sem 5",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 15,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "Answer any 5 questions (3 marks each; 15 marks total). Non-programmable calculators are allowed.",
+      "totalMarks": 15
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Perceptron & MLP Architectures",
+      "topic": "Perceptron Binary Classification",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain how a perceptron performs binary classification. Derive the decision equation and illustrate the effect of weights and bias with a numerical example.",
+      "solutionMarkdown": "### 1. Perceptron Binary Classification & Decision Equation\nA **perceptron** computes a weighted linear combination of input features $\\mathbf{x} = (x_1, x_2, \\dots, x_d)^T$ plus a scalar bias $b$, and applies a threshold (step) activation function:\n$$z = \\sum_{i=1}^{d} w_i x_i + b = \\mathbf{w}^T \\mathbf{x} + b$$\n$$\\hat{y} = f(z) = \\begin{cases} 1, & \\text{if } \\mathbf{w}^T \\mathbf{x} + b \\ge 0 \\\\ 0, & \\text{if } \\mathbf{w}^T \\mathbf{x} + b < 0 \\end{cases}$$\nSetting the net input to zero yields the **linear decision boundary equation**:\n$$\\mathbf{w}^T \\mathbf{x} + b = 0 \\quad \\text{(in 2D: } w_1 x_1 + w_2 x_2 + b = 0\\text{)}$$\n- **Weights ($\\mathbf{w}$):** Determine the **orientation (slope) and sensitivity** of the separating hyperplane; $\\mathbf{w}$ is always normal (perpendicular) to the boundary, and larger $|w_i|$ means feature $x_i$ has greater influence.\n- **Bias ($b$):** Shifts the boundary **away from the origin** without changing its orientation (acts as negative threshold $-\\theta$).\n\n### 2. Numerical Example (2-Input Logical AND Gate)\nChoose $w_1 = 1,\\ w_2 = 1,\\ b = -1.5$, giving decision line $x_1 + x_2 - 1.5 = 0$ (i.e., $x_1 + x_2 = 1.5$):\n\n| $(x_1, x_2)$ | $z = 1\\cdot x_1 + 1\\cdot x_2 - 1.5$ | Predicted Class $\\hat{y}$ |\n| :---: | :---: | :---: |\n| $(0, 0)$ | $-1.5 < 0$ | $0$ |\n| $(0, 1)$ | $-0.5 < 0$ | $0$ |\n| $(1, 0)$ | $-0.5 < 0$ | $0$ |\n| $(1, 1)$ | $+0.5 \\ge 0$ | $1$ |\n\nChanging **bias** from $b = -1.5$ to $b = -0.5$ shifts the line down to $x_1 + x_2 = 0.5$ (turning AND into OR), while increasing $w_1$ from $1$ to $2$ rotates the boundary to $2x_1 + x_2 = 1.5$, giving $x_1$ double weight.\n\n**Final Answer:** A perceptron classifies linearly separable inputs across the hyperplane $\\mathbf{w}^T\\mathbf{x} + b = 0$ via a step threshold, where **weights $\\mathbf{w}$ control boundary orientation/feature sensitivity** and **bias $b$ shifts the threshold offset**.",
+      "commonMistakes": "Explicitly state the hyperplane equation $\\mathbf{w}^T\\mathbf{x} + b = 0$ and show how changing $\\mathbf{w}$ rotates the line while changing $b$ translates it."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Perceptron & MLP Architectures",
+      "topic": "MLP Design for Binary Classification",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Design an MLP for binary classification with four input features. Specify hidden/output neurons, activation functions and justify the choices.",
+      "solutionMarkdown": "### 1. Proposed MLP Architecture ($4 \\to 8 \\to 4 \\to 1$)\n| Layer | Neurons | Activation Function | Role & Justification |\n| :--- | :---: | :--- | :--- |\n| **Input Layer** | $4$ | None (identity pass-through) | Matches the $4$ input features $\\mathbf{x} = (x_1, x_2, x_3, x_4)^T$. |\n| **Hidden Layer 1** | $8$ | **ReLU**: $f(z) = \\max(0, z)$ | Expands feature space to capture non-linear combinations; avoids vanishing gradients for $z > 0$ and computes fast. |\n| **Hidden Layer 2** | $4$ | **ReLU**: $f(z) = \\max(0, z)$ | Compresses learned representations into higher-level abstractions before final decision boundary. |\n| **Output Layer** | $1$ | **Sigmoid**: $\\sigma(z) = \\frac{1}{1+e^{-z}}$ | Maps logit $z \\in (-\\infty, \\infty)$ to a valid probability $\\hat{y} = P(y=1\\mid\\mathbf{x}) \\in (0, 1)$, thresholded at $0.5$. |\n\n### 2. Loss Function & Parameter Count\n- **Loss Function:** **Binary Cross-Entropy (BCE)** because pairing Sigmoid with BCE produces clean gradients ($\\hat{y} - y$) and optimizes log-likelihood.\n- **Trainable Parameters:** $(4 \\times 8 + 8) + (8 \\times 4 + 4) + (4 \\times 1 + 1) = 40 + 36 + 5 = 81$ parameters.\n\n**Final Answer:** Use a **$4 \\to 8 \\to 4 \\to 1$ MLP** with **ReLU** in hidden layers (non-linearity without vanishing gradients) and **Sigmoid** at the single output neuron (calibrated binary probability) trained with **Binary Cross-Entropy**.",
+      "commonMistakes": "Do not put Softmax on a single output neuron (Softmax over 1 class always equals 1); use 1 output neuron with Sigmoid for binary classification."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Forward Propagation & Backpropagation",
+      "topic": "Forward Propagation Equations",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "For $z_1 = w_1 x + b_1$, $a_1 = f(z_1)$, $z_2 = w_2 a_1 + b_2$ and $\\hat{y} = g(z_2)$, derive the complete forward-propagation sequence and explain each equation.",
+      "solutionMarkdown": "Forward propagation computes the network prediction $\\hat{y}$ sequentially from input $x$ to output through two alternating transformations (**affine linear mapping** followed by **non-linear activation**):\n\n1. **Hidden Pre-Activation (Affine Transform):**\n   $$z_1 = w_1 x + b_1$$\n   Scales input $x$ by hidden weight $w_1$ and shifts by bias $b_1$ to compute the raw weighted input $z_1$ entering the hidden neuron.\n\n2. **Hidden Activation (Non-Linearity):**\n   $$a_1 = f(z_1)$$\n   Applies a non-linear activation $f(\\cdot)$ (such as ReLU, Tanh, or Sigmoid) to produce the hidden representation $a_1$. Without non-linearity $f$, stacking layers collapses into a single linear model.\n\n3. **Output Pre-Activation (Logit / Output Affine Transform):**\n   $$z_2 = w_2 a_1 + b_2 = w_2\\, f(w_1 x + b_1) + b_2$$\n   Combines the hidden feature $a_1$ using output weight $w_2$ and bias $b_2$ to generate the output logit $z_2$.\n\n4. **Final Output Prediction:**\n   $$\\hat{y} = g(z_2) = g\\!\\big(w_2\\, f(w_1 x + b_1) + b_2\\big)$$\n   Applies output activation $g(\\cdot)$ (e.g., Sigmoid for binary probability, Identity for regression) to format $\\hat{y}$ for loss evaluation $L(\\hat{y}, y)$.\n\n**Final Answer:** Forward propagation composes the four steps sequentially into $\\hat{y} = g(w_2 f(w_1 x + b_1) + b_2)$, transforming raw input $x$ into a hidden feature $a_1$, output logit $z_2$, and task-aligned prediction $\\hat{y}$.",
+      "commonMistakes": "Explicitly show the full composition $\\hat{y} = g(w_2 f(w_1 x + b_1) + b_2)$ and explain *why* non-linear $f$ is essential."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Activation & Loss Functions",
+      "topic": "Loss Functions (MSE vs. BCE)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain how loss-function choice affects training. Compare MSE and Binary Cross-Entropy.",
+      "solutionMarkdown": "### 1. How Loss-Function Choice Affects Training\nThe loss function $L(y, \\hat{y})$ defines the objective surface minimized by gradient descent:\n- **Gradient Magnitude & Speed:** $\\frac{\\partial L}{\\partial \\hat{y}}$ scales every backpropagation update; a poorly matched loss slows convergence or stalls training.\n- **Surface Convexity & Calibration:** Determines whether optimization is smooth/convex wrt logits and whether outputs represent conditional means (regression) or well-calibrated probabilities (classification).\n- **Error Sensitivity:** Controls how harshly large mistakes or outliers are penalized.\n\n### 2. Mean Squared Error (MSE) vs. Binary Cross-Entropy (BCE)\n\n| Criterion | Mean Squared Error (MSE) | Binary Cross-Entropy (BCE) |\n| :--- | :--- | :--- |\n| **Formula** | $L_{\\text{MSE}} = \\frac{1}{N}\\sum (y_i - \\hat{y}_i)^2$ | $L_{\\text{BCE}} = -\\frac{1}{N}\\sum [y_i\\ln\\hat{y}_i + (1-y_i)\\ln(1-\\hat{y}_i)]$ |\n| **Primary Task** | Continuous **regression** | **Binary classification** ($y \\in \\{0,1\\}$) |\n| **Gradient with Sigmoid** | $(\\hat{y}-y)\\hat{y}(1-\\hat{y})$ — suffers **vanishing gradients** when saturated | $\\hat{y} - y$ — **clean linear error**, fast recovery from confident mistakes |\n| **Optimization Surface (with Sigmoid)** | Non-convex with flat plateaus | Strictly convex wrt output logit $z_2$ |\n| **Confidence Penalty** | Bounded penalty $\\le 1$ even for maximally wrong classification | Exponential/logarithmic penalty $\\to \\infty$ as wrong confidence approaches $1$ |\n\n**Final Answer:** Loss functions control gradient scale, surface convexity, and error weighting; **MSE** suits linear regression while **BCE** is strongly preferred for binary classification with Sigmoid because it prevents saturation vanishing gradients.",
+      "commonMistakes": "Highlight the exact gradient difference with Sigmoid—MSE retains $\\hat{y}(1-\\hat{y})$ causing vanishing gradients, whereas BCE cancels it to yield $\\hat{y}-y$."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Forward Propagation & Backpropagation",
+      "topic": "Chain Rule in Backpropagation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain how the chain rule allows output error to influence earlier hidden-layer weights using a two-layer network.",
+      "solutionMarkdown": "Consider the computational path of a two-layer network: $x \\xrightarrow{w_1, b_1} z_1 \\xrightarrow{f} a_1 \\xrightarrow{w_2, b_2} z_2 \\xrightarrow{g} \\hat{y} \\to L(y, \\hat{y})$.\n\nBecause $L$ depends on hidden weight $w_1$ indirectly through $z_1, a_1, z_2,$ and $\\hat{y}$, the **multivariable chain rule** decomposes $\\frac{\\partial L}{\\partial w_1}$ into local derivatives along the path:\n$$\\frac{\\partial L}{\\partial w_1} = \\underbrace{\\frac{\\partial L}{\\partial \\hat{y}} \\cdot \\frac{\\partial \\hat{y}}{\\partial z_2}}_{\\delta_2\\text{ (output error)}} \\cdot \\underbrace{\\frac{\\partial z_2}{\\partial a_1}}_{w_2} \\cdot \\underbrace{\\frac{\\partial a_1}{\\partial z_1}}_{f'(z_1)} \\cdot \\underbrace{\\frac{\\partial z_1}{\\partial w_1}}_{x}$$\n\n### How Error Flows Backward (Credit Assignment)\n1. **Output Error ($\\delta_2 = \\frac{\\partial L}{\\partial z_2}$):** Measures how sensitive the loss is to the final pre-activation.\n2. **Backward Weight Routing ($w_2$):** Multiplying $\\delta_2$ by $w_2$ propagates the error back to the hidden output $a_1$ proportionally to how strongly $a_1$ contributed to $z_2$.\n3. **Local Activation Gate ($f'(z_1)$):** Scales the signal by the hidden neuron's slope at $z_1$, yielding $\\delta_1 = \\delta_2 w_2 f'(z_1)$.\n4. **Weight Sensitivity ($x$):** Multiplying $\\delta_1$ by input $x$ updates $w_1 \\leftarrow w_1 - \\eta\\,\\delta_1 x$ so hidden features adjust to reduce output loss.\n\n**Final Answer:** The **chain rule** multiplies local derivatives backward from the loss—routing output error $\\delta_2$ through output weight $w_2$, hidden slope $f'(z_1)$, and input $x$—to compute $\\frac{\\partial L}{\\partial w_1}$ and update earlier hidden weights.",
+      "commonMistakes": "Write out every intermediate factor $\\frac{\\partial L}{\\partial \\hat{y}} \\frac{\\partial \\hat{y}}{\\partial z_2} \\frac{\\partial z_2}{\\partial a_1} \\frac{\\partial a_1}{\\partial z_1} \\frac{\\partial z_1}{\\partial w_1}$ cleanly without skipping $a_1$ or $z_1$."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Forward Propagation & Backpropagation",
+      "topic": "Backpropagation Through Hidden Neurons",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain backpropagation through a hidden neuron step by step, from output error to hidden-layer weight update.",
+      "solutionMarkdown": "Let hidden neuron $j$ compute $z_j = \\sum_i w_{ji} x_i + b_j$, activation $a_j = f(z_j)$, feeding output neuron(s) $k$ via weights $w_{kj}$ ($z_k = \\sum_j w_{kj} a_j + b_k$).\n\n### Step-by-Step Backpropagation Through Hidden Neuron $j$\n1. **Step 1 — Output Layer Error ($\\delta_k$):**\n   Compute the error signal at each downstream output neuron $k$:\n   $$\\delta_k = \\frac{\\partial L}{\\partial z_k} = \\frac{\\partial L}{\\partial \\hat{y}_k} \\cdot g'(z_k)$$\n2. **Step 2 — Aggregate Downstream Error to $a_j$:**\n   Sum all downstream errors weighted by outgoing connections $w_{kj}$:\n   $$\\frac{\\partial L}{\\partial a_j} = \\sum_k \\delta_k\\, w_{kj}$$\n3. **Step 3 — Pass Through Hidden Activation Derivative ($\\delta_j$):**\n   Multiply by the local activation derivative $f'(z_j)$ to obtain hidden-neuron delta:\n   $$\\delta_j = \\frac{\\partial L}{\\partial z_j} = \\left(\\sum_k \\delta_k\\, w_{kj}\\right) f'(z_j)$$\n4. **Step 4 — Compute Hidden Weight & Bias Gradients:**\n   $$\\frac{\\partial L}{\\partial w_{ji}} = \\delta_j\\, x_i, \\qquad \\frac{\\partial L}{\\partial b_j} = \\delta_j$$\n5. **Step 5 — Gradient Descent Update (learning rate $\\eta$):**\n   $$w_{ji}^{\\text{new}} = w_{ji} - \\eta\\,(\\delta_j\\, x_i), \\qquad b_j^{\\text{new}} = b_j - \\eta\\,\\delta_j$$\n\n**Final Answer:** Backpropagation converts downstream output errors $\\delta_k$ into hidden error $\\delta_j = (\\sum_k \\delta_k w_{kj}) f'(z_j)$, computes $\\nabla_{w_{ji}} L = \\delta_j x_i$, and updates $w_{ji} \\leftarrow w_{ji} - \\eta\\delta_j x_i$.",
+      "commonMistakes": "Remember to sum over *all* downstream neurons $k$ connected to hidden neuron $j$ before multiplying by $f'(z_j)$."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Forward Propagation & Backpropagation",
+      "topic": "Numerical Backpropagation & Weight Update",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Given $x = 2$, $w_1 = 0.5$, $b_1 = 0.1$, $w_2 = 0.8$, $b_2 = 0.2$, $y = 1$ and $\\eta = 0.1$, perform the complete forward pass, loss, all gradients, parameter updates and determine whether loss decreases.",
+      "solutionMarkdown": "Using the standard binary-classification setup from Q.2–Q.4 (**Sigmoid** activation $\\sigma(z) = \\frac{1}{1+e^{-z}}$ for hidden & output, and **Binary Cross-Entropy** loss $L = -[y\\ln\\hat{y} + (1-y)\\ln(1-\\hat{y})]$; see note below for Linear/ReLU + MSE):\n\n### Step 1: Forward Pass & Initial Loss\n- $z_1 = w_1 x + b_1 = (0.5)(2) + 0.1 = 1.1$\n- $a_1 = \\sigma(1.1) = \\frac{1}{1 + e^{-1.1}} \\approx 0.750260$\n- $z_2 = w_2 a_1 + b_2 = (0.8)(0.750260) + 0.2 = 0.800208$\n- $\\hat{y} = \\sigma(0.800208) = \\frac{1}{1 + e^{-0.800208}} \\approx 0.690019$\n- **Initial Loss ($y=1$):**\n  $$L_{\\text{init}} = -\\ln(0.690019) \\approx 0.371036$$\n\n### Step 2: Backward Pass (Gradients)\n- Output delta (BCE + Sigmoid): $\\delta_2 = \\frac{\\partial L}{\\partial z_2} = \\hat{y} - y = 0.690019 - 1 = -0.309981$\n- $\\frac{\\partial L}{\\partial w_2} = \\delta_2 a_1 = (-0.309981)(0.750260) \\approx -0.232566$\n- $\\frac{\\partial L}{\\partial b_2} = \\delta_2 \\approx -0.309981$\n- Hidden delta: $\\delta_1 = \\delta_2 w_2 \\cdot a_1(1 - a_1) = (-0.309981)(0.8)(0.750260)(0.249740) \\approx -0.046465$\n- $\\frac{\\partial L}{\\partial w_1} = \\delta_1 x = (-0.046465)(2) \\approx -0.092930$\n- $\\frac{\\partial L}{\\partial b_1} = \\delta_1 \\approx -0.046465$\n\n### Step 3: Parameter Updates ($\\eta = 0.1$)\n- $w_1^{\\text{new}} = 0.5 - 0.1(-0.092930) = 0.509293$\n- $b_1^{\\text{new}} = 0.1 - 0.1(-0.046465) = 0.104646$\n- $w_2^{\\text{new}} = 0.8 - 0.1(-0.232566) = 0.823257$\n- $b_2^{\\text{new}} = 0.2 - 0.1(-0.309981) = 0.230998$\n\n### Step 4: Post-Update Forward Pass & Loss Check\n- $z_1^{\\text{new}} = 0.509293(2) + 0.104646 = 1.123232 \\implies a_1^{\\text{new}} = \\sigma(1.123232) \\approx 0.754588$\n- $z_2^{\\text{new}} = 0.823257(0.754588) + 0.230998 = 0.852218 \\implies \\hat{y}^{\\text{new}} = \\sigma(0.852218) \\approx 0.701032$\n- **New Loss:** $L_{\\text{new}} = -\\ln(0.701032) \\approx 0.355202 < 0.371036$ (decreases by $0.015835$).\n\n*(Alternative Identity/ReLU + MSE check: if $f(z_1)=z_1, g(z_2)=z_2, L=\\frac{1}{2}(\\hat{y}-y)^2$, then $z_1=1.1, \\hat{y}=1.08, L=0.0032$; gradients $\\nabla_{w_2}=0.088, \\nabla_{b_2}=0.08, \\nabla_{w_1}=0.128, \\nabla_{b_1}=0.064$; updated $w_1=0.4872, b_1=0.0936, w_2=0.7912, b_2=0.1920$ give $\\hat{y}^{\\text{new}}=1.0370$ and $L_{\\text{new}}=0.000685 < 0.0032$, which also decreases.)*\n\n**Final Answer:** **Yes, the loss decreases** ($L_{\\text{init}} = 0.3710 \\to L_{\\text{new}} = 0.3552$ under Sigmoid + BCE, with updated parameters $w_1=0.5093,\\ b_1=0.1046,\\ w_2=0.8233,\\ b_2=0.2310$).",
+      "commonMistakes": "Since the prompt does not specify activation or loss, explicitly state your chosen activation (Sigmoid or ReLU/Linear) and loss (BCE or MSE) at the very top before computing gradients."
+    }
+  ]
+}

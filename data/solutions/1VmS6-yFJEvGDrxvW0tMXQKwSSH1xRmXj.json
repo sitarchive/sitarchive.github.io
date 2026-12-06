@@ -1,0 +1,111 @@
+{
+  "driveId": "1VmS6-yFJEvGDrxvW0tMXQKwSSH1xRmXj",
+  "clusterId": "computer-networks_c2",
+  "subjectSlug": "computer-networks",
+  "subjectTitle": "Computer Networks",
+  "courseTitle": "Computer Networks",
+  "courseCode": "0707220510",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-28",
+  "batch": "2024-28",
+  "semester": "Sem 5",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 12,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Network Fundamentals & Reference Models",
+      "topic": "Network Protocols",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a network protocol?",
+      "solutionMarkdown": "A **network protocol** is a formal set of rules and conventions governing communication between two or more network entities—defining the **format** (syntax), **meaning/order** (semantics) of messages sent and received, and the **timing/actions** taken upon message transmission, receipt, or timeout (e.g., HTTP, TCP, IP).\n\n**Final Answer:** A network protocol defines the format, ordering, and timing/actions for messages exchanged between communicating network entities.",
+      "commonMistakes": "Include all three pillars of a protocol definition: message format (syntax), order/meaning (semantics), and timing/actions."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Application & Transport Layer Services",
+      "topic": "Mail Protocols (POP3 vs IMAP)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the key functional difference between POP3 and IMAP mail access protocols regarding message organization?",
+      "solutionMarkdown": "- **POP3 (Post Office Protocol v3):** Primarily downloads emails to a single local client and deletes them from the server by default; it maintains **no server-side folder hierarchy** (user folders live only locally).\n- **IMAP (Internet Message Access Protocol):** Keeps messages stored on the **remote mail server** and maintains **synchronized server-side folders and read/status flags** across all connected devices.\n\n**Final Answer:** POP3 organizes downloaded messages strictly locally on a single device with no server-side folders, whereas IMAP maintains and synchronizes hierarchical folders and message states directly on the mail server.",
+      "commonMistakes": "Focus specifically on the prompt's phrase 'regarding message organization' (local-only storage in POP3 vs. synchronized server-side folder hierarchies in IMAP)."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Network Fundamentals & Reference Models",
+      "topic": "Transmission Delay",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Calculate the transmission delay when sending a packet of $1,500$ bytes over a $10\\text{ Mbps}$ Ethernet link.",
+      "solutionMarkdown": "### 1. Given Data\n- Packet length $L = 1,500\\text{ bytes} = 1,500 \\times 8 = 12,000\\text{ bits}$\n- Link transmission rate $R = 10\\text{ Mbps} = 10 \\times 10^6\\text{ bits/s}$\n\n### 2. Formula & Calculation\n$$d_{\\text{trans}} = \\frac{L}{R} = \\frac{12,000\\text{ bits}}{10 \\times 10^6\\text{ bits/s}} = 1.2 \\times 10^{-3}\\text{ s} = 1.2\\text{ ms}$$\n\n**Final Answer:** The transmission delay is **$1.2\\text{ ms}$** ($0.0012\\text{ s}$).",
+      "commonMistakes": "Remember to multiply bytes by 8 (1,500 * 8 = 12,000 bits) and use 10^6 (not 2^20) for Mbps networking link speeds."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Physical Layer & Transmission Media",
+      "topic": "Guided vs Unguided Media",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Compare Guided Media and Unguided Media, providing specific examples and transmission characteristics for each.",
+      "solutionMarkdown": "| Aspect | Guided Media (Wired / Bounded) | Unguided Media (Wireless / Unbounded) |\n| :--- | :--- | :--- |\n| **Propagation Path** | Signals travel confined along a solid physical conductor or fiber | Electromagnetic waves radiate freely through air, vacuum, or water |\n| **Examples** | Twisted-pair cable (UTP/STP), Coaxial cable, Optical fiber | Radio waves (Wi-Fi, Bluetooth), Terrestrial/Satellite Microwaves, Infrared |\n| **Bandwidth & Stability** | High, predictable throughput; low external interference (zero EMI for fiber) | Shared spectrum; prone to attenuation, multipath fading, weather, and interference |\n| **Mobility & Deployment** | Fixed physical cabling; harder to install across terrain | Supports user mobility and rapid deployment |\n\n**Final Answer:** **Guided media** (twisted pair, coaxial, fiber optic) confine signals inside physical cables for high stability and lower interference, whereas **unguided media** (radio/Wi-Fi, microwave, infrared) broadcast signals wirelessly for mobility at the cost of higher interference and attenuation.",
+      "commonMistakes": "Include both concrete examples AND physical transmission characteristics (confinement, interference, mobility, attenuation) for each category."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 4: Application & Transport Layer Services",
+      "topic": "HTTP vs SMTP",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between HTTP and SMTP across three operational dimensions: directional mechanism, object encapsulation, and character encoding.",
+      "solutionMarkdown": "| Operational Dimension | HTTP (Hypertext Transfer Protocol) | SMTP (Simple Mail Transfer Protocol) |\n| :--- | :--- | :--- |\n| **1. Directional Mechanism** | Primarily a **pull protocol** — the client initiates requests to retrieve (pull) web objects from a server. | Primarily a **push protocol** — the sending mail client/server pushes email messages to a receiving mail server. |\n| **2. Object Encapsulation** | Encapsulates **each object separately** in its own HTTP response message (one resource per message). | Encapsulates **all message parts** (body text and attachments via MIME) into a **single multipart message**. |\n| **3. Character Encoding** | **No 7-bit ASCII restriction** on message bodies; directly transfers raw binary files (images, video, UTF-8) via `Content-Type`. | Requires message headers and bodies to be formatted in **7-bit ASCII** (binary attachments must be Base64/MIME-encoded into ASCII). |\n\n**Final Answer:** HTTP is a **pull** protocol sending **one object per response** without 7-bit ASCII body restrictions, whereas SMTP is a **push** protocol bundling all parts into a **single multipart message** encoded in **7-bit ASCII**.",
+      "commonMistakes": "Address the exact three requested dimensions from Kurose & Ross—pull vs push, single-object vs multipart encapsulation, and binary vs 7-bit ASCII encoding—rather than listing generic port numbers."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Application & Transport Layer Services",
+      "topic": "Transport Layer Services (TCP vs UDP)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Analyze the four transport-layer service dimensions required by network applications. Compare how TCP and UDP fulfill or fail to fulfill these requirements.",
+      "solutionMarkdown": "According to the Kurose & Ross application-requirement taxonomy, network applications evaluate transport protocols along **four service dimensions**:\n\n1. **Reliable Data Transfer:** Guarantees every byte sent arrives intact and without loss (critical for web, email, file transfer; tolerant apps like VoIP accept small loss).\n2. **Throughput:** Guarantees a minimum available sending/receiving bit rate (important for bandwidth-sensitive streaming vs. elastic transfers).\n3. **Timing:** Bounds maximum end-to-end packet delay/latency (essential for real-time interactive gaming, VoIP, and videoconferencing).\n4. **Security:** Provides confidentiality (encryption), data integrity, and endpoint authentication.\n\n### Comparison: TCP vs. UDP Fulfillment\n\n| Service Dimension | TCP | UDP |\n| :--- | :--- | :--- |\n| **Reliable Data Transfer** | **Fulfills** — provides connection-oriented, ordered, ACK/retransmission-backed reliable delivery. | **Fails** — provides best-effort unreliable datagrams (dropped packets are not retransmitted). |\n| **Throughput** | **Fails** — no minimum bandwidth guarantee (elastic best-effort, throttled by congestion control). | **Fails** — no bandwidth reservation or throughput guarantee. |\n| **Timing** | **Fails** — no delay bound; retransmissions and congestion control introduce variable latency. | **Fails** (no hard bound), though avoids handshake/retransmission stalls for real-time apps. |\n| **Security** | **Fails natively** — sends plaintext (must layer **TLS** over TCP for encryption/authentication). | **Fails natively** — sends plaintext (requires **DTLS** or app-layer encryption). |\n\n**Final Answer:** The four transport dimensions are **Reliability, Throughput, Timing, and Security**: **TCP** fulfills only reliable data transfer (with congestion control and TLS added separately for security), whereas **UDP** provides lightweight, connectionless best-effort service fulfilling none of the four guarantees natively.",
+      "commonMistakes": "Explicitly state that BOTH TCP and UDP lack native throughput, hard timing, and security guarantees—reliability is the sole native guarantee that separates TCP from UDP."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "driveId": "1cvLsBYtDGAp_aQei-XpzlrKsUN30FuVr",
+  "clusterId": "linear-algebra_c7",
+  "subjectSlug": "linear-algebra",
+  "subjectTitle": "Linear Algebra",
+  "courseTitle": "Linear Algebra (May 2025)",
+  "courseCode": "0707220101",
+  "examType": "Backlog",
+  "examDate": "2025-05-19",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Inverse via Elementary Operations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "For a given matrix $A = \\begin{bmatrix} 2 & 1 & -1 \\\\ 1 & -1 & 2 \\\\ -1 & 2 & -1 \\end{bmatrix}$, using elementary row-operations find the inverse of $A$.",
+      "solutionMarkdown": "### Step 1: Set up $[A \\mid I]$ and pivot at $(1, 1)$\n$$\\left[\\begin{array}{ccc|ccc} 2 & 1 & -1 & 1 & 0 & 0 \\\\ 1 & -1 & 2 & 0 & 1 & 0 \\\\ -1 & 2 & -1 & 0 & 0 & 1 \\end{array}\\right] \\xrightarrow{R_1 \\leftrightarrow R_2} \\left[\\begin{array}{ccc|ccc} 1 & -1 & 2 & 0 & 1 & 0 \\\\ 2 & 1 & -1 & 1 & 0 & 0 \\\\ -1 & 2 & -1 & 0 & 0 & 1 \\end{array}\\right]$$\n\n### Step 2: Eliminate below $(1, 1)$\nApply $R_2 \\leftarrow R_2 - 2R_1$ and $R_3 \\leftarrow R_3 + R_1$:\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & -1 & 2 & 0 & 1 & 0 \\\\ 0 & 3 & -5 & 1 & -2 & 0 \\\\ 0 & 1 & 1 & 0 & 1 & 1 \\end{array}\\right]$$\n\n### Step 3: Pivot at $(2, 2)$ and clear column 2\nSwap $R_2 \\leftrightarrow R_3$, then apply $R_3 \\leftarrow R_3 - 3R_2$ and $R_1 \\leftarrow R_1 + R_2$:\n$$\\xrightarrow{R_2 \\leftrightarrow R_3} \\left[\\begin{array}{ccc|ccc} 1 & -1 & 2 & 0 & 1 & 0 \\\\ 0 & 1 & 1 & 0 & 1 & 1 \\\\ 0 & 3 & -5 & 1 & -2 & 0 \\end{array}\\right] \\xrightarrow{\\substack{R_3 \\leftarrow R_3 - 3R_2 \\\\ R_1 \\leftarrow R_1 + R_2}} \\left[\\begin{array}{ccc|ccc} 1 & 0 & 3 & 0 & 2 & 1 \\\\ 0 & 1 & 1 & 0 & 1 & 1 \\\\ 0 & 0 & -8 & 1 & -5 & -3 \\end{array}\\right]$$\n\n### Step 4: Normalize Row 3 and clear column 3\nApply $R_3 \\leftarrow -\\frac{1}{8}R_3$, then $R_1 \\leftarrow R_1 - 3R_3$ and $R_2 \\leftarrow R_2 - R_3$:\n$$\\sim \\left[\\begin{array}{ccc|ccc} 1 & 0 & 0 & 3/8 & 1/8 & -1/8 \\\\ 0 & 1 & 0 & 1/8 & 3/8 & 5/8 \\\\ 0 & 0 & 1 & -1/8 & 5/8 & 3/8 \\end{array}\\right]$$\n\n**Final Answer:**\n$$A^{-1} = \\frac{1}{8}\\begin{bmatrix} 3 & 1 & -1 \\\\ 1 & 3 & 5 \\\\ -1 & 5 & 3 \\end{bmatrix}$$",
+      "commonMistakes": "Swap rows whenever a unit pivot $1$ is already available in column 1 or 2 to avoid fractions until the very last back-substitution step."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Matrix Rank & Echelon Form",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "By using the elementary column-operations determine the rank of the matrix $$M = \\begin{bmatrix} 1 & 2 & 3 & 4 \\\\ -1 & 1 & 2 & -1 \\\\ 1 & 0 & 1 & 1 \\\\ 1 & 1 & 0 & 1 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Eliminate Row 1 to the right of $(1, 1)$\nApply $C_2 \\leftarrow C_2 - 2C_1$, $C_3 \\leftarrow C_3 - 3C_1$, $C_4 \\leftarrow C_4 - 4C_1$:\n$$M \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ -1 & 3 & 5 & 3 \\\\ 1 & -2 & -2 & -3 \\\\ 1 & -1 & -3 & -3 \\end{bmatrix}$$\n\n### Step 2: Eliminate Row 2 to the right of $(2, 2)$\nApply $C_3 \\leftarrow 3C_3 - 5C_2$ and $C_4 \\leftarrow C_4 - C_2$:\n$$M \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ -1 & 3 & 0 & 0 \\\\ 1 & -2 & 4 & -1 \\\\ 1 & -1 & -4 & -2 \\end{bmatrix}$$\n\n### Step 3: Eliminate Row 3 in Column 4\nApply $C_4 \\leftarrow 4C_4 + C_3$:\n$$M \\sim \\begin{bmatrix} 1 & 0 & 0 & 0 \\\\ -1 & 3 & 0 & 0 \\\\ 1 & -2 & 4 & 0 \\\\ 1 & -1 & -4 & -12 \\end{bmatrix}$$\n\nThis lower-triangular column-echelon matrix has **4 non-zero columns** (all diagonal pivots $1, 3, 4, -12$ are non-zero).\n\n**Final Answer:** $\\operatorname{rank}(M) = 4$.",
+      "commonMistakes": "Use *only* column operations as explicitly instructed; scaling $C_3$ or $C_4$ by non-zero constants (e.g., $4C_4 + C_3$) keeps all arithmetic integer-only without changing the rank."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Consistency & Gauss Elimination",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Determine whether the system of the equations $2x - 3y + z = -2$, $x - y + 2z = 3$, $2x + y - 3z = -2$ is consistent or not. Find the solution of the system if it is consistent.",
+      "solutionMarkdown": "### Step 1: Form $[A \\mid B]$ and row-reduce\n$$[A \\mid B] = \\begin{bmatrix} 2 & -3 & 1 & \\big| & -2 \\\\ 1 & -1 & 2 & \\big| & 3 \\\\ 2 & 1 & -3 & \\big| & -2 \\end{bmatrix} \\xrightarrow{R_1 \\leftrightarrow R_2} \\begin{bmatrix} 1 & -1 & 2 & \\big| & 3 \\\\ 2 & -3 & 1 & \\big| & -2 \\\\ 2 & 1 & -3 & \\big| & -2 \\end{bmatrix}$$\nApply $R_2 \\leftarrow R_2 - 2R_1$ and $R_3 \\leftarrow R_3 - 2R_1$:\n$$\\sim \\begin{bmatrix} 1 & -1 & 2 & \\big| & 3 \\\\ 0 & -1 & -3 & \\big| & -8 \\\\ 0 & 3 & -7 & \\big| & -8 \\end{bmatrix}$$\nApply $R_3 \\leftarrow R_3 + 3R_2$:\n$$\\sim \\begin{bmatrix} 1 & -1 & 2 & \\big| & 3 \\\\ 0 & -1 & -3 & \\big| & -8 \\\\ 0 & 0 & -16 & \\big| & -32 \\end{bmatrix}$$\n\n### Step 2: Check consistency and solve by back-substitution\nSince $\\operatorname{rank}(A) = \\operatorname{rank}([A \\mid B]) = 3 = n$, the system is **consistent** with a **unique solution**:\n- From $R_3$: $-16z = -32 \\implies z = 2$\n- From $R_2$: $-y - 3(2) = -8 \\implies y = 2$\n- From $R_1$: $x - 2 + 2(2) = 3 \\implies x = 1$\n\n*(Check: $2(1)-3(2)+2 = -2$, $1-2+4 = 3$, $2(1)+2-6 = -2$.)*\n\n**Final Answer:** The system is **consistent** with the unique solution $x = 1,\\ y = 2,\\ z = 2$.",
+      "commonMistakes": "Do not jump straight to Cramer's rule without stating the rank condition for consistency if consistency is explicitly asked; Gauss elimination answers both consistency and the solution at once."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Subspaces of Vector Spaces",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Show that $W = \\{(x, y, z, t) : x + z + t = 0,\\ y + t = 0\\}$ is a subspace of $\\mathbb{R}^4$. Find the dimension and basis of $W$.",
+      "solutionMarkdown": "### Step 1: Verify the subspace axioms\n- **Zero vector:** $0 + 0 + 0 = 0$ and $0 + 0 = 0$, so $(0, 0, 0, 0) \\in W$.\n- **Closure:** Let $u = (x_1, y_1, z_1, t_1),\\ v = (x_2, y_2, z_2, t_2) \\in W$ and $\\alpha, \\beta \\in \\mathbb{R}$. Then $\\alpha u + \\beta v$ satisfies:\n  $$(\\alpha x_1 + \\beta x_2) + (\\alpha z_1 + \\beta z_2) + (\\alpha t_1 + \\beta t_2) = \\alpha(x_1 + z_1 + t_1) + \\beta(x_2 + z_2 + t_2) = 0$$\n  $$(\\alpha y_1 + \\beta y_2) + (\\alpha t_1 + \\beta t_2) = \\alpha(y_1 + t_1) + \\beta(y_2 + t_2) = 0$$\n  Hence $\\alpha u + \\beta v \\in W$, so $W$ is a **subspace** of $\\mathbb{R}^4$.\n\n### Step 2: Find a basis and dimension of $W$\nFrom the defining equations: $y = -t$ and $x = -z - t$, with $z, t \\in \\mathbb{R}$ as free parameters:\n$$(x, y, z, t) = (-z - t,\\ -t,\\ z,\\ t) = z(-1, 0, 1, 0) + t(-1, -1, 0, 1)$$\nCheck linear independence: $c_1(-1, 0, 1, 0) + c_2(-1, -1, 0, 1) = (0, 0, 0, 0) \\implies c_1 = 0$ (3rd coord) and $c_2 = 0$ (4th coord).\n\n**Final Answer:** $W$ is a subspace of $\\mathbb{R}^4$ with basis $\\{(-1, 0, 1, 0),\\ (-1, -1, 0, 1)\\}$ and $\\dim(W) = 2$.",
+      "commonMistakes": "Choose the free variables cleanly (here $z$ and $t$) so each basis vector has a $1$ in its corresponding free position and $0$ in the other."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Quadratic Forms & Canonical Reduction",
+      "topic": "Canonical Reduction (Orthogonal)",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Reduce the quadratic form $Q = 2x^2 + 2y^2 + 2z^2 - 2xy - 2yz - 2xz$ into canonical form through an orthogonal transformation.",
+      "solutionMarkdown": "### Step 1: Symmetric matrix $A$ and eigenvalues\n$$A = \\begin{bmatrix} 2 & -1 & -1 \\\\ -1 & 2 & -1 \\\\ -1 & -1 & 2 \\end{bmatrix}$$\nCompute $|A - \\lambda I| = 0$:\n$$\\begin{vmatrix} 2-\\lambda & -1 & -1 \\\\ -1 & 2-\\lambda & -1 \\\\ -1 & -1 & 2-\\lambda \\end{vmatrix} = 0$$\nApply $C_1 \\leftarrow C_1 + C_2 + C_3$:\n$$-\\lambda \\begin{vmatrix} 1 & -1 & -1 \\\\ 1 & 2-\\lambda & -1 \\\\ 1 & -1 & 2-\\lambda \\end{vmatrix} = -\\lambda \\begin{vmatrix} 1 & -1 & -1 \\\\ 0 & 3-\\lambda & 0 \\\\ 0 & 0 & 3-\\lambda \\end{vmatrix} = -\\lambda(3 - \\lambda)^2 = 0$$\nEigenvalues: $\\lambda_1 = 0$ ($\\text{AM} = 1$) and $\\lambda_2 = \\lambda_3 = 3$ ($\\text{AM} = 2$).\n\n### Step 2: Find pairwise orthogonal unit eigenvectors\n1. **For $\\lambda_1 = 0$:** $A X = 0 \\implies 2x - y - z = 0,\\ -x + 2y - z = 0 \\implies x = y = z$.\n   Normalized: $u_1 = \\frac{1}{\\sqrt{3}}\\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}$.\n2. **For $\\lambda = 3$:** $(A - 3I)X = 0$ gives the single equation $x + y + z = 0$.\n   - Choose $v_2 = (1, -1, 0)^T \\implies u_2 = \\frac{1}{\\sqrt{2}}\\begin{bmatrix} 1 \\\\ -1 \\\\ 0 \\end{bmatrix}$.\n   - Choose $v_3 = (a, b, c)^T$ satisfying $a + b + c = 0$ and $v_2 \\cdot v_3 = a - b = 0 \\implies a = b,\\ c = -2a$. Take $v_3 = (1, 1, -2)^T \\implies u_3 = \\frac{1}{\\sqrt{6}}\\begin{bmatrix} 1 \\\\ 1 \\\\ -2 \\end{bmatrix}$.\n\n### Step 3: Orthogonal matrix $P$ and canonical form\n$$P = \\begin{bmatrix} 1/\\sqrt{3} & 1/\\sqrt{2} & 1/\\sqrt{6} \\\\ 1/\\sqrt{3} & -1/\\sqrt{2} & 1/\\sqrt{6} \\\\ 1/\\sqrt{3} & 0 & -2/\\sqrt{6} \\end{bmatrix}$$\nUnder $X = PY$ ($P^T A P = \\operatorname{diag}(0, 3, 3)$):\n$$Q = 0 \\cdot y_1^2 + 3y_2^2 + 3y_3^2 = 3y_2^2 + 3y_3^2$$\n*(Rank $= 2$, Index $= 2$, Signature $= 2$, Positive semi-definite.)*\n\n**Final Answer:** Canonical form $= 3y_2^2 + 3y_3^2$ (with $0 y_1^2$ omitted) under orthogonal transformation $X = PY$ with $P = [u_1\\ u_2\\ u_3]$.",
+      "commonMistakes": "For the repeated eigenvalue $\\lambda = 3$, do not just pick $(1,-1,0)^T$ and $(1,0,-1)^T$—they are NOT orthogonal! Use $a - b = 0$ with $a + b + c = 0$ to get $(1, 1, -2)^T$."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 3: Eigenvalues, Eigenvectors & Diagonalization",
+      "topic": "Matrix Diagonalization & Modal Matrix",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Show that the matrix $A = \\begin{bmatrix} 3 & 1 & -1 \\\\ -2 & 1 & 2 \\\\ 0 & 1 & 2 \\end{bmatrix}$ is diagonalizable. Hence find $P$ such that $P^{-1}AP$ is a diagonal matrix. Then obtain the matrix $B = A^2 + 5A + 3I$.",
+      "solutionMarkdown": "### Step 1: Eigenvalues of $A$\n$$|A - \\lambda I| = \\begin{vmatrix} 3-\\lambda & 1 & -1 \\\\ -2 & 1-\\lambda & 2 \\\\ 0 & 1 & 2-\\lambda \\end{vmatrix} = 0$$\nExpanding along column 1:\n$$(3-\\lambda)\\big[(1-\\lambda)(2-\\lambda) - 2\\big] + 2\\big[(2-\\lambda) + 1\\big] = (3-\\lambda)(\\lambda^2 - 3\\lambda) + 2(3-\\lambda) = (3-\\lambda)(\\lambda^2 - 3\\lambda + 2) = 0$$\n$$(3-\\lambda)(\\lambda - 1)(\\lambda - 2) = 0 \\implies \\lambda_1 = 1,\\ \\lambda_2 = 2,\\ \\lambda_3 = 3$$\nSince $A$ has **3 distinct eigenvalues**, $A$ has 3 linearly independent eigenvectors and is **diagonalizable**.\n\n### Step 2: Find the modal matrix $P$\n1. **For $\\lambda_1 = 1$:** $(A - I)X = \\begin{bmatrix} 2 & 1 & -1 \\\\ -2 & 0 & 2 \\\\ 0 & 1 & 1 \\end{bmatrix} X = 0 \\implies x = z,\\ y = -z \\implies X_1 = \\begin{bmatrix} 1 \\\\ -1 \\\\ 1 \\end{bmatrix}$.\n2. **For $\\lambda_2 = 2$:** $(A - 2I)X = \\begin{bmatrix} 1 & 1 & -1 \\\\ -2 & -1 & 2 \\\\ 0 & 1 & 0 \\end{bmatrix} X = 0 \\implies y = 0,\\ x = z \\implies X_2 = \\begin{bmatrix} 1 \\\\ 0 \\\\ 1 \\end{bmatrix}$.\n3. **For $\\lambda_3 = 3$:** $(A - 3I)X = \\begin{bmatrix} 0 & 1 & -1 \\\\ -2 & -2 & 2 \\\\ 0 & 1 & -1 \\end{bmatrix} X = 0 \\implies y = z,\\ x = 0 \\implies X_3 = \\begin{bmatrix} 0 \\\\ 1 \\\\ 1 \\end{bmatrix}$.\n\nThus:\n$$P = \\begin{bmatrix} 1 & 1 & 0 \\\\ -1 & 0 & 1 \\\\ 1 & 1 & 1 \\end{bmatrix},\\qquad D = P^{-1}AP = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 3 \\end{bmatrix}$$\n\n### Step 3: Compute $B = A^2 + 5A + 3I$\nUsing direct matrix algebra (or $B = P(D^2 + 5D + 3I)P^{-1}$):\n- $A^2 = \\begin{bmatrix} 3 & 1 & -1 \\\\ -2 & 1 & 2 \\\\ 0 & 1 & 2 \\end{bmatrix}\\begin{bmatrix} 3 & 1 & -1 \\\\ -2 & 1 & 2 \\\\ 0 & 1 & 2 \\end{bmatrix} = \\begin{bmatrix} 7 & 3 & -3 \\\\ -8 & 1 & 8 \\\\ -2 & 3 & 6 \\end{bmatrix}$\n- $5A + 3I = \\begin{bmatrix} 18 & 5 & -5 \\\\ -10 & 8 & 10 \\\\ 0 & 5 & 13 \\end{bmatrix}$\nAdding them together:\n$$B = A^2 + 5A + 3I = \\begin{bmatrix} 25 & 8 & -8 \\\\ -18 & 9 & 18 \\\\ -2 & 8 & 19 \\end{bmatrix}$$\n*(Check via diagonalization: $P^{-1} = \\begin{bmatrix} -1 & -1 & 1 \\\\ 2 & 1 & -1 \\\\ -1 & 0 & 1 \\end{bmatrix}$, $D^2 + 5D + 3I = \\operatorname{diag}(9, 17, 27)$, and $P\\operatorname{diag}(9,17,27)P^{-1} = B$.)*\n\n**Final Answer:** $A$ is diagonalizable with $P = \\begin{bmatrix} 1 & 1 & 0 \\\\ -1 & 0 & 1 \\\\ 1 & 1 & 1 \\end{bmatrix}$, $P^{-1}AP = \\operatorname{diag}(1, 2, 3)$, and $B = \\begin{bmatrix} 25 & 8 & -8 \\\\ -18 & 9 & 18 \\\\ -2 & 8 & 19 \\end{bmatrix}$.",
+      "commonMistakes": "Notice you can cross-check $B = A^2 + 5A + 3I$ in two ways: direct matrix multiplication and $P\\operatorname{diag}(1^2+5+3,\\ 2^2+10+3,\\ 3^2+15+3)P^{-1}$."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO6",
+      "unit": "Unit 5: Linear Transformations",
+      "topic": "Matrix Representation of Linear Maps",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Let $T: \\mathbb{R}^3 \\to \\mathbb{R}^2$ be a linear transformation. Let $A = \\begin{bmatrix} 1 & 2 & 1 \\\\ 2 & -3 & -4 \\end{bmatrix}$ be the matrix representation of the linear transformation with respect to the ordered basis $B_1 = \\{(1, -1, 1),\\ (2, 3, -1),\\ (1, 1, -1)\\}$ in $\\mathbb{R}^3$ and $B_2 = \\{(1, 1),\\ (2, 3)\\}$ in $\\mathbb{R}^2$. Then, determine the linear transformation $T$.",
+      "solutionMarkdown": "### Step 1: Compute $T(v_1), T(v_2), T(v_3)$ on the domain basis $B_1$\nLet $v_1 = (1, -1, 1),\\ v_2 = (2, 3, -1),\\ v_3 = (1, 1, -1)$ and $w_1 = (1, 1),\\ w_2 = (2, 3)$.\nEach column of $A = \\begin{bmatrix} 1 & 2 & 1 \\\\ 2 & -3 & -4 \\end{bmatrix}$ gives the coordinates of $T(v_j)$ in basis $B_2$:\n- $T(v_1) = 1w_1 + 2w_2 = 1(1, 1) + 2(2, 3) = (5, 7)$\n- $T(v_2) = 2w_1 - 3w_2 = 2(1, 1) - 3(2, 3) = (-4, -7)$\n- $T(v_3) = 1w_1 - 4w_2 = 1(1, 1) - 4(2, 3) = (-7, -11)$\n\n### Step 2: Express $(x, y, z)$ as a linear combination of $v_1, v_2, v_3$\nWrite $(x, y, z) = c_1(1, -1, 1) + c_2(2, 3, -1) + c_3(1, 1, -1)$:\n$$\\begin{cases}\nc_1 + 2c_2 + c_3 = x \\\\\n-c_1 + 3c_2 + c_3 = y \\\\\nc_1 - c_2 - c_3 = z\n\\end{cases}$$\n- Add eq. 1 and eq. 3: $2c_1 + c_2 = x + z$.\n- Add eq. 2 and eq. 3: $2c_2 = y + z \\implies c_2 = \\frac{1}{2}y + \\frac{1}{2}z$.\n- Then $2c_1 = x + z - c_2 = x - \\frac{1}{2}y + \\frac{1}{2}z \\implies c_1 = \\frac{1}{2}x - \\frac{1}{4}y + \\frac{1}{4}z$.\n- Finally, $c_3 = x - c_1 - 2c_2 = \\frac{1}{2}x - \\frac{3}{4}y - \\frac{5}{4}z$.\n\n### Step 3: Compute $T(x, y, z) = c_1 T(v_1) + c_2 T(v_2) + c_3 T(v_3)$\n- **First component:**\n  $$5\\left(\\frac{x}{2} - \\frac{y}{4} + \\frac{z}{4}\\right) - 4\\left(\\frac{y}{2} + \\frac{z}{2}\\right) - 7\\left(\\frac{x}{2} - \\frac{3y}{4} - \\frac{5z}{4}\\right) = -x + 2y + 8z$$\n- **Second component:**\n  $$7\\left(\\frac{x}{2} - \\frac{y}{4} + \\frac{z}{4}\\right) - 7\\left(\\frac{y}{2} + \\frac{z}{2}\\right) - 11\\left(\\frac{x}{2} - \\frac{3y}{4} - \\frac{5z}{4}\\right) = -2x + 3y + 12z$$\n\n*(Alternatively via change of basis: $[T]_{\\text{std}} = B_2 A B_1^{-1} = \\begin{bmatrix} -1 & 2 & 8 \\\\ -2 & 3 & 12 \\end{bmatrix}$. Quick check: $T(1,-1,1) = (-1-2+8, -2-3+12) = (5,7)$.)*\n\n**Final Answer:** $T(x, y, z) = (-x + 2y + 8z,\\ -2x + 3y + 12z)$.",
+      "commonMistakes": "Remember that column $j$ of the matrix representation $A$ gives the coordinates of $T(v_j)$ in the *codomain basis* $B_2$, not the standard coordinates directly!"
+    }
+  ]
+}

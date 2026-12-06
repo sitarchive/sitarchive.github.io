@@ -1,0 +1,153 @@
+{
+  "driveId": "1_IGNv1OkDknf51Ez9iiUpJ_r_0eKWBji",
+  "clusterId": "software-engineering_c1",
+  "subjectSlug": "software-engineering",
+  "subjectTitle": "Software Engineering",
+  "courseTitle": "Software Engineering",
+  "courseCode": "0707210206",
+  "examType": "End-Sem",
+  "examDate": "2026-06-11",
+  "batch": "2025-29",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: SDLC & Software Process Models",
+      "topic": "SDLC Phases",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is SDLC? Explain its phases briefly.",
+      "solutionMarkdown": "**SDLC (Software Development Life Cycle)** is a structured, step-by-step engineering framework used to plan, build, verify, deploy, and maintain high-quality software within budget and schedule.\n\n### Key Phases of SDLC\n1. **Planning & Feasibility:** Define scope, cost, schedule, and technical/economic feasibility.\n2. **Requirement Analysis:** Gather and document functional and non-functional requirements in an SRS.\n3. **System & Software Design:** Define architecture, database schemas, interfaces, and module specs (HLD/LLD).\n4. **Implementation (Coding):** Translate design specifications into executable source code.\n5. **Testing:** Execute unit, integration, system, and acceptance tests to uncover defects.\n6. **Deployment & Maintenance:** Release to production and perform bug fixes, updates, and enhancements.\n\n**Final Answer:** SDLC is the end-to-end process spanning Planning, Requirements, Design, Implementation, Testing, Deployment, and Maintenance.",
+      "commonMistakes": "Do not omit the final Maintenance phase—maintenance typically consumes the largest share of total software lifecycle cost."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Requirements Engineering",
+      "topic": "Requirement Validation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain requirement validation.",
+      "solutionMarkdown": "**Requirement Validation** is the quality-assurance activity that verifies the documented requirements (SRS) accurately reflect what the customer actually needs—ensuring we are *\"building the right product\"* before design and coding begin.\n\n### Core Validation Checks & Techniques\n- **Checks:** Validity (aligned to user goals), Consistency (no contradictions), Completeness (no missing functions/constraints), Realism (feasible within budget/tech), and Verifiability (testable).\n- **Techniques:** Formal requirement reviews/walkthroughs, prototyping, test-case generation, and automated consistency checks.\n\n**Final Answer:** Requirement validation confirms that the SRS is complete, consistent, feasible, testable, and faithful to stakeholder needs using reviews, prototypes, and early test-case checks.",
+      "commonMistakes": "Avoid confusing requirement *verification* (format/standards check) with *validation* (checking the requirements truly satisfy stakeholder intent)."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Software Design & UML Modeling",
+      "topic": "Top-Down vs Bottom-Up Design",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between top-down and bottom-up design approaches.",
+      "solutionMarkdown": "| Feature | Top-Down Design | Bottom-Up Design |\n| :--- | :--- | :--- |\n| **Direction** | Breaks the high-level system into smaller submodules (decomposition) | Builds concrete low-level utility modules first and composes them upward |\n| **Starting Point** | Overall system architecture and main control flow | Reusable core components / data structures |\n| **Testing Helper** | Uses **stubs** to simulate unbuilt lower modules | Uses **drivers** to invoke low-level modules |\n| **Strength** | Clear alignment with top-level requirements | High component reusability and early low-level verification |\n\n**Final Answer:** Top-down design decomposes the overall system into submodules using stubs for testing, whereas bottom-up design composes reusable low-level components upward using test drivers.",
+      "commonMistakes": "Keep the testing helper terminology straight: top-down uses stubs (simulating callees), while bottom-up uses drivers (simulating callers)."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Software Testing Strategies",
+      "topic": "Unit vs Integration Testing",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between Unit Testing and Integration Testing.",
+      "solutionMarkdown": "| Dimension | Unit Testing | Integration Testing |\n| :--- | :--- | :--- |\n| **Scope** | Tests an individual function, method, or class in **isolation** | Tests **combined modules** interacting across interfaces and data flows |\n| **Defect Focus** | Logic errors, boundary bugs, exception handling inside one unit | Interface mismatches, API contract errors, data-format/timing bugs |\n| **Techniques / Helpers** | White-box/unit frameworks (`pytest`, `JUnit`) + mocks/stubs | Big-Bang, Top-Down (stubs), Bottom-Up (drivers), Sandwich |\n\n**Final Answer:** Unit testing validates single modules in isolation for internal logic bugs, whereas integration testing verifies interactions and interfaces across connected modules.",
+      "commonMistakes": "Explicitly state *what* each level catches: internal module logic (unit) vs. inter-module interface and contract defects (integration)."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Software Project Management & SQA",
+      "topic": "Software Project Management",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define software project management.",
+      "solutionMarkdown": "**Software Project Management (SPM)** is the discipline of planning, organizing, scheduling, estimating, staffing, monitoring, and controlling software engineering activities and risks so that a software product is delivered **on time, within budget, and meeting specified quality and scope requirements**.\n\nCore SPM activities include scope definition, effort/cost estimation, milestone scheduling (Gantt/PERT), team coordination, and risk management (RMMM).\n\n**Final Answer:** Software Project Management is the systematic planning, scheduling, resource/risk control, and tracking of software development to deliver quality software within budget and schedule.",
+      "commonMistakes": "Remember to include the core constraints (scope, time, cost, quality) and risk management in a crisp 2-mark definition."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: SDLC & Software Process Models",
+      "topic": "Process Model Comparison",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Compare Waterfall, Spiral, Agile, and V-Model process models with advantages and disadvantages.",
+      "solutionMarkdown": "### Comparative Overview of SDLC Process Models\n| Criteria | Waterfall Model | V-Model | Spiral Model | Agile Model |\n| :--- | :--- | :--- | :--- | :--- |\n| **Structure** | Linear, sequential phases; next phase starts after previous completes | Sequential V-shape pairing each dev phase with a corresponding test phase | Iterative spirals combining prototyping + explicit risk analysis | Short time-boxed iterations (sprints) delivering working increments |\n| **Flexibility to Change** | Very rigid; late changes are costly | Rigid; assumes stable early specs | Moderate; adapts across spiral loops | Very high; embraces changing requirements |\n| **Risk Handling** | Weak (risks found late in testing) | Moderate (early test planning catches spec defects) | **Strongest** (dedicated risk quadrant per cycle) | Good (frequent demos catch product mismatch early) |\n| **Advantages** | Simple to manage, clear milestones, thorough docs | Explicit Verification & Validation mapping; high defect prevention | Controls high-risk/uncertain tech; iterative prototypes | Rapid customer value, continuous feedback, high adaptability |\n| **Disadvantages** | Working software arrives very late; poor for evolving needs | Little agility for shifting scope; heavy documentation | Complex/costly risk expertise; overkill for small projects | Harder fixed-budget/time prediction; risk of weak docs if undisciplined |\n| **Best Fit** | Small projects with stable, well-understood specs | Safety-critical/regulated systems (medical, avionics) | Large, complex, high-risk R&D systems | Dynamic web/mobile/SaaS products with evolving user needs |\n\n**Final Answer:** Waterfall and V-Model suit stable or safety-critical requirements (with V-Model adding early test-phase pairing), Spiral excels for large high-risk systems via iterative risk analysis, and Agile maximizes adaptability and rapid delivery for evolving requirements.",
+      "commonMistakes": "Do not omit explicit advantages, disadvantages, and ideal use-cases for *all four* models."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Requirements Engineering",
+      "topic": "Requirement Engineering Process",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain Software Requirement Engineering process with suitable examples.",
+      "solutionMarkdown": "**Software Requirement Engineering (RE)** is the systematic process of discovering, analyzing, documenting, validating, and managing the services and constraints a software system must satisfy.\n\n### Phases of Requirement Engineering (Illustrated via an Online Banking App)\n1. **Feasibility Study:** Assesses technical, economic, and operational viability before heavy investment.\n   - *Example:* Checking whether existing core-banking APIs support real-time UPI/NEFT transfers within budget.\n2. **Requirement Elicitation (Discovery):** Collects stakeholder needs through interviews, workshops, questionnaires, observation, and prototyping.\n   - *Example:* Interviewing retail customers and compliance officers to gather fund-transfer and KYC needs.\n3. **Requirement Analysis & Negotiation:** Classifies requirements into **Functional** and **Non-Functional**, resolves conflicts, and sets priorities.\n   - *Example:* Balancing customer desire for 1-click transfers against security requirement for two-factor OTP.\n4. **Requirement Specification (SRS):** Documents agreed requirements unambiguously in an IEEE-standard Software Requirements Specification.\n   - *Example:* Functional spec for daily transfer cap (INR 1,00,000) and NFR spec (`99.9%` uptime, `< 2 s` response).\n5. **Requirement Validation:** Reviews, prototypes, and checks the SRS for completeness, consistency, and testability.\n   - *Example:* Reviewing wireframes and acceptance test cases with banking stakeholders.\n6. **Requirement Management:** Tracks versions, requirement traceability matrices (RTM), and impact of scope changes.\n   - *Example:* Logging a new regulatory tax-deduction rule through formal change control.\n\n**Final Answer:** The Requirements Engineering process progresses through Feasibility Study, Elicitation, Analysis/Negotiation, SRS Specification, Validation, and Change Management to transform stakeholder needs into verified, traceable engineering specifications.",
+      "commonMistakes": "Always illustrate each phase with concrete functional and non-functional examples rather than defining the stages purely abstractly."
+    },
+    {
+      "qNo": "8",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Software Design & UML Modeling",
+      "topic": "UML Diagrams & Importance",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain UML diagrams used in software engineering and discuss their importance in software design and development.",
+      "solutionMarkdown": "**UML (Unified Modeling Language)** is a standardized visual modeling notation used to specify, visualize, construct, and document software system architecture and behavior.\n\n### 1. Major Categories of UML Diagrams\n**A. Structural (Static) Diagrams:**\n- **Class Diagram:** Models classes, attributes, methods, and relationships (inheritance, association, composition)—serves as a blueprint for OOP implementation.\n- **Component & Deployment Diagrams:** Show modular software artifacts, dependencies, and mapping onto physical/cloud servers.\n\n**B. Behavioral (Dynamic) Diagrams:**\n- **Use Case Diagram:** Captures external actors and high-level system functionalities (scope & requirement alignment).\n- **Sequence Diagram:** Depicts time-ordered message exchanges between objects for a specific scenario.\n- **Activity Diagram:** Models workflows, branching decisions, and parallel business processes.\n- **State Machine Diagram:** Captures object states and event-driven transitions (e.g., Order: `Created -> Paid -> Shipped`).\n\n### 2. Importance in Design & Development\n- **Shared Visual Language:** Bridges communication across clients, architects, developers, and QA testers.\n- **Early Defect & Bottleneck Detection:** Exposes missing dependencies, circular coupling, or flawed workflows before coding.\n- **Maintainability & Onboarding:** Acts as living architectural documentation for future updates and new team members.\n- **Code & Test Generation:** Class and sequence diagrams map directly to OOP classes, API contracts, and integration test scenarios.\n\n**Final Answer:** UML provides complementary structural (Class, Component, Deployment) and behavioral (Use Case, Sequence, Activity, State) diagrams that standardize communication, expose design flaws early, and guide implementation and testing.",
+      "commonMistakes": "Organize UML diagrams into Structural vs. Behavioral categories rather than listing names randomly without stating what each models."
+    },
+    {
+      "qNo": "9",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Software Project Management & SQA",
+      "topic": "Test Case Design & SQA",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the process of test case design and discuss the importance of software quality assurance.",
+      "solutionMarkdown": "### 1. Process of Test Case Design\nA **test case** specifies inputs, preconditions, execution steps, and expected outputs to verify a requirement or uncover defects.\n1. **Analyze Requirements & Test Basis:** Review SRS, user stories, and risk areas to identify testable conditions.\n2. **Choose Test Design Techniques:**\n   - *Black-Box:* Equivalence Partitioning, Boundary Value Analysis (BVA), Decision Tables, State Transition.\n   - *White-Box:* Statement, Branch/Decision, and Path Coverage.\n3. **Define Test Case Specification:** Document Test ID, Preconditions, Test Data/Inputs, Execution Steps, and **Expected Output**.\n4. **Review & Traceability Mapping:** Link test cases to requirements (RTM) and execute/log Actual Output vs. Expected Output.\n\n### 2. Importance of Software Quality Assurance (SQA)\nWhile testing detects defects in the product, **SQA** is an umbrella *process-oriented* discipline ensuring that engineering standards, reviews, and audits prevent defects throughout the SDLC.\n- **Lower Maintenance Cost:** Catching defects in requirements/design via SQA reviews is exponentially cheaper than fixing post-release failures.\n- **Reliability & Safety:** Ensures compliance with functional, security, and regulatory standards.\n- **Customer Trust & Predictability:** Establishes repeatable processes, objective quality metrics, and consistent delivery.\n\n**Final Answer:** Test case design systematically derives input-output specifications from requirements using black-box and white-box techniques, while SQA establishes process-wide reviews, audits, and standards that prevent defects early and safeguard reliability and cost.",
+      "commonMistakes": "Distinguish SQA (process-wide defect prevention across the SDLC) from Testing/QC (product-focused defect detection) rather than equating the two."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "driveId": "1yRE5n1PR2DrHcTQICuL_aF00POVUKFUG",
+  "clusterId": "programming-in-c_c5",
+  "subjectSlug": "programming-in-c",
+  "subjectTitle": "Programming in C",
+  "courseTitle": "Programming in C",
+  "courseCode": "0707250105",
+  "examType": "End-Sem",
+  "examDate": "2025-12-26",
+  "batch": "2025-29",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Answer All Questions (5 questions x 3 marks)",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section - B",
+      "rule": "Answer All Questions (5 questions x 6 marks)",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Operators in C",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is an operator in C? Name any three types of operators with examples.",
+      "solutionMarkdown": "An **operator** in C is a symbol that specifies an operation to be performed on one or more operands (variables or constants) to produce a result.\n\n**Three Types of Operators in C:**\n1. **Arithmetic Operators (`+`, `-`, `*`, `/`, `%`):** Perform numeric calculations.\n   - Example: `int rem = 17 % 5;` gives `2`.\n2. **Relational Operators (`==`, `!=`, `>`, `<`, `>=`, `<=`):** Compare two values and return `1` (true) or `0` (false).\n   - Example: `5 > 3` evaluates to `1`.\n3. **Logical Operators (`&&`, `||`, `!`):** Combine or negate conditions.\n   - Example: `(x > 0) && (x < 10)` is `1` when `x` lies in $(0, 10)$.\n\n**Final Answer:** An operator is a symbol specifying an operation on operands; three major types are arithmetic (`+`, `%`), relational (`==`, `>`), and logical (`&&`, `||`, `!`).",
+      "commonMistakes": "Do not confuse assignment = with equality == or integer division / with modulo %."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "Standard String Functions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define a string in C? List the standard string functions in C.",
+      "solutionMarkdown": "A **string** in C is a one-dimensional array of `char` values terminated by the null character **`'\\0'`** (ASCII $0$), declared as `char str[] = \"Hello\";`.\n\n**Standard String Functions (declared in `<string.h>`):**\n| Function | Purpose |\n| :--- | :--- |\n| `strlen(s)` | Returns string length excluding `'\\0'` |\n| `strcpy(dest, src)` | Copies `src` into `dest` |\n| `strncpy(dest, src, n)` | Copies up to `n` characters safely |\n| `strcat(dest, src)` | Appends `src` onto the end of `dest` |\n| `strcmp(s1, s2)` | Compares `s1` and `s2` (`0` if equal) |\n| `strchr(s, ch)` / `strstr(s, sub)` | Searches for character / substring |\n\n**Final Answer:** A C string is a `'\\0'`-terminated `char` array manipulated using `<string.h>` functions such as `strlen()`, `strcpy()`, `strcat()`, `strcmp()`, and `strstr()`.",
+      "commonMistakes": "Always allocate 1 extra byte beyond the character count to hold the terminating '\\0'."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions & Recursion",
+      "topic": "Function Declaration, Definition & Call",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a function in C? How do you declare a function in C?",
+      "solutionMarkdown": "A **function** in C is a self-contained, named block of reusable code that performs a specific task, optionally accepts input arguments, and optionally returns a value to its caller.\n\n**How to Declare a Function (Function Prototype):**\nA function declaration specifies the **return type**, **function name**, and **parameter list** ending with a semicolon `;`, typically placed before `main()`:\n```c\nreturn_type function_name(param_type1 param1, param_type2 param2);\n```\n\n**Example:**\n```c\nint add(int a, int b);      // Function declaration (prototype)\nvoid greet(void);           // Function taking no parameters and returning nothing\n```\n\n**Final Answer:** A function is a named reusable code block; it is declared via a prototype `return_type name(parameter_types);` before its first call.",
+      "commonMistakes": "Do not omit the semicolon at the end of a function prototype, and ensure parameter types match the later definition."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Structures & Unions",
+      "topic": "Structures Fundamentals & Arrays",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "How do you define a structure in C? Give Example.",
+      "solutionMarkdown": "A **structure** is defined using the `struct` keyword followed by an optional tag name and a brace-enclosed list of heterogeneous member declarations, ending with a semicolon `;`.\n\n**Syntax:**\n```c\nstruct TagName {\n    data_type member1;\n    data_type member2;\n};\n```\n\n**Example:**\n```c\n#include <stdio.h>\n\nstruct Book {\n    int id;\n    char title[40];\n    float price;\n};\n\nint main(void) {\n    struct Book b1 = {101, \"LetUsC\", 399.50f};\n    printf(\"%d - %s (Rs. %.2f)\\n\", b1.id, b1.title, b1.price);\n    return 0;\n}\n```\n\n**Final Answer:** Define a structure with `struct Name { members... };` and access fields on variables of that type using the `.` operator.",
+      "commonMistakes": "Never forget the semicolon after the closing brace `};` of a struct definition."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Pointers & Dynamic Memory Allocation",
+      "topic": "Pointers, NULL & Void Pointers",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a pointer in C? What is a NULL pointer? What is a void pointer?",
+      "solutionMarkdown": "1. **Pointer:** A variable that stores the **memory address** of another variable of a specific type (declared as `int *p = &x;`).\n2. **NULL Pointer:** A pointer assigned the macro `NULL` (address `0` / invalid pointer constant), indicating that it currently points to **no valid object**. Always check `if (p != NULL)` before dereferencing.\n   ```c\n   int *p = NULL; // Safe empty pointer\n   ```\n3. **Void Pointer (`void *`):** A **generic pointer** that can hold the address of any data type (`int`, `float`, `struct`, etc.) without an explicit type. It **cannot** be dereferenced directly or used in pointer arithmetic without casting to a concrete pointer type first (e.g., `*(int *)vp`).\n   ```c\n   int x = 25;\n   void *vp = &x;\n   printf(\"%d\\n\", *(int *)vp); // Explicit cast before dereference\n   ```\n\n**Final Answer:** A pointer holds a memory address, a `NULL` pointer marks an unassigned/empty address, and a `void *` pointer is a type-generic pointer requiring an explicit cast before dereferencing.",
+      "commonMistakes": "Never dereference either a NULL pointer (segmentation fault) or an uncast void* pointer (compilation error)."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Looping Constructs",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Compare and contrast for, while, and do-while loops with examples.",
+      "solutionMarkdown": "Loops allow a block of code to execute repeatedly while a condition holds. C provides three loop constructs: **`for`**, **`while`**, and **`do-while`**.\n\n### 1. Comparison Table\n| Feature | `for` Loop | `while` Loop | `do-while` Loop |\n| :--- | :--- | :--- | :--- |\n| **Control Type** | Entry-controlled | Entry-controlled | **Exit-controlled** |\n| **Minimum Executions** | $0$ (if condition initially false) | $0$ (if condition initially false) | **$1$** (body runs before condition check) |\n| **Header Structure** | Initialization, condition, and update in one line | Condition only (init before, update inside body) | Condition at the bottom, ends with `;` |\n| **Best Used When** | Number of iterations is known in advance | Iteration count depends on an event/sentinel | Menu-driven or input-validation prompts needing $\\ge 1$ run |\n\n### 2. Syntax & Examples (Printing $1$ to $5$)\n\n**a) `for` loop:**\n```c\n// Syntax: for (initialization; condition; update) { body }\nfor (int i = 1; i <= 5; i++) {\n    printf(\"%d \", i);\n}\n// Output: 1 2 3 4 5\n```\n\n**b) `while` loop:**\n```c\n// Syntax: while (condition) { body }\nint i = 1;\nwhile (i <= 5) {\n    printf(\"%d \", i);\n    i++;\n}\n// Output: 1 2 3 4 5\n```\n\n**c) `do-while` loop (contrast when condition is initially false):**\n```c\n// Syntax: do { body } while (condition);\nint i = 10;\ndo {\n    printf(\"%d \", i); // Executes once even though 10 <= 5 is false\n    i++;\n} while (i <= 5);\n// Output: 10\n```\n\n**Final Answer:** `for` and `while` are entry-controlled loops ($0$ minimum iterations, ideal for fixed-count and condition-driven repetition respectively), whereas `do-while` is an exit-controlled loop guaranteed to execute at least once before testing its condition.",
+      "commonMistakes": "Highlight entry-controlled vs exit-controlled semantics and show a concrete false-condition contrast for do-while."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "1D Array Algorithms",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a C program to find the sum of elements in a one-dimensional array.",
+      "solutionMarkdown": "### Algorithm\n1. Read array size `n` and input $n$ integer elements into `arr[n]`.\n2. Initialize `sum = 0`.\n3. Loop `i = 0` to `n - 1`, adding `sum += arr[i]`.\n4. Print `sum`.\n\n### C Program\n```c\n#include <stdio.h>\n\nint main(void) {\n    int n;\n    printf(\"Enter number of elements (max 100): \");\n    if (scanf(\"%d\", &n) != 1 || n <= 0 || n > 100) {\n        printf(\"Invalid array size.\\n\");\n        return 1;\n    }\n\n    int arr[100];\n    long sum = 0;\n\n    printf(\"Enter %d integers: \", n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &arr[i]);\n        sum += arr[i];\n    }\n\n    printf(\"Sum of array elements = %ld\\n\", sum);\n    return 0;\n}\n```\n\n**Sample Trace (`arr = {5, 10, 15, 20}`):** `sum = 0 + 5 + 10 + 15 + 20 = 50`.\n\n**Final Answer:** Initialize `sum = 0` and accumulate `sum += arr[i]` over indices `0` to `n - 1` in $O(n)$ time.",
+      "commonMistakes": "Always initialize sum = 0 before the loop; an uninitialized accumulator starts with garbage and produces wrong totals."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Functions & Recursion",
+      "topic": "Call by Value vs Reference",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Compare call by value and call by reference with suitable examples.",
+      "solutionMarkdown": "### Comparison Table\n| Feature | Call by Value | Call by Reference (via Pointers in C) |\n| :--- | :--- | :--- |\n| **What Is Passed** | A **copy of the value** of the actual argument | The **memory address** (`&arg`) of the actual argument |\n| **Formal Parameter** | Normal variable (`int a`) | Pointer variable (`int *a`) |\n| **Effect on Caller** | Changes inside function **do not affect** caller's variables | Dereferencing (`*a`) **directly modifies** caller's variables |\n| **Memory Overhead** | Duplicates argument data (expensive for large structs) | Passes only a single pointer ($4$ or $8$ bytes) |\n| **Use Case** | Safe read-only computations | Swapping values or returning multiple results |\n\n### Example Program (Swapping Two Numbers)\n```c\n#include <stdio.h>\n\nvoid swapByValue(int a, int b) {\n    int temp = a; a = b; b = temp; // Modifies local copies only\n}\n\nvoid swapByRef(int *a, int *b) {\n    int temp = *a; *a = *b; *b = temp; // Modifies caller variables\n}\n\nint main(void) {\n    int x = 10, y = 20;\n\n    swapByValue(x, y);\n    printf(\"After call by value     : x=%d, y=%d\\n\", x, y); // x=10, y=20\n\n    swapByRef(&x, &y);\n    printf(\"After call by reference : x=%d, y=%d\\n\", x, y); // x=20, y=10\n    return 0;\n}\n```\n\n**Final Answer:** Call by value passes copies (leaving caller variables unchanged), whereas call by reference passes pointers (`&x`) so the callee can directly modify caller variables via dereferencing (`*a`).",
+      "commonMistakes": "In swapByRef, remember to swap *a and *b (the pointed values), not the local pointer addresses a and b themselves."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Structures & Unions",
+      "topic": "Nested Structures",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain nested structures with an example program.",
+      "solutionMarkdown": "A **nested structure** is a structure declared inside—or used as a member of—another structure. It models hierarchical real-world relationships cleanly (e.g., an `Employee` having a `Date` of joining or an `Address`).\n\n### Memory & Access Pattern\nOuter members use one dot (`emp.name`), while inner structure members chain dot operators (`emp.doj.day`, `emp.doj.month`, `emp.doj.year`).\n\n### C Program Demonstrating Nested Structure\n```c\n#include <stdio.h>\n\nstruct Date {\n    int day;\n    int month;\n    int year;\n};\n\nstruct Employee {\n    int empId;\n    char name[50];\n    struct Date doj; // Nested structure member\n};\n\nint main(void) {\n    struct Employee e;\n\n    printf(\"Enter Employee ID and Name: \");\n    scanf(\"%d %49s\", &e.empId, e.name);\n\n    printf(\"Enter Date of Joining (dd mm yyyy): \");\n    scanf(\"%d %d %d\", &e.doj.day, &e.doj.month, &e.doj.year);\n\n    printf(\"\\n--- Employee Details ---\\n\");\n    printf(\"ID   : %d\\n\", e.empId);\n    printf(\"Name : %s\\n\", e.name);\n    printf(\"DOJ  : %02d-%02d-%04d\\n\", e.doj.day, e.doj.month, e.doj.year);\n\n    return 0;\n}\n```\n\n**Final Answer:** Embedding `struct Date doj;` inside `struct Employee` forms a nested structure whose inner members are accessed by chaining the dot operator (`e.doj.day`).",
+      "commonMistakes": "Declare the inner structure above the outer structure so the compiler knows its full size before embedding it."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Pointers & Dynamic Memory Allocation",
+      "topic": "Pointer Arithmetic & Increment",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is the significance of pointers in C programming? Discuss its advantages and disadvantages. Write a program to demonstrate pointer arithmetic in C.",
+      "solutionMarkdown": "A **pointer** stores the memory address of another variable, giving C low-level memory control alongside high-level structured syntax.\n\n### Significance & Advantages\n1. **Call by Reference & Multiple Return Values:** Enables functions to modify caller variables and return multiple outputs.\n2. **Dynamic Memory Management:** Essential for `malloc()`, `calloc()`, `realloc()`, and `free()` on the heap.\n3. **Efficient Array/String & Data Structure Handling:** Enables linked lists, trees, graphs, and fast zero-copy array traversal.\n\n### Disadvantages\n1. **Risk of Segmentation Faults / Crashes:** Dereferencing `NULL`, wild, or dangling pointers causes undefined behavior.\n2. **Memory Leaks:** Forgetting `free()` on heap pointers wastes memory.\n3. **Harder Debugging & Readability:** Pointer aliasing and miscalculated offsets introduce subtle bugs.\n\n### C Program Demonstrating Pointer Arithmetic\nPointer arithmetic scales automatically by $\\text{sizeof}(*p)$:\n$$\\text{address}(p + k) = \\text{base} + k \\times \\text{sizeof}(\\text{type})$$\n\n```c\n#include <stdio.h>\n\nint main(void) {\n    int arr[4] = {10, 20, 30, 40};\n    int *p = arr;            // Points to arr[0]\n    int *q = &arr[3];        // Points to arr[3]\n\n    printf(\"p points to %d (addr %p)\\n\", *p, (void *)p);\n    p++;                     // Advances by sizeof(int) bytes to arr[1]\n    printf(\"After p++   : *p = %d (addr %p)\\n\", *p, (void *)p);\n\n    p += 2;                  // Advances 2 elements to arr[3]\n    printf(\"After p += 2: *p = %d\\n\", *p);\n\n    p--;                     // Steps back 1 element to arr[2]\n    printf(\"After p--   : *p = %d\\n\", *p);\n\n    printf(\"Element distance (q - arr) = %td\\n\", q - arr); // Output: 3\n    return 0;\n}\n```\n\n**Final Answer:** Pointers power call-by-reference, dynamic allocation, and linked data structures (with risks of dangling/wild access and leaks), and pointer arithmetic (`p++`, `p + k`, `q - p`) automatically scales in units of `sizeof(*p)`.",
+      "commonMistakes": "Remember only pointer +/- integer and pointer - pointer (within the same array) are valid; adding two pointers (p + q) is illegal in C."
+    }
+  ]
+}

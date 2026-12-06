@@ -1,0 +1,172 @@
+{
+  "driveId": "1zuUta0jb4R4cOtNluvSxjQlULekhc8Zy",
+  "clusterId": "beee_c7",
+  "subjectSlug": "beee",
+  "subjectTitle": "Basic Electrical & Electronics Engineering",
+  "courseTitle": "Basic Electrical and Electronics Engineering",
+  "courseCode": "0707240204",
+  "examType": "End-Sem",
+  "examDate": "2025-05-22",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section A",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 23
+    },
+    {
+      "name": "Section B",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 22
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "Circuit Elements Classification",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the difference between Bilateral and Unilateral Element with examples.",
+      "solutionMarkdown": "Comparison between **Bilateral** and **Unilateral** circuit elements:\n\n| Feature | Bilateral Element | Unilateral Element |\n| :--- | :--- | :--- |\n| **Definition** | Has the **same V-I relationship** for current flowing in either direction (voltage polarity reversal does not change impedance). | Has **different V-I characteristics** depending on the direction of current or polarity of voltage. |\n| **V-I Curve Symmetry** | Symmetric with respect to the origin. | Asymmetric with respect to the origin. |\n| **Examples** | Resistor ($R$), Inductor ($L$), Capacitor ($C$). | PN junction diode, Zener diode, BJT, SCR. |\n\n**Final Answer:** Bilateral elements (resistors, inductors, capacitors) conduct symmetrically in both directions, whereas unilateral elements (diodes, BJTs, SCRs) conduct asymmetrically depending on polarity.",
+      "commonMistakes": "Clearly tie the definition to current direction/voltage polarity symmetry and give standard examples ($R,L,C$ vs diode, BJT)."
+    },
+    {
+      "qNo": "2",
+      "part": "Section A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "AC Input Impedance Analysis",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Evaluate the expression $Z_{in}$ given $\\omega=10\\text{ rad/sec}$",
+      "solutionMarkdown": "We need to evaluate $Z_{\\text{in}}$ at $\\omega = 10\\text{ rad/s}$:\n\n```text\n          C1 = 0.5 mF   R1 = 80 Ω          L = 8 H\n  o---------||----------[\\/\\/\\/]-----+------UUUUUU------+\n                                     |                  |\n   Z_in                             === C2 = 1 mF      [ ] R2 = 200 Ω\n   --->                              |                  |\n  o----------------------------------+------------------+\n```\n\n**Step 1: Compute individual element impedances at $\\omega = 10\\text{ rad/s}$**\n- Series capacitor $C_1 = 0.5\\text{ mF} = 0.5 \\times 10^{-3}\\text{ F}$:\n  $$Z_{C1} = \\frac{1}{j\\omega C_1} = \\frac{-j}{10 \\times 0.5 \\times 10^{-3}} = \\frac{-j}{0.005} = -j200\\,\\Omega$$\n- Parallel capacitor $C_2 = 1\\text{ mF} = 10^{-3}\\text{ F}$:\n  $$Z_{C2} = \\frac{1}{j\\omega C_2} = \\frac{-j}{10 \\times 10^{-3}} = \\frac{-j}{0.01} = -j100\\,\\Omega$$\n- Inductor $L = 8\\text{ H}$:\n  $$Z_L = j\\omega L = j(10)(8) = j80\\,\\Omega$$\n\n**Step 2: Combine the right branch and parallel capacitor**\n- Right series branch: $Z_R = 200 + j80\\,\\Omega$\n- Parallel combination $Z_p = Z_{C2} \\parallel Z_R$:\n  $$Z_p = \\frac{(-j100)(200 + j80)}{-j100 + 200 + j80} = \\frac{8000 - j20000}{200 - j20} = \\frac{400 - j1000}{10 - j1}$$\n\nRationalize by multiplying numerator and denominator by $(10 + j1)$:\n$$Z_p = \\frac{(400 - j1000)(10 + j1)}{10^2 + 1^2} = \\frac{4000 + j400 - j10000 + 1000}{101} = \\frac{5000 - j9600}{101} \\approx 49.5050 - j95.0495\\,\\Omega$$\n\n**Step 3: Add the left series branch ($80 - j200\\,\\Omega$)**\n$$Z_{\\text{in}} = (80 - j200) + (49.5050 - j95.0495) = 129.5050 - j295.0495\\,\\Omega$$\n\nIn polar form:\n$$|Z_{\\text{in}}| = \\sqrt{129.5050^2 + (-295.0495)^2} \\approx 322.22\\,\\Omega, \\quad \\theta = \\tan^{-1}\\left(\\frac{-295.0495}{129.5050}\\right) \\approx -66.30^\\circ$$\n\n**Final Answer:** $Z_{\\text{in}} = 129.50 - j295.05\\,\\Omega$ (or $322.22\\angle -66.30^\\circ\\,\\Omega$).",
+      "commonMistakes": "Compute $Z_{C1} = -j200\\,\\Omega$ and $Z_{C2} = -j100\\,\\Omega$ carefully from $\\text{mF}$ ($10^{-3}\\text{ F}$) before forming the parallel combination."
+    },
+    {
+      "qNo": "3",
+      "part": "Section A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: DC & AC Circuit Analysis",
+      "topic": "DC Dependent Source Analysis",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Find $V_x$",
+      "solutionMarkdown": "Let us analyze the single-loop circuit shown below:\n\n```text\n           1 Ω          +  -\n     +---[\\/\\/\\/]-----( 2 Vx )-----+\n     |                             |\n   ( + )                        +  |\n15 V |                         Vx [ ] 5 Ω\n   ( - )                        -  |\n     |            2 Ω              |\n     +----------[\\/\\/\\/]-----------+\n```\n\n**Step 1: Define the loop current and relate it to $V_x$**\nLet $I$ be the clockwise current flowing around the single closed loop.\nSince $I$ enters the $+$ terminal of the $5\\,\\Omega$ resistor, Ohm's law gives:\n$$V_x = 5 I \\implies I = \\frac{V_x}{5}$$\n\n**Step 2: Apply Kirchhoff's Voltage Law (KVL) clockwise**\nStarting from the bottom-left corner and moving clockwise:\n- Rise across the $15\\text{ V}$ source: $+15\\text{ V}$\n- Drop across the $1\\,\\Omega$ resistor: $-1 I$\n- Drop across the dependent source ($+$ on left to $-$ on right): $-2 V_x$\n- Drop across the $5\\,\\Omega$ resistor: $-5 I$\n- Drop across the $2\\,\\Omega$ resistor: $-2 I$\n\n$$15 - 1 I - 2 V_x - 5 I - 2 I = 0$$\n$$15 - 8 I - 2 V_x = 0$$\n\n**Step 3: Substitute $I = \\frac{V_x}{5}$ and solve for $V_x$**\n$$15 - 8\\left(\\frac{V_x}{5}\\right) - 2 V_x = 0$$\n$$15 - 1.6 V_x - 2 V_x = 0$$\n$$15 = 3.6 V_x \\implies V_x = \\frac{15}{3.6} = \\frac{25}{6} \\approx 4.17\\text{ V}$$\n\n**Step 4: Verification**\nWith $I = \\frac{V_x}{5} = \\frac{5}{6}\\text{ A}$: $15 - 8\\left(\\frac{5}{6}\\right) - 2\\left(\\frac{25}{6}\\right) = 15 - \\frac{40}{6} - \\frac{50}{6} = 0\\text{ V}$.\n\n**Final Answer:** $V_x = \\frac{25}{6}\\text{ V} \\approx 4.17\\text{ V}$.",
+      "commonMistakes": "Express the loop current as $I = V_x/5$ first so the KVL equation reduces cleanly to a single variable $V_x$."
+    },
+    {
+      "qNo": "4",
+      "part": "Section A",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "topic": "DC Motor Principles",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What is a DC Motor? Explain the basic working principle of a DC Motor",
+      "solutionMarkdown": "**Definition:**\nA **DC Motor** is an electrical machine that converts **direct current (DC) electrical energy** into **mechanical rotational energy**.\n\n**Basic Working Principle:**\nIt operates on the **Lorentz force principle**: whenever a current-carrying conductor is placed in a magnetic field, it experiences a mechanical force:\n$$F = B I l \\sin\\theta$$\nThe direction of this force is given by **Fleming's Left-Hand Rule**.\n\n**Step-by-step Operation:**\n1. A DC supply feeds current through stationary **carbon brushes** into the rotating **split-ring commutator** and armature conductors.\n2. The field poles on the stator produce a constant magnetic field between the North and South poles.\n3. Conductors under the North pole carry current in one direction and experience a tangential force in one sense, while conductors under the South pole carry current in the opposite direction and experience a force in the opposite tangential sense, producing a continuous **electromagnetic torque** ($T \\propto \\Phi I_a$).\n4. Every half-revolution, the commutator reverses the current in each coil as it crosses the neutral axis, ensuring the force under each pole always acts in the same rotational direction.\n5. As the armature spins, a **back EMF** ($E_b = \\frac{\\Phi Z N P}{60 A}$) is induced, satisfying $V = E_b + I_a R_a$.\n\n**Final Answer:** A DC motor converts DC electrical energy to mechanical rotation via the Lorentz force ($F = BIl$, Fleming's Left-Hand Rule), using a commutator to maintain unidirectional torque.",
+      "commonMistakes": "Include Fleming's Left-Hand Rule, the torque force equation $F = BIl$, and commutator reversal every half-cycle."
+    },
+    {
+      "qNo": "5",
+      "part": "Section A",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "topic": "Induction Motor & RMF",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the main parts of a single-phase induction motor? What is the significance of the capacitor in a single-phase induction motor?",
+      "solutionMarkdown": "**Main Parts of a Single-Phase Induction Motor:**\n1. **Stator:** Laminated silicon-steel core slotted to house **two windings** displaced by $90^\\circ$ electrical:\n   - **Main (Running) Winding** (low resistance, high inductance)\n   - **Auxiliary (Starting) Winding** (high resistance, connected in series with a starting capacitor)\n2. **Squirrel-Cage Rotor:** Laminated cylindrical core with aluminum or copper rotor bars shorted at both ends by end rings.\n3. **Capacitor:** Connected in series with the auxiliary winding.\n4. **Centrifugal Switch:** (In capacitor-start motors) disconnects the auxiliary winding + capacitor at $\\sim 75\\text{–}80\\%$ of synchronous speed.\n5. **Frame, End Shields & Bearings:** Provide structural housing and rotor alignment.\n\n**Significance of the Capacitor:**\n- A single-phase AC winding by itself produces only a **pulsating magnetic field** (two equal oppositely rotating fields), which creates **zero starting torque** ($T_{\\text{start}} = 0$)—so the motor is not self-starting.\n- Placing a **capacitor** in series with the auxiliary winding causes the auxiliary winding current $I_a$ to **lead** the main winding current $I_m$ by nearly **$90^\\circ$ electrical**.\n- Two windings separated by $90^\\circ$ in space carrying currents $\\approx 90^\\circ$ apart in time create a **rotating magnetic field**, making the motor **self-starting with high starting torque** (and improving power factor and efficiency in permanent capacitor-run motors).\n\n**Final Answer:** Main parts are the stator (main + auxiliary windings), squirrel-cage rotor, capacitor, centrifugal switch (for capacitor-start), and frame/bearings; the capacitor creates a $\\sim 90^\\circ$ phase split between the two windings to produce a rotating magnetic field so the motor is self-starting with strong starting torque.",
+      "commonMistakes": "Explain why a single-phase winding alone has zero starting torque (pulsating field) and how the capacitor provides a $\\sim 90^\\circ$ phase split."
+    },
+    {
+      "qNo": "6",
+      "part": "Section A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Electrical Machines & Transformers",
+      "topic": "Transformer Principles & Numericals",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "A transformer has a primary voltage of $230\\text{ V}$ and a secondary voltage of $115\\text{ V}$. If the primary current is $5\\text{ A}$, calculate the secondary current assuming ideal conditions.",
+      "solutionMarkdown": "**Given:**\n- Primary voltage, $V_1 = 230\\text{ V}$\n- Secondary voltage, $V_2 = 115\\text{ V}$\n- Primary current, $I_1 = 5\\text{ A}$\n\n**Formula:**\nFor an ideal transformer (zero losses), input apparent power equals output apparent power:\n$$V_1 I_1 = V_2 I_2 \\implies \\frac{I_2}{I_1} = \\frac{V_1}{V_2}$$\n\n**Calculation:**\n$$I_2 = I_1 \\times \\frac{V_1}{V_2} = 5 \\times \\frac{230}{115} = 5 \\times 2 = 10\\text{ A}$$\n\n**Final Answer:** The secondary current is $I_2 = 10\\text{ A}$.",
+      "commonMistakes": "Remember current ratio is inverse to voltage ratio ($I_2/I_1 = V_1/V_2$): stepping voltage down by 2 steps current up by 2."
+    },
+    {
+      "qNo": "7",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "Rectifiers & AC Waveforms",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the working principle of a half-wave rectifier with the help of appropriate diagram and waveform. What is the difference between a half-wave and a full-wave rectifier?",
+      "solutionMarkdown": "**Working Principle of a Half-Wave Rectifier:**\nA half-wave rectifier uses a **single PN junction diode** to convert alternating current (AC) into pulsating direct current (DC) by allowing current to pass during only one half-cycle.\n\n**Circuit Diagram & Waveforms:**\n```text\n   AC Input     D1 (Diode)\n  o----+-------|>|-------+-----> (+)\n       |                 |\n      ~Vin              [RL]  V_out\n       |                 |\n  o----+-----------------+-----> (-)\n\n  Input Vin:    /\\      /\\        Output Vout:  /\\      /\\\n               /  \\    /  \\                    /  \\    /  \\\n                   \\  /    \\  /               -----    -----\n                    \\/      \\/\n```\n\n**Operation:**\n1. **Positive Half-Cycle:** The anode becomes positive with respect to the cathode, so diode $D_1$ is **forward biased** and conducts current through $R_L$, producing $v_{\\text{out}} \\approx v_{\\text{in}}$.\n2. **Negative Half-Cycle:** Polarity reverses, making $D_1$ **reverse biased** (open switch), so no current flows and $v_{\\text{out}} = 0$.\n\n**Differences between Half-Wave and Full-Wave Rectifiers:**\n\n| Feature | Half-Wave Rectifier | Full-Wave Rectifier |\n| :--- | :--- | :--- |\n| **Number of Diodes** | 1 | 2 (center-tapped) or 4 (bridge) |\n| **Conduction** | Positive (or negative) half-cycle only | Both half-cycles |\n| **Average DC Output ($V_{dc}$)** | $V_m / \\pi \\approx 0.318\\,V_m$ | $2V_m / \\pi \\approx 0.636\\,V_m$ |\n| **Max Efficiency ($\\eta$)** | $40.6\\%$ | $81.2\\%$ |\n| **Ripple Factor ($\\gamma$)** | $1.21$ | $0.482$ |\n| **Ripple Frequency** | $f_{\\text{in}}$ | $2 f_{\\text{in}}$ |\n\n**Final Answer:** A half-wave rectifier conducts only during one AC half-cycle via a single diode ($40.6\\%$ max efficiency, $\\gamma = 1.21$, $V_{dc} = V_m/\\pi$), whereas a full-wave rectifier rectifies both half-cycles ($81.2\\%$ max efficiency, $\\gamma = 0.482$, $V_{dc} = 2V_m/\\pi$).",
+      "commonMistakes": "Show both input and output waveforms aligned in time and list numerical efficiency and ripple factor comparisons."
+    },
+    {
+      "qNo": "8",
+      "part": "Section B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Semiconductor Diodes, Rectifiers & BJT",
+      "topic": "BJT Configurations & Parameters",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Why is a BJT called a \\\"current-controlled\\\" device? An NPN transistor has the following parameters: $\\beta=100$, $I_B=20\\,\\mu\\text{A}$. Find current $I_C$ and $I_E$",
+      "solutionMarkdown": "**Part 1: Why a BJT is Called a \"Current-Controlled\" Device**\nIn a Bipolar Junction Transistor (BJT) operating in the active region, the large output collector current ($I_C$) is directly controlled by the small input base current ($I_B$) according to:\n$$I_C = \\beta I_B$$\nBecause the output current depends directly on the input **base current** (unlike a MOSFET/FET, whose output drain current is controlled by input gate *voltage*), a BJT is classified as a **current-controlled device**.\n\n**Part 2: Numerical Calculation**\nGiven $\\beta = 100$ and $I_B = 20\\,\\mu\\text{A} = 0.02\\text{ mA}$:\n- **Collector current:**\n  $$I_C = \\beta I_B = 100 \\times 20\\,\\mu\\text{A} = 2000\\,\\mu\\text{A} = 2\\text{ mA}$$\n- **Emitter current:**\n  $$I_E = I_C + I_B = 2\\text{ mA} + 0.02\\text{ mA} = 2.02\\text{ mA}$$\n\n**Final Answer:** A BJT is current-controlled because $I_C = \\beta I_B$ is governed by base current $I_B$; here $I_C = 2\\text{ mA}$ and $I_E = 2.02\\text{ mA}$.",
+      "commonMistakes": "Answer the conceptual part ($I_C = \\beta I_B$ depends on base current) before substituting $\\beta = 100$ and $I_B = 20\\,\\mu\\text{A}$."
+    },
+    {
+      "qNo": "9",
+      "part": "Section B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Digital Logic & Number Systems",
+      "topic": "Number System Conversions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Convert the hexadecimal number 2F to binary, octal and decimal number system",
+      "solutionMarkdown": "Given hexadecimal number: $(2\\text{F})_{16}$.\n\n**1. Hexadecimal to Binary (convert each hex digit to 4 bits):**\n- $(2)_{16} = (0010)_2$, $(\\text{F})_{16} = (15)_{10} = (1111)_2$\n$$(2\\text{F})_{16} = (0010\\,1111)_2 = (101111)_2$$\n\n**2. Binary to Octal (group in 3 bits from right to left):**\n$$\\underbrace{101}_{5}\\;\\underbrace{111}_{7} \\implies (57)_8$$\n\n**3. Hexadecimal to Decimal:**\n$$(2\\text{F})_{16} = (2 \\times 16^1) + (15 \\times 16^0) = 32 + 15 = (47)_{10}$$\n\n**Final Answer:** $(2\\text{F})_{16} = (101111)_2 = (57)_8 = (47)_{10}$.",
+      "commonMistakes": "Convert hex to 4-bit binary first (`0010 1111`), then regroup into 3-bit chunks (`101 111`) for octal `(57)_8`."
+    },
+    {
+      "qNo": "10",
+      "part": "Section B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Digital Logic & Number Systems",
+      "topic": "Universal Gate Implementation",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are universal gate? Implement OR and AND gate using only NAND gates",
+      "solutionMarkdown": "**Universal Gates:**\n**NAND** and **NOR** gates are called **Universal Gates** because every basic logic gate (NOT, AND, OR) and any combinational Boolean function can be realized using only NAND gates or only NOR gates.\n\n**1. AND Gate using only NAND gates (2 NAND gates):**\n$$Y = \\overline{\\overline{A \\cdot B}} = A \\cdot B$$\n```text\n  A ----\\            \\\n         ) NAND o-----+---\\\n  B ----/             |    ) NAND o---- Y = A · B\n                      +---/\n```\n\n**2. OR Gate using only NAND gates (3 NAND gates):**\nBy De Morgan's Law, $A + B = \\overline{\\overline{A} \\cdot \\overline{B}}$.\n- Invert $A$ and $B$ separately with two NAND-as-NOT gates, then feed both outputs into a third NAND gate:\n```text\n  A ---+---\\\n       |    ) NAND o---\\\n       +---/            \\\n                         ) NAND o---- Y = A + B\n  B ---+---\\            /\n       |    ) NAND o---/\n       +---/\n```\n\n**Truth Table Verification:**\n\n| $A$ | $B$ | AND ($A\\cdot B$) | OR ($A+B$) |\n| :---: | :---: | :---: | :---: |\n| 0 | 0 | 0 | 0 |\n| 0 | 1 | 0 | 1 |\n| 1 | 0 | 0 | 1 |\n| 1 | 1 | 1 | 1 |\n\n**Final Answer:** NAND and NOR are universal gates; an AND gate uses 2 NAND gates ($Y = \\overline{\\overline{A\\cdot B}}$), and an OR gate uses 3 NAND gates ($Y = \\overline{\\overline{A}\\cdot\\overline{B}} = A+B$).",
+      "commonMistakes": "Do not confuse NAND-based OR (3 gates) with NAND-based AND (2 gates); verify both expressions using De Morgan's theorem."
+    }
+  ]
+}

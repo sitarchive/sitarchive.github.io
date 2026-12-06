@@ -1,0 +1,862 @@
+{
+  "slug": "programming-paradigms",
+  "title": "Programming Paradigms",
+  "branches": [
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210305",
+    "0707240305",
+    "T7512"
+  ],
+  "distinctPaperCount": 4,
+  "totalFileRefs": 6,
+  "observedFormats": [
+    10,
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "Programming Paradigms at SIT Hyderabad (Sem 3 CSE & CST) contrasts imperative/procedural, object-oriented (C++), logic (Prolog), and functional (LISP) paradigms, covering language design principles, data types and type checking, C++ classes/constructors, inheritance and polymorphism/operator overloading, and logic/functional execution models. Across the 4 papers, inheritance visibility, OOP classes/constructors, and Prolog logic modeling are tested most heavily.",
+  "units": [
+    {
+      "unit": "Unit 1: Programming Paradigms & Language Design",
+      "summary": "Covers imperative/procedural vs. OOP, logic, and functional paradigms, reasons for studying programming languages, and evaluation criteria (readability, orthogonality, reliability, portability, efficiency).",
+      "keyFormulas": [
+        "\\text{Procedural: Program} = \\text{Functions} + \\text{Separate Data};\\quad \\text{OOP: Objects} = \\text{Encapsulated State} + \\text{Methods}",
+        "\\text{Language Criteria: Readability, Writability, Orthogonality, Reliability, Cost/Portability}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Data Types, Type Checking & Structured Programming",
+      "summary": "Covers primitive vs. structured and derived data types, static vs. dynamic and strong vs. weak type checking, and procedural design principles (modularity, reusability, sequence, selection, iteration).",
+      "keyFormulas": [
+        "\\text{Structured Control Flow} = \\{\\text{Sequence},\\ \\text{Selection},\\ \\text{Iteration}\\}\\ \\text{(Single-Entry, Single-Exit)}",
+        "\\text{Static Checking: Compile-Time (C++, Java)};\\quad \\text{Dynamic Checking: Run-Time (LISP, Python)}"
+      ]
+    },
+    {
+      "unit": "Unit 3: C++ Classes, Objects & Constructors",
+      "summary": "Covers complete C++ program anatomy (headers, namespaces, classes, main, cin/cout), object instantiation, and constructors (default, parameterized, default-argument, copy).",
+      "keyFormulas": [
+        "\\text{Class Blueprint: }\\texttt{class Name \\{ private: ...; public: ...; \\};}",
+        "\\text{Constructor: Same name as class, no return type, runs automatically at instantiation}"
+      ]
+    },
+    {
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "summary": "Covers inheritance types and visibility rules (public/protected/private), function overloading rules, binary/unary/stream operator overloading, and runtime polymorphism via virtual functions and late binding.",
+      "keyFormulas": [
+        "\\text{Prefix: }\\texttt{T\\& operator++()}\\quad\\text{vs.}\\quad\\text{Postfix: }\\texttt{T operator++(int)}",
+        "\\text{Stream Overloads: }\\texttt{friend ostream\\& operator<<(ostream\\&, const T\\&)}",
+        "\\text{Late Binding} = \\text{Base Pointer/Reference} + \\texttt{virtual}\\text{ Method Override (vtable dispatch)}"
+      ]
+    },
+    {
+      "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+      "summary": "Covers Prolog knowledge bases (facts, rules, queries), unification (MGU), backward vs. forward chaining, and LISP functional programming (S-expressions, car/cdr/cons, defun, lambda, recursion).",
+      "keyFormulas": [
+        "\\text{Prolog Horn Rule: }\\texttt{Head :- Goal1, Goal2.}\\quad\\text{(Backward chaining + unification + backtracking)}",
+        "\\text{LISP Function Declaration: }\\texttt{(defun name (args) body)}\\quad\\text{over prefix S-expressions}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Inheritance Types & Visibility Specifiers (public / protected / private)",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Tested in c1 (Q4 & Q9), c2 (Q3 visibility table/diagram), and c4 (Q4 & Q9).",
+      "tier": "medium"
+    },
+    {
+      "concept": "OOP Fundamentals, Classes & Constructors in C++",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Tested in c1/c4 (Q1, Q3, Q8) and c3 (Q1, Q3, Q8 covering C++ program structure & classes).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Logic Programming in Prolog (Structure, Unification & Chaining)",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Tested in c1/c4 (Q5 unification, Q10 Prolog structure, Q11 forward/backward chaining) and c3 (Q10 logic programming model).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Data Types & Type Checking (Structured/Non-Structured & Derived Types)",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Tested in c1/c4 (Q2 structured vs non-structured) and c3 (Q2 derived types, Q7 type checking).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Paradigm Comparisons & Language Design Principles",
+      "seenInCount": 3,
+      "outOfDistinct": 4,
+      "notes": "Tested in c1/c4 (Q1 OOP vs procedural, Q6 good language traits, Q7 procedural design) and c3 (Q6 why study languages).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Polymorphism, Function Overloading & Operator Overloading in C++",
+      "seenInCount": 2,
+      "outOfDistinct": 4,
+      "notes": "Dominates c2 (5/6 questions: polymorphism, overloading rules, ++, virtual late binding, <</>>) and appears in c3 (Q4, Q9 Complex +).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Functional Programming in LISP (Elements & defun)",
+      "seenInCount": 1,
+      "outOfDistinct": 4,
+      "notes": "Tested twice in c3 (Q5 3M & Q11 5M) and explicitly listed under CO5 in the syllabus.",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "programming-paradigms_c1",
+      "representativeDriveId": "1ce51TmTHuCsYbx3afEiwVGiijMC7MZQP",
+      "driveIds": [
+        "1ce51TmTHuCsYbx3afEiwVGiijMC7MZQP"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "End-Sem",
+      "courseTitle": "Programming Paradigms",
+      "courseCode": "0707210305",
+      "examDate": "2025-11-27",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Answer all Questions (5 x 3M = 15M).",
+          "totalMarks": 15
+        },
+        {
+          "name": "Section - B",
+          "rule": "Answer all Questions (6 x 5M = 30M).",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Programming Paradigms & Language Design",
+          "topic": "Procedural vs Object-Oriented Programming",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between procedural programming and object-oriented programming in two points.",
+          "solutionMarkdown": "### Procedural Programming vs. Object-Oriented Programming (OOP)\n\n| Aspect | Procedural Programming | Object-Oriented Programming (OOP) |\n| :--- | :--- | :--- |\n| **Program Organization & Decomposition** | Follows a **top-down** approach organized around functions/procedures that operate on separate global or local data (e.g., C, Pascal). | Follows a **bottom-up** approach organized around **objects/classes** that bundle data members and member functions together (e.g., C++, Java). |\n| **Data Security & Encapsulation** | Data moves freely between functions with minimal access control, making shared state harder to protect. | Supports **encapsulation and data hiding** using access specifiers (`private`, `protected`, `public`), protecting internal state from unauthorized modification. |\n\n**Final Answer:** Procedural programming uses top-down function decomposition with separate data and weak data hiding, whereas OOP uses bottom-up object modeling that binds data and methods together with strong encapsulation via access specifiers.",
+          "commonMistakes": "Include concrete architectural differences (data/function coupling and encapsulation/approach direction) rather than listing only language names."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Data Types, Type Checking & Structured Programming",
+          "topic": "Structured vs Non-Structured Data Types",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between structured and non-structured data types.",
+          "solutionMarkdown": "### Structured vs. Non-Structured (Primitive) Data Types\n\n| Criterion | Non-Structured (Scalar / Primitive) Data Types | Structured (Composite) Data Types |\n| :--- | :--- | :--- |\n| **Definition** | Atomic, indivisible values holding a **single** data item with no internal component hierarchy. | Aggregates built by combining multiple primitive or composite elements into an organized layout. |\n| **Access & Operations** | Operated on directly as a single unit (`+`, `-`, `==`, etc.). | Elements are accessed via indexing, field selection, or pointers (`arr[i]`, `obj.field`). |\n| **Examples** | `int`, `float`, `double`, `char`, `bool` | Arrays, `struct`, `union`, `class`, strings, linked lists |\n\n**Final Answer:** Non-structured (scalar) data types store single atomic values (e.g., `int`, `char`), whereas structured (composite) data types organize multiple values into addressable collections or records (e.g., arrays, `struct`, `class`).",
+          "commonMistakes": "Do not confuse 'non-structured' with 'untyped'; primitive scalar types like `int` and `float` are strongly typed but contain no sub-components."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: C++ Classes, Objects & Constructors",
+          "topic": "Constructors in C++",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the purpose of a constructor in C++?",
+          "solutionMarkdown": "A **constructor** is a special member function of a C++ class whose name matches the class name and which has **no return type** (not even `void`). It is invoked automatically whenever an object of the class is created.\n\n### Key Purposes of a Constructor\n1. **Guaranteed Object Initialization:** Assigns valid initial values to `private` and `public` data members immediately upon object creation, preventing garbage/uninitialized state.\n2. **Resource Acquisition (RAII):** Allocates dynamic memory (`new`), opens file handles, or acquires locks safely when an object comes into scope.\n3. **Flexible Instantiation via Overloading:** Allows objects to be constructed in multiple ways (default, parameterized, or copy construction).\n\n```cpp\nclass Rectangle {\n    int width, height;\npublic:\n    Rectangle(int w, int h) : width(w), height(h) {} // Constructor initializes members\n};\n```\n\n**Final Answer:** The purpose of a constructor in C++ is to **automatically initialize an object's data members** and acquire required resources at the moment the object is instantiated.",
+          "commonMistakes": "Remember that constructors **cannot** have a return type (not even `void`) and are called automatically upon object creation, never via `obj.ClassName()`."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Inheritance and Access Specifiers",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define inheritance. Write Syntax of Base and Derived Class.",
+          "solutionMarkdown": "**Inheritance** is an object-oriented programming mechanism by which a new class (**Derived / Child Class**) acquires the properties (data members) and behaviors (member functions) of an existing class (**Base / Parent Class**), enabling code reusability and hierarchical specialization.\n\n### C++ Syntax of Base and Derived Class\n```cpp\n// Base Class\nclass Base {\nprotected:\n    int baseValue;\npublic:\n    void setBase(int v) { baseValue = v; }\n};\n\n// Derived Class syntax:\n// class <DerivedName> : <access_specifier> <BaseName>\nclass Derived : public Base {\nprivate:\n    int extraValue;\npublic:\n    void setExtra(int e) { extraValue = e; }\n};\n```\n*(Here `<access_specifier>` is `public`, `protected`, or `private`, defaulting to `private` if omitted in a `class`.)*\n\n**Final Answer:** Inheritance allows a derived class to reuse and extend members of a base class using `class Derived : <visibility> Base { ... };`.",
+          "commonMistakes": "Do not omit the visibility mode (`public`/`protected`/`private`) in `class Derived : public Base`; omitting it defaults to `private` inheritance in C++."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Unification in Logic Programming",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define unification. Explain with Example.",
+          "solutionMarkdown": "**Unification** is the pattern-matching algorithm used in logic programming (such as Prolog) to determine whether two terms can be made syntactically identical by finding a **substitution (variable binding)**, called the **Most General Unifier (MGU)**, for their variables.\n\n### Rules of Unification\n1. Two constants unify iff they are identical (`alice` unifies with `alice`, not `bob`).\n2. An unbound variable `X` unifies with any term `T` (binding `X = T`), and two unbound variables share bindings.\n3. Two compound structures unify iff they have the same functor name, same arity, and all corresponding arguments unify recursively.\n\n### Example in Prolog\nSuppose the knowledge base has fact `likes(john, mary).` and we query:\n```prolog\n?- likes(john, X).\n```\n- Functor `likes/2` matches `likes/2`.\n- Constant `john` matches `john`.\n- Variable `X` unifies with constant `mary`, producing substitution **`X = mary`**.\n\nSimilarly, unifying `point(X, 10)` with `point(5, Y)` succeeds with MGU **`{X = 5, Y = 10}`**, whereas `point(X, 10)` and `point(5, 20)` fails because $10 \\neq 20$.\n\n**Final Answer:** Unification finds variable substitutions (MGU) that make two logical terms identical; for instance, `likes(john, X)` unifies with `likes(john, mary)` by binding `X = mary`.",
+          "commonMistakes": "Unlike one-way assignment (`=`) in imperative languages, unification in Prolog is **bidirectional** (`point(X, 10) = point(5, Y)` binds both `X = 5` and `Y = 10`)."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Programming Paradigms & Language Design",
+          "topic": "Characteristics of a Good Programming Language",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss any five important characteristics of a good programming language with examples.",
+          "solutionMarkdown": "A well-designed programming language balances programmer productivity, correctness, and execution efficiency. Five core characteristics are:\n\n1. **Readability & Writability:**\n   Clean, expressive syntax lets developers write and understand code effortlessly.\n   - *Example:* Python's `for item in items:` and indentation blocks read nearly like pseudocode, unlike verbose boilerplate.\n\n2. **Simplicity & Orthogonality:**\n   A language should provide a small set of core constructs (simplicity) that combine freely without arbitrary exceptions (orthogonality).\n   - *Example:* In C/C++, pointers and structs combine orthogonally—you can create an array of structs, a pointer to a struct, or a pointer inside a struct uniformly.\n\n3. **Reliability (Type Checking & Exception Handling):**\n   Strong compile-time or runtime type checking and structured exception handling catch errors early before runtime failure.\n   - *Example:* Java and C++ check type compatibility at compile time and provide `try / catch` blocks to handle runtime faults safely.\n\n4. **Portability (Machine Independence):**\n   Programs should execute across diverse hardware and OS platforms with minimal or no changes.\n   - *Example:* Java bytecode runs on any machine hosting a JVM (\"Write Once, Run Anywhere\"), and standard C++ code compiles across Linux, macOS, and Windows.\n\n5. **Efficiency & Abstraction Support:**\n   A good language supports procedural/data abstraction (functions, classes, modules) while compiling/executing with low memory and CPU overhead.\n   - *Example:* C++ templates and zero-overhead abstractions deliver high-level generic code (like `std::vector`) at near-hardware speed.\n\n**Final Answer:** Five key characteristics of a good programming language are **Readability/Writability**, **Simplicity & Orthogonality**, **Reliability**, **Portability**, and **Efficiency/Abstraction**, exemplified by Python, C++, and Java.",
+          "commonMistakes": "Support each characteristic with a concrete language feature or example rather than giving one-word definitions."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Data Types, Type Checking & Structured Programming",
+          "topic": "Procedural Design Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain procedural design principles such as modularity, reusability, sequence-selection-iteration with examples.",
+          "solutionMarkdown": "**Structured / Procedural Programming** organizes software around clear control flow and cohesive functional blocks instead of unstructured `goto` jumps (Böhm–Jacopini theorem).\n\n### 1. Modularity\nBreaking a large system into small, independent, single-purpose functions or modules with well-defined interfaces.\n- *Benefit:* Easier debugging, testing, and parallel development.\n```c\ndouble computeAverage(int arr[], int n); // Independent module\n```\n\n### 2. Reusability\nWriting parameterized functions so the same tested logic can be invoked across multiple call sites or programs without duplicating code.\n```c\nint maxOfTwo(int a, int b) { return (a > b) ? a : b; }\n// Reused across inputs without rewriting conditional logic\n```\n\n### 3. Three Fundamental Control Structures\nEvery computable algorithm can be built from three single-entry, single-exit control constructs:\n\n1. **Sequence:** Statements execute linearly in written order.\n   ```c\n   int x = 5;\n   int y = x * 2;\n   ```\n2. **Selection (Branching):** Chooses one execution path based on a boolean condition (`if-else`, `switch`).\n   ```c\n   if (marks >= 40) printf(\"Pass\");\n   else printf(\"Fail\");\n   ```\n3. **Iteration (Looping):** Repeats a block while a condition holds (`for`, `while`, `do-while`).\n   ```c\n   int sum = 0;\n   for (int i = 1; i <= 5; i++) sum += i;\n   ```\n\n**Final Answer:** Procedural design relies on **modularity** (decomposition into cohesive functions), **reusability** (parameterized functions), and the three structured control primitives—**sequence**, **selection**, and **iteration**—with single-entry, single-exit control flow.",
+          "commonMistakes": "Make sure to cover **all five** named elements in the prompt—modularity, reusability, sequence, selection, and iteration—each with a short example."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: C++ Classes, Objects & Constructors",
+          "topic": "Constructors in C++",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are constructors? Explain default, parameterized and constructor with default arguments with suitable examples.",
+          "solutionMarkdown": "A **constructor** is a special member function in C++ with the same name as its class and no return type, executed automatically when an object is instantiated to initialize its state.\n\n### 1. Default Constructor\nTakes **no arguments** (either compiler-generated or user-defined) and initializes members to baseline values.\n\n### 2. Parameterized Constructor\nAccepts **arguments** at object creation so each instance can receive distinct initial values.\n\n### 3. Constructor with Default Arguments\nA parameterized constructor whose parameters specify default values; it acts as both a default constructor and a parameterized constructor when called with fewer arguments. *(Avoid defining both a 0-arg default constructor and a constructor where all parameters have defaults, as `Obj a;` becomes ambiguous!)*\n\n### Complete C++ Examples\n```cpp\n#include <iostream>\nusing namespace std;\n\n// Example 1: Separate Default + Parameterized Constructors\nclass Box {\n    int length, breadth;\npublic:\n    Box() {                         // Default constructor\n        length = 1; breadth = 1;\n    }\n    Box(int l, int b) {             // Parameterized constructor\n        length = l; breadth = b;\n    }\n    void show() const { cout << length << \" x \" << breadth << endl; }\n};\n\n// Example 2: Constructor with Default Arguments\nclass Point {\n    int x, y;\npublic:\n    Point(int a = 0, int b = 0) : x(a), y(b) {} // Default arguments\n    void show() const { cout << \"(\" << x << \", \" << y << \")\" << endl; }\n};\n\nint main() {\n    Box b1;          // Calls default constructor -> 1 x 1\n    Box b2(5, 3);    // Calls parameterized constructor -> 5 x 3\n    Point p1;        // Uses defaults -> (0, 0)\n    Point p2(7);     // Uses a=7, default b=0 -> (7, 0)\n    Point p3(7, 9);  // Uses both arguments -> (7, 9)\n    b1.show(); b2.show(); p1.show(); p2.show(); p3.show();\n    return 0;\n}\n```\n\n**Final Answer:** Constructors initialize objects on creation; **default constructors** take no parameters, **parameterized constructors** accept caller values, and **constructors with default arguments** provide fallback parameter values in a single definition.",
+          "commonMistakes": "Never define both `ClassName()` and `ClassName(int x = 0)` inside the **same** class—creating `ClassName obj;` causes an ambiguous overload compilation error."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Inheritance and Access Specifiers",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain inheritance with its types. Describe access of private, protected and public data in derived classes.",
+          "solutionMarkdown": "**Inheritance** allows a derived class to acquire data members and member functions from one or more base classes, promoting extensibility and code reuse.\n\n### 1. Types of Inheritance in C++\n1. **Single Inheritance:** One derived class inherits from one base class ($A \\to B$).\n2. **Multiple Inheritance:** One derived class inherits from two or more base classes ($A, B \\to C$).\n3. **Multilevel Inheritance:** A class derives from another derived class in a chain ($A \\to B \\to C$).\n4. **Hierarchical Inheritance:** Multiple derived classes inherit from one shared base class ($A \\to B,\\ A \\to C$).\n5. **Hybrid Inheritance:** Combination of two or more types above (often solved with `virtual` base classes to avoid the diamond ambiguity).\n\n```cpp\nclass Animal { public: void eat() {} };\nclass Dog : public Animal { public: void bark() {} }; // Single inheritance\n```\n\n### 2. Member Visibility in Derived Classes\n\n| Base Class Member | `public` Inheritance | `protected` Inheritance | `private` Inheritance |\n| :--- | :--- | :--- | :--- |\n| **`public`** | Remains `public` in Derived | Becomes `protected` in Derived | Becomes `private` in Derived |\n| **`protected`** | Remains `protected` in Derived | Becomes `protected` in Derived | Becomes `private` in Derived |\n| **`private`** | **Not directly accessible** in Derived | **Not directly accessible** in Derived | **Not directly accessible** in Derived |\n\n*(Base `private` members are inherited in memory layout but remain inaccessible directly inside Derived; Derived can access them only via `public`/`protected` base methods.)*\n\n**Final Answer:** C++ supports five inheritance forms (**Single, Multiple, Multilevel, Hierarchical, Hybrid**); `public`, `protected`, and `private` inheritance restrict inherited `public`/`protected` base members accordingly while `private` base members are never directly accessible in derived classes.",
+          "commonMistakes": "Never write that `private` base members become `private` and accessible in the derived class—base `private` members are **never** directly accessible from derived class methods."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Prolog Program Structure & Execution Model",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe Prolog program structure.",
+          "solutionMarkdown": "A **Prolog (Programming in Logic)** program is declarative: instead of specifying step-by-step control flow, it defines a **Knowledge Base (KB)** of relations and answers **queries** using unification and resolution. Every clause ends with a period (`.`).\n\n### Core Structural Components of a Prolog Program\n\n1. **Facts (Unconditional Assertions):**\n   Declare relationships or properties that are unconditionally true.\n   ```prolog\n   parent(john, mary).\n   parent(mary, alice).\n   ```\n\n2. **Rules (Conditional Clauses / Horn Clauses):**\n   Define relations that hold if their body subgoals succeed (`:-` is read as \"if\", `,` as logical AND, `;` as logical OR).\n   ```prolog\n   grandparent(X, Z) :- parent(X, Y), parent(Y, Z).\n   ```\n\n3. **Variables, Constants & Functors:**\n   - **Atoms/Constants** start with lowercase letters (`john`, `mary`).\n   - **Variables** start with uppercase letters or `_` (`X`, `Y`, `_`).\n   - **Predicates** are identified by `name/arity` (e.g., `parent/2`).\n\n4. **Queries (Goals):**\n   Questions posed to the Prolog interpreter after loading the KB; Prolog searches top-to-bottom and left-to-right with backtracking to find all satisfying bindings.\n   ```prolog\n   ?- grandparent(john, Who).\n   Who = alice.\n   ```\n\n**Final Answer:** A Prolog program consists of a **knowledge base** of **facts** (unconditional truths) and **rules** (`Head :- Body.`) written using atoms and uppercase variables, which an inference engine resolves against **queries** (`?- Goal.`).",
+          "commonMistakes": "Remember Prolog naming conventions: **variables** must start with an uppercase letter (or `_`), whereas **atoms/predicates** start with lowercase, and every clause must end with `.`."
+        },
+        {
+          "qNo": "11",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Forward and Backward Chaining",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain search structures in logic programming using backward chaining and forward chaining.",
+          "solutionMarkdown": "Inference engines in logic programming and rule-based systems search for derivations using two complementary strategies: **Forward Chaining** (data-driven) and **Backward Chaining** (goal-driven).\n\n### 1. Forward Chaining (Data-Driven Search)\n- **Direction:** Starts from **known facts** in working memory and repeatedly applies rules whose antecedents (`IF` conditions) match, asserting new derived facts until the target goal is reached or no new facts apply.\n- **Analogy:** Bottom-up breadth/depth expansion from premises to conclusions.\n- **Example:**\n  - Rules: `R1: rain -> wet_ground`, `R2: wet_ground -> slippery`.\n  - Fact: `rain`.\n  - Trace: `rain` triggers `R1` $\\implies$ derives `wet_ground` $\\implies$ triggers `R2` $\\implies$ derives `slippery`.\n\n### 2. Backward Chaining (Goal-Driven Search — Used by Prolog)\n- **Direction:** Starts from a **target query/goal** and works backward to find rules whose consequent (`Head`) unifies with the goal, recursively proving each subgoal in the body until known facts satisfy every subgoal (or backtracking if a branch fails).\n- **Analogy:** Top-down depth-first search (SLD resolution in Prolog).\n- **Example:**\n  - Query: `?- slippery.`\n  - Matches head of `R2` $\\implies$ creates subgoal `wet_ground` $\\implies$ matches head of `R1` $\\implies$ creates subgoal `rain` $\\implies$ matches fact `rain.` $\\implies$ returns `true`.\n\n### Comparison Table\n\n| Feature | Forward Chaining | Backward Chaining |\n| :--- | :--- | :--- |\n| **Starting Point** | Known facts | Target query / goal |\n| **Control Strategy** | Data-driven (bottom-up) | Goal-driven (top-down, DFS + backtracking) |\n| **Search Scope** | May derive many irrelevant facts | Focuses only on rules relevant to the goal |\n| **Best Used For** | Monitoring, planning, reaction systems | Diagnostic queries, theorem proving, **Prolog** |\n\n**Final Answer:** **Forward chaining** works data-driven from known facts to conclusions, whereas **backward chaining** (Prolog's strategy) works goal-driven from the query backward to matching facts using depth-first backtracking.",
+          "commonMistakes": "Do not swap the two directions: **Forward** = Facts $\\to$ Goal (bottom-up), **Backward** = Goal $\\to$ Facts (top-down, used by Prolog)."
+        }
+      ]
+    },
+    {
+      "clusterId": "programming-paradigms_c2",
+      "representativeDriveId": "1LUE4gNr2W_n96N1J-ClMXaYnCtRevqp-",
+      "driveIds": [
+        "1LUE4gNr2W_n96N1J-ClMXaYnCtRevqp-",
+        "1a1wx06JIV2jcVswXP1hPfqPqN8fVBTfA"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Programming Paradigms",
+      "courseCode": "T7512",
+      "examDate": "2025-10-10",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "Answer any Five Questions (printed Max Marks: 10; question table lists 5 marks each for Q1, Q2, Q4, Q5, Q6 with Q3 marks cell blank, inferred as 5 — total 25 across any 5 scaled to 10).",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Polymorphism and Virtual Functions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Define polymorphism. Explain the types of polymorphism in C++ with suitable examples.",
+          "solutionMarkdown": "**Polymorphism** (\"many forms\") is an OOP capability allowing a single interface (function name, operator, or base-class pointer) to behave differently depending on the operand types or the runtime object type.\n\n### Types of Polymorphism in C++\n\n1. **Compile-Time (Static) Polymorphism** — Resolved at compile time (**Early Binding**):\n   - **Function Overloading:** Multiple functions in the same scope share a name with different parameter lists.\n     ```cpp\n     int add(int a, int b) { return a + b; }\n     double add(double a, double b) { return a + b; }\n     ```\n   - **Operator Overloading:** Redefining built-in operators (`+`, `<<`, `++`) for user-defined classes.\n\n2. **Runtime (Dynamic) Polymorphism** — Resolved at runtime (**Late Binding**) via **`virtual` functions** and base-class pointers/references:\n   ```cpp\n   #include <iostream>\n   using namespace std;\n\n   class Shape {\n   public:\n       virtual void draw() const { cout << \"Drawing Shape\\n\"; }\n       virtual ~Shape() = default;\n   };\n   class Circle : public Shape {\n   public:\n       void draw() const override { cout << \"Drawing Circle\\n\"; }\n   };\n\n   int main() {\n       Shape* ptr = new Circle();\n       ptr->draw(); // Runtime dispatch -> prints \"Drawing Circle\"\n       delete ptr;\n   }\n   ```\n\n**Final Answer:** Polymorphism lets one interface take multiple forms, categorized in C++ into **Compile-Time Polymorphism** (function & operator overloading) and **Runtime Polymorphism** (`virtual` function overriding via base pointers/references).",
+          "commonMistakes": "Function overriding **without** the `virtual` keyword performs static early binding on the pointer type, not true runtime polymorphism."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Function Overloading Rules",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "State the rules for function overloading in C++. Write an example showing overloading of member functions with different argument lists.",
+          "solutionMarkdown": "**Function overloading** lets multiple functions in the same scope share the same name provided the compiler can unambiguously distinguish each call from its argument list.\n\n### Rules for Function Overloading in C++\n1. **Different Number of Parameters:** e.g., `area(int)` vs. `area(int, int)`.\n2. **Different Parameter Types:** e.g., `print(int)` vs. `print(double)`.\n3. **Different Order of Parameter Types:** e.g., `fun(int, double)` vs. `fun(double, int)`.\n4. **Return Type Alone Cannot Overload:** Two functions differing *only* in return type (e.g., `int f(int)` and `double f(int)`) cause a compile error.\n5. **Default Arguments Must Not Create Ambiguity:** Calling `f(5)` when both `f(int)` and `f(int, int=0)` exist is ambiguous.\n6. **Top-level `const` on Value Parameters Is Ignored:** `void f(int)` and `void f(const int)` are identical signatures, though `const` on pointers/references (`const int&` vs `int&`) and `const` member qualifiers can overload.\n\n### Example: Overloading Member Functions\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Calculator {\npublic:\n    int multiply(int a, int b) {\n        return a * b;\n    }\n    int multiply(int a, int b, int c) {       // Different number of args\n        return a * b * c;\n    }\n    double multiply(double a, double b) {     // Different parameter types\n        return a * b;\n    }\n};\n\nint main() {\n    Calculator calc;\n    cout << calc.multiply(3, 4) << \"\\n\";        // 12\n    cout << calc.multiply(2, 3, 4) << \"\\n\";     // 24\n    cout << calc.multiply(2.5, 4.0) << \"\\n\";    // 10\n    return 0;\n}\n```\n\n**Final Answer:** Overloaded functions must differ in parameter **count, types, or order** (never return type alone), as demonstrated by `Calculator::multiply` overloaded for 2 ints, 3 ints, and 2 doubles.",
+          "commonMistakes": "Do not claim functions can be overloaded by changing only the **return type**—C++ overload resolution ignores return types."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Inheritance and Access Specifiers",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Discuss how public, private, and protected inheritance affect the visibility of data members. Use a suitable table or diagram to explain.",
+          "solutionMarkdown": "In C++, the **mode of inheritance** (`public`, `protected`, or `private`) controls the maximum visibility that inherited base class members retain inside the derived class and to outside callers.\n\n### Visibility Rules Table\n\n| Member Access in `Base` | `class Derived : public Base` | `class Derived : protected Base` | `class Derived : private Base` |\n| :--- | :--- | :--- | :--- |\n| **`public`** | **`public`** (accessible everywhere) | **`protected`** (Derived & its subclasses only) | **`private`** (Derived only) |\n| **`protected`** | **`protected`** (Derived & its subclasses only) | **`protected`** (Derived & its subclasses only) | **`private`** (Derived only) |\n| **`private`** | **Inaccessible** directly | **Inaccessible** directly | **Inaccessible** directly |\n\n### Visibility Flow Diagram\n```text\nBase Member        public inheritance       protected inheritance     private inheritance\n-----------        ------------------       ---------------------     -------------------\npublic       --->  public               |   protected             |   private\nprotected    --->  protected            |   protected             |   private\nprivate      --->  [hidden / inaccessible directly inside Derived in all three modes]\n```\n\n### Key Takeaways\n1. **`public` inheritance (\"is-a\"):** Preserves `Base`'s public interface for external code and further derived classes.\n2. **`protected` inheritance:** Caps inherited `public` members at `protected`, hiding them from outside callers while keeping them accessible to grandchildren.\n3. **`private` inheritance (\"implemented-in-terms-of\"):** Turns both `public` and `protected` base members into `private` members of `Derived`, blocking access from both outside code and further subclasses.\n4. **Base `private` members:** Never directly accessible in `Derived` regardless of inheritance mode (must be accessed via `Base`'s `public`/`protected` getters/setters or `friend` declarations).\n\n**Final Answer:** `public` inheritance preserves `public`/`protected` visibility, `protected` inheritance downgrades `public` to `protected`, `private` inheritance downgrades both to `private`, and base `private` members remain hidden in all modes.",
+          "commonMistakes": "Be careful to distinguish **visibility inside Derived** from **visibility in subclasses of Derived**—under `private` inheritance, Derived itself can use Base's `public`/`protected` members, but Derived's subclasses cannot."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Operator Overloading in C++",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a C++ program to overload prefix and postfix `'++'` operator for an integer class.",
+          "solutionMarkdown": "In C++, prefix `++obj` takes **no arguments** (`operator++()`) and returns a reference to the incremented object, whereas postfix `obj++` takes a **dummy `int` parameter** (`operator++(int)`) and returns the old value captured before incrementing.\n\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Integer {\nprivate:\n    int value;\npublic:\n    Integer(int v = 0) : value(v) {}\n\n    // Prefix ++ (++obj): increments first, returns updated reference\n    Integer& operator++() {\n        ++value;\n        return *this;\n    }\n\n    // Postfix ++ (obj++): saves old copy, increments, returns old copy\n    Integer operator++(int) {\n        Integer temp = *this;\n        value++;\n        return temp;\n    }\n\n    void display() const {\n        cout << \"Value = \" << value << \"\\n\";\n    }\n};\n\nint main() {\n    Integer a(10), b;\n\n    b = ++a;          // Prefix: a becomes 11, b becomes 11\n    cout << \"After prefix ++a: \";\n    a.display();      // Value = 11\n    b.display();      // Value = 11\n\n    b = a++;          // Postfix: b gets 11, then a becomes 12\n    cout << \"After postfix a++: \";\n    a.display();      // Value = 12\n    b.display();      // Value = 11\n    return 0;\n}\n```\n\n**Final Answer:** Prefix increment is overloaded as `Integer& operator++()` (increment then return `*this`), while postfix increment is distinguished by a dummy `int` parameter `Integer operator++(int)` returning the saved pre-increment copy.",
+          "commonMistakes": "Do not forget the dummy `int` parameter in `operator++(int)`—without it, C++ cannot tell prefix and postfix `++` apart."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Polymorphism and Virtual Functions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a program using base class pointer and virtual function to demonstrate late binding for displaying student details.",
+          "solutionMarkdown": "**Late binding (dynamic dispatch)** resolves a function call at runtime using the vtable (`vptr`) of the actual object pointed to by a base-class pointer when the base method is declared `virtual`.\n\n```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Person {\nprotected:\n    string name;\n    int age;\npublic:\n    Person(string n, int a) : name(n), age(a) {}\n\n    virtual void display() const { // Enables late binding\n        cout << \"Person -> Name: \" << name << \", Age: \" << age << \"\\n\";\n    }\n    virtual ~Person() = default;\n};\n\nclass Student : public Person {\nprivate:\n    int rollNo;\n    string branch;\npublic:\n    Student(string n, int a, int r, string b)\n        : Person(n, a), rollNo(r), branch(b) {}\n\n    void display() const override { // Overrides base virtual function\n        cout << \"Student -> Name: \" << name\n             << \", Age: \" << age\n             << \", Roll No: \" << rollNo\n             << \", Branch: \" << branch << \"\\n\";\n    }\n};\n\nint main() {\n    Person p(\"Asha\", 40);\n    Student s(\"Rohan\", 19, 101, \"CSE\");\n\n    Person* ptr = &p;\n    ptr->display(); // Calls Person::display() at runtime\n\n    ptr = &s;       // Base pointer holds address of Derived Student object\n    ptr->display(); // Late binding calls Student::display() at runtime\n\n    return 0;\n}\n```\n**Sample Output:**\n```text\nPerson -> Name: Asha, Age: 40\nStudent -> Name: Rohan, Age: 19, Roll No: 101, Branch: CSE\n```\n\n**Final Answer:** Declaring `virtual void display()` in the base class `Person` and overriding it in `Student` causes `ptr->display()` through a `Person*` pointer to invoke `Student::display()` dynamically at runtime.",
+          "commonMistakes": "Match the exact function signature (`const`, parameters) between Base `virtual` and Derived `override`, otherwise Derived hides instead of overriding the virtual function."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Operator Overloading in C++",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a C++ program to overload the insertion (`<<`) and extraction (`>>`) operators for a class `Book` having title and price.",
+          "solutionMarkdown": "Because the left-hand operand of `cout << book` and `cin >> book` is a stream object (`ostream` / `istream`), not `Book`, `operator<<` and `operator>>` **must** be overloaded as non-member **`friend`** functions returning stream references for chaining.\n\n```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Book {\nprivate:\n    string title;\n    double price;\npublic:\n    Book() : title(\"\"), price(0.0) {}\n\n    friend istream& operator>>(istream& in, Book& b);\n    friend ostream& operator<<(ostream& out, const Book& b);\n};\n\n// Overloading extraction operator (>>)\nistream& operator>>(istream& in, Book& b) {\n    cout << \"Enter book title: \";\n    getline(in >> ws, b.title);\n    cout << \"Enter book price: \";\n    in >> b.price;\n    return in; // Enables chaining: cin >> b1 >> b2\n}\n\n// Overloading insertion operator (<<)\nostream& operator<<(ostream& out, const Book& b) {\n    out << \"Book[Title: \\\"\" << b.title << \"\\\", Price: \" << b.price << \"]\";\n    return out; // Enables chaining: cout << b1 << endl\n}\n\nint main() {\n    Book b1;\n    cin >> b1;\n    cout << \"Entered Details: \" << b1 << \"\\n\";\n    return 0;\n}\n```\n\n**Final Answer:** Overload `>>` and `<<` as `friend` functions taking `(istream&, Book&)` and `(ostream&, const Book&)` and returning the stream reference to support `cin >> b1` and `cout << b1` chaining.",
+          "commonMistakes": "Never write `operator<<` or `operator>>` as a member function of `Book`—that would invert the call syntax to `book << cout` instead of `cout << book`."
+        }
+      ]
+    },
+    {
+      "clusterId": "programming-paradigms_c3",
+      "representativeDriveId": "1YJxoUbP0jAuGWPB8ewIsA4ZXlMdRVQeD",
+      "driveIds": [
+        "1YJxoUbP0jAuGWPB8ewIsA4ZXlMdRVQeD",
+        "1QXcrRMrft-PZANgF2z_ghA2Wg2ZUgmL6"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "Backlog",
+      "courseTitle": "Programming Paradigms",
+      "courseCode": "0707210305",
+      "examDate": "2026-06-11",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Answer all Questions (5 x 3M = 15M).",
+          "totalMarks": 15
+        },
+        {
+          "name": "Section - B",
+          "rule": "Answer all Questions (6 x 5M = 30M).",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Programming Paradigms & Language Design",
+          "topic": "Object-Oriented Programming Concepts",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is object-oriented programming? Explain briefly.",
+          "solutionMarkdown": "**Object-Oriented Programming (OOP)** is a programming paradigm that models software systems as interacting **objects**—instances of **classes** that encapsulate both state (**data members**) and behavior (**member functions**).\n\n### Four Core Pillars of OOP\n1. **Encapsulation:** Binds data and operations into a single unit (`class`) and hides internal state behind `private`/`protected` access control.\n2. **Abstraction:** Exposes only essential interfaces while hiding implementation complexity.\n3. **Inheritance:** Enables a derived class to reuse and extend features from a base class.\n4. **Polymorphism:** Allows one interface (overloaded methods/operators or `virtual` functions) to take multiple behaviors.\n\n**Final Answer:** OOP structures programs around **objects** combining data and methods, built on **encapsulation, abstraction, inheritance, and polymorphism** (e.g., C++, Java).",
+          "commonMistakes": "Do not just list the four OOP pillar names—briefly define what an object/class is and how data and behavior are coupled."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Data Types, Type Checking & Structured Programming",
+          "topic": "Derived Data Types",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain derived data types with one example.",
+          "solutionMarkdown": "**Derived data types** are data types constructed from fundamental (primitive) data types such as `int`, `float`, or `char` to hold collections, memory addresses, or function references.\n\n### Common Derived Data Types in C/C++\n- **Arrays:** Fixed-size contiguous collections of same-type elements (`int marks[5]`).\n- **Pointers:** Variables storing memory addresses of other variables (`int* ptr`).\n- **References:** Aliases to existing variables (`int& ref = x`).\n- **Functions:** Signatures mapping parameter types to a return type (`int add(int, int)`).\n\n### Example (Array & Pointer)\n```cpp\nint scores[3] = {85, 90, 95}; // Derived array of int\nint* ptr = scores;            // Derived pointer to int\n```\n\n**Final Answer:** Derived data types are built from fundamental types—such as **arrays, pointers, references, and functions** (e.g., `int scores[3]` derived from `int`).",
+          "commonMistakes": "Distinguish derived types (arrays, pointers, references, functions) from user-defined types (`struct`, `class`, `enum`) if your syllabus separates those categories."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: C++ Classes, Objects & Constructors",
+          "topic": "Classes and Objects in C++",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a class? Give its general structure.",
+          "solutionMarkdown": "A **class** in C++ is a user-defined blueprint or template that groups data members (attributes) and member functions (methods) under access specifiers (`private`, `protected`, `public`). No memory is allocated for a class until an **object** (instance) is created.\n\n### General Structure of a C++ Class\n```cpp\nclass ClassName {\nprivate:\n    // Data members & helper functions (accessible only inside class/friends)\n    int dataMember;\n\nprotected:\n    // Members accessible inside class and derived classes\n    int protectedMember;\n\npublic:\n    // Constructors, destructors, and public member functions\n    ClassName(int v) : dataMember(v), protectedMember(0) {}\n    void display() const { /* implementation */ }\n}; // Note mandatory trailing semicolon\n```\n\n**Final Answer:** A C++ class is an encapsulated user-defined blueprint combining data and functions under `private`, `protected`, and `public` sections, terminated by a semicolon `};`.",
+          "commonMistakes": "Do not forget the mandatory **trailing semicolon** after the closing brace `};` of a C++ class definition."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Polymorphism and Virtual Functions",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define polymorphism and write its Types.",
+          "solutionMarkdown": "**Polymorphism** is the OOP principle whereby a single function name, operator, or object pointer exhibits different behaviors depending on context or runtime object type.\n\n### Types of Polymorphism in C++\n1. **Compile-Time (Static) Polymorphism:** Resolved by the compiler before execution.\n   - **Function Overloading** (same function name, distinct parameter signatures).\n   - **Operator Overloading** (custom meaning for operators on class objects).\n2. **Runtime (Dynamic) Polymorphism:** Resolved during execution via a base-class pointer/reference and vtable dispatch.\n   - **Function Overriding with `virtual` Functions**.\n\n**Final Answer:** Polymorphism (\"many forms\") allows one interface to represent multiple implementations, divided into **Compile-Time Polymorphism** (function and operator overloading) and **Runtime Polymorphism** (`virtual` function overriding).",
+          "commonMistakes": "Explicitly distinguish **overloading** (compile-time, different parameters) from **overriding with `virtual`** (runtime, same signature in base and derived)."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Functional Programming & Function Declaration in LISP",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are elements of functional programming in LISP?",
+          "solutionMarkdown": "**LISP** (LISt Processing) is a classic functional programming language built on symbolic expressions (**S-expressions**) and list manipulation.\n\n### Key Elements of Functional Programming in LISP\n1. **S-Expressions (Atoms and Lists) & Prefix Notation:** Both code and data use uniform parenthesized prefix lists like `(+ 2 (* 3 4))`.\n2. **First-Class & Higher-Order Functions:** Functions can be passed as arguments (`mapcar`, `apply`), returned from functions, or defined anonymously via `lambda`.\n3. **Recursion Instead of Loops:** Iteration is expressed cleanly through recursive function definitions on lists using `car` (first element), `cdr` (rest of list), and `cons`.\n4. **Immutability & Pure Evaluation:** Emphasis on computing values by expression evaluation without mutating state.\n5. **Dynamic Typing & Automatic Garbage Collection:** Values carry their runtime types, and unused list cells are reclaimed automatically.\n\n**Final Answer:** Core elements of functional programming in LISP include **uniform S-expressions (prefix notation)**, **first-class/lambda functions**, **recursion over lists (`car`/`cdr`/`cons`)**, **immutability**, and **dynamic typing with garbage collection**.",
+          "commonMistakes": "Mention LISP's defining prefix parenthesized syntax (`(+ a b)`) and list primitives (`car`, `cdr`, `cons`) rather than only generic functional-programming buzzwords."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Programming Paradigms & Language Design",
+          "topic": "Importance of Studying Programming Languages",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Why is it necessary for computer science students to study different programming languages? Explain with suitable examples.",
+          "solutionMarkdown": "Studying programming language concepts and multiple paradigms equips computer science engineers with far deeper fluency than mastering a single syntax:\n\n1. **Increased Capacity to Express Ideas:**\n   Different languages offer abstractions tailored to specific problem spaces; knowing multiple paradigms expands how you model problems.\n   - *Example:* Modeling tree transformations or list pipelines is far cleaner with recursion and higher-order functions in **LISP/Haskell** than manual pointer bookkeeping in C.\n\n2. **Improved Background for Choosing Appropriate Languages:**\n   Real-world projects require selecting the right tool for reliability, speed, or domain fit.\n   - *Example:* Systems/OS kernels favor **C/C++/Rust** for low-level memory control; AI expert rules/constraints favor **Prolog**; enterprise web backends favor **Java/Go/Python**.\n\n3. **Greater Ability to Learn New Languages Quickly:**\n   Understanding shared underlying concepts (scoping, type systems, closures, polymorphism, parameter passing) lets you pick up any new language rapidly.\n   - *Example:* Knowing C++ classes and generics makes learning Java, C#, or TypeScript straightforward.\n\n4. **Better Understanding of Implementation Significance & Performance:**\n   Knowing how compilers/runtimes implement recursion stacks, dynamic dispatch (`vtable`), or garbage collection prevents subtle bugs and performance traps.\n   - *Example:* Understanding pass-by-value vs. pass-by-reference explains why passing large structs by value in C++ copies memory unnecessarily.\n\n5. **Better Use of Already-Known Languages & Advancement of Computing:**\n   Learning functional idioms (lambdas, immutability) improves how you write modern C++ (`std::transform`, lambdas) or Python.\n\n**Final Answer:** Studying multiple programming languages improves **expressiveness, informed language selection, rapid learning of new languages, awareness of runtime/compiler implementation costs, and better usage of existing languages** (such as applying Prolog for logic rules or C++ for systems efficiency).",
+          "commonMistakes": "Relate your points to **concepts and paradigms** (imperative, OOP, logic, functional) with concrete examples rather than just saying 'to get a job'."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Data Types, Type Checking & Structured Programming",
+          "topic": "Type Checking and Its Types",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe type checking and its types",
+          "solutionMarkdown": "**Type Checking** is the process by which a compiler or runtime environment verifies that every operator, expression, and function call receives operands of compatible types, preventing type errors (such as adding a string to a pointer).\n\n### 1. Static Type Checking (Compile-Time)\n- **When:** Performed entirely during **compilation** before the program runs, based on declared or inferred variable types.\n- **Pros:** Catches type bugs early, eliminates runtime type-tag overhead, enables faster machine code.\n- **Cons:** Less flexible; may reject safe dynamic patterns unless cast or generalized.\n- **Examples:** C, C++, Java, Rust, Haskell.\n  ```cpp\n  int x = \"hello\"; // Caught immediately at compile time in C++\n  ```\n\n### 2. Dynamic Type Checking (Run-Time)\n- **When:** Performed during **program execution**, checking type tags attached to runtime values as operations occur.\n- **Pros:** High flexibility, concise generic code, rapid prototyping.\n- **Cons:** Type errors surface only on executed paths, plus runtime tag storage and lookup overhead.\n- **Examples:** Python, LISP, JavaScript, Ruby.\n  ```lisp\n  (+ 5 \"abc\") ; Triggers a runtime type error in LISP during evaluation\n  ```\n\n### Strong vs. Weak Typing Note\n- **Strongly Typed:** Enforces strict type compatibility without silent unsafe conversions (e.g., Python, Java, Haskell).\n- **Weakly Typed:** Permits implicit coercions across unrelated types (e.g., `5 + \"3\"` in JavaScript or implicit `void*`/numeric conversions in C).\n\n**Final Answer:** Type checking validates operand-operator type compatibility and comes in two main forms: **Static Type Checking** (at compile time, e.g., C++/Java) and **Dynamic Type Checking** (at run time via value tags, e.g., LISP/Python).",
+          "commonMistakes": "Do not confuse **static vs. dynamic** (when checking happens) with **strong vs. weak** (how strictly conversions are enforced)—for example, Python is *dynamic* yet *strongly* typed."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: C++ Classes, Objects & Constructors",
+          "topic": "C++ Program Structure",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe the structure of a C++ program, explaining each component such as header files, namespaces, class definitions, main function, and I/O statements (cin/cout).",
+          "solutionMarkdown": "A standard C++ object-oriented program is organized into five clear sections:\n\n1. **Header Files (`#include`):**\n   Preprocessor directives that bring in declarations for standard library or user components (e.g., `#include <iostream>` for console streams, `#include <string>` for `std::string`).\n2. **Namespaces (`using namespace std;` or `std::`):**\n   Namespaces prevent naming collisions across large codebases. The C++ standard library resides in `std`.\n3. **Class Definitions:**\n   User-defined blueprints encapsulating `private` data members and `public` constructors/methods (terminated by `};`).\n4. **Main Function (`int main()`):**\n   The mandatory entry point where execution begins; returns `0` to the OS to signal successful termination.\n5. **I/O Statements (`cin` and `cout`):**\n   - `cout << expr` (insertion operator) writes formatted output to standard output.\n   - `cin >> var` (extraction operator) reads formatted input from standard input.\n\n### Complete Annotated Example\n```cpp\n#include <iostream>          // 1. Header file for cin/cout\nusing namespace std;         // 2. Namespace declaration\n\nclass Student {              // 3. Class definition\nprivate:\n    string name;\n    int marks;\npublic:\n    void read() {\n        cout << \"Enter name and marks: \"; // 5. Output via cout\n        cin >> name >> marks;             // 5. Input via cin\n    }\n    void display() const {\n        cout << name << \" scored \" << marks << endl;\n    }\n};\n\nint main() {                 // 4. Main entry point\n    Student s;\n    s.read();\n    s.display();\n    return 0;                // Exit status to OS\n}\n```\n\n**Final Answer:** A C++ program comprises `#include` **header files**, **namespace** resolution (`std`), **class definitions** encapsulating members, the **`int main()`** entry point, and stream **I/O (`cin >>` / `cout <<`)**.",
+          "commonMistakes": "Include the return statement `return 0;` in `int main()`, the semicolon after `class ... {};`, and note that `cin` uses `>>` while `cout` uses `<<`."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Operator Overloading in C++",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain operator overloading in C++ and write a program for addition of two complex numbers using operator overloading.",
+          "solutionMarkdown": "**Operator overloading** is a form of compile-time polymorphism that gives C++ operators (`+`, `-`, `==`, `<<`, etc.) custom meaning for user-defined classes using the `operator` keyword. *(Note: Operators `::`, `.`, `.*`, `?:`, and `sizeof` cannot be overloaded, and operator precedence/arity cannot be changed.)*\n\n### C++ Program: Adding Two Complex Numbers via `+`\n```cpp\n#include <iostream>\nusing namespace std;\n\nclass Complex {\nprivate:\n    double real, imag;\npublic:\n    Complex(double r = 0.0, double i = 0.0) : real(r), imag(i) {}\n\n    // Overloading binary '+' operator as a member function\n    Complex operator+(const Complex& other) const {\n        return Complex(real + other.real, imag + other.imag);\n    }\n\n    void display() const {\n        cout << real << \" + \" << imag << \"i\\n\";\n    }\n};\n\nint main() {\n    Complex c1(3.5, 2.5), c2(1.5, 4.5);\n    Complex c3 = c1 + c2; // Invokes c1.operator+(c2)\n\n    cout << \"c1 = \"; c1.display();\n    cout << \"c2 = \"; c2.display();\n    cout << \"c1 + c2 = \"; c3.display(); // 5 + 7i\n    return 0;\n}\n```\n\n**Final Answer:** Operator overloading lets `c1 + c2` invoke `Complex::operator+(const Complex&)` to return a new `Complex(real + other.real, imag + other.imag)` without mutating `c1` or `c2`.",
+          "commonMistakes": "Do not mutate `*this` inside binary `operator+`—return a **new** `Complex` object so `c1 + c2` leaves `c1` unchanged."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Prolog Program Structure & Execution Model",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the logic programming language model with example.",
+          "solutionMarkdown": "The **Logic Programming Model** (epitomized by **Prolog**) is a **declarative** paradigm based on **first-order predicate calculus (Horn clauses)**. Rather than specifying *how* to compute via loops and assignments, the programmer declares *what* relationships hold, and an inference engine deduces answers automatically.\n\n### Core Components of the Execution Model\n1. **Knowledge Base (Facts + Rules):** Stores relational assertions and conditional implications (`Head :- Body.`).\n2. **Query (Goal):** A statement whose truth or variable bindings the user wants proven (`?- Goal.`).\n3. **Unification:** Matches a goal against clause heads, computing variable bindings (MGU).\n4. **Resolution & Backward Chaining with Backtracking:** Searches top-to-bottom, left-to-right; if a branch fails, Prolog automatically backtracks to the last choice point to try alternative clauses.\n\n### Worked Prolog Example\n```prolog\n% Facts\nmale(ram).\nmale(arjun).\nparent(ram, arjun).\nparent(arjun, diya).\n\n% Rules\nfather(X, Y) :- male(X), parent(X, Y).\nancestor(X, Y) :- parent(X, Y).\nancestor(X, Z) :- parent(X, Y), ancestor(Y, Z).\n\n% Queries & Execution Trace:\n% ?- father(ram, Who).\n%   1. Matches father(X, Y) with X=ram, Y=Who.\n%   2. Proves male(ram) -> succeeds.\n%   3. Proves parent(ram, Who) -> unifies Who = arjun.\n% Result: Who = arjun.\n%\n% ?- ancestor(ram, diya).\n%   1. First clause parent(ram, diya) fails.\n%   2. Backtracks to second clause: parent(ram, Y) binds Y=arjun;\n%      ancestor(arjun, diya) succeeds via parent(arjun, diya) -> true.\n```\n\n**Final Answer:** The logic programming model separates logic (a **Knowledge Base** of Horn-clause **facts and rules**) from control, answering **queries** via **unification**, **backward-chaining resolution**, and **automatic backtracking**.",
+          "commonMistakes": "Explain the **execution mechanism** (unification + backward chaining + backtracking) alongside the facts/rules example, not just Prolog syntax."
+        },
+        {
+          "qNo": "11",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Functional Programming & Function Declaration in LISP",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the elements of functional programming in LISP. Discuss function declaration with example.",
+          "solutionMarkdown": "### 1. Elements of Functional Programming in LISP\n1. **S-Expressions & Prefix Notation:** Every expression is either an **atom** (`42`, `x`, `nil`) or a parenthesized **list** `(operator arg1 arg2 ...)` where the first element is the function.\n2. **First-Class & Anonymous Functions (`lambda`):** Functions can be passed to higher-order combinators (`mapcar`, `reduce`) or created inline with `(lambda (x) (* x x))`.\n3. **List Processing Primitives:** `car` extracts the head, `cdr` extracts the tail, `cons` prepends an element, and `quote` (`'`) treats a list as literal data rather than code.\n4. **Recursion & Referential Transparency:** Loops are replaced by recursive functions over base cases (`cond` / `if`), avoiding side-effect mutations.\n\n### 2. Function Declaration in LISP (`defun`)\nNamed functions in Common LISP are declared with **`defun`**:\n```lisp\n(defun <function-name> (<param1> <param2> ...)\n  <body-expression>)\n```\nThe last evaluated expression in the body is automatically returned.\n\n### Worked Example: Factorial & List Length in LISP\n```lisp\n;; Example 1: Recursive factorial function\n(defun factorial (n)\n  (if (<= n 1)\n      1\n      (* n (factorial (- n 1)))))\n\n(factorial 5)   ; Evaluates to 120\n\n;; Example 2: Sum of squares using cond / recursion\n(defun square (x)\n  (* x x))\n\n(defun sum-list (lst)\n  (if (null lst)\n      0\n      (+ (car lst) (sum-list (cdr lst)))))\n\n(sum-list '(10 20 30)) ; Evaluates to 60\n```\n\n**Final Answer:** LISP functional programming centers on **prefix S-expressions**, **list primitives (`car`, `cdr`, `cons`)**, **first-class/`lambda` functions**, and **recursion**, with named functions declared via `(defun name (params) body)`.",
+          "commonMistakes": "Write LISP expressions strictly in **prefix notation** (`(<= n 1)` and `(* x x)`), never infix (`n <= 1` or `x * x`), and quote literal data lists with `'`."
+        }
+      ]
+    },
+    {
+      "clusterId": "programming-paradigms_c4",
+      "representativeDriveId": "1kPyN4niXNFniu7fAxx5Bz3oNFprkcp2L",
+      "driveIds": [
+        "1kPyN4niXNFniu7fAxx5Bz3oNFprkcp2L"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "End-Sem",
+      "courseTitle": "Programming Paradigms",
+      "courseCode": "0707240305",
+      "examDate": "2025-11-27",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Answer all Questions (5 x 3M = 15M).",
+          "totalMarks": 15
+        },
+        {
+          "name": "Section - B",
+          "rule": "Answer all Questions (6 x 5M = 30M).",
+          "totalMarks": 30
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Programming Paradigms & Language Design",
+          "topic": "Procedural vs Object-Oriented Programming",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between procedural programming and object-oriented programming in two points.",
+          "solutionMarkdown": "### Procedural Programming vs. Object-Oriented Programming (OOP)\n\n| Aspect | Procedural Programming | Object-Oriented Programming (OOP) |\n| :--- | :--- | :--- |\n| **Program Organization & Decomposition** | Follows a **top-down** approach organized around functions/procedures that operate on separate global or local data (e.g., C, Pascal). | Follows a **bottom-up** approach organized around **objects/classes** that bundle data members and member functions together (e.g., C++, Java). |\n| **Data Security & Encapsulation** | Data moves freely between functions with minimal access control, making shared state harder to protect. | Supports **encapsulation and data hiding** using access specifiers (`private`, `protected`, `public`), protecting internal state from unauthorized modification. |\n\n**Final Answer:** Procedural programming uses top-down function decomposition with separate data and weak data hiding, whereas OOP uses bottom-up object modeling that binds data and methods together with strong encapsulation via access specifiers.",
+          "commonMistakes": "Include concrete architectural differences (data/function coupling and encapsulation/approach direction) rather than listing only language names."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Data Types, Type Checking & Structured Programming",
+          "topic": "Structured vs Non-Structured Data Types",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between structured and non-structured data types.",
+          "solutionMarkdown": "### Structured vs. Non-Structured (Primitive) Data Types\n\n| Criterion | Non-Structured (Scalar / Primitive) Data Types | Structured (Composite) Data Types |\n| :--- | :--- | :--- |\n| **Definition** | Atomic, indivisible values holding a **single** data item with no internal component hierarchy. | Aggregates built by combining multiple primitive or composite elements into an organized layout. |\n| **Access & Operations** | Operated on directly as a single unit (`+`, `-`, `==`, etc.). | Elements are accessed via indexing, field selection, or pointers (`arr[i]`, `obj.field`). |\n| **Examples** | `int`, `float`, `double`, `char`, `bool` | Arrays, `struct`, `union`, `class`, strings, linked lists |\n\n**Final Answer:** Non-structured (scalar) data types store single atomic values (e.g., `int`, `char`), whereas structured (composite) data types organize multiple values into addressable collections or records (e.g., arrays, `struct`, `class`).",
+          "commonMistakes": "Do not confuse 'non-structured' with 'untyped'; primitive scalar types like `int` and `float` are strongly typed but contain no sub-components."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: C++ Classes, Objects & Constructors",
+          "topic": "Constructors in C++",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the purpose of a constructor in C++?",
+          "solutionMarkdown": "A **constructor** is a special member function of a C++ class whose name matches the class name and which has **no return type** (not even `void`). It is invoked automatically whenever an object of the class is created.\n\n### Key Purposes of a Constructor\n1. **Guaranteed Object Initialization:** Assigns valid initial values to `private` and `public` data members immediately upon object creation, preventing garbage/uninitialized state.\n2. **Resource Acquisition (RAII):** Allocates dynamic memory (`new`), opens file handles, or acquires locks safely when an object comes into scope.\n3. **Flexible Instantiation via Overloading:** Allows objects to be constructed in multiple ways (default, parameterized, or copy construction).\n\n```cpp\nclass Rectangle {\n    int width, height;\npublic:\n    Rectangle(int w, int h) : width(w), height(h) {} // Constructor initializes members\n};\n```\n\n**Final Answer:** The purpose of a constructor in C++ is to **automatically initialize an object's data members** and acquire required resources at the moment the object is instantiated.",
+          "commonMistakes": "Remember that constructors **cannot** have a return type (not even `void`) and are called automatically upon object creation, never via `obj.ClassName()`."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Inheritance and Access Specifiers",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define inheritance. Write Syntax of Base and Derived Class.",
+          "solutionMarkdown": "**Inheritance** is an object-oriented programming mechanism by which a new class (**Derived / Child Class**) acquires the properties (data members) and behaviors (member functions) of an existing class (**Base / Parent Class**), enabling code reusability and hierarchical specialization.\n\n### C++ Syntax of Base and Derived Class\n```cpp\n// Base Class\nclass Base {\nprotected:\n    int baseValue;\npublic:\n    void setBase(int v) { baseValue = v; }\n};\n\n// Derived Class syntax:\n// class <DerivedName> : <access_specifier> <BaseName>\nclass Derived : public Base {\nprivate:\n    int extraValue;\npublic:\n    void setExtra(int e) { extraValue = e; }\n};\n```\n*(Here `<access_specifier>` is `public`, `protected`, or `private`, defaulting to `private` if omitted in a `class`.)*\n\n**Final Answer:** Inheritance allows a derived class to reuse and extend members of a base class using `class Derived : <visibility> Base { ... };`.",
+          "commonMistakes": "Do not omit the visibility mode (`public`/`protected`/`private`) in `class Derived : public Base`; omitting it defaults to `private` inheritance in C++."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Unification in Logic Programming",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define unification. Explain with Example.",
+          "solutionMarkdown": "**Unification** is the pattern-matching algorithm used in logic programming (such as Prolog) to determine whether two terms can be made syntactically identical by finding a **substitution (variable binding)**, called the **Most General Unifier (MGU)**, for their variables.\n\n### Rules of Unification\n1. Two constants unify iff they are identical (`alice` unifies with `alice`, not `bob`).\n2. An unbound variable `X` unifies with any term `T` (binding `X = T`), and two unbound variables share bindings.\n3. Two compound structures unify iff they have the same functor name, same arity, and all corresponding arguments unify recursively.\n\n### Example in Prolog\nSuppose the knowledge base has fact `likes(john, mary).` and we query:\n```prolog\n?- likes(john, X).\n```\n- Functor `likes/2` matches `likes/2`.\n- Constant `john` matches `john`.\n- Variable `X` unifies with constant `mary`, producing substitution **`X = mary`**.\n\nSimilarly, unifying `point(X, 10)` with `point(5, Y)` succeeds with MGU **`{X = 5, Y = 10}`**, whereas `point(X, 10)` and `point(5, 20)` fails because $10 \\neq 20$.\n\n**Final Answer:** Unification finds variable substitutions (MGU) that make two logical terms identical; for instance, `likes(john, X)` unifies with `likes(john, mary)` by binding `X = mary`.",
+          "commonMistakes": "Unlike one-way assignment (`=`) in imperative languages, unification in Prolog is **bidirectional** (`point(X, 10) = point(5, Y)` binds both `X = 5` and `Y = 10`)."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Programming Paradigms & Language Design",
+          "topic": "Characteristics of a Good Programming Language",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss any five important characteristics of a good programming language with examples.",
+          "solutionMarkdown": "A well-designed programming language balances programmer productivity, correctness, and execution efficiency. Five core characteristics are:\n\n1. **Readability & Writability:**\n   Clean, expressive syntax lets developers write and understand code effortlessly.\n   - *Example:* Python's `for item in items:` and indentation blocks read nearly like pseudocode, unlike verbose boilerplate.\n\n2. **Simplicity & Orthogonality:**\n   A language should provide a small set of core constructs (simplicity) that combine freely without arbitrary exceptions (orthogonality).\n   - *Example:* In C/C++, pointers and structs combine orthogonally—you can create an array of structs, a pointer to a struct, or a pointer inside a struct uniformly.\n\n3. **Reliability (Type Checking & Exception Handling):**\n   Strong compile-time or runtime type checking and structured exception handling catch errors early before runtime failure.\n   - *Example:* Java and C++ check type compatibility at compile time and provide `try / catch` blocks to handle runtime faults safely.\n\n4. **Portability (Machine Independence):**\n   Programs should execute across diverse hardware and OS platforms with minimal or no changes.\n   - *Example:* Java bytecode runs on any machine hosting a JVM (\"Write Once, Run Anywhere\"), and standard C++ code compiles across Linux, macOS, and Windows.\n\n5. **Efficiency & Abstraction Support:**\n   A good language supports procedural/data abstraction (functions, classes, modules) while compiling/executing with low memory and CPU overhead.\n   - *Example:* C++ templates and zero-overhead abstractions deliver high-level generic code (like `std::vector`) at near-hardware speed.\n\n**Final Answer:** Five key characteristics of a good programming language are **Readability/Writability**, **Simplicity & Orthogonality**, **Reliability**, **Portability**, and **Efficiency/Abstraction**, exemplified by Python, C++, and Java.",
+          "commonMistakes": "Support each characteristic with a concrete language feature or example rather than giving one-word definitions."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Data Types, Type Checking & Structured Programming",
+          "topic": "Procedural Design Principles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain procedural design principles such as modularity, reusability, sequence-selection-iteration with examples.",
+          "solutionMarkdown": "**Structured / Procedural Programming** organizes software around clear control flow and cohesive functional blocks instead of unstructured `goto` jumps (Böhm–Jacopini theorem).\n\n### 1. Modularity\nBreaking a large system into small, independent, single-purpose functions or modules with well-defined interfaces.\n- *Benefit:* Easier debugging, testing, and parallel development.\n```c\ndouble computeAverage(int arr[], int n); // Independent module\n```\n\n### 2. Reusability\nWriting parameterized functions so the same tested logic can be invoked across multiple call sites or programs without duplicating code.\n```c\nint maxOfTwo(int a, int b) { return (a > b) ? a : b; }\n// Reused across inputs without rewriting conditional logic\n```\n\n### 3. Three Fundamental Control Structures\nEvery computable algorithm can be built from three single-entry, single-exit control constructs:\n\n1. **Sequence:** Statements execute linearly in written order.\n   ```c\n   int x = 5;\n   int y = x * 2;\n   ```\n2. **Selection (Branching):** Chooses one execution path based on a boolean condition (`if-else`, `switch`).\n   ```c\n   if (marks >= 40) printf(\"Pass\");\n   else printf(\"Fail\");\n   ```\n3. **Iteration (Looping):** Repeats a block while a condition holds (`for`, `while`, `do-while`).\n   ```c\n   int sum = 0;\n   for (int i = 1; i <= 5; i++) sum += i;\n   ```\n\n**Final Answer:** Procedural design relies on **modularity** (decomposition into cohesive functions), **reusability** (parameterized functions), and the three structured control primitives—**sequence**, **selection**, and **iteration**—with single-entry, single-exit control flow.",
+          "commonMistakes": "Make sure to cover **all five** named elements in the prompt—modularity, reusability, sequence, selection, and iteration—each with a short example."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: C++ Classes, Objects & Constructors",
+          "topic": "Constructors in C++",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are constructors? Explain default, parameterized and constructor with default arguments with suitable examples.",
+          "solutionMarkdown": "A **constructor** is a special member function in C++ with the same name as its class and no return type, executed automatically when an object is instantiated to initialize its state.\n\n### 1. Default Constructor\nTakes **no arguments** (either compiler-generated or user-defined) and initializes members to baseline values.\n\n### 2. Parameterized Constructor\nAccepts **arguments** at object creation so each instance can receive distinct initial values.\n\n### 3. Constructor with Default Arguments\nA parameterized constructor whose parameters specify default values; it acts as both a default constructor and a parameterized constructor when called with fewer arguments. *(Avoid defining both a 0-arg default constructor and a constructor where all parameters have defaults, as `Obj a;` becomes ambiguous!)*\n\n### Complete C++ Examples\n```cpp\n#include <iostream>\nusing namespace std;\n\n// Example 1: Separate Default + Parameterized Constructors\nclass Box {\n    int length, breadth;\npublic:\n    Box() {                         // Default constructor\n        length = 1; breadth = 1;\n    }\n    Box(int l, int b) {             // Parameterized constructor\n        length = l; breadth = b;\n    }\n    void show() const { cout << length << \" x \" << breadth << endl; }\n};\n\n// Example 2: Constructor with Default Arguments\nclass Point {\n    int x, y;\npublic:\n    Point(int a = 0, int b = 0) : x(a), y(b) {} // Default arguments\n    void show() const { cout << \"(\" << x << \", \" << y << \")\" << endl; }\n};\n\nint main() {\n    Box b1;          // Calls default constructor -> 1 x 1\n    Box b2(5, 3);    // Calls parameterized constructor -> 5 x 3\n    Point p1;        // Uses defaults -> (0, 0)\n    Point p2(7);     // Uses a=7, default b=0 -> (7, 0)\n    Point p3(7, 9);  // Uses both arguments -> (7, 9)\n    b1.show(); b2.show(); p1.show(); p2.show(); p3.show();\n    return 0;\n}\n```\n\n**Final Answer:** Constructors initialize objects on creation; **default constructors** take no parameters, **parameterized constructors** accept caller values, and **constructors with default arguments** provide fallback parameter values in a single definition.",
+          "commonMistakes": "Never define both `ClassName()` and `ClassName(int x = 0)` inside the **same** class—creating `ClassName obj;` causes an ambiguous overload compilation error."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+          "topic": "Inheritance and Access Specifiers",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain inheritance with its types. Describe access of private, protected and public data in derived classes.",
+          "solutionMarkdown": "**Inheritance** allows a derived class to acquire data members and member functions from one or more base classes, promoting extensibility and code reuse.\n\n### 1. Types of Inheritance in C++\n1. **Single Inheritance:** One derived class inherits from one base class ($A \\to B$).\n2. **Multiple Inheritance:** One derived class inherits from two or more base classes ($A, B \\to C$).\n3. **Multilevel Inheritance:** A class derives from another derived class in a chain ($A \\to B \\to C$).\n4. **Hierarchical Inheritance:** Multiple derived classes inherit from one shared base class ($A \\to B,\\ A \\to C$).\n5. **Hybrid Inheritance:** Combination of two or more types above (often solved with `virtual` base classes to avoid the diamond ambiguity).\n\n```cpp\nclass Animal { public: void eat() {} };\nclass Dog : public Animal { public: void bark() {} }; // Single inheritance\n```\n\n### 2. Member Visibility in Derived Classes\n\n| Base Class Member | `public` Inheritance | `protected` Inheritance | `private` Inheritance |\n| :--- | :--- | :--- | :--- |\n| **`public`** | Remains `public` in Derived | Becomes `protected` in Derived | Becomes `private` in Derived |\n| **`protected`** | Remains `protected` in Derived | Becomes `protected` in Derived | Becomes `private` in Derived |\n| **`private`** | **Not directly accessible** in Derived | **Not directly accessible** in Derived | **Not directly accessible** in Derived |\n\n*(Base `private` members are inherited in memory layout but remain inaccessible directly inside Derived; Derived can access them only via `public`/`protected` base methods.)*\n\n**Final Answer:** C++ supports five inheritance forms (**Single, Multiple, Multilevel, Hierarchical, Hybrid**); `public`, `protected`, and `private` inheritance restrict inherited `public`/`protected` base members accordingly while `private` base members are never directly accessible in derived classes.",
+          "commonMistakes": "Never write that `private` base members become `private` and accessible in the derived class—base `private` members are **never** directly accessible from derived class methods."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Prolog Program Structure & Execution Model",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe Prolog program structure.",
+          "solutionMarkdown": "A **Prolog (Programming in Logic)** program is declarative: instead of specifying step-by-step control flow, it defines a **Knowledge Base (KB)** of relations and answers **queries** using unification and resolution. Every clause ends with a period (`.`).\n\n### Core Structural Components of a Prolog Program\n\n1. **Facts (Unconditional Assertions):**\n   Declare relationships or properties that are unconditionally true.\n   ```prolog\n   parent(john, mary).\n   parent(mary, alice).\n   ```\n\n2. **Rules (Conditional Clauses / Horn Clauses):**\n   Define relations that hold if their body subgoals succeed (`:-` is read as \"if\", `,` as logical AND, `;` as logical OR).\n   ```prolog\n   grandparent(X, Z) :- parent(X, Y), parent(Y, Z).\n   ```\n\n3. **Variables, Constants & Functors:**\n   - **Atoms/Constants** start with lowercase letters (`john`, `mary`).\n   - **Variables** start with uppercase letters or `_` (`X`, `Y`, `_`).\n   - **Predicates** are identified by `name/arity` (e.g., `parent/2`).\n\n4. **Queries (Goals):**\n   Questions posed to the Prolog interpreter after loading the KB; Prolog searches top-to-bottom and left-to-right with backtracking to find all satisfying bindings.\n   ```prolog\n   ?- grandparent(john, Who).\n   Who = alice.\n   ```\n\n**Final Answer:** A Prolog program consists of a **knowledge base** of **facts** (unconditional truths) and **rules** (`Head :- Body.`) written using atoms and uppercase variables, which an inference engine resolves against **queries** (`?- Goal.`).",
+          "commonMistakes": "Remember Prolog naming conventions: **variables** must start with an uppercase letter (or `_`), whereas **atoms/predicates** start with lowercase, and every clause must end with `.`."
+        },
+        {
+          "qNo": "11",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+          "topic": "Forward and Backward Chaining",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain search structures in logic programming using backward chaining and forward chaining.",
+          "solutionMarkdown": "Inference engines in logic programming and rule-based systems search for derivations using two complementary strategies: **Forward Chaining** (data-driven) and **Backward Chaining** (goal-driven).\n\n### 1. Forward Chaining (Data-Driven Search)\n- **Direction:** Starts from **known facts** in working memory and repeatedly applies rules whose antecedents (`IF` conditions) match, asserting new derived facts until the target goal is reached or no new facts apply.\n- **Analogy:** Bottom-up breadth/depth expansion from premises to conclusions.\n- **Example:**\n  - Rules: `R1: rain -> wet_ground`, `R2: wet_ground -> slippery`.\n  - Fact: `rain`.\n  - Trace: `rain` triggers `R1` $\\implies$ derives `wet_ground` $\\implies$ triggers `R2` $\\implies$ derives `slippery`.\n\n### 2. Backward Chaining (Goal-Driven Search — Used by Prolog)\n- **Direction:** Starts from a **target query/goal** and works backward to find rules whose consequent (`Head`) unifies with the goal, recursively proving each subgoal in the body until known facts satisfy every subgoal (or backtracking if a branch fails).\n- **Analogy:** Top-down depth-first search (SLD resolution in Prolog).\n- **Example:**\n  - Query: `?- slippery.`\n  - Matches head of `R2` $\\implies$ creates subgoal `wet_ground` $\\implies$ matches head of `R1` $\\implies$ creates subgoal `rain` $\\implies$ matches fact `rain.` $\\implies$ returns `true`.\n\n### Comparison Table\n\n| Feature | Forward Chaining | Backward Chaining |\n| :--- | :--- | :--- |\n| **Starting Point** | Known facts | Target query / goal |\n| **Control Strategy** | Data-driven (bottom-up) | Goal-driven (top-down, DFS + backtracking) |\n| **Search Scope** | May derive many irrelevant facts | Focuses only on rules relevant to the goal |\n| **Best Used For** | Monitoring, planning, reaction systems | Diagnostic queries, theorem proving, **Prolog** |\n\n**Final Answer:** **Forward chaining** works data-driven from known facts to conclusions, whereas **backward chaining** (Prolog's strategy) works goal-driven from the query backward to matching facts using depth-first backtracking.",
+          "commonMistakes": "Do not swap the two directions: **Forward** = Facts $\\to$ Goal (bottom-up), **Backward** = Goal $\\to$ Facts (top-down, used by Prolog)."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "pp_var_01",
+      "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+      "topic": "Unification in Logic Programming",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Determine whether each pair of Prolog terms unifies, and give the Most General Unifier (MGU) where successful:\n(a) `book(Author, 2025)` and `book(knuth, Year)`\n(b) `pair(X, X)` and `pair(3, 5)`",
+      "solutionMarkdown": "1. **(a) `book(Author, 2025)` and `book(knuth, Year)`:**\n   - Functors and arities match (`book/2`).\n   - Argument 1: `Author` unifies with atom `knuth` $\\implies \\texttt{Author = knuth}$.\n   - Argument 2: `2025` unifies with variable `Year` $\\implies \\texttt{Year = 2025}$.\n   - **Result:** **Unifies** with MGU `{Author = knuth, Year = 2025}`.\n\n2. **(b) `pair(X, X)` and `pair(3, 5)`:**\n   - Argument 1 binds `X = 3`.\n   - Argument 2 then requires `3` to unify with `5`, which fails because distinct constants cannot unify.\n   - **Result:** **Fails to unify**.\n\n**Final Answer:** (a) Unifies with `{Author = knuth, Year = 2025}`; (b) Fails because `X` cannot simultaneously bind to `3` and `5`.",
+      "commonMistakes": "Remember a variable like `X` appearing twice in the same term must unify to the **same** value across all occurrences."
+    },
+    {
+      "id": "pp_var_02",
+      "unit": "Unit 2: Data Types, Type Checking & Structured Programming",
+      "topic": "Type Checking and Its Types",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Distinguish between static type checking and dynamic type checking with one example language each.",
+      "solutionMarkdown": "| Criterion | Static Type Checking | Dynamic Type Checking |\n| :--- | :--- | :--- |\n| **When Verified** | At **compile time** before execution | At **run time** during expression evaluation |\n| **Type Association** | Attached to **variables/expressions** | Attached to **runtime values/objects** |\n| **Trade-off** | Early bug detection & zero runtime tag cost | Flexible generic code, but runtime errors & tag overhead |\n| **Example** | **C++ / Java** (`int x = \"abc\";` fails compilation) | **LISP / Python** (`(+ 1 \"abc\")` fails at runtime) |\n\n**Final Answer:** Static type checking verifies types at compile time (e.g., C++), while dynamic type checking verifies value type tags at runtime (e.g., LISP, Python).",
+      "commonMistakes": "Do not confuse dynamic typing with untyped languages—dynamically typed languages like Python and LISP still enforce types strictly at runtime."
+    },
+    {
+      "id": "pp_var_03",
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "topic": "Operator Overloading in C++",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Write a C++ class `Distance` with `feet` and `inches` (normalized so $12\\text{ inches} = 1\\text{ foot}$) and overload the binary `+` and `==` operators.",
+      "solutionMarkdown": "```cpp\n#include <iostream>\nusing namespace std;\n\nclass Distance {\nprivate:\n    int feet, inches;\n    void normalize() {\n        feet += inches / 12;\n        inches %= 12;\n    }\npublic:\n    Distance(int f = 0, int i = 0) : feet(f), inches(i) { normalize(); }\n\n    Distance operator+(const Distance& rhs) const {\n        return Distance(feet + rhs.feet, inches + rhs.inches);\n    }\n\n    bool operator==(const Distance& rhs) const {\n        return feet == rhs.feet && inches == rhs.inches;\n    }\n\n    void show() const { cout << feet << \" ft \" << inches << \" in\\n\"; }\n};\n\nint main() {\n    Distance d1(5, 8), d2(2, 6);\n    Distance d3 = d1 + d2; // 8 ft 2 in\n    d3.show();\n    cout << ((d3 == Distance(8, 2)) ? \"Equal\\n\" : \"Not Equal\\n\");\n    return 0;\n}\n```\n\n**Final Answer:** `operator+` returns a normalized `Distance` sum without mutating operands, and `operator==` returns `bool` comparing normalized `feet` and `inches`.",
+      "commonMistakes": "Normalize carries (`inches >= 12`) inside the constructor so `Distance(5, 14)` and `Distance(6, 2)` compare equal under `==`."
+    },
+    {
+      "id": "pp_var_04",
+      "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+      "topic": "Functional Programming & Function Declaration in LISP",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Explain `car`, `cdr`, and `cons` in LISP, and write a recursive LISP function `count-elements` using `defun` to compute the length of a list.",
+      "solutionMarkdown": "### List Primitives in LISP\n- **`car`:** Returns the **first element** (head) of a non-empty list: `(car '(a b c))` $\\to$ `a`.\n- **`cdr`:** Returns the **rest of the list** (tail) without the head: `(cdr '(a b c))` $\\to$ `(b c)`.\n- **`cons`:** Constructs a new list by prepending an element to a list: `(cons 'x '(a b))` $\\to$ `(x a b)`.\n\n### Recursive List-Length Function via `defun`\n```lisp\n(defun count-elements (lst)\n  (if (null lst)\n      0\n      (+ 1 (count-elements (cdr lst)))))\n\n(count-elements '(10 20 30 40)) ; Evaluates to 4\n```\nTrace: `count-elements('(10 20 30 40))` $\\to 1 + 1 + 1 + 1 + 0 = 4$.\n\n**Final Answer:** `car` gets the head, `cdr` gets the tail, `cons` prepends an item, and `(defun count-elements (lst) (if (null lst) 0 (+ 1 (count-elements (cdr lst)))))` recursively computes list length.",
+      "commonMistakes": "Always test `(null lst)` as the base case before calling `(cdr lst)` or `(car lst)`."
+    },
+    {
+      "id": "pp_var_05",
+      "unit": "Unit 4: Inheritance, Polymorphism & Operator Overloading in C++",
+      "topic": "Polymorphism and Virtual Functions",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Explain pure virtual functions and abstract classes in C++, and write a complete program demonstrating runtime polymorphism with an abstract base class `Employee` and derived classes `FullTime` and `PartTime`.",
+      "solutionMarkdown": "### Pure Virtual Functions & Abstract Classes\nA **pure virtual function** is declared with `= 0` in a base class (`virtual double salary() const = 0;`) and has no required implementation there. Any class with at least one pure virtual function is an **abstract class**: it **cannot be instantiated directly**, forcing derived classes to override the method to become concrete.\n\n### Complete C++ Program\n```cpp\n#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Employee {\nprotected:\n    string name;\npublic:\n    Employee(string n) : name(n) {}\n    virtual double computePay() const = 0; // Pure virtual -> abstract class\n    virtual void print() const {\n        cout << name << \" Pay: \" << computePay() << \"\\n\";\n    }\n    virtual ~Employee() = default;         // Virtual destructor for safe delete\n};\n\nclass FullTime : public Employee {\n    double monthlySalary;\npublic:\n    FullTime(string n, double s) : Employee(n), monthlySalary(s) {}\n    double computePay() const override { return monthlySalary; }\n};\n\nclass PartTime : public Employee {\n    int hours;\n    double rate;\npublic:\n    PartTime(string n, int h, double r) : Employee(n), hours(h), rate(r) {}\n    double computePay() const override { return hours * rate; }\n};\n\nint main() {\n    Employee* staff[2];\n    staff[0] = new FullTime(\"Meera\", 65000.0);\n    staff[1] = new PartTime(\"Kiran\", 80, 500.0);\n\n    for (Employee* e : staff) {\n        e->print();  // Runtime late binding invokes concrete computePay()\n        delete e;\n    }\n    return 0;\n}\n```\n**Output:**\n```text\nMeera Pay: 65000\nKiran Pay: 40000\n```\n\n**Final Answer:** An abstract class declares a pure virtual function (`= 0`) to define an interface contract, while `Employee*` pointers invoke `FullTime::computePay` and `PartTime::computePay` dynamically at runtime.",
+      "commonMistakes": "Always give a polymorphic base class a **`virtual` destructor** (`virtual ~Employee() = default;`); deleting derived objects via `Base*` without one causes undefined behavior."
+    },
+    {
+      "id": "pp_var_06",
+      "unit": "Unit 5: Logic Programming (Prolog) & Functional Programming (LISP)",
+      "topic": "Forward and Backward Chaining",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Write a Prolog knowledge base modeling family relationships (`parent/2`, `female/1`, `male/1`) with rules for `mother/2`, `sibling/2`, and recursive `ancestor/2`. Trace how backward chaining answers `?- ancestor(alice, dave).` given `parent(alice, bob)`, `parent(bob, dave)`.",
+      "solutionMarkdown": "### Prolog Knowledge Base\n```prolog\n% Facts\nfemale(alice).\nmale(bob).\nmale(dave).\nparent(alice, bob).\nparent(bob, dave).\nparent(alice, clara).\n\n% Rules\nmother(M, C) :- female(M), parent(M, C).\nsibling(X, Y) :- parent(P, X), parent(P, Y), X \\= Y.\n\nancestor(X, Y) :- parent(X, Y).\nancestor(X, Z) :- parent(X, Y), ancestor(Y, Z).\n```\n\n### Backward-Chaining Execution Trace for `?- ancestor(alice, dave).`\n1. **Try Clause 1:** `ancestor(alice, dave)` unifies with `ancestor(X, Y) :- parent(X, Y)` $\\implies$ subgoal `parent(alice, dave)`.\n2. Check facts: `parent(alice, dave)` does not exist $\\implies$ **fails**; Prolog **backtracks** to Clause 2.\n3. **Try Clause 2:** Unifies `X = alice, Z = dave` $\\implies$ subgoals `parent(alice, Y), ancestor(Y, dave)`.\n4. First subgoal `parent(alice, Y)` unifies with `parent(alice, bob)` $\\implies$ binds `Y = bob`.\n5. Recursive subgoal `ancestor(bob, dave)` matches Clause 1 (`parent(bob, dave)`) $\\implies$ fact exists $\\implies$ **succeeds (`true`)**!\n\n*(Note: `X \\= Y` in `sibling(X, Y)` prevents someone from being reported as their own sibling.)*\n\n**Final Answer:** Prolog resolves `?- ancestor(alice, dave).` via backward chaining by failing the base case, backtracking to the recursive rule, binding `Y = bob`, and proving `parent(bob, dave)` to return **`true`**.",
+      "commonMistakes": "In `sibling(X, Y)`, forgetting `X \\= Y` causes Prolog to unify `X` and `Y` to the same person."
+    }
+  ]
+}

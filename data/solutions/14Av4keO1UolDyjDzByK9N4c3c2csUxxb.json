@@ -1,0 +1,83 @@
+{
+  "driveId": "14Av4keO1UolDyjDzByK9N4c3c2csUxxb",
+  "clusterId": "discrete-mathematics-and-graph-theory_c3",
+  "subjectSlug": "discrete-mathematics-and-graph-theory",
+  "subjectTitle": "Discrete Mathematics & Graph Theory",
+  "courseTitle": "Discrete Mathematics",
+  "courseCode": "0707210301",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-21",
+  "batch": "2025-29",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 15,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Non-programmable calculators are not allowed.",
+      "totalMarks": 15
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1a",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Propositional Logic & Proof Techniques",
+      "topic": "Tautologies & Truth Tables",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Determine whether the proposition $[(p \\to q) \\land (q \\to r)] \\to (p \\to r)$ is a tautology.",
+      "solutionMarkdown": "We evaluate $[(p \\to q) \\land (q \\to r)] \\to (p \\to r)$ across all $2^3 = 8$ truth assignments:\n\n| $p$ | $q$ | $r$ | $p \\to q$ | $q \\to r$ | $(p \\to q) \\land (q \\to r)$ | $p \\to r$ | $[(p \\to q) \\land (q \\to r)] \\to (p \\to r)$ |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| T | T | T | T | T | T | T | **T** |\n| T | T | F | T | F | F | F | **T** |\n| T | F | T | F | T | F | T | **T** |\n| T | F | F | F | T | F | F | **T** |\n| F | T | T | T | T | T | T | **T** |\n| F | T | F | T | F | F | T | **T** |\n| F | F | T | T | T | T | T | **T** |\n| F | F | F | T | T | T | T | **T** |\n\nSince the rightmost column is **True (T)** in all $8$ rows, the proposition (the **Law of Hypothetical Syllogism**) is a tautology.\n\n**Final Answer:** **Yes**, $[(p \\to q) \\land (q \\to r)] \\to (p \\to r)$ is a **tautology**.",
+      "commonMistakes": "Write out all $8$ rows systematically in binary order (`TTT` through `FFF`) so no truth combination is skipped."
+    },
+    {
+      "qNo": "Q.1b",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Propositional Logic & Proof Techniques",
+      "topic": "Rules of Inference & Valid Arguments",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Show that $S$ is a valid conclusion from the premises $p \\to q$, $p \\to r$, $\\neg(q \\land r)$ and $(S \\lor p)$.",
+      "solutionMarkdown": "Using rules of inference:\n\n1. $p \\to q$ — Premise\n2. $p \\to r$ — Premise\n3. $\\neg(q \\land r)$ — Premise\n4. $S \\lor p$ — Premise\n5. $\\neg q \\lor \\neg r$ — De Morgan's Law on (3)\n6. $\\neg q \\to \\neg p$ — Contrapositive of (1)\n7. $\\neg r \\to \\neg p$ — Contrapositive of (2)\n8. $\\neg p$ — Constructive Dilemma on (5), (6), (7) and Idempotence ($\\neg p \\lor \\neg p \\equiv \\neg p$)\n9. $S$ — Disjunctive Syllogism on (4) and (8)\n\n**Final Answer:** **$S$ is a valid conclusion**, derived via De Morgan's Law, Contrapositive/Constructive Dilemma to obtain $\\neg p$, and Disjunctive Syllogism with $S \\lor p$.",
+      "commonMistakes": "Do not rewrite $\\neg(q \\land r)$ as $\\neg q \\land \\neg r$; De Morgan's Law yields the disjunction $\\neg q \\lor \\neg r$."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Sets, Relations, Posets & Lattices",
+      "topic": "Posets, Hasse Diagrams & Lattices",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Show that $(A, \\mid)$ is a Poset, where $A = \\{1, 2, 3, 6, 12\\}$ and $\\mid$ represents the divisibility relation. Draw the Hasse diagram and determine whether the Poset forms a lattice.",
+      "solutionMarkdown": "### Step 1: Show $(A, \\mid)$ is a Partially Ordered Set (Poset)\nThe relation is $R = \\{(a, b) \\in A \\times A \\mid a \\text{ divides } b\\}$:\n1. **Reflexive:** For every $a \\in A$, $a = a \\cdot 1 \\implies a \\mid a$.\n2. **Antisymmetric:** For positive integers $a, b \\in A$, if $a \\mid b$ ($b = k_1 a$) and $b \\mid a$ ($a = k_2 b$), then $k_1 k_2 = 1 \\implies k_1 = k_2 = 1$, so $a = b$.\n3. **Transitive:** If $a \\mid b$ ($b = k_1 a$) and $b \\mid c$ ($c = k_2 b$), then $c = (k_1 k_2) a \\implies a \\mid c$.\n\nHence $(A, \\mid)$ is a **Poset**.\n\n### Step 2: Draw the Hasse Diagram\nCovering pairs (immediate divisibility without intermediate elements in $A$): $1 \\to 2$, $1 \\to 3$, $2 \\to 6$, $3 \\to 6$, $6 \\to 12$.\n\n```text\n       12\n       |\n       6\n      / \\\n     2   3\n      \\ /\n       1\n```\n\n### Step 3: Determine Whether $(A, \\mid)$ is a Lattice\nA Poset is a **lattice** iff every pair $\\{x, y\\} \\subseteq A$ has a unique **GLB** ($x \\land y$, meet) and **LUB** ($x \\lor y$, join) in $A$.\nFor comparable pairs ($x \\mid y$), $\\text{GLB}(x, y) = x$ and $\\text{LUB}(x, y) = y$. The only incomparable pair is $\\{2, 3\\}$:\n- $\\text{GLB}(2, 3) = \\gcd(2, 3) = 1 \\in A$\n- $\\text{LUB}(2, 3) = \\operatorname{lcm}(2, 3) = 6 \\in A$\n\nSince every pair of elements in $A$ has both its GLB and LUB inside $A$, **$(A, \\mid)$ forms a lattice**.\n\n**Final Answer:** $(A, \\mid)$ is a **Poset** and **forms a lattice** (bottom $1$, top $12$, diamond middle $\\{2,3\\}$ with meet $1$ and join $6$).",
+      "commonMistakes": "Always check whether $\\gcd(x,y)$ and $\\operatorname{lcm}(x,y)$ actually belong to the **subset $A$**—here $4 \\notin A$, so $\\{2,3\\}$ is the only incomparable pair and both $\\gcd(2,3)=1$ and $\\operatorname{lcm}(2,3)=6$ are in $A$."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Propositional Logic & Proof Techniques",
+      "topic": "Modular Arithmetic & Congruences",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Prove that if $a \\equiv b \\pmod m$, and $c \\equiv d \\pmod m$, then:\ni) $(a + c) \\equiv (b + d) \\pmod m$\nii) $(ac) \\equiv (b + d) \\pmod m$ *(printed as $(b+d)$ on the paper; standard congruence property is $(ac) \\equiv (bd) \\pmod m$)*",
+      "solutionMarkdown": "By definition of congruence modulo $m$ ($m \\in \\mathbb{Z}^+$):\n- $a \\equiv b \\pmod m \\implies a - b = k_1 m \\implies a = b + k_1 m$ for some $k_1 \\in \\mathbb{Z}$.\n- $c \\equiv d \\pmod m \\implies c - d = k_2 m \\implies c = d + k_2 m$ for some $k_2 \\in \\mathbb{Z}$.\n\n### Part (i): Proof of $(a + c) \\equiv (b + d) \\pmod m$\nAdd the two equations:\n$$(a + c) - (b + d) = (a - b) + (c - d) = k_1 m + k_2 m = (k_1 + k_2)m$$\nSince $k_1 + k_2 \\in \\mathbb{Z}$, $m \\mid [(a + c) - (b + d)]$, so:\n$$(a + c) \\equiv (b + d) \\pmod m$$\n\n### Part (ii): Analysis of Printed Statement vs. Standard Theorem\n1. **As literally printed ($(ac) \\equiv (b + d) \\pmod m$):** This is **false in general** (a printing typo for $bd$). Counterexample: take $m = 5$, $a = b = 2$, $c = d = 4$. Then $a \\equiv b \\pmod 5$ and $c \\equiv d \\pmod 5$, yet $ac = 8 \\equiv 3 \\pmod 5$ while $b + d = 6 \\equiv 1 \\pmod 5$, so $ac \\not\\equiv b + d \\pmod 5$.\n2. **Intended standard theorem $(ac) \\equiv (bd) \\pmod m$:** Multiply $a = b + k_1 m$ and $c = d + k_2 m$:\n   $$ac = (b + k_1 m)(d + k_2 m) = bd + (b k_2 + d k_1 + k_1 k_2 m)m$$\n   Rearranging gives:\n   $$ac - bd = m(b k_2 + d k_1 + k_1 k_2 m)$$\n   Since $(b k_2 + d k_1 + k_1 k_2 m) \\in \\mathbb{Z}$, $m \\mid (ac - bd)$, hence:\n   $$ac \\equiv bd \\pmod m$$\n\n**Final Answer:** Part (i) holds by $(a+c)-(b+d)=(k_1+k_2)m$; for Part (ii), the literal printed claim $ac \\equiv b+d \\pmod m$ is false in general (e.g., $m=5, a=b=2, c=d=4$), whereas the standard intended property **$ac \\equiv bd \\pmod m$** holds since $ac - bd = m(b k_2 + d k_1 + k_1 k_2 m)$.",
+      "commonMistakes": "Write $a = b + k_1 m$ and $c = d + k_2 m$ explicitly before multiplying; do not skip the integer closure justification $(b k_2 + d k_1 + k_1 k_2 m) \\in \\mathbb{Z}$."
+    }
+  ]
+}

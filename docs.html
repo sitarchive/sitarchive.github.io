@@ -207,12 +207,12 @@
                 </div>
                 <span class="text-lg sm:text-xl font-bold tracking-tight">SIT Archive</span>
             </a>
-            <div class="hidden md:flex items-center gap-8">
-                <div class="flex items-center gap-6">
+            <div class="hidden lg:flex items-center gap-5 xl:gap-8">
+                <div class="flex items-center gap-4 xl:gap-6 whitespace-nowrap">
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="index.html">Home</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="browse.html">Browse Papers</a>
+                    <a class="inline-flex items-center gap-1.5 text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="mocks.html"><span>Mocks</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="submit.html">Submit Papers</a>
-                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="contributors.html">Contributors</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="changelog.html">Changelog</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="donate.html">Donate</a>
                     <div class="relative" id="more-dropdown-wrap">
@@ -223,6 +223,7 @@
                         </button>
                         <div id="more-dropdown-menu"
                             class="hidden absolute right-0 mt-2 w-48 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary shadow-lg py-2 z-50">
+                            <a href="contributors.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Contributors</a>
                             <a href="collaborate.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Collaborate</a>
                             <a href="about.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">About Us</a>
                             <a href="faq.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">FAQ</a>
@@ -244,7 +245,7 @@
             </div>
 
             <!-- Mobile Menu Button -->
-            <div class="md:hidden flex items-center gap-2 sm:gap-3 ml-auto">
+            <div class="lg:hidden flex items-center gap-2 sm:gap-3 ml-auto">
                 <button onclick="toggleTheme()"
                     class="flex items-center justify-center w-10 h-10 rounded-lg bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark">
                     <span id="theme-icon-mobile" class="material-symbols-outlined text-[20px]">dark_mode</span>
@@ -259,18 +260,19 @@
 
         <!-- Mobile Menu Dropdown -->
         <div id="mobile-menu"
-            class="hidden md:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
+            class="hidden lg:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
             <div class="px-4 py-4 space-y-3">
                 <!-- Auth slot (mobile menu) -->
                 <div id="nav-auth-slot-mobile" class="pb-2 border-b border-border-light dark:border-border-dark"></div>
 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="index.html">Home</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="browse.html">Browse Papers</a>
+                <a class="flex items-center gap-2 text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="mocks.html"><span>Mocks &amp; Solutions</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="submit.html">Submit Papers</a>
-                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="changelog.html">Changelog</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="donate.html">Donate</a>
                 <div class="pt-2 mt-2 border-t border-border-light dark:border-border-dark">
                     <p class="px-0 pb-1 text-xs font-bold uppercase tracking-wider text-text-light-muted dark:text-text-dark-muted">More</p>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="collaborate.html">Collaborate</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="about.html">About Us</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="faq.html">FAQ</a>
@@ -346,6 +348,13 @@
                                     class="sidebar-link flex items-center gap-3 px-3 py-2 text-sm text-text-light-muted dark:text-text-dark-muted rounded-lg hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary transition-colors">
                                     <span class="material-symbols-outlined text-[18px]">download</span>
                                     Downloading Papers
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#mocks-solutions"
+                                    class="sidebar-link flex items-center gap-3 px-3 py-2 text-sm text-text-light-muted dark:text-text-dark-muted rounded-lg hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary transition-colors">
+                                    <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+                                    Mocks &amp; Solutions
                                 </a>
                             </li>
                         </ul>
@@ -705,6 +714,52 @@
                         <p class="text-sm"><strong>Download an Entire Semester:</strong> Where available, a "Download
                             Entire Semester" button lets you grab every paper for that semester at once via Google
                             Drive.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Mocks & Solutions -->
+            <section id="mocks-solutions" class="mb-16">
+                <h2 class="text-2xl font-bold tracking-tight mb-4 flex items-center gap-3">
+                    <span
+                        class="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary text-sm font-bold">
+                        <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+                    </span>
+                    Mocks, Pattern Radar &amp; Worked Solutions
+                </h2>
+
+                <p class="text-text-light-muted dark:text-text-dark-muted mb-6">
+                    In addition to raw question papers, SIT Archive provides worked step-by-step solutions, normalized exam pattern analytics, and variable-mark mock paper generation on <a href="mocks.html" class="text-primary hover:underline font-medium">Mocks &amp; Solutions</a> and directly via the <strong>Solve</strong> button on paper cards.
+                </p>
+
+                <div class="space-y-4 mb-6">
+                    <div class="rounded-xl bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark p-5">
+                        <h4 class="font-semibold mb-1.5 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary text-[18px]">analytics</span>
+                            Variable-Marks Normalization (10M / 30M / 45M &rarr; 60M)
+                        </h4>
+                        <p class="text-sm text-text-light-muted dark:text-text-dark-muted">
+                            Past papers for the same course frequently have different maximum marks across batches and exam formats (e.g., 15M/30M mid-sems or 45M vs 60M end-sems). Historical topic weights convert each distinct paper into normalized percentage shares per unit, while deduplicating cross-branch identical exams (such as shared CSE, CST, and AIML papers) so pattern weights never double-count.
+                        </p>
+                    </div>
+                    <div class="rounded-xl bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark p-5">
+                        <h4 class="font-semibold mb-1.5 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary text-[18px]">quiz</span>
+                            Adaptive Mock Workbench &amp; Printable Modes
+                        </h4>
+                        <p class="text-sm text-text-light-muted dark:text-text-dark-muted">
+                            Choose any preset exam format or a custom target mark total (10M–120M), toggle between Study Mode and Timed Exam Mode with countdown tracking and self-grading, or print/export clean <strong>Question-Only</strong> and <strong>With Worked Answers</strong> sheets.
+                        </p>
+                    </div>
+                    <div class="rounded-xl bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark p-5">
+                        <h4 class="font-semibold mb-1.5 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+                            Transparent Solutions &amp; Community Verification
+                        </h4>
+                        <p class="text-sm text-text-light-muted dark:text-text-dark-muted">
+                            Worked solutions render KaTeX equations, code blocks, truth/normalization tables, and common exam-pitfall callouts, while displaying a transparent <em>AI-Drafted Study Aid — Double-Check Answers</em> badge. Students can upvote helpful solutions, flag mistakes directly into Supabase (<code>solution_stats</code>, <code>mock_stats</code>, <code>solution_reports</code>), or submit verified solutions via <a href="submit.html" class="text-primary hover:underline font-medium">Submit Papers</a>.
+                        </p>
                     </div>
                 </div>
             </section>
@@ -1168,6 +1223,9 @@
                     Structure</a>
                 <a href="#downloading"
                     class="toc-link block text-sm text-text-light-muted dark:text-text-dark-muted py-1.5 pl-3 border-l-2 border-transparent hover:text-text-light dark:hover:text-text-dark transition-colors">Downloading</a>
+                <a href="#mocks-solutions"
+                    class="toc-link block text-sm text-text-light-muted dark:text-text-dark-muted py-1.5 pl-3 border-l-2 border-transparent hover:text-text-light dark:hover:text-text-dark transition-colors">Mocks
+                    &amp; Solutions</a>
                 <a href="#submit-paper"
                     class="toc-link block text-sm text-text-light-muted dark:text-text-dark-muted py-1.5 pl-3 border-l-2 border-transparent hover:text-text-light dark:hover:text-text-dark transition-colors">Submit
                     Paper</a>

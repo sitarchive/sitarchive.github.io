@@ -1,0 +1,206 @@
+{
+  "slug": "cyber-security",
+  "title": "Cyber Security",
+  "branches": [
+    "CSE-AIML"
+  ],
+  "codes": [
+    "0707250307"
+  ],
+  "distinctPaperCount": 1,
+  "totalFileRefs": 1,
+  "observedFormats": [
+    20
+  ],
+  "defaultTargetMarks": 20,
+  "overview": "Cyber Security (0707250307) for Sem 3 CSE-AIML covers foundational security principles (CIA Triad, active vs. passive attacks), Indian cyber legislation under the Information Technology Act, 2000 (electronic governance, penalties, adjudication, appeals, and enforcement powers), and applied cryptography (symmetric vs. asymmetric encryption, hashes, and digital signatures).",
+  "units": [
+    {
+      "unit": "Unit 1: Security Fundamentals & Threat Landscape",
+      "summary": "Covers core information security goals (Confidentiality, Integrity, Availability — CIA Triad) and threat classification into passive attacks (eavesdropping, traffic analysis) versus active attacks (masquerade, replay, modification, denial of service).",
+      "keyFormulas": [
+        "\\text{Information Security Core} = \\{\\text{Confidentiality},\\ \\text{Integrity},\\ \\text{Availability}\\}",
+        "\\text{Risk} = \\text{Threat} \\times \\text{Vulnerability} \\times \\text{Asset Impact}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Cyber Law & IT Act, 2000",
+      "summary": "Covers the objectives and salient features of India's Information Technology Act, 2000 (and 2008 Amendment), legal recognition of electronic records and digital signatures, cybercrime offences and penalties (Sec. 43, 65–67), adjudication (Sec. 46), appeals (Sec. 57, 62), and police investigation/arrest powers (Sec. 77B, 78, 80).",
+      "keyFormulas": [
+        "\\text{Civil Adjudication: Sec. 43/43A} \\to \\text{Adjudicating Officer (Sec. 46)} \\to \\text{Appellate Tribunal/TDSAT (Sec. 57)} \\to \\text{High Court (Sec. 62)}",
+        "\\text{Sec. 77B: Offences with imprisonment } \\ge 3\\text{ years are cognizable}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Cryptography, Hashing & Digital Signatures",
+      "summary": "Covers encryption and decryption transformations, symmetric-key ciphers (AES, DES) vs. asymmetric-key cryptosystems (RSA, ECC), cryptographic hash functions (SHA-256), and digital signatures providing authentication, integrity, and non-repudiation.",
+      "keyFormulas": [
+        "\\text{Symmetric: } C = E_K(P),\\quad P = D_K(C)",
+        "\\text{Asymmetric (Confidentiality): } C = E_{KU}(P),\\quad P = D_{KR}(C)",
+        "\\text{Digital Signature: } S = \\text{Sign}_{KR_{\\text{sender}}}(H(M)),\\quad \\text{Verify}_{KU_{\\text{sender}}}(S) \\stackrel{?}{=} H(M)"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "CIA Triad & Active vs. Passive Attacks",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.1 (5M, CO1) combining CIA definitions/real-world examples with active vs. passive attack comparisons.",
+      "tier": "medium"
+    },
+    {
+      "concept": "IT Act 2000 Objectives, Features & E-Commerce Role",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.2 (5M, CO2) covering legislative scope, legal recognition of e-records, and cybercrime governance.",
+      "tier": "medium"
+    },
+    {
+      "concept": "IT Act Cybercrime Penalties, Adjudication & Arrest Powers",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.3 (5M, CO2) focusing on Sections 43, 46, 57, 62, 65-67, 77B, and 80.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Symmetric vs. Asymmetric Cryptography, Hashes & Digital Signatures",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.4 (5M, CO3) requiring encryption/decryption concepts, comparative analysis, and integrity/authentication roles.",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "cyber-security_c1",
+      "representativeDriveId": "1gbP6JYeSdzH0gGWw0_D0DISLzAZDGG5_",
+      "driveIds": [
+        "1gbP6JYeSdzH0gGWw0_D0DISLzAZDGG5_"
+      ],
+      "branchesCovered": [
+        "CSE-AIML"
+      ],
+      "branch": "CSE-AIML",
+      "batch": "2025-29",
+      "semester": "Sem 3",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Cyber Security",
+      "courseCode": "0707250307",
+      "examDate": "2026-09-24",
+      "maximumMarks": 20,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. The use of non-programmable calculators is allowed.",
+          "totalMarks": 20
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Security Fundamentals & Threat Landscape",
+          "topic": "CIA Triad & Active vs. Passive Attacks",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the CIA Triad and discuss Confidentiality, Integrity, and Availability with suitable real-world examples. Also explain the difference between active and passive attacks.",
+          "solutionMarkdown": "### 1. The CIA Triad\nThe **CIA Triad** forms the foundational model of information security:\n\n1. **Confidentiality:** Ensuring sensitive information is accessible only to authorized users and protected against unauthorized disclosure.\n   - *Controls:* Encryption (AES, TLS), access control lists, MFA.\n   - *Real-World Example:* A banking portal encrypting cardholder credentials over HTTPS (TLS) so attackers on public Wi-Fi cannot read account numbers.\n2. **Integrity:** Ensuring data remains accurate, complete, and unaltered during storage or transmission, and detecting any unauthorized modification.\n   - *Controls:* Cryptographic hashes (SHA-256), HMAC, digital signatures, version control.\n   - *Real-World Example:* Software publishers providing SHA-256 checksums for OS ISO downloads so users verify the file was not tampered with.\n3. **Availability:** Ensuring authorized users have reliable, timely access to systems and data whenever needed.\n   - *Controls:* Redundant failover clusters, regular backups, DDoS mitigation, load balancers.\n   - *Real-World Example:* Hospital electronic health record (EHR) servers running across multi-zone cloud backups so emergency doctors stay online during outages or ransomware attempts.\n\n### 2. Active vs. Passive Attacks\n\n| Feature | Passive Attack | Active Attack |\n| :--- | :--- | :--- |\n| **Definition** | Monitors or eavesdrops on transmissions without altering system resources or data. | Alters data streams, injects false messages, or disrupts system operation. |\n| **CIA Impact** | Primarily violates **Confidentiality**. | Primarily violates **Integrity** and/or **Availability** (and Authentication). |\n| **Examples** | Packet sniffing, wiretapping, traffic analysis. | Masquerade, replay attack, message modification, Denial-of-Service (DoS/DDoS). |\n| **Detection vs. Prevention** | Very hard to detect (leaves no trace); easiest to **prevent** using encryption. | Easier to detect via IDS/logs/checksums; harder to prevent completely. |\n\n**Final Answer:** The **CIA Triad** protects secrecy (**Confidentiality**), accuracy (**Integrity**), and uptime (**Availability**); **passive attacks** silently observe data (prevented by encryption), whereas **active attacks** modify data or disrupt services (mitigated via authentication, integrity checks, and detection).",
+          "commonMistakes": "Do not confuse Integrity with Confidentiality—encryption alone hides data but does not automatically guarantee tamper detection without MACs or digital signatures."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Cyber Law & IT Act, 2000",
+          "topic": "IT Act 2000 Objectives & Features",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the Information Technology Act, 2000. Discuss its objectives, important features, and role in addressing cybercrime and electronic transactions in India.",
+          "solutionMarkdown": "The **Information Technology Act, 2000 (IT Act, 2000)**—enacted on June 9, 2000 (effective October 17, 2000) and significantly amended in **2008**—is India's primary cyber law, modeled on the **UNCITRAL Model Law on Electronic Commerce**.\n\n### 1. Core Objectives\n1. Provide **legal recognition** for electronic transactions, e-commerce, and digital communication.\n2. Facilitate **electronic filing of documents** with government agencies (e-governance).\n3. Give legal validity to **digital and electronic signatures** for authentication.\n4. Define **cyber contraventions and cybercrimes** with clear penalties and enforcement mechanisms.\n5. Amend legacy laws (IPC, Indian Evidence Act, Bankers' Books Evidence Act, RBI Act) to recognize electronic evidence.\n\n### 2. Important Salient Features\n- **Sections 4 & 5:** Legal recognition of electronic records and electronic/digital signatures.\n- **Certifying Authorities (CAs) & CCA:** Licensing framework under the Controller of Certifying Authorities to issue digital signature certificates.\n- **Extraterritorial Jurisdiction (Sec. 75):** Applies to offences committed outside India if they involve a computer/network located in India.\n- **Data Protection & Intermediary Rules (Sec. 43A & Sec. 79):** Mandates reasonable security practices by corporates and outlines safe-harbor due diligence for intermediaries.\n- **2008 Amendment Additions:** Introduced Sec. 66A–66F (including identity theft, phishing, cyber-terrorism) and Sec. 43A.\n\n### 3. Role in Cybercrime & Electronic Transactions\n- **E-Commerce & E-Governance:** Made online contracts, e-banking, digital tax filings, and Aadhaar/DigiLocker workflows legally enforceable.\n- **Cybercrime Deterrence:** Criminalized unauthorized system access, source code tampering, identity theft, data theft, and cyber-terrorism while establishing **Adjudicating Officers** and **CERT-In (Sec. 70B)** for national incident response.\n\n**Final Answer:** The **IT Act, 2000** establishes legal equivalence between electronic and paper records/signatures, enables e-commerce and e-governance across India, and creates statutory offences, regulatory bodies (CCA, CERT-In), and extraterritorial enforcement against cybercrime.",
+          "commonMistakes": "Mention the **2008 Amendment** and key sections like **Sec. 4, 5, 43A, 70B, 75** rather than writing a purely generic essay."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Cyber Law & IT Act, 2000",
+          "topic": "IT Act Offences, Penalties & Adjudication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain the legal provisions related to cybercrime under the IT Act, 2000. Discuss penalties, adjudication, appeals, and the power of arrest without warrant.",
+          "solutionMarkdown": "### 1. Cybercrime Offences & Penalties (Chapter IX & XI)\n- **Civil Penalties & Compensation:**\n  - **Sec. 43:** Unauthorized access, data download/damage, malware introduction, or DoS — liable to pay compensation to affected persons.\n  - **Sec. 43A:** Body corporate failing to maintain reasonable security for sensitive personal data — liable to pay compensation.\n  - **Sec. 44:** Failure to furnish documents/returns to authorities — statutory monetary penalties.\n- **Criminal Cyber Offences & Punishments:**\n  - **Sec. 65:** Tampering with computer source documents (up to $3\\text{ years}$ imprisonment and/or Rs. $2\\text{ lakh}$ fine).\n  - **Sec. 66 / 66B–66E:** Dishonest computer-related offences, stolen computer resources, identity theft (66C), cheating by personation (66D), privacy violation (66E) — typically up to $3\\text{ years}$ imprisonment and/or fine.\n  - **Sec. 66F:** Cyber-terrorism — punishable up to **imprisonment for life**.\n  - **Sec. 67 / 67A / 67B:** Publishing obscene or sexually explicit material (including child sexual exploitation under 67B) — $3$ to $7\\text{ years}$ and heavy fines.\n\n### 2. Adjudication (Section 46)\n- The Central Government appoints **Adjudicating Officers** (not below the rank of Director/State IT Secretary) to inquire into civil contraventions under Chapter IX.\n- They possess powers of a civil court and hold pecuniary jurisdiction for compensation claims up to **Rs. 5 crore** (claims exceeding Rs. 5 crore go to competent civil courts).\n\n### 3. Appeals (Sections 57 & 62)\n- **Sec. 57:** Any person aggrieved by an Adjudicating Officer's order may appeal within **$45\\text{ days}$** to the **Appellate Tribunal** (originally the Cyber Appellate Tribunal; merged into **TDSAT** under the Finance Act, 2017).\n- **Sec. 62:** Further appeal lies to the **High Court** within **$60\\text{ days}$** on any question of fact or law.\n\n### 4. Power of Investigation & Arrest Without Warrant (Sections 77B, 78, 80)\n- **Sec. 78:** A police officer not below the rank of **Inspector** investigates offences under the Act.\n- **Sec. 77B:** Any offence punishable with imprisonment of **$3\\text{ years}$ and above** is **cognizable** (allowing arrest without a warrant in accordance with criminal procedure) and offences with $3\\text{ years}$ imprisonment are **bailable**.\n- **Sec. 80:** Empowers a police officer (not below Inspector) or authorized Central/State officer to **enter any public place, search, and arrest without warrant** any person reasonably suspected of having committed or being about to commit a cyber offence under the Act.\n\n**Final Answer:** The IT Act, 2000 pairs **civil compensation (Sec. 43/43A)** via **Adjudicating Officers (Sec. 46)** and appeals to **TDSAT/High Court (Sec. 57/62)** with **criminal penalties (Sec. 65–67)**, while **Sec. 77B and Sec. 80** authorize Inspectors to investigate and arrest without warrant for cognizable offences.",
+          "commonMistakes": "Explicitly cite **Section 46** (Adjudication), **Sections 57 & 62** (Appeals), and **Sections 77B & 80** (cognizable offences & arrest without warrant in public places)."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Cryptography, Hashing & Digital Signatures",
+          "topic": "Symmetric vs. Asymmetric Cryptography & Hashing",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain encryption and decryption. Differentiate between symmetric-key and asymmetric-key cryptography with suitable examples. Also state the role of digital signatures and hash functions in information security.",
+          "solutionMarkdown": "### 1. Encryption and Decryption\n- **Encryption:** The process of transforming readable **plaintext ($P$)** into unreadable **ciphertext ($C$)** using an algorithm and a cryptographic key: $C = E_K(P)$.\n- **Decryption:** The inverse process of recovering original plaintext $P$ from ciphertext $C$ using the appropriate decryption key: $P = D_{K'}(C)$.\n\n### 2. Symmetric-Key vs. Asymmetric-Key Cryptography\n\n| Feature | Symmetric-Key Cryptography | Asymmetric-Key (Public-Key) Cryptography |\n| :--- | :--- | :--- |\n| **Keys Used** | Single shared **secret key** ($K$) for both encryption and decryption. | **Key pair**: Public key ($KU$) and mathematically linked Private key ($KR$). |\n| **Speed & Overhead** | Very fast; low CPU overhead (ideal for bulk data). | Much slower ($100\\times$–$1000\\times$); heavy modular/elliptic math. |\n| **Key Distribution** | Challenging — requires a secure out-of-band channel to share $K$; scales as $O(n^2)$ keys. | Solves distribution — $KU$ can be shared openly; scales as $O(n)$ key pairs. |\n| **Security Services** | Confidentiality (and Integrity via MAC). | Confidentiality, Authentication, Key Exchange, and Digital Signatures. |\n| **Examples** | **AES (128/256-bit), DES, 3DES, ChaCha20**. | **RSA, Diffie-Hellman, ECC, ElGamal**. |\n\n### 3. Role of Hash Functions and Digital Signatures\n- **Cryptographic Hash Functions (e.g., SHA-256, SHA-3):** Map arbitrary-length input to a fixed-size message digest $h = H(M)$ with one-way (pre-image resistance) and collision-resistance properties. Used for **integrity verification**, tamper detection, and secure **password hashing**.\n- **Digital Signatures:** The sender hashes the message and encrypts/signs the digest using their **private key**: $S = \\text{Sign}_{KR_{\\text{sender}}}(H(M))$. Any recipient verifies using the sender's **public key**, guaranteeing:\n  1. **Authentication** (proves sender identity),\n  2. **Data Integrity** (any alteration invalidates the signature), and\n  3. **Non-Repudiation** (the sender cannot later deny signing the message).\n\n**Final Answer:** **Encryption/Decryption** secures plaintext via reversible key transformations; **symmetric cryptography** (AES) excels at bulk speed with one shared key while **asymmetric cryptography** (RSA/ECC) enables public key distribution; **hash functions** verify data integrity and **digital signatures** provide authentication, integrity, and non-repudiation.",
+          "commonMistakes": "Remember that hash functions are *one-way* (non-reversible, not encryption), and digital signatures sign the *hash digest* with the sender's *private* key."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "cs_var_01",
+      "unit": "Unit 1: Security Fundamentals & Threat Landscape",
+      "topic": "CIA Triad & Active vs. Passive Attacks",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Classify the following security incidents into the violated **CIA Triad** property and identify whether each is an **active** or **passive** attack: (a) Packet sniffing unencrypted Wi-Fi credentials, (b) Altering bank transfer amounts in transit, (c) Launching a SYN flood against an e-commerce checkout server.",
+      "solutionMarkdown": "| Incident | Violated CIA Property | Attack Type | Justification |\n| :--- | :--- | :--- | :--- |\n| **(a) Packet sniffing Wi-Fi credentials** | **Confidentiality** | **Passive** | Attacker only observes/eavesdrops on transmitted data without modifying packets or disrupting service. |\n| **(b) Altering bank transfer amounts** | **Integrity** | **Active** | Attacker intercepts and modifies data in transit, corrupting trustworthiness. |\n| **(c) SYN flood on checkout server** | **Availability** | **Active** | Attacker actively exhausts server connection queues to deny legitimate user access. |\n\n**Final Answer:** (a) **Confidentiality / Passive**; (b) **Integrity / Active**; (c) **Availability / Active**.",
+      "commonMistakes": "Remember that a passive attack strictly *reads/observes* data (threatening Confidentiality), whereas modifying data or flooding services alters system state and is therefore *active*."
+    },
+    {
+      "id": "cs_var_02",
+      "unit": "Unit 2: Cyber Law & IT Act, 2000",
+      "topic": "IT Act Offences, Penalties & Adjudication",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Differentiate between **civil compensation** (Section 43 / 43A) and **criminal cyber offences** (Section 66 / 66C / 66D) under the IT Act, 2000 (as amended in 2008), and trace the appeal hierarchy from an Adjudicating Officer.",
+      "solutionMarkdown": "### 1. Civil Liability vs. Criminal Offences (IT Act, 2000)\n\n| Aspect | Civil Liability (Sec. 43 & 43A) | Criminal Offences (Sec. 66, 66C, 66D) |\n| :--- | :--- | :--- |\n| **Nature of Wrong** | Unauthorized access, data damage, virus introduction, or corporate negligence in protecting sensitive personal data (Sec. 43A). | Dishonest/fraudulent commission of Sec. 43 acts (Sec. 66), identity theft (Sec. 66C), or cheating by personation (Sec. 66D). |\n| **Mens Rea (Intent)** | Strict / civil liability (no criminal intent required). | Requires dishonest or fraudulent intent (*mens rea*). |\n| **Remedy / Punishment** | Monetary damages/compensation payable to the affected party. | Imprisonment (up to $3\\text{ years}$), fine (up to Rs. $5\\text{ lakh}$ / $1\\text{ lakh}$), or both. |\n\n### 2. Appeal Hierarchy\n$$\\text{Adjudicating Officer (Sec. 46, claims up to Rs. 5 Cr)} \\xrightarrow{\\text{45 days (Sec. 57)}} \\text{Appellate Tribunal / TDSAT} \\xrightarrow{\\text{60 days (Sec. 62)}} \\text{High Court}$$\n\n**Final Answer:** **Sec. 43/43A** impose civil monetary compensation without requiring fraudulent intent, whereas **Sec. 66/66C/66D** punish dishonest/fraudulent cybercrimes with imprisonment and fines; civil appeals go from the **Adjudicating Officer** to the **Appellate Tribunal (TDSAT)** and then the **High Court**.",
+      "commonMistakes": "Note that the 2017 Finance Act merged the Cyber Appellate Tribunal's functions into **TDSAT** (Telecom Disputes Settlement and Appellate Tribunal), and Section 46 covers claims up to Rs. 5 crore (beyond which civil courts apply)."
+    },
+    {
+      "id": "cs_var_03",
+      "unit": "Unit 3: Cryptography, Hashing & Digital Signatures",
+      "topic": "Symmetric vs. Asymmetric Cryptography & Hashing",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Explain **hybrid encryption** (combining AES and RSA) and show step by step how **SHA-256** and **RSA digital signatures** work together to guarantee confidentiality, integrity, authentication, and non-repudiation for a signed document.",
+      "solutionMarkdown": "Pure asymmetric encryption (RSA) is too slow for bulk data, while pure symmetric encryption (AES) suffers from key-distribution challenges. **Hybrid encryption** combines the strengths of both:\n\n### Step 1: Sender Operations\n1. **Integrity & Authentication (Digital Signature):**\n   - Compute digest $h = \\text{SHA-256}(M)$.\n   - Sign digest with sender's **private key** $KR_A$: $S = \\text{Sign}_{KR_A}(h)$.\n2. **Confidentiality (Hybrid Encryption):**\n   - Generate a random one-time **AES session key** $K_s$.\n   - Encrypt $(M \\parallel S)$ using AES: $C_{\\text{data}} = \\text{AES}_{K_s}(M \\parallel S)$.\n   - Encrypt $K_s$ using receiver's **public key** $KU_B$: $C_{\\text{key}} = \\text{RSA}_{KU_B}(K_s)$.\n   - Transmit $(C_{\\text{key}}, C_{\\text{data}})$.\n\n### Step 2: Receiver Operations\n1. Recover session key with receiver's **private key** $KR_B$: $K_s = \\text{RSA}_{KR_B}(C_{\\text{key}})$.\n2. Decrypt payload: $(M \\parallel S) = \\text{AES}^{-1}_{K_s}(C_{\\text{data}})$.\n3. Compute $h' = \\text{SHA-256}(M)$ and verify $S$ using sender's **public key** $KU_A$; if $h' = \\text{Verify}_{KU_A}(S)$, the message is authentic, unmodified, and non-repudiable.\n\n**Final Answer:** Encrypting bulk data with a random **AES** session key wrapped under the receiver's **RSA public key** ensures **confidentiality**, while signing the **SHA-256** digest with the sender's **RSA private key** ensures **integrity, authentication, and non-repudiation**.",
+      "commonMistakes": "Never mix up key pairs: encryption uses the *receiver's public key* (only receiver can decrypt), whereas signing uses the *sender's private key* (anyone with sender's public key can verify)."
+    },
+    {
+      "id": "cs_var_04",
+      "unit": "Unit 3: Cryptography, Hashing & Digital Signatures",
+      "topic": "RSA Key Generation & Digital Signatures",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "In an RSA cryptosystem, let primes $p = 5$ and $q = 11$, with public exponent $e = 3$. **(a)** Compute the modulus $n$, Euler's totient $\\phi(n)$, and private exponent $d$. **(b)** Encrypt plaintext $M = 7$, then verify decryption. **(c)** Show how RSA provides a digital signature on hash value $h = 4$ and how the receiver verifies it.",
+      "solutionMarkdown": "### (a) Key Generation\n1. Modulus:\n   $$n = p \\cdot q = 5 \\times 11 = 55$$\n2. Euler's Totient:\n   $$\\phi(n) = (p - 1)(q - 1) = 4 \\times 10 = 40$$\n3. Check $\\gcd(e, \\phi(n)) = \\gcd(3, 40) = 1$ (valid).\n4. Private exponent $d$ satisfying $e \\cdot d \\equiv 1 \\pmod{40}$:\n   $$3d \\equiv 1 \\pmod{40} \\implies 3 \\times 27 = 81 = 2(40) + 1 \\implies d = 27$$\n   Public Key $= (3, 55)$; Private Key $= (27, 55)$.\n\n### (b) Encryption & Decryption of $M = 7$\n- **Encrypt:**\n  $$C = M^e \\bmod n = 7^3 \\bmod 55 = 343 \\bmod 55 = 13 \\quad (343 = 6 \\times 55 + 13)$$\n- **Decrypt:**\n  Compute $M = 13^{27} \\bmod 55$ via repeated squaring ($27 = 16 + 8 + 2 + 1$):\n  - $13^1 \\equiv 13 \\pmod{55}$\n  - $13^2 = 169 \\equiv 4 \\pmod{55}$\n  - $13^4 \\equiv 4^2 = 16 \\pmod{55}$\n  - $13^8 \\equiv 16^2 = 256 \\equiv 36 \\pmod{55}$\n  - $13^{16} \\equiv 36^2 = 1296 \\equiv 31 \\pmod{55}$\n  $$13^{27} \\equiv 31 \\cdot 36 \\cdot 4 \\cdot 13 \\pmod{55}$$\n  Since $31 \\cdot 36 = 1116 \\equiv 16 \\pmod{55}$ and $4 \\cdot 13 = 52 \\equiv -3 \\pmod{55}$:\n  $$16 \\times (-3) = -48 \\equiv 7 \\pmod{55} = M$$\n\n### (c) Digital Signature on $h = 4$\n- **Sign (with private key $d=27$):** $S = 4^{27} \\bmod 55$. Notice $4^5 = 1024 \\equiv 34 \\pmod{55}$, $4^2 = 16$, $4^4 = 256 \\equiv 36$, $4^8 \\equiv 36^2 \\equiv 31$, $4^{16} \\equiv 31^2 = 961 \\equiv 26 \\pmod{55}$. Thus $S \\equiv 26 \\cdot 31 \\cdot 16 \\cdot 4 \\equiv 806 \\cdot 64 \\equiv 36 \\cdot 9 = 324 \\equiv 49 \\pmod{55}$.\n- **Verify (with public key $e=3$):** $S^3 \\bmod 55 = 49^3 \\bmod 55 \\equiv (-6)^3 = -216 \\equiv 4 \\pmod{55} = h$ (matches!).\n\n**Final Answer:** $n = 55$, $\\phi(n) = 40$, $d = 27$; Ciphertext $C = 13$ decrypts back to $M = 7$; Signature $S = 49$ verifies to $49^3 \\bmod 55 = 4 = h$.",
+      "commonMistakes": "Compute $d$ modulo $\\phi(n)$ (not modulo $n$), and use modular exponentiation at every squaring step to prevent huge intermediate integers."
+    }
+  ]
+}

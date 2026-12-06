@@ -1,0 +1,172 @@
+{
+  "driveId": "1bEEtmdoQV38wD3qylqyC4nGTGEdpyV3c",
+  "clusterId": "data-structures_c5",
+  "subjectSlug": "data-structures",
+  "subjectTitle": "Data Structures",
+  "courseTitle": "Data Structures",
+  "courseCode": "0707240303",
+  "examType": "End-Sem",
+  "examDate": "2025-11-26",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Answer all the Questions.",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section - B",
+      "rule": "Answer all the Questions.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Sequential vs Binary Search",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the difference between sequential search and binary search?",
+      "solutionMarkdown": "### Sequential Search vs. Binary Search\n\n| Parameter | Sequential (Linear) Search | Binary Search |\n| :--- | :--- | :--- |\n| **Prerequisite** | Works on **unsorted or sorted** data | Requires **sorted** data |\n| **Access Structure** | Works on arrays and **linked lists** | Requires $O(1)$ random access (arrays) |\n| **Strategy** | Compares elements one by one from start to end | Repeatedly halves the search space via midpoint comparison |\n| **Time Complexity** | Best: $O(1)$, Average & Worst: $O(n)$ | Best: $O(1)$, Average & Worst: $O(\\log_2 n)$ |\n| **Space Complexity** | $O(1)$ | $O(1)$ iterative / $O(\\log n)$ recursive |\n\n**Final Answer:** Sequential search scans elements linearly in $O(n)$ time on any unsorted or linked structure, whereas binary search halves a **sorted random-access array** in $O(\\log_2 n)$ time.",
+      "commonMistakes": "Do not apply standard binary search to a singly linked list expecting $O(\\log n)$ performance—finding the midpoint of a linked list takes $O(n)$ traversal."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Singly Linked List Definition & Structure",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define a singly linked list and give its basic structure.",
+      "solutionMarkdown": "A **Singly Linked List (SLL)** is a dynamic linear data structure composed of discrete **nodes** stored at non-contiguous memory locations, where each node contains:\n1. **Data field(s):** Holds the element value.\n2. **Next pointer (`next`):** Holds the memory address of the succeeding node (or `NULL` in the final node).\n\n```text\nhead -> [ 10 | * ] ---> [ 20 | * ] ---> [ 30 | NULL ]\n```\n\n### Basic C Node Structure (Self-Referential Structure)\n```c\nstruct Node {\n    int data;             // Data payload\n    struct Node *next;    // Pointer to the next node\n};\n```\n\n**Final Answer:** A singly linked list is a chain of dynamically allocated nodes linked sequentially in one direction via a `next` pointer, ending with `NULL`, defined in C using a self-referential `struct Node` containing `data` and `struct Node *next`.",
+      "commonMistakes": "Remember that traversal in a singly linked list is strictly unidirectional (forward only from `head`) and the last node's `next` pointer must be `NULL`."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Binary Trees, Traversals & BST",
+      "topic": "Binary Tree Traversals",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the algorithm for inorder traversal of a binary tree.",
+      "solutionMarkdown": "**Inorder Traversal** visits nodes in the order **Left Subtree $\\rightarrow$ Root $\\rightarrow$ Right Subtree** (which yields sorted ascending order on a Binary Search Tree).\n\n### Recursive Algorithm\n```text\nAlgorithm INORDER(root):\n1. If root == NULL:\n       return\n2. INORDER(root.left)     // Traverse left subtree\n3. Visit/Print root.data  // Process current node\n4. INORDER(root.right)    // Traverse right subtree\n```\n\n### C Implementation\n```c\nvoid inorder(struct TreeNode *root) {\n    if (root == NULL) return;\n    inorder(root->left);\n    printf(\"%d \", root->data);\n    inorder(root->right);\n}\n```\n- **Complexity:** Time $O(n)$ (every node visited once); Space $O(h)$ for recursion stack ($O(\\log n)$ balanced, $O(n)$ skewed).\n\n**Final Answer:** Inorder traversal recursively visits `root->left`, processes `root->data`, and then recursively visits `root->right` in $O(n)$ time.",
+      "commonMistakes": "Do not omit the base case `if (root == NULL) return;`—missing it causes infinite recursion and segmentation faults."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Graphs & Minimum Spanning Trees",
+      "topic": "BFS vs DFS Comparison",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the difference between DFS and BFS?",
+      "solutionMarkdown": "### DFS vs. BFS Comparison\n\n| Feature | Depth-First Search (DFS) | Breadth-First Search (BFS) |\n| :--- | :--- | :--- |\n| **Data Structure** | **Stack** (explicit or recursion call stack) | **Queue** (FIFO) |\n| **Traversal Order** | Explores as **deep** as possible along a branch before backtracking | Explores **level by level** (all immediate neighbors first) |\n| **Shortest Path (Unweighted)** | Does **not** guarantee shortest path | **Guarantees shortest path** (minimum edge count) |\n| **Memory Usage** | $O(h)$ / $O(V)$ (proportional to path depth) | $O(V)$ (can store an entire wide level) |\n| **Key Applications** | Cycle detection, topological sort, strongly connected components | Shortest unweighted path, level-order traversal, bipartiteness check |\n| **Time Complexity** | $O(V + E)$ (adj. list) / $O(V^2)$ (adj. matrix) | $O(V + E)$ (adj. list) / $O(V^2)$ (adj. matrix) |\n\n**Final Answer:** **DFS** uses a **Stack** to explore deep paths before backtracking (ideal for topological sort/cycle detection), whereas **BFS** uses a **Queue** to explore level-by-level (guaranteeing shortest paths in unweighted graphs).",
+      "commonMistakes": "Always note that both BFS and DFS require a `visited[]` array in graphs to avoid infinite loops on cycles."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Balanced Trees & Symbol Tables",
+      "topic": "Symbol Table Definition & Purpose",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define a symbol table. What is its purpose?",
+      "solutionMarkdown": "### Definition\nA **Symbol Table** is an associative key-value data structure (commonly implemented using a **Hash Table** or **Balanced Search Tree**) maintained by compilers, assemblers, and interpreters to store information about all identifiers (variables, functions, classes, constants, labels) encountered in a program.\n\n### Stored Attributes\nEach entry maps a symbol name to attributes such as **data type**, **scope level**, **memory offset/address**, **size**, and **parameter signatures**.\n\n### Purpose\n1. **Identifier Lookup & Scope Resolution:** Checks whether a variable or function is declared in the current or enclosing scope.\n2. **Type Checking & Semantic Analysis:** Verifies operand/argument type compatibility and detects duplicate or undeclared identifiers.\n3. **Code Generation & Memory Allocation:** Provides exact memory offsets/registers needed to emit machine or intermediate code.\n\n**Final Answer:** A symbol table maps program identifiers to their attributes (type, scope, memory address); its purpose is to support fast lookup, scope resolution, type checking, and code generation during compilation.",
+      "commonMistakes": "Do not limit symbol tables solely to runtime memory—symbol tables are primarily created and queried across compiler front-end and back-end phases."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Selection Sort Algorithm & Complexity",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write and explain the algorithm and time complexity for Selection Sort.",
+      "solutionMarkdown": "**Selection Sort** is an in-place comparison sorting algorithm that divides the array into a **sorted left subarray** and an **unsorted right subarray**. In each pass $i$, it selects the minimum element from the unsorted region $A[i\\dots n-1]$ and swaps it into $A[i]$.\n\n### Algorithm\n```c\nvoid selectionSort(int A[], int n) {\n    for (int i = 0; i < n - 1; i++) {\n        int minIdx = i;\n        for (int j = i + 1; j < n; j++) {\n            if (A[j] < A[minIdx]) {\n                minIdx = j;\n            }\n        }\n        if (minIdx != i) {\n            int temp = A[i];\n            A[i] = A[minIdx];\n            A[minIdx] = temp;\n        }\n    }\n}\n```\n\n### Step-by-Step Example ($A = [29, 10, 14, 37, 13]$)\n- **Pass 1 ($i=0$):** Min is $10$ -> swap $29, 10$ -> $[\\mathbf{10}, 29, 14, 37, 13]$\n- **Pass 2 ($i=1$):** Min is $13$ -> swap $29, 13$ -> $[\\mathbf{10, 13}, 14, 37, 29]$\n- **Pass 3 ($i=2$):** Min is $14$ -> already at index 2 -> $[\\mathbf{10, 13, 14}, 37, 29]$\n- **Pass 4 ($i=3$):** Min is $29$ -> swap $37, 29$ -> $[\\mathbf{10, 13, 14, 29, 37}]$\n\n### Time and Space Complexity Analysis\nThe inner loop always runs $(n - 1 - i)$ comparisons regardless of initial order:\n$$T(n) = \\sum_{i=0}^{n-2} (n - 1 - i) = (n-1) + (n-2) + \\dots + 1 = \\frac{n(n-1)}{2}$$\n- **Best Case:** $\\Theta(n^2)$ (no early exit even if sorted)\n- **Average Case:** $\\Theta(n^2)$\n- **Worst Case:** $\\Theta(n^2)$\n- **Swaps:** At most $n - 1 = O(n)$ (useful when writes are expensive)\n- **Space Complexity:** $O(1)$ auxiliary (in-place); **Stability:** Not stable in standard swap form.\n\n**Final Answer:** Selection Sort repeatedly moves the minimum element from $A[i\\dots n-1]$ to $A[i]$, taking $\\frac{n(n-1)}{2}$ comparisons and $\\Theta(n^2)$ time in best, average, and worst cases with $O(1)$ space.",
+      "commonMistakes": "Do not write that Selection Sort's best-case time complexity is $O(n)$—unlike Bubble or Insertion Sort, it always scans the entire unsorted subarray."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Doubly Linked List Operations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss insertion and deletion operations in a doubly linked list with suitable examples.",
+      "solutionMarkdown": "A **Doubly Linked List (DLL)** node has three fields: `prev`, `data`, and `next`, permitting bidirectional traversal.\n```c\nstruct DNode {\n    int data;\n    struct DNode *prev, *next;\n};\n```\n\n### 1. Insertion Operations\n**(a) Insert at Beginning (`val = 5` before `[10 <-> 20]`):**\n1. Allocate `newNode` with `data = 5`, `prev = NULL`, `next = head`.\n2. If `head != NULL`, set `head->prev = newNode`.\n3. Update `head = newNode` -> `[5 <-> 10 <-> 20]`.\n\n**(b) Insert at End (`val = 30`):**\n1. If `head == NULL`, set `head = newNode`.\n2. Otherwise traverse `temp` to the last node (`temp->next == NULL`).\n3. Set `temp->next = newNode`, `newNode->prev = temp`, `newNode->next = NULL` -> `[5 <-> 10 <-> 20 <-> 30]`.\n\n**(c) Insert After a Given Node `p` (`val = 15` after `10`):**\n1. `newNode->next = p->next`; `newNode->prev = p`.\n2. If `p->next != NULL`, `p->next->prev = newNode`.\n3. `p->next = newNode` -> `[5 <-> 10 <-> 15 <-> 20 <-> 30]`.\n\n### 2. Deletion Operations\n**(a) Delete from Beginning:**\n1. Save `temp = head`, advance `head = head->next`.\n2. If `head != NULL`, set `head->prev = NULL`.\n3. `free(temp)` -> removes `5`, leaving `[10 <-> 15 <-> 20 <-> 30]`.\n\n**(b) Delete from End:**\n1. Traverse `temp` to last node (`temp->next == NULL`).\n2. If `temp->prev != NULL`, set `temp->prev->next = NULL`; else `head = NULL`.\n3. `free(temp)` -> removes `30`, leaving `[10 <-> 15 <-> 20]`.\n\n**(c) Delete a Specific Middle Node `del` (`15`):**\n1. `del->prev->next = del->next` (`10->next = 20`).\n2. `del->next->prev = del->prev` (`20->prev = 10`).\n3. `free(del)` -> `[10 <-> 20]` (in $O(1)$ once pointer `del` is known!).\n\n**Final Answer:** Doubly linked list insertion and deletion update both `prev` and `next` pointers symmetrically, handling `NULL` boundary checks at `head` and the tail while enabling $O(1)$ deletion of a given node pointer.",
+      "commonMistakes": "Always update the new node's pointers (`newNode->next`, `newNode->prev`) BEFORE overwriting `p->next` or `head`, and check `!= NULL` before dereferencing `head->prev` or `p->next->prev`."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Binary Trees, Traversals & BST",
+      "topic": "Binary Search Tree Operations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain Binary Search Tree (BST) operations: insertion, deletion, and searching.",
+      "solutionMarkdown": "A **Binary Search Tree (BST)** satisfies the ordering invariant at every node $x$: all keys in `x->left` are $< x.\\text{key}$ and all keys in `x->right` are $> x.\\text{key}$.\n\n### 1. Searching (`search(root, key)`)\n1. If `root == NULL` or `root->key == key`, return `root`.\n2. If `key < root->key`, recursively search `root->left`; else search `root->right`.\n- **Complexity:** $O(h)$ ($O(\\log n)$ balanced, $O(n)$ skewed).\n\n### 2. Insertion (`insert(root, key)`)\n1. If `root == NULL`, allocate and return a new node with `key`.\n2. If `key < root->key`, `root->left = insert(root->left, key)`; else if `key > root->key`, `root->right = insert(root->right, key)`.\n- **Example:** Inserting `45` into a BST rooted at `50` with left child `30` (and right child `40`) goes `50 (left) -> 30 (right) -> 40 (right)` and attaches `45` as `40->right`.\n\n### 3. Deletion (`deleteNode(root, key)`)\nFirst locate the target node, then handle **three cases**:\n1. **Case 1 — Leaf Node (0 children):** Simply remove the node (`free`) and return `NULL` to its parent.\n2. **Case 2 — One Child:** Bypass the node by returning its sole non-NULL child (`left` or `right`) to its parent and `free` the node.\n3. **Case 3 — Two Children:** Find the **Inorder Successor** (minimum key in `root->right`, i.e., leftmost node of right subtree) or Inorder Predecessor, copy its key into `root->key`, and recursively delete that successor from `root->right` (which reduces to Case 1 or Case 2).\n\n**Final Answer:** BST searching and insertion follow binary comparisons down one root-to-leaf path in $O(h)$ time, while BST deletion preserves the ordering invariant across three cases: leaf removal, single-child bypass, and two-child replacement via the inorder successor (or predecessor).",
+      "commonMistakes": "For Case 3 deletion (2 children), never delete the root directly without copying the **inorder successor** (leftmost node of right subtree) or **inorder predecessor** (rightmost node of left subtree)."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Graphs & Minimum Spanning Trees",
+      "topic": "Prim's Minimum Spanning Tree",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe Prim's algorithm for finding Minimum cost Spanning Tree (MST) with suitable examples.",
+      "solutionMarkdown": "**Prim's Algorithm** is a greedy algorithm that constructs a **Minimum Spanning Tree (MST)** of a connected, undirected, weighted graph $G = (V, E)$ by growing a single tree $T$ one vertex at a time.\n\n### Algorithm Steps\n1. Initialize visited set $T = \\{s\\}$ from any starting vertex $s$; set `key[s] = 0` and `key[v] = ∞` for all $v \\neq s$.\n2. Repeat $|V| - 1$ times:\n   - Pick unvisited vertex $u \\notin T$ with the **minimum** `key[u]`.\n   - Add $u$ (and its connecting edge `(parent[u], u)`) to $T$.\n   - For every unvisited neighbor $v$ of $u$, if weight $w(u, v) < \\text{key}[v]$, update `key[v] = w(u, v)` and `parent[v] = u`.\n\n### Worked Example\nConsider a 4-vertex graph with edges: $(A,B)=2$, $(A,C)=3$, $(B,C)=1$, $(B,D)=4$, $(C,D)=5$. Start at $A$:\n\n| Step | Tree Vertices $T$ | Minimum Cut Edge Selected | Cumulative MST Cost |\n| :--- | :--- | :--- | :--- |\n| 1 | $\\{A\\}$ | $(A, B)$ with weight $2$ (vs $(A,C)=3$) | $2$ |\n| 2 | $\\{A, B\\}$ | $(B, C)$ with weight $1$ (vs $(A,C)=3, (B,D)=4$) | $2 + 1 = 3$ |\n| 3 | $\\{A, B, C\\}$ | $(B, D)$ with weight $4$ (vs $(C,D)=5$) | $3 + 4 = 7$ |\n\n- **Complexity:** $O(V^2)$ using an adjacency matrix/array; $O((V + E)\\log V)$ using an adjacency list and binary min-heap.\n\n**Final Answer:** Prim's algorithm greedily grows the MST from a single root by repeatedly adding the minimum-weight edge connecting the visited tree $T$ to an unvisited vertex; on the example graph it selects $(A,B), (B,C), (B,D)$ for total weight $7$.",
+      "commonMistakes": "Unlike Kruskal's algorithm (which sorts all edges globally and merges separate components), Prim's algorithm always maintains **one connected tree** growing from the start vertex."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Balanced Trees & Symbol Tables",
+      "topic": "AVL Tree & Rotations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define AVL tree. Explain left rotation and right rotation operations with examples.",
+      "solutionMarkdown": "An **AVL Tree** (Adelson-Velsky and Landis, 1962) is a **self-balancing Binary Search Tree** in which the **Balance Factor (BF)** of every node lies in $\\{-1, 0, +1\\}$:\n$$\\text{BF}(x) = \\text{height}(x.\\text{left}) - \\text{height}(x.\\text{right}) \\in \\{-1, 0, +1\\}$$\nBecause height stays bounded by $O(\\log n)$, search, insertion, and deletion are guaranteed $O(\\log n)$ in the worst case.\n\n### 1. Right Rotation (LL Rotation)\nPerformed when a node $z$ becomes left-heavy ($\\text{BF}(z) = +2$) due to insertion in the **left subtree of its left child** $y$ ($\\text{BF}(y) \\ge 0$):\n- $y$ rises to become the new subtree root, $z$ becomes $y.\\text{right}$, and $y$'s original right subtree $T_2$ becomes $z.\\text{left}$.\n\n**Example:** Insert `30, 20, 10`:\n```text\n  30 (BF=+2)               20 (BF=0)\n  /                       /  \\\n 20 (BF=+1)    ==Right==> 10   30\n /\n10 (BF=0)\n```\n\n### 2. Left Rotation (RR Rotation)\nPerformed when a node $z$ becomes right-heavy ($\\text{BF}(z) = -2$) due to insertion in the **right subtree of its right child** $y$ ($\\text{BF}(y) \\le 0$):\n- $y$ rises to become the new subtree root, $z$ becomes $y.\\text{left}$, and $y$'s original left subtree $T_2$ becomes $z.\\text{right}$.\n\n**Example:** Insert `10, 20, 30`:\n```text\n10 (BF=-2)                   20 (BF=0)\n  \\                         /  \\\n  20 (BF=-1)   ==Left==>  10   30\n    \\\n    30 (BF=0)\n```\n\n*(Note: Inner zigzag imbalances are fixed by double rotations **LR** = Left + Right, and **RL** = Right + Left, each running in $O(1)$ time.)*\n\n**Final Answer:** An AVL tree is a height-balanced BST maintaining $\\text{BF} \\in \\{-1, 0, +1\\}$; **Right rotation** fixes LL left-heavy imbalance (e.g., `30->20->10` becomes balanced at `20`), and **Left rotation** fixes RR right-heavy imbalance (e.g., `10->20->30` becomes balanced at `20`).",
+      "commonMistakes": "Do not forget to re-attach the middle subtree $T_2$ (between $y$ and $z$) during rotation so BST ordering and descendants are preserved."
+    }
+  ]
+}

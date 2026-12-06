@@ -176,12 +176,12 @@
                 </div>
                 <span class="text-lg sm:text-xl font-bold tracking-tight">SIT Archive</span>
             </a>
-            <div class="hidden md:flex items-center gap-8">
-                <div class="flex items-center gap-6">
+            <div class="hidden lg:flex items-center gap-5 xl:gap-8">
+                <div class="flex items-center gap-4 xl:gap-6 whitespace-nowrap">
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="index.html">Home</a>
                     <a class="text-sm font-semibold text-primary" href="browse.html">Browse Papers</a>
+                    <a class="inline-flex items-center gap-1.5 text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="mocks.html"><span>Mocks</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="submit.html">Submit Papers</a>
-                    <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="contributors.html">Contributors</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="changelog.html">Changelog</a>
                     <a class="text-sm font-medium text-text-light-muted dark:text-text-dark-muted hover:text-text-light dark:hover:text-text-dark transition-colors" href="donate.html">Donate</a>
                     <div class="relative" id="more-dropdown-wrap">
@@ -192,6 +192,7 @@
                         </button>
                         <div id="more-dropdown-menu"
                             class="hidden absolute right-0 mt-2 w-48 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary shadow-lg py-2 z-50">
+                            <a href="contributors.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Contributors</a>
                             <a href="collaborate.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">Collaborate</a>
                             <a href="about.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">About Us</a>
                             <a href="faq.html" class="block px-4 py-2 text-sm text-text-light-muted dark:text-text-dark-muted hover:bg-bg-light-tertiary dark:hover:bg-bg-dark-tertiary hover:text-text-light dark:hover:text-text-dark transition-colors">FAQ</a>
@@ -212,7 +213,7 @@
             </div>
             </div>
 
-            <div class="md:hidden flex items-center gap-2 sm:gap-3 ml-auto">
+            <div class="lg:hidden flex items-center gap-2 sm:gap-3 ml-auto">
                 <button onclick="toggleTheme()"
                     class="flex items-center justify-center w-10 h-10 rounded-lg bg-bg-light-secondary dark:bg-bg-dark-secondary border border-border-light dark:border-border-dark">
                     <span id="theme-icon-mobile" class="material-symbols-outlined text-[20px]">dark_mode</span>
@@ -226,18 +227,19 @@
         </div>
 
         <div id="mobile-menu"
-            class="hidden md:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
+            class="hidden lg:hidden border-t border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark">
             <div class="px-4 py-4 space-y-3">
                 <!-- Auth slot (mobile menu) -->
                 <div id="nav-auth-slot-mobile" class="pb-2 border-b border-border-light dark:border-border-dark"></div>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="index.html">Home</a>
                 <a class="block text-sm font-semibold text-primary py-2" href="browse.html">Browse Papers</a>
+                <a class="flex items-center gap-2 text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="mocks.html"><span>Mocks &amp; Solutions</span><span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span></a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="submit.html">Submit Papers</a>
-                <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="changelog.html">Changelog</a>
                 <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="donate.html">Donate</a>
                 <div class="pt-2 mt-2 border-t border-border-light dark:border-border-dark">
                     <p class="px-0 pb-1 text-xs font-bold uppercase tracking-wider text-text-light-muted dark:text-text-dark-muted">More</p>
+                    <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="contributors.html">Contributors</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="collaborate.html">Collaborate</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="about.html">About Us</a>
                     <a class="block text-sm font-medium text-text-light-muted dark:text-text-dark-muted py-2" href="faq.html">FAQ</a>
@@ -342,6 +344,7 @@
     <script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.js"></script>
     <script src="js/data.js?v=12"></script>
     <script src="js/paper-stats.js?v=3"></script>
+    <script src="js/study-hub.js?v=4"></script>
     <script>
         // Use the centralized data from data.js
         const data = SIT_ARCHIVE_DATA;
@@ -569,11 +572,19 @@
             // categories (End-Sem/Mid-Sem/Backlog) and a Drive folder link is set.
             const semDownloadWrap = document.getElementById('sem-download-wrap');
             semDownloadWrap.innerHTML = (level === 'types' && semFolderLink) ? `
-                <a href="${semFolderLink}" target="_blank" rel="noopener"
-                    class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-primary/30 bg-primary/10 hover:bg-primary hover:text-white text-primary text-sm font-bold transition-colors btn-shimmer">
-                    <span class="material-symbols-outlined text-[18px]">folder_zip</span>
-                    Download Entire Semester
-                </a>
+                <div class="flex flex-wrap items-center gap-2">
+                    <a href="${semFolderLink}" target="_blank" rel="noopener"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-primary/30 bg-primary/10 hover:bg-primary hover:text-white text-primary text-sm font-bold transition-colors btn-shimmer">
+                        <span class="material-symbols-outlined text-[18px]">folder_zip</span>
+                        Download Entire Semester
+                    </a>
+                    <a href="mocks.html"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50 hover:text-primary text-sm font-bold transition-colors">
+                        <span class="material-symbols-outlined text-[18px] text-primary">quiz</span>
+                        <span>Mocks &amp; Solutions</span>
+                        <span class="px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded bg-primary/10 text-primary">Beta</span>
+                    </a>
+                </div>
             ` : '';
 
             // Update folder info
@@ -600,8 +611,10 @@
 
             // Render content
             if (level === 'subjects') {
+                grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4';
                 // Render files (papers)
                 const folderPath = currentPath.join(' → ');
+                const folderPillPath = currentPath.length > 1 ? currentPath.slice(1).join(' › ') : currentPath.join(' › ');
 
                 if (currentData.length === 0) {
                     const [instKey, branchKey, batchKey, semKey, typeKey] = currentPath;
@@ -649,6 +662,8 @@ I would like to report an issue with the following paper:
 Thank you!`);
                     const reportLink = `mailto:students.sit.archive@gmail.com?subject=${reportSubject}&body=${reportBody}`;
 
+                    const compactType = paper.type && paper.type.includes('Mid') ? 'Mid-Sem' : (paper.type || '');
+
                     return `
                     <div class="folder-card relative h-full flex flex-col p-4 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary hover:border-primary/50 hover:shadow-glow-sm cursor-pointer group">
                         <div class="absolute top-3 right-3 flex gap-1">
@@ -665,53 +680,64 @@ Thank you!`);
                         <div class="flex items-start gap-3 mb-3 pr-24 flex-1">
                             <span class="material-symbols-outlined text-primary text-2xl shrink-0">description</span>
                             <div class="min-w-0 flex-1">
-                                <h3 class="font-semibold text-sm group-hover:text-primary transition-colors text-wrap">${paper.name}</h3>
-                                <p class="text-xs text-text-light-muted dark:text-text-dark-muted">${paper.code}</p>
+                                <h3 class="font-semibold text-sm group-hover:text-primary transition-colors text-wrap break-words">${paper.name}</h3>
+                                <p class="text-xs text-text-light-muted dark:text-text-dark-muted mt-0.5">${paper.code}</p>
                             </div>
                         </div>
-                        <div class="flex items-center justify-between gap-2 flex-wrap mt-auto">
-                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium ${paper.type === 'Mid-Sem (Unit Tests)' ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' : (paper.type === 'Internals' ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400' : 'bg-primary/10 text-primary')} btn-shimmer">
-                                ${paper.type}
-                            </span>
-                            <div class="flex items-center gap-1.5">
-                                <button type="button" data-preview-file="${paper.file}" data-preview-title="${paper.name}" data-recent-obj="${encodeURIComponent(JSON.stringify({...paper, path: currentPath}))}"
-                                    class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 hover:text-primary transition-colors" title="Preview">
-                                    <span class="material-symbols-outlined text-[18px]">visibility</span>
-                                </button>
-                                
-                                <a href="${paper.file}" target="_blank" onclick="if(window.PaperStats) window.PaperStats.recordDownload(\'${paper.file}\'); saveRecent(JSON.parse(decodeURIComponent(\'${encodeURIComponent(JSON.stringify({...paper, path: currentPath}))}\')));" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-colors btn-shimmer">
-                                    <span class="material-symbols-outlined text-[16px]">download</span>
-                                    Download
-                                </a>
+                        <div class="mt-auto space-y-2.5">
+                            ${folderPillPath ? `<div class="px-2.5 py-1.5 rounded bg-bg-light-tertiary dark:bg-bg-dark-tertiary">
+                                <p class="text-[10px] text-text-light-muted dark:text-text-dark-muted truncate" title="${folderPath}">${folderPillPath}</p>
+                            </div>` : ''}
+                            <div class="flex items-center justify-between gap-2">
+                                <span title="${paper.type || ''}" class="inline-flex items-center px-2 py-1 rounded text-xs font-medium whitespace-nowrap shrink-0 ${paper.type === 'Mid-Sem (Unit Tests)' ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' : (paper.type === 'Internals' ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400' : 'bg-primary/10 text-primary')} btn-shimmer">
+                                    ${compactType}
+                                </span>
+                                <div class="flex items-center gap-1.5 shrink-0">
+                                    <button type="button" data-solution-file="${paper.file}" data-solution-title="${paper.name}" data-solution-code="${paper.code}"
+                                        class="inline-flex items-center gap-1 px-2 md:px-2.5 py-1.5 rounded-lg border border-primary/40 bg-primary/10 hover:bg-primary hover:text-white text-primary text-xs font-bold transition-colors whitespace-nowrap" title="Worked Solutions">
+                                        <span class="material-symbols-outlined text-[15px]">psychology</span>
+                                        <span class="hidden md:inline">Solve</span>
+                                    </button>
+                                    <button type="button" data-preview-file="${paper.file}" data-preview-title="${paper.name}" data-recent-obj="${encodeURIComponent(JSON.stringify({...paper, path: currentPath}))}"
+                                        class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 hover:text-primary transition-colors shrink-0" title="Preview">
+                                        <span class="material-symbols-outlined text-[18px]">visibility</span>
+                                    </button>
+                                    
+                                    <a href="${paper.file}" target="_blank" onclick="if(window.PaperStats) window.PaperStats.recordDownload(\'${paper.file}\'); saveRecent(JSON.parse(decodeURIComponent(\'${encodeURIComponent(JSON.stringify({...paper, path: currentPath}))}\')));" class="inline-flex items-center gap-1 px-2 md:px-2.5 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-colors btn-shimmer whitespace-nowrap" title="Download PDF">
+                                        <span class="material-symbols-outlined text-[15px]">download</span>
+                                        <span class="hidden md:inline">Download</span>
+                                    </a>
+                                </div>
                             </div>
+                            ${(() => {
+                                const stats = window.PaperStats ? window.PaperStats.getStats(paper.file) : {downloads:0, upvotes:0, downvotes:0};
+                                const userVote = localStorage.getItem('voted_' + paper.file);
+                                const upClass = userVote === 'up' ? 'text-green-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-green-500');
+                                const downClass = userVote === 'down' ? 'text-red-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-red-500');
+                                return `
+                                <div class="pt-1 flex items-center justify-between text-xs text-text-light-muted dark:text-text-dark-muted">
+                                    <div class="flex items-center gap-1">
+                                        <span class="material-symbols-outlined text-[14px]">download</span>
+                                        <span>${stats.downloads}</span>
+                                    </div>
+                                    <div class="flex items-center gap-2">
+                                        <button type="button" onclick="handleVote(this, '${paper.file}', 'up'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${upClass}" title="Helpful">
+                                            <span class="material-symbols-outlined text-[14px]">thumb_up</span>
+                                            <span class="vote-count">${stats.upvotes}</span>
+                                        </button>
+                                        <button type="button" onclick="handleVote(this, '${paper.file}', 'down'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${downClass}" title="Not Helpful">
+                                            <span class="material-symbols-outlined text-[14px]">thumb_down</span>
+                                            <span class="vote-count">${stats.downvotes}</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                `;
+                            })()}
                         </div>
-                        ${(() => {
-                            const stats = window.PaperStats ? window.PaperStats.getStats(paper.file) : {downloads:0, upvotes:0, downvotes:0};
-                            const userVote = localStorage.getItem('voted_' + paper.file);
-                            const upClass = userVote === 'up' ? 'text-green-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-green-500');
-                            const downClass = userVote === 'down' ? 'text-red-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-red-500');
-                            return `
-                            <div class="mt-auto pt-4 flex items-center justify-between text-xs text-text-light-muted dark:text-text-dark-muted">
-                                <div class="flex items-center gap-1">
-                                    <span class="material-symbols-outlined text-[14px]">download</span>
-                                    <span>${stats.downloads}</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <button type="button" onclick="handleVote(this, '${paper.file}', 'up'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${upClass}" title="Helpful">
-                                        <span class="material-symbols-outlined text-[14px]">thumb_up</span>
-                                        <span class="vote-count">${stats.upvotes}</span>
-                                    </button>
-                                    <button type="button" onclick="handleVote(this, '${paper.file}', 'down'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${downClass}" title="Not Helpful">
-                                        <span class="material-symbols-outlined text-[14px]">thumb_down</span>
-                                        <span class="vote-count">${stats.downvotes}</span>
-                                    </button>
-                                </div>
-                            </div>
-                            `;
-                        })()}
                     </div>
                 `}).join('');
             } else {
+                grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4';
                 // Render folders
                 const items = Object.entries(currentData);
 
@@ -765,7 +791,7 @@ Thank you!`);
 
                     return `
                         <button ${disableClick}
-                            class="folder-card relative flex items-center gap-4 p-5 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary text-left group w-full transition-all ${extraClasses}">
+                            class="folder-card relative h-full flex items-center gap-4 p-5 rounded-xl border border-border-light dark:border-border-dark bg-bg-light dark:bg-bg-dark-secondary text-left group w-full transition-all ${extraClasses}">
                             ${badgeHtml}
                             <div class="flex items-center justify-center w-12 h-12 rounded-lg transition-colors shrink-0 ${iconClasses}">
                                 <span class="material-symbols-outlined text-2xl">${icon}</span>
@@ -890,6 +916,7 @@ Thank you!`);
             }
 
             // Render results
+            grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4';
             grid.innerHTML = results.map(item => {
                 const paper = item.paper;
                 const pathStr = item.path.join(' › ');
@@ -909,58 +936,65 @@ Thank you!`);
                                 <span class="material-symbols-outlined text-[18px]">flag</span>
                             </a>
                         </div>` +
-                    `<div class="flex items-start gap-3 mb-2 pr-24 flex-1">
+                    `<div class="flex items-start gap-3 mb-3 pr-24 flex-1">
                         <span class="material-symbols-outlined text-primary text-2xl shrink-0">description</span>
                         <div class="min-w-0 flex-1">
-                            <h3 class="font-semibold text-sm group-hover:text-primary transition-colors text-wrap">${paper.name}</h3>
-                            <p class="text-xs text-text-light-muted dark:text-text-dark-muted">${paper.code}</p>
+                            <h3 class="font-semibold text-sm group-hover:text-primary transition-colors text-wrap break-words">${paper.name}</h3>
+                            <p class="text-xs text-text-light-muted dark:text-text-dark-muted mt-0.5">${paper.code}</p>
                         </div>
                     </div>` +
-                    `<div class="mb-3 px-2 py-1 rounded bg-bg-light-tertiary dark:bg-bg-dark-tertiary">
-                        <p class="text-[10px] text-text-light-muted dark:text-text-dark-muted text-wrap break-words" title="${pathStr}">
-                            ${pathStr}
-                        </p>
-                    </div>` +
-                    `<div class="flex items-center justify-between gap-2 flex-wrap mt-auto">
-                        <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium ${paper.type.includes('Mid') ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' : (paper.type === 'Internals' ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400' : 'bg-primary/10 text-primary')} btn-shimmer">
-                            ${paper.type.split(' ')[0]}
-                        </span>
-                        <div class="flex items-center gap-1.5">
-                            <button type="button" data-preview-file="${paper.file}" data-preview-title="${paper.name}" data-recent-obj="${encodeURIComponent(JSON.stringify({...paper, path: item.path}))}"
-                                class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 hover:text-primary transition-colors" title="Preview">
-                                <span class="material-symbols-outlined text-[18px]">visibility</span>
-                            </button>
-                            
-                            <a href="${paper.file}" target="_blank" onclick="if(window.PaperStats) window.PaperStats.recordDownload(\'${paper.file}\'); saveRecent(JSON.parse(decodeURIComponent(\'${encodeURIComponent(JSON.stringify({...paper, path: item.path}))}\')));" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-colors btn-shimmer">
-                                <span class="material-symbols-outlined text-[16px]">download</span>
-                                Download
-                            </a>
+                    `<div class="mt-auto space-y-2.5">
+                        <div class="px-2.5 py-1.5 rounded bg-bg-light-tertiary dark:bg-bg-dark-tertiary">
+                            <p class="text-[10px] text-text-light-muted dark:text-text-dark-muted truncate" title="${pathStr}">
+                                ${pathStr}
+                            </p>
                         </div>
-                    </div>` +
-                    (() => {
-                        const stats = window.PaperStats ? window.PaperStats.getStats(paper.file) : {downloads:0, upvotes:0, downvotes:0};
-                            const userVote = localStorage.getItem('voted_' + paper.file);
-                            const upClass = userVote === 'up' ? 'text-green-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-green-500');
-                            const downClass = userVote === 'down' ? 'text-red-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-red-500');
-                            return `
-                            <div class="mt-auto pt-4 flex items-center justify-between text-xs text-text-light-muted dark:text-text-dark-muted">
-                                <div class="flex items-center gap-1">
-                                    <span class="material-symbols-outlined text-[14px]">download</span>
-                                    <span>${stats.downloads}</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <button type="button" onclick="handleVote(this, '${paper.file}', 'up'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${upClass}" title="Helpful">
-                                        <span class="material-symbols-outlined text-[14px]">thumb_up</span>
-                                        <span class="vote-count">${stats.upvotes}</span>
-                                    </button>
-                                    <button type="button" onclick="handleVote(this, '${paper.file}', 'down'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${downClass}" title="Not Helpful">
-                                        <span class="material-symbols-outlined text-[14px]">thumb_down</span>
-                                        <span class="vote-count">${stats.downvotes}</span>
-                                    </button>
-                                </div>
+                        <div class="flex items-center justify-between gap-2">
+                            <span title="${paper.type}" class="inline-flex items-center px-2 py-1 rounded text-xs font-medium whitespace-nowrap shrink-0 ${paper.type.includes('Mid') ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400' : (paper.type === 'Internals' ? 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400' : 'bg-primary/10 text-primary')} btn-shimmer">
+                                ${paper.type.split(' ')[0]}
+                            </span>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button type="button" data-solution-file="${paper.file}" data-solution-title="${paper.name}" data-solution-code="${paper.code}"
+                                    class="inline-flex items-center gap-1 px-2 md:px-2.5 py-1.5 rounded-lg border border-primary/40 bg-primary/10 hover:bg-primary hover:text-white text-primary text-xs font-bold transition-colors whitespace-nowrap" title="Worked Solutions">
+                                    <span class="material-symbols-outlined text-[15px]">psychology</span>
+                                    <span class="hidden md:inline">Solve</span>
+                                </button>
+                                <button type="button" data-preview-file="${paper.file}" data-preview-title="${paper.name}" data-recent-obj="${encodeURIComponent(JSON.stringify({...paper, path: item.path}))}"
+                                    class="inline-flex items-center justify-center w-8 h-8 rounded-lg border border-border-light dark:border-border-dark hover:border-primary/50 hover:text-primary transition-colors shrink-0" title="Preview">
+                                    <span class="material-symbols-outlined text-[18px]">visibility</span>
+                                </button>
+                                
+                                <a href="${paper.file}" target="_blank" onclick="if(window.PaperStats) window.PaperStats.recordDownload(\'${paper.file}\'); saveRecent(JSON.parse(decodeURIComponent(\'${encodeURIComponent(JSON.stringify({...paper, path: item.path}))}\')));" class="inline-flex items-center gap-1 px-2 md:px-2.5 py-1.5 rounded-lg bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-colors btn-shimmer whitespace-nowrap" title="Download PDF">
+                                    <span class="material-symbols-outlined text-[15px]">download</span>
+                                    <span class="hidden md:inline">Download</span>
+                                </a>
                             </div>
-                            `;
-                    })() +
+                        </div>` +
+                        (() => {
+                            const stats = window.PaperStats ? window.PaperStats.getStats(paper.file) : {downloads:0, upvotes:0, downvotes:0};
+                                const userVote = localStorage.getItem('voted_' + paper.file);
+                                const upClass = userVote === 'up' ? 'text-green-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-green-500');
+                                const downClass = userVote === 'down' ? 'text-red-500 font-bold' : (userVote ? 'opacity-50' : 'hover:text-red-500');
+                                return `
+                                <div class="pt-1 flex items-center justify-between text-xs text-text-light-muted dark:text-text-dark-muted">
+                                    <div class="flex items-center gap-1">
+                                        <span class="material-symbols-outlined text-[14px]">download</span>
+                                        <span>${stats.downloads}</span>
+                                    </div>
+                                    <div class="flex items-center gap-2">
+                                        <button type="button" onclick="handleVote(this, '${paper.file}', 'up'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${upClass}" title="Helpful">
+                                            <span class="material-symbols-outlined text-[14px]">thumb_up</span>
+                                            <span class="vote-count">${stats.upvotes}</span>
+                                        </button>
+                                        <button type="button" onclick="handleVote(this, '${paper.file}', 'down'); event.stopPropagation(); event.preventDefault();" class="flex items-center gap-1 transition-colors ${downClass}" title="Not Helpful">
+                                            <span class="material-symbols-outlined text-[14px]">thumb_down</span>
+                                            <span class="vote-count">${stats.downvotes}</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                `;
+                        })() +
+                    `</div>` +
                 `</div>`;
             }).join('');
         });

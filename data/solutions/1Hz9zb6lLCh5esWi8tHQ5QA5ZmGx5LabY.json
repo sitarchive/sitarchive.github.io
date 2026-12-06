@@ -1,0 +1,172 @@
+{
+  "driveId": "1Hz9zb6lLCh5esWi8tHQ5QA5ZmGx5LabY",
+  "clusterId": "intro-to-ai-and-python_c4",
+  "subjectSlug": "intro-to-ai-and-python",
+  "subjectTitle": "Introduction to AI & Python Programming",
+  "courseTitle": "Introduction to Artificial Intelligence and Python Programming (Nov 2025)",
+  "courseCode": "0707220106",
+  "examType": "Backlog",
+  "examDate": "2025-11-29",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "Answer all the Questions (5 x 3 = 15 Marks)",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section - B",
+      "rule": "Answer all the Questions (5 x 6 = 30 Marks)",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Artificial Intelligence, Knowledge Representation & Machine Learning",
+      "topic": "AI Definition & Goals",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the primary goals of Artificial Intelligence. How do these goals differ from human intelligence?",
+      "solutionMarkdown": "### Primary Goals of AI (1.5 Marks)\n1. **Reasoning & Problem Solving:** Formalize logical inference, planning, and search to solve complex problems.\n2. **Knowledge Representation & Learning:** Store domain knowledge and generalize automatically from data.\n3. **Perception & Natural Interaction:** Enable vision, speech, and natural language understanding.\n\n### AI Goals vs. Human Intelligence (1.5 Marks)\n| Dimension | Artificial Intelligence | Human Intelligence |\n| :--- | :--- | :--- |\n| **Objective** | Narrow/task-specific optimization, speed, and consistency | General-purpose adaptability, creativity, and common sense |\n| **Mechanism** | Algorithms, math, and large datasets on silicon hardware | Biological neural plasticity, emotion, consciousness, and intuition |\n| **Strength** | High-throughput computation without fatigue | Rapid few-shot generalization and ethical/contextual judgment |\n\n**Final Answer:** AI aims to automate reasoning, learning, perception, and task optimization with machine precision, whereas human intelligence emphasizes general adaptability, intuition, consciousness, and common-sense reasoning.",
+      "commonMistakes": "Explicitly answer both parts of the prompt: state the primary AI goals AND draw a clear contrast against human intelligence."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Python Fundamentals, Control Flow & Exception Handling",
+      "topic": "Indentation & Block Structure",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the role of indentation in Python programming? How does Python use indentation for control flow, and what errors might occur if indentation is not properly used?",
+      "solutionMarkdown": "### Role & Control-Flow Usage (2 Marks)\nIn Python, **indentation** (leading spaces/tabs, PEP 8 recommends 4 spaces) defines **lexical block structure**. Control-flow headers (`if`, `elif`, `else`, `for`, `while`, `try`, `except`) end with a colon `:`, and all statements indented equally beneath that header form its body.\n```python\nfor i in range(2):\n    print(\"Inside loop\")   # executes twice\nprint(\"Outside loop\")      # executes once after loop\n```\n\n### Errors from Improper Indentation (1 Mark)\n1. **`IndentationError`:** Raised when an expected indented block is missing or indentation levels do not align cleanly.\n2. **`TabError`:** Raised when mixing tabs and spaces inconsistently inside the same block.\n3. **Silent Logic Bug:** Placing a statement at the wrong outer/inner indent executes it outside or inside the control block unintentionally.\n\n**Final Answer:** Indentation defines control-flow block boundaries after a colon `:`; improper indentation causes `IndentationError`, `TabError`, or silent logical bugs.",
+      "commonMistakes": "Name the exact Python exceptions (`IndentationError` and `TabError`) and mention silent logical scope errors for full marks."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Python Data Structures & Strings",
+      "topic": "Python Strings & Operations",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the basic string operations in Python? Discuss operations such as concatenation, repetition, and membership testing, with appropriate examples.",
+      "solutionMarkdown": "A Python **string** (`str`) is an immutable sequence of Unicode characters. Core operations include:\n\n1. **Concatenation (`+`):** Joins two or more strings end-to-end.\n   ```python\n   s = \"AI\" + \" \" + \"Python\"   # \"AI Python\"\n   ```\n2. **Repetition (`*`):** Repeats a string a given integer number of times.\n   ```python\n   banner = \"Hi! \" * 3          # \"Hi! Hi! Hi! \"\n   ```\n3. **Membership Testing (`in`, `not in`):** Checks whether a substring exists inside another string (returns `True` or `False`).\n   ```python\n   print(\"Py\" in \"Python\")      # True\n   print(\"Java\" not in \"Python\")# True\n   ```\n*(Other basic operations include indexing `s[0]`, slicing `s[0:2]`, and length `len(s)`.)*\n\n**Final Answer:** Python strings support concatenation (`+`), repetition (`*`), and case-sensitive membership testing (`in` / `not in`), alongside indexing and slicing.",
+      "commonMistakes": "Remember `+` cannot join a `str` with an `int` directly (`\"Age: \" + 20` raises `TypeError`—use `str(20)`), and `in` is case-sensitive."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: File Handling, Serialization & Regular Expressions",
+      "topic": "Text File Handling Operations",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the different types of files in Python. How can you create and read text data files? Discuss the file methods used for reading and writing data.",
+      "solutionMarkdown": "### Types of Files in Python (1 Mark)\n1. **Text Files (`.txt`, `.csv`, `.py`):** Store human-readable Unicode/ASCII characters terminated by newline `\\n` (modes: `\"r\"`, `\"w\"`, `\"a\"`).\n2. **Binary Files (`.bin`, `.pkl`, `.jpg`):** Store raw bytes without character encoding/newline translation (modes: `\"rb\"`, `\"wb\"`, `\"ab\"`).\n\n### Creating, Reading & Key File Methods (2 Marks)\n- **Writing methods:** `write(s)` writes a string; `writelines(seq)` writes a sequence of strings.\n- **Reading methods:** `read()` reads entire text; `readline()` reads one line; `readlines()` returns a list of lines.\n```python\nwith open(\"info.txt\", \"w\") as f:\n    f.write(\"Line 1\\nLine 2\\n\")\nwith open(\"info.txt\", \"r\") as f:\n    print(f.readlines())   # ['Line 1\\n', 'Line 2\\n']\n```\n\n**Final Answer:** Python handles Text files (`\"r\"`/`\"w\"`/`\"a\"`) and Binary files (`\"rb\"`/`\"wb\"`); text files are created with `open(..., \"w\")` + `write()`/`writelines()` and read via `read()`, `readline()`, or `readlines()`.",
+      "commonMistakes": "Make sure to classify BOTH file types (Text vs. Binary) before showing the text file code and methods."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 6: Data Analysis & Visualization (NumPy, Pandas & Matplotlib)",
+      "topic": "Matplotlib Data Visualization",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is Matplotlib, and how is it used to create various types of plots? Explain how to prepare data, create a simple plot, and save the plot to a file.",
+      "solutionMarkdown": "**Matplotlib** is Python's foundational 2D data visualization library, primarily accessed via its `pyplot` interface (`import matplotlib.pyplot as plt`) to build line charts (`plt.plot`), bar charts (`plt.bar`), scatter plots (`plt.scatter`), histograms (`plt.hist`), and pie charts (`plt.pie`).\n\n### Workflow: Prepare Data → Plot → Save to File\n```python\nimport matplotlib.pyplot as plt\n\n# 1. Prepare data\nx = [1, 2, 3, 4]\ny = [10, 25, 18, 32]\n\n# 2. Create plot & customize labels\nplt.plot(x, y, marker=\"o\", color=\"blue\")\nplt.title(\"Weekly Progress\")\nplt.xlabel(\"Week\")\nplt.ylabel(\"Score\")\n\n# 3. Save plot to file (before plt.show())\nplt.savefig(\"progress.png\", dpi=150)\nplt.show()\n```\n\n**Final Answer:** Matplotlib (`matplotlib.pyplot`) generates line, bar, scatter, and histogram charts by passing Python lists/NumPy arrays to functions like `plt.plot()`, labeling axes, and exporting via `plt.savefig(\"progress.png\")`.",
+      "commonMistakes": "Always call `plt.savefig()` *before* `plt.show()`—calling `plt.show()` clears the active canvas in many backends, leaving a blank saved image."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Artificial Intelligence, Knowledge Representation & Machine Learning",
+      "topic": "Machine Learning Algorithms & Types",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Identify and explain the three primary types of machine learning algorithms: supervised learning, unsupervised learning, and reinforcement learning. Provide examples and discuss their applications in real-world scenarios.",
+      "solutionMarkdown": "### 1. Supervised Learning (2 Marks)\n- **Concept:** Trains a model on **labeled datasets** $(x_i, y_i)$ where each input feature vector $x_i$ has a known ground-truth output $y_i$.\n- **Sub-types & Examples:** *Classification* (Decision Trees, SVM, Logistic Regression) and *Regression* (Linear Regression).\n- **Real-World Applications:** Spam email detection, credit-card fraud detection, medical disease diagnosis, house price forecasting.\n\n### 2. Unsupervised Learning (2 Marks)\n- **Concept:** Learns hidden patterns, groupings, or compressed representations from **unlabeled data** $(x_i)$ with no target variable $y_i$.\n- **Sub-types & Examples:** *Clustering* ($k$-Means, DBSCAN), *Dimensionality Reduction* (PCA), *Association Rules* (Apriori).\n- **Real-World Applications:** E-commerce customer segmentation, anomaly/intrusion detection, product recommendation baskets.\n\n### 3. Reinforcement Learning (2 Marks)\n- **Concept:** An **agent** learns an optimal sequential decision policy by taking actions in an **environment** and receiving positive or negative numerical **rewards**.\n- **Examples:** Q-Learning, Deep Q-Networks (DQN), Policy Gradient methods.\n- **Real-World Applications:** Autonomous vehicle path planning, robotic arm manipulation, dynamic traffic-signal control, game-playing AI (Chess/Go).\n\n**Final Answer:** Supervised Learning maps labeled inputs to outputs (spam/price prediction), Unsupervised Learning discovers structure in unlabeled data (segmentation/PCA), and Reinforcement Learning optimizes actions via environment rewards (robotics/games).",
+      "commonMistakes": "Pair every ML paradigm with concrete algorithm names AND real-world applications—missing real-world scenarios costs marks."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Python Fundamentals, Control Flow & Exception Handling",
+      "topic": "Loops, break & continue",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the use of loops in Python, including the while loop, for loop, and the continue and break statements. Provide code examples to illustrate their functionality.",
+      "solutionMarkdown": "Loops execute a block of statements repeatedly until a termination condition is reached or an iterable is exhausted.\n\n### 1. `while` Loop (Condition-Controlled) (1.5 Marks)\nRepeats its body as long as a boolean condition remains `True`.\n```python\ncount = 1\nwhile count <= 3:\n    print(\"Count:\", count)\n    count += 1   # Output: 1, 2, 3\n```\n\n### 2. `for` Loop (Sequence/Iterable-Controlled) (1.5 Marks)\nIterates sequentially over items of a `list`, `tuple`, `str`, `dict`, or `range()`.\n```python\nfor lang in [\"Python\", \"AI\"]:\n    print(lang)\n```\n\n### 3. `break` and `continue` Statements (3 Marks)\n- **`break`:** Immediately terminates the nearest enclosing loop and resumes after the loop.\n- **`continue`:** Skips remaining statements in the current iteration and jumps to the next iteration check.\n\n```python\nfor n in range(1, 8):\n    if n % 2 == 0:\n        continue       # skip even numbers\n    if n == 7:\n        break          # exit loop when n reaches 7\n    print(n, end=\" \")  # Output: 1 3 5\n```\n\n**Final Answer:** Python uses `while` for condition-based repetition and `for` for iterating over sequences; `continue` skips the current iteration while `break` terminates the loop early.",
+      "commonMistakes": "Always update the loop counter inside a `while` loop to avoid infinite loops, and distinguish `continue` (skip iteration) from `break` (exit loop)."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Python Data Structures & Strings",
+      "topic": "Python Dictionaries & Methods",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "How do you create and modify dictionaries in Python? Explain how to access and modify key-value pairs in a dictionary. Include examples of using built-in functions and dictionary methods.",
+      "solutionMarkdown": "### 1. Creating Dictionaries (1.5 Marks)\nDictionaries map unique immutable keys to values using curly braces `{k: v}` or `dict()`:\n```python\nemp = {\"id\": 101, \"name\": \"Kiran\", \"role\": \"ML Intern\"}\nempty = {}\n```\n\n### 2. Accessing & Modifying Key-Value Pairs (2 Marks)\n- **Access:** `emp[\"name\"]` (raises `KeyError` if missing) or safe `emp.get(\"dept\", \"AI\")`.\n- **Add / Modify:** `emp[\"role\"] = \"AI Engineer\"` (updates existing key) or `emp[\"salary\"] = 60000` (adds new key).\n- **Delete:** `del emp[\"id\"]` or `emp.pop(\"salary\")`.\n\n### 3. Built-in Functions & Dictionary Methods (2.5 Marks)\n```python\nemp = {\"id\": 101, \"name\": \"Kiran\", \"role\": \"ML Intern\"}\n\n# Built-in functions: len(), sorted(), type()\nprint(\"Count of pairs:\", len(emp))          # 3\nprint(\"Sorted keys:\", sorted(emp))          # ['id', 'name', 'role']\n\n# Dictionary methods: update(), keys(), values(), items(), pop()\nemp.update({\"role\": \"AI Engineer\", \"city\": \"Hyderabad\"})\nprint(\"Values:\", list(emp.values()))\npopped_city = emp.pop(\"city\")\nprint(\"Popped:\", popped_city, \"| Final items:\", list(emp.items()))\n```\n\n### Output\n```text\nCount of pairs: 3\nSorted keys: ['id', 'name', 'role']\nValues: [101, 'Kiran', 'AI Engineer', 'Hyderabad']\nPopped: Hyderabad | Final items: [('id', 101), ('name', 'Kiran'), ('role', 'AI Engineer')]\n```\n\n**Final Answer:** Dictionaries are created with `{k: v}`, accessed via `d[k]` or `d.get(k)`, modified by key assignment or `update()`, and inspected/manipulated with built-ins (`len()`, `sorted()`) and methods (`keys()`, `values()`, `items()`, `pop()`).",
+      "commonMistakes": "Include both built-in functions (`len()`, `sorted()`) and dictionary methods (`get()`, `update()`, `pop()`, `items()`) because the prompt asks for both."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 5: Object-Oriented Programming in Python",
+      "topic": "Classes, Objects & Constructors",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the key concepts of Object-Oriented Programming (OOP) in Python. Explain how to create classes and objects, and demonstrate the use of the constructor method.",
+      "solutionMarkdown": "### Key Concepts of OOP in Python (2.5 Marks)\n1. **Class & Object:** A **class** is a blueprint defining attributes and behaviors; an **object** is a concrete runtime instance of that class.\n2. **Encapsulation:** Bundling data attributes and methods inside a single class unit.\n3. **Abstraction:** Hiding internal implementation complexity behind clean method interfaces.\n4. **Inheritance:** Allowing a child class to reuse and extend a parent class.\n5. **Polymorphism:** Allowing different classes to respond to the same method call in class-specific ways.\n\n### Classes, Objects & `__init__` Constructor Demonstration (3.5 Marks)\nThe `__init__(self, ...)` constructor runs automatically upon object creation to initialize instance state.\n```python\nclass Student:\n    def __init__(self, roll_no, name, branch):\n        self.roll_no = roll_no\n        self.name = name\n        self.branch = branch\n\n    def show(self):\n        print(f\"Roll: {self.roll_no} | Name: {self.name} | Branch: {self.branch}\")\n\n# Creating objects invokes __init__ automatically\ns1 = Student(101, \"Meera\", \"AIML\")\ns2 = Student(102, \"Arjun\", \"CSE-AIML\")\ns1.show()\ns2.show()\n```\n\n### Output\n```text\nRoll: 101 | Name: Meera | Branch: AIML\nRoll: 102 | Name: Arjun | Branch: CSE-AIML\n```\n\n**Final Answer:** Python OOP centers on Classes/Objects, Encapsulation, Abstraction, Inheritance, and Polymorphism; `class Name:` defines the blueprint, `obj = Name(...)` instantiates an object, and `__init__(self, ...)` initializes its attributes.",
+      "commonMistakes": "Explicitly explain all four OOP pillars (Encapsulation, Abstraction, Inheritance, Polymorphism) in addition to showing `class`, object instantiation, and `__init__`."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 6: Data Analysis & Visualization (NumPy, Pandas & Matplotlib)",
+      "topic": "Pandas Series vs DataFrame",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe how Pandas Series and DataFrame structures are used to store and manipulate data. Explain how to create, index, and modify these structures. Provide examples of each.",
+      "solutionMarkdown": "### 1. Pandas `Series` (1D Labeled Array) (2.5 Marks)\nA `Series` stores 1D homogeneous data paired with explicit index labels.\n```python\nimport pandas as pd\n\n# Create\ntemps = pd.Series([30, 32, 29], index=[\"Mon\", \"Tue\", \"Wed\"])\n# Index\nprint(\"Tuesday Temp:\", temps[\"Tue\"])       # 32\n# Modify\ntemps[\"Wed\"] = 31\ntemps[\"Thu\"] = 33\nprint(temps)\n```\n\n### 2. Pandas `DataFrame` (2D Labeled Table) (3.5 Marks)\nA `DataFrame` stores 2D tabular data where each column can hold a different type.\n```python\n# Create\ndf = pd.DataFrame({\"Name\": [\"Asha\", \"Vikram\"], \"Score\": [82, 91]}, index=[\"r1\", \"r2\"])\n\n# Index via column, .loc (label), and .iloc (position)\nprint(df[\"Name\"])\nprint(df.loc[\"r1\", \"Score\"])   # 82\nprint(df.iloc[1, 0])           # Vikram\n\n# Modify existing value and add a new column\ndf.loc[\"r1\", \"Score\"] = 86\ndf[\"Grade\"] = [\"A\", \"A+\"]\nprint(df)\n```\n\n### Output\n```text\n     Name  Score Grade\nr1   Asha     86     A\nr2  Vikram    91    A+\n```\n\n**Final Answer:** Pandas `Series` (1D) and `DataFrame` (2D) store labeled data created from lists/dicts, indexed via `[]`, `.loc[]`, and `.iloc[]`, and modified via label assignment or adding new columns/entries.",
+      "commonMistakes": "Demonstrate all three operations asked—create, index, and modify—for *both* `Series` and `DataFrame`."
+    }
+  ]
+}

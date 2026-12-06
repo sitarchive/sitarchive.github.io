@@ -1,0 +1,236 @@
+{
+  "slug": "introduction-to-image-processing",
+  "title": "Introduction to Image Processing",
+  "branches": [
+    "AIML",
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210516",
+    "0707220518",
+    "0707240516"
+  ],
+  "distinctPaperCount": 1,
+  "totalFileRefs": 3,
+  "observedFormats": [
+    15
+  ],
+  "defaultTargetMarks": 15,
+  "overview": "Introduction to Image Processing (0707210516 / 0707220518 / 0707240516) for Sem 5 AIML, CSE, and CST covers spatial enhancement via histogram equalization, first- and second-order spatial derivative filters (Prewitt, Sobel, Laplacian), statistical noise models and spatial restoration filters (arithmetic, geometric, harmonic, contraharmonic mean), 2D-DFT properties, and frequency-domain low-pass filtering (Ideal, Butterworth, and Gaussian LPF).",
+  "units": [
+    {
+      "unit": "Unit 1: Spatial Domain Enhancement & Histogram Processing",
+      "summary": "Covers gray-level transformations, image intensity histograms, probability mass functions, cumulative distribution functions (CDF), and discrete histogram equalization for contrast enhancement.",
+      "keyFormulas": [
+        "p_r(r_k) = \\frac{n_k}{M N}, \\qquad s_k = T(r_k) = \\operatorname{round}\\!\\left((L - 1)\\sum_{j=0}^{k} \\frac{n_j}{MN}\\right)"
+      ]
+    },
+    {
+      "unit": "Unit 2: Spatial Filtering, Edge Detection & Noise Restoration",
+      "summary": "Covers 2D spatial convolution/correlation masks for sharpening (Laplacian) and gradient-based edge detection (Prewitt and Sobel), plus additive/impulse noise PDFs (Gaussian, Salt-and-Pepper, Exponential) and mean/order-statistic restoration filters.",
+      "keyFormulas": [
+        "\\nabla^2 f = [f(x+1,y)+f(x-1,y)+f(x,y+1)+f(x,y-1)] - 4f(x,y)",
+        "M(x,y) = \\sqrt{G_x^2 + G_y^2} \\approx |G_x| + |G_y|",
+        "\\hat{f}_{\\text{CH}}(x,y) = \\frac{\\sum_{(s,t)\\in S_{xy}} g(s,t)^{Q+1}}{\\sum_{(s,t)\\in S_{xy}} g(s,t)^{Q}}"
+      ]
+    },
+    {
+      "unit": "Unit 3: 2D Discrete Fourier Transform",
+      "summary": "Covers forward and inverse 2D-DFT definitions, frequency centering, and fundamental properties (separability, periodicity, conjugate symmetry, translation, rotation, convolution, and Parseval's theorem).",
+      "keyFormulas": [
+        "F(u,v) = \\sum_{x=0}^{M-1}\\sum_{y=0}^{N-1} f(x,y)\\,e^{-j2\\pi(ux/M + vy/N)}",
+        "f(x,y) * h(x,y) \\iff F(u,v) H(u,v) \\quad (\\text{Convolution Theorem})"
+      ]
+    },
+    {
+      "unit": "Unit 4: Frequency Domain Filtering",
+      "summary": "Covers frequency-domain filtering $G(u,v) = H(u,v)F(u,v)$, distance $D(u,v)$ from spectrum center, Ideal Low-Pass Filter (ILPF) cutoff and ringing artifacts, Butterworth LPF (BLPF), and Gaussian LPF (GLPF).",
+      "keyFormulas": [
+        "D(u,v) = \\sqrt{(u - M/2)^2 + (v - N/2)^2}",
+        "H_{\\text{ILPF}}(u,v) = \\begin{cases} 1, & D(u,v) \\le D_0 \\\\ 0, & D(u,v) > D_0 \\end{cases}",
+        "H_{\\text{BLPF}}(u,v) = \\frac{1}{1 + [D(u,v)/D_0]^{2n}}, \\qquad H_{\\text{GLPF}}(u,v) = e^{-D^2(u,v)/(2D_0^2)}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Histogram Equalization on Discrete Gray-Level Matrices",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.1 (3M, CO2) requiring PDF/CDF tabulation, rounding to L-1 levels, and remapping an 8x8 matrix.",
+      "tier": "short"
+    },
+    {
+      "concept": "Spatial Sharpening & Gradient Edge Operators (Laplacian, Prewitt, Sobel)",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.2 (3M, CO2) computing exact center responses and gradient magnitudes on a 3x3 window.",
+      "tier": "short"
+    },
+    {
+      "concept": "Noise PDFs & Spatial Restoration Mean Filters (Arithmetic, Geometric, Harmonic, Contraharmonic)",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.3 (3M, CO2) highlighting impulse-noise behavior for Q=+1 vs Q=-1.",
+      "tier": "short"
+    },
+    {
+      "concept": "2D-DFT Properties & Frequency-Domain Low-Pass Filtering (ILPF, BLPF, GLPF)",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in Q.4 and Q.5 (6M combined across CO3 and CO4).",
+      "tier": "short"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "introduction-to-image-processing_c1",
+      "representativeDriveId": "1yIfuhesNzBl16g6mwMFeJkNI-7C9MsED",
+      "driveIds": [
+        "1yIfuhesNzBl16g6mwMFeJkNI-7C9MsED",
+        "1MPX1dfB8VO8LeBXXEza_UayO_2DLp1tl",
+        "1YWJsad2TBT530J6wnCh8uYINYWpanLVe"
+      ],
+      "branchesCovered": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 5",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Introduction to Image Processing",
+      "courseCode": "0707210516",
+      "examDate": "2026-09-26",
+      "maximumMarks": 15,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory. The use of non-programmable calculators is allowed.",
+          "totalMarks": 15
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Spatial Domain Enhancement & Histogram Processing",
+          "topic": "Histogram Equalization",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Perform histogram equalization on the following $8 \\times 8$ grayscale image. Assume that the image contains $8$ gray levels ($0$–$7$). Show all necessary calculations and obtain the final histogram-equalized image.\n\n$$\\begin{bmatrix} 0 & 1 & 1 & 2 & 2 & 2 & 3 & 3 \\\\ 0 & 1 & 2 & 2 & 3 & 3 & 3 & 4 \\\\ 1 & 1 & 2 & 3 & 3 & 4 & 4 & 4 \\\\ 1 & 2 & 2 & 3 & 4 & 4 & 5 & 5 \\\\ 2 & 2 & 3 & 3 & 4 & 5 & 5 & 5 \\\\ 2 & 3 & 3 & 4 & 5 & 5 & 6 & 6 \\\\ 3 & 3 & 4 & 5 & 5 & 6 & 6 & 7 \\\\ 3 & 4 & 5 & 5 & 6 & 6 & 7 & 7 \\end{bmatrix}$$",
+          "solutionMarkdown": "Total pixels $MN = 8 \\times 8 = 64$, gray levels $L = 8$ (so $L - 1 = 7$).\n\n### Step 1: Histogram, PDF, CDF, and Equalized Mapping\nUsing $s_k = \\operatorname{round}\\!\\left((L - 1) \\sum_{j=0}^k \\frac{n_j}{64}\\right) = \\operatorname{round}\\!\\left(7 \\cdot \\frac{\\text{CDF}_k}{64}\\right)$:\n\n| Gray Level $r_k$ | Pixel Count $n_k$ | PDF $p(r_k)=n_k/64$ | Cumulative Count $\\text{CDF}_k$ | $7 \\times \\frac{\\text{CDF}_k}{64}$ | Equalized Level $s_k$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $0$ | $2$ | $0.03125$ | $2$ | $0.2188$ | **$0$** |\n| $1$ | $6$ | $0.09375$ | $8$ | $0.8750$ | **$1$** |\n| $2$ | $11$ | $0.17188$ | $19$ | $2.0781$ | **$2$** |\n| $3$ | $15$ | $0.23438$ | $34$ | $3.7188$ | **$4$** |\n| $4$ | $10$ | $0.15625$ | $44$ | $4.8125$ | **$5$** |\n| $5$ | $11$ | $0.17188$ | $55$ | $6.0156$ | **$6$** |\n| $6$ | $6$ | $0.09375$ | $61$ | $6.6719$ | **$7$** |\n| $7$ | $3$ | $0.04688$ | $64$ | $7.0000$ | **$7$** |\n\n### Step 2: Final Histogram-Equalized $8 \\times 8$ Image\nReplacing each $r_k$ by $s_k$ ($0\\to 0,\\ 1\\to 1,\\ 2\\to 2,\\ 3\\to 4,\\ 4\\to 5,\\ 5\\to 6,\\ 6\\to 7,\\ 7\\to 7$):\n$$\\begin{bmatrix} 0 & 1 & 1 & 2 & 2 & 2 & 4 & 4 \\\\ 0 & 1 & 2 & 2 & 4 & 4 & 4 & 5 \\\\ 1 & 1 & 2 & 4 & 4 & 5 & 5 & 5 \\\\ 1 & 2 & 2 & 4 & 5 & 5 & 6 & 6 \\\\ 2 & 2 & 4 & 4 & 5 & 6 & 6 & 6 \\\\ 2 & 4 & 4 & 5 & 6 & 6 & 7 & 7 \\\\ 4 & 4 & 5 & 6 & 6 & 7 & 7 & 7 \\\\ 4 & 5 & 6 & 6 & 7 & 7 & 7 & 7 \\end{bmatrix}$$\n\n**Final Answer:** Mapping $r_k \\mapsto s_k$ is $0\\to 0,\\ 1\\to 1,\\ 2\\to 2,\\ 3\\to 4,\\ 4\\to 5,\\ 5\\to 6,\\ 6\\to 7,\\ 7\\to 7$, producing the equalized $8\\times 8$ matrix shown above.",
+          "commonMistakes": "Double-check that your pixel counts sum to $64$ ($2+6+11+15+10+11+6+3 = 64$) before computing cumulative sums."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Spatial Filtering, Edge Detection & Noise Restoration",
+          "topic": "Laplacian, Prewitt & Sobel Operators",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Given the following $3 \\times 3$ image neighbourhood, calculate the Laplacian response, the horizontal and vertical gradients using Sobel and Prewitt operators, and the corresponding gradient magnitudes.\n\n$$f(x, y) = \\begin{bmatrix} 12 & 18 & 25 \\\\ 20 & 65 & 32 \\\\ 15 & 28 & 45 \\end{bmatrix}$$",
+          "solutionMarkdown": "Label the $3\\times 3$ window around center pixel $z_5 = 65$ as $\\begin{bmatrix} z_1 & z_2 & z_3 \\\\ z_4 & z_5 & z_6 \\\\ z_7 & z_8 & z_9 \\end{bmatrix} = \\begin{bmatrix} 12 & 18 & 25 \\\\ 20 & 65 & 32 \\\\ 15 & 28 & 45 \\end{bmatrix}$.\n\n### 1. Laplacian Response\n- **Standard 4-Connected Laplacian** $\\begin{bmatrix} 0 & 1 & 0 \\\\ 1 & -4 & 1 \\\\ 0 & 1 & 0 \\end{bmatrix}$:\n  $$\\nabla^2 f = (18 + 28 + 20 + 32) - 4(65) = 98 - 260 = -162$$\n  *(Note: Using opposite-sign mask with $+4$ center gives $+162$; 8-connected mask $\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & -8 & 1 \\\\ 1 & 1 & 1 \\end{bmatrix}$ gives $(12+18+25+20+32+15+28+45) - 8(65) = 195 - 520 = -325$.)*\n\n### 2. Prewitt Operator\nUsing horizontal-derivative kernel $P_x = \\begin{bmatrix} -1 & 0 & 1 \\\\ -1 & 0 & 1 \\\\ -1 & 0 & 1 \\end{bmatrix}$ and vertical-derivative kernel $P_y = \\begin{bmatrix} -1 & -1 & -1 \\\\ 0 & 0 & 0 \\\\ 1 & 1 & 1 \\end{bmatrix}$:\n- **Horizontal Gradient ($G_x$, column difference):**\n  $$G_x = (25 + 32 + 45) - (12 + 20 + 15) = 102 - 47 = 55$$\n- **Vertical Gradient ($G_y$, row difference):**\n  $$G_y = (15 + 28 + 45) - (12 + 18 + 25) = 88 - 55 = 33$$\n- **Gradient Magnitude:**\n  $$M_{\\text{Prewitt}} = \\sqrt{G_x^2 + G_y^2} = \\sqrt{55^2 + 33^2} = \\sqrt{3025 + 1089} = \\sqrt{4114} \\approx 64.14 \\quad (\\text{L}_1\\text{ approx: } |55|+|33| = 88)$$\n\n### 3. Sobel Operator\nUsing $S_x = \\begin{bmatrix} -1 & 0 & 1 \\\\ -2 & 0 & 2 \\\\ -1 & 0 & 1 \\end{bmatrix}$ and $S_y = \\begin{bmatrix} -1 & -2 & -1 \\\\ 0 & 0 & 0 \\\\ 1 & 2 & 1 \\end{bmatrix}$:\n- **Horizontal Gradient ($G_x$):**\n  $$G_x = (25 + 2(32) + 45) - (12 + 2(20) + 15) = 134 - 67 = 67$$\n- **Vertical Gradient ($G_y$):**\n  $$G_y = (15 + 2(28) + 45) - (12 + 2(18) + 25) = 116 - 73 = 43$$\n- **Gradient Magnitude:**\n  $$M_{\\text{Sobel}} = \\sqrt{G_x^2 + G_y^2} = \\sqrt{67^2 + 43^2} = \\sqrt{4489 + 1849} = \\sqrt{6338} \\approx 79.61 \\quad (\\text{L}_1\\text{ approx: } |67|+|43| = 110)$$\n\n*(Note: Under Gonzalez & Woods' convention where $+x$ points downward along rows and $+y$ points rightward along columns, $G_x$ and $G_y$ swap labels while gradient magnitudes remain identical.)*\n\n**Final Answer:** **Laplacian** $= -162$ (4-conn, or $-325$ for 8-conn); **Prewitt:** $G_x=55,\\ G_y=33,\\ M \\approx 64.14$; **Sobel:** $G_x=67,\\ G_y=43,\\ M \\approx 79.61$.",
+          "commonMistakes": "Specify your mask sign/axis convention explicitly and compute the Euclidean magnitude $\\sqrt{G_x^2 + G_y^2}$ (not just $G_x + G_y$)."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Spatial Filtering, Edge Detection & Noise Restoration",
+          "topic": "Noise Models & Mean Restoration Filters",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain Gaussian, salt-and-pepper, and exponential noise models with their probability density functions. For the following neighborhood, calculate the output using arithmetic mean, geometric mean, harmonic mean, and contraharmonic mean filters for $Q = 1$ and $Q = -1$.\n\n$$\\begin{bmatrix} 10 & 10 & 20 \\\\ 10 & 255 & 20 \\\\ 20 & 20 & 30 \\end{bmatrix}$$",
+          "solutionMarkdown": "### Part 1: Noise Models & PDFs\n1. **Gaussian (Normal) Noise:** Models electronic sensor/thermal noise.\n   $$p(z) = \\frac{1}{\\sqrt{2\\pi}\\,\\sigma}\\, e^{-(z - \\mu)^2 / (2\\sigma^2)}$$\n   where $\\mu$ is mean and $\\sigma^2$ is variance.\n2. **Salt-and-Pepper (Impulse) Noise:** Models sudden bit errors or faulty sensor switches producing extreme dark ($a$, pepper) and bright ($b$, salt) spikes:\n   $$p(z) = \\begin{cases} P_a, & z = a\\text{ (pepper, e.g. }0\\text{)} \\\\ P_b, & z = b\\text{ (salt, e.g. }255\\text{)} \\\\ 0, & \\text{otherwise} \\end{cases}$$\n3. **Exponential Noise:** Models laser speckle/photon-counting fluctuations ($a > 0$):\n   $$p(z) = \\begin{cases} a\\,e^{-a z}, & z \\ge 0 \\\\ 0, & z < 0 \\end{cases}, \\qquad \\mu = \\frac{1}{a},\\ \\sigma^2 = \\frac{1}{a^2}$$\n\n### Part 2: Filter Calculations on the $3 \\times 3$ Window ($mn = 9$ pixels)\nValues: $\\{10, 10, 20, 10, 255, 20, 20, 20, 30\\}$ (notice the bright salt spike $255$ at the center!).\n\n1. **Arithmetic Mean Filter:**\n   $$\\hat{f}_{\\text{AM}} = \\frac{1}{9}\\sum g(s,t) = \\frac{10+10+20+10+255+20+20+20+30}{9} = \\frac{395}{9} \\approx 43.89$$\n2. **Geometric Mean Filter:**\n   $$\\hat{f}_{\\text{GM}} = \\left(\\prod g(s,t)\\right)^{1/9} = \\left(10^3 \\cdot 20^4 \\cdot 30 \\cdot 255\\right)^{1/9} = (1.224 \\times 10^{12})^{1/9} \\approx 22.03$$\n3. **Harmonic Mean Filter:**\n   $$\\hat{f}_{\\text{HM}} = \\frac{9}{\\sum \\frac{1}{g(s,t)}} = \\frac{9}{\\frac{3}{10} + \\frac{4}{20} + \\frac{1}{30} + \\frac{1}{255}} = \\frac{9}{0.3 + 0.2 + 0.03333 + 0.00392} = \\frac{9}{0.537255} \\approx 16.75$$\n4. **Contraharmonic Mean Filter:** $\\hat{f}_{\\text{CH}}(Q) = \\dfrac{\\sum g^{Q+1}}{\\sum g^{Q}}$\n   - **For $Q = 1$:**\n     $$\\hat{f}_{\\text{CH}}(1) = \\frac{3(10^2) + 4(20^2) + 30^2 + 255^2}{395} = \\frac{300 + 1600 + 900 + 65025}{395} = \\frac{67{,}825}{395} \\approx 171.71$$\n     *(Positive $Q$ amplifies the bright salt outlier $255$.)*\n   - **For $Q = -1$:**\n     $$\\hat{f}_{\\text{CH}}(-1) = \\frac{\\sum g^0}{\\sum g^{-1}} = \\frac{9}{\\sum \\frac{1}{g(s,t)}} = \\hat{f}_{\\text{HM}} \\approx 16.75$$\n     *(Negative $Q$ eliminates the salt spike cleanly, matching the harmonic mean.)*\n\n**Final Answer:** Arithmetic Mean $= 43.89$; Geometric Mean $= 22.03$; Harmonic Mean $= 16.75$; Contraharmonic Mean ($Q=1$) $= 171.71$ and ($Q=-1$) $= 16.75$.",
+          "commonMistakes": "Recognize that contraharmonic mean with $Q = -1$ reduces algebraically to the Harmonic Mean filter ($\\frac{mn}{\\sum 1/g}$), saving calculation time and serving as a built-in sanity check."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: 2D Discrete Fourier Transform",
+          "topic": "Properties of 2D-DFT",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "List any 6 properties of 2D-DFT.",
+          "solutionMarkdown": "Let $F(u,v) = \\mathcal{F}\\{f(x,y)\\}$ be the $M \\times N$ 2D Discrete Fourier Transform of $f(x,y)$. Six key properties are:\n\n1. **Separability:** The 2D-DFT decomposes into sequential 1D-DFTs along rows and then columns (reducing complexity from $O(M^2N^2)$ to $O(MN(M+N))$, or $O(MN\\log(MN))$ with FFT).\n2. **Periodicity:** Both spatial and frequency domains are periodic with period $(M, N)$:\n   $$F(u, v) = F(u + k_1 M,\\ v + k_2 N)$$\n3. **Conjugate Symmetry:** For real-valued images $f(x,y) \\in \\mathbb{R}$:\n   $$F^*(u, v) = F(-u, -v) \\implies |F(u,v)| = |F(-u,-v)|$$\n4. **Translation (Shifting) & Centering:** Multiplying by $(-1)^{x+y}$ shifts the DC origin $(0,0)$ to $(M/2, N/2)$:\n   $$f(x,y)\\,e^{j2\\pi(u_0 x/M + v_0 y/N)} \\iff F(u - u_0,\\ v - v_0)$$\n5. **Linearity:** For constants $a, b$:\n   $$\\mathcal{F}\\{a f_1(x,y) + b f_2(x,y)\\} = a F_1(u,v) + b F_2(u,v)$$\n6. **2D Convolution Theorem:** Spatial circular convolution equals pointwise multiplication in frequency:\n   $$f(x,y) * h(x,y) \\iff F(u,v)\\, H(u,v)$$\n\n*(Other valid properties: Rotation invariance, Distributive/Scaling, and Parseval's Energy Theorem.)*\n\n**Final Answer:** Six core 2D-DFT properties are **Separability, Periodicity, Conjugate Symmetry, Translation/Shifting, Linearity, and the Convolution Theorem**.",
+          "commonMistakes": "Include mathematical expressions alongside property names—listing only six bare words may lose partial credit."
+        },
+        {
+          "qNo": "Q.5",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Frequency Domain Filtering",
+          "topic": "Ideal, Butterworth & Gaussian Low-Pass Filters",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain the working principle of an Ideal Low-Pass Filter in the frequency domain. What is transfer function and explain how the cutoff frequency ($D_0$) determines which frequency components are passed or rejected. Differentiate between Gaussian and Butterworth filters.",
+          "solutionMarkdown": "### 1. Ideal Low-Pass Filter (ILPF) & Transfer Function\n- **Working Principle:** After centering the 2D-DFT $F(u,v)$ of an image, low spatial frequencies (smooth background illumination) sit near the center, while high spatial frequencies (sharp edges and fine noise) sit farther out. Filtering multiplies the spectrum pointwise by a **transfer function** $H(u,v)$:\n  $$G(u,v) = H(u,v)\\,F(u,v)$$\n- **Transfer Function & Cutoff Frequency $D_0$:** Let $D(u,v) = \\sqrt{(u - P/2)^2 + (v - Q/2)^2}$ be the Euclidean distance from the center. An **ILPF** applies a brick-wall cutoff at radius $D_0$:\n  $$H_{\\text{ILPF}}(u,v) = \\begin{cases} 1, & \\text{if } D(u,v) \\le D_0 \\quad (\\text{all components passed unattenuated}) \\\\ 0, & \\text{if } D(u,v) > D_0 \\quad (\\text{all high-frequency components completely rejected}) \\end{cases}$$\n  Smaller $D_0$ produces heavier blurring; larger $D_0$ preserves finer detail. Because of the sharp step discontinuity at $D_0$, the spatial kernel is a $\\text{sinc}$/Bessel function causing visible **ringing artifacts**.\n\n### 2. Butterworth LPF (BLPF) vs. Gaussian LPF (GLPF)\n\n| Feature | Butterworth Low-Pass Filter (BLPF) | Gaussian Low-Pass Filter (GLPF) |\n| :--- | :--- | :--- |\n| **Transfer Function** | $H(u,v) = \\dfrac{1}{1 + \\left[D(u,v)/D_0\\right]^{2n}}$ | $H(u,v) = e^{-D^2(u,v) / (2D_0^2)}$ |\n| **Transition Shape** | Controllable steepness via filter order **$n$** (acts between ILPF and GLPF). | Completely smooth, monotonic bell-shaped roll-off (no order parameter). |\n| **Value at $D = D_0$** | Always $H = 0.5$ ($50\\%$ attenuation). | Always $H = e^{-0.5} \\approx 0.6065$ ($60.7\\%$). |\n| **Ringing Artifacts** | Minimal for $n=1$; **ringing increases** as order $n$ grows large ($n \\ge 4$). | **Zero ringing** (the inverse Fourier transform of a Gaussian is strictly positive Gaussian). |\n\n**Final Answer:** An **ILPF** passes frequencies inside radius $D(u,v) \\le D_0$ ($H=1$) and blocks all frequencies beyond $D_0$ ($H=0$), causing ringing; **BLPF** tunes transition sharpness via order $n$ (with mild-to-strong ringing at higher $n$), whereas **GLPF** offers a smooth roll-off with **zero ringing**.",
+          "commonMistakes": "Explicitly state *why* ILPF causes ringing (sharp discontinuity in frequency corresponds to an oscillating sinc-like spatial impulse response), whereas GLPF guarantees zero ringing."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "ip_var_01",
+      "unit": "Unit 1: Spatial Domain Enhancement & Histogram Processing",
+      "topic": "Histogram Equalization",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "A $4 \\times 4$, 3-bit grayscale image ($L = 8$, levels $0$–$7$) has pixel counts $n_0=1,\\ n_1=3,\\ n_2=5,\\ n_3=4,\\ n_4=2,\\ n_5=1,\\ n_6=0,\\ n_7=0$. Perform histogram equalization to find the mapped output gray levels $s_k$.",
+      "solutionMarkdown": "Total pixels $MN = 16$, $L - 1 = 7$.\n\n| $r_k$ | $n_k$ | $\\text{CDF}_k$ | $7 \\cdot \\text{CDF}_k / 16$ | $s_k = \\operatorname{round}(\\cdot)$ |\n| :---: | :---: | :---: | :---: | :---: |\n| $0$ | $1$ | $1$ | $0.4375$ | $0$ |\n| $1$ | $3$ | $4$ | $1.7500$ | $2$ |\n| $2$ | $5$ | $9$ | $3.9375$ | $4$ |\n| $3$ | $4$ | $13$ | $5.6875$ | $6$ |\n| $4$ | $2$ | $15$ | $6.5625$ | $7$ |\n| $5$ | $1$ | $16$ | $7.0000$ | $7$ |\n| $6$ | $0$ | $16$ | $7.0000$ | $7$ |\n| $7$ | $0$ | $16$ | $7.0000$ | $7$ |\n\n**Final Answer:** Equalized level mapping is $0\\to 0,\\ 1\\to 2,\\ 2\\to 4,\\ 3\\to 6,\\ 4\\to 7,\\ 5\\to 7,\\ 6\\to 7,\\ 7\\to 7$.",
+      "commonMistakes": "Multiply the cumulative probability by $L - 1 = 7$ (not $L = 8$) before rounding to valid 3-bit intensities."
+    },
+    {
+      "id": "ip_var_02",
+      "unit": "Unit 2: Spatial Filtering, Edge Detection & Noise Restoration",
+      "topic": "Noise Models & Contraharmonic Filtering",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Consider a $3 \\times 3$ image window corrupted by **pepper noise** ($0$ value at center): $\\begin{bmatrix} 80 & 90 & 85 \\\\ 75 & 0 & 95 \\\\ 80 & 85 & 90 \\end{bmatrix}$. Compute the filtered center output using **(a)** $3\\times 3$ Median filter, **(b)** Arithmetic Mean filter, **(c)** Harmonic Mean filter, and **(d)** Contraharmonic Mean filter with $Q = +1$ and explain which filters succeed or fail on pepper noise.",
+      "solutionMarkdown": "### (a) Median Filter\nSorted values: $[0, 75, 80, 80, 85, 85, 90, 90, 95]$. The $5$-th element (median) is **$85$** (cleanly removes pepper noise!).\n\n### (b) Arithmetic Mean Filter\n$$\\hat{f}_{\\text{AM}} = \\frac{80+90+85+75+0+95+80+85+90}{9} = \\frac{680}{9} \\approx 75.56$$\n*(Blurs the local neighborhood downward because of the $0$.)*\n\n### (c) Harmonic Mean Filter\n$$\\hat{f}_{\\text{HM}} = \\frac{9}{\\sum 1/g(s,t)}$$\nBecause one pixel equals $0$, $1/0 \\to \\infty$, driving $\\hat{f}_{\\text{HM}} = 0$! Harmonic mean **fails** on pepper ($0$) noise (it only removes salt noise).\n\n### (d) Contraharmonic Mean Filter ($Q = +1$)\n$$\\hat{f}_{\\text{CH}}(Q=+1) = \\frac{\\sum g(s,t)^2}{\\sum g(s,t)} = \\frac{80^2+90^2+85^2+75^2+0^2+95^2+80^2+85^2+90^2}{680}$$\nNumerator $= 6400 + 8100 + 7225 + 5625 + 0 + 9025 + 6400 + 7225 + 8100 = 58{,}100$:\n$$\\hat{f}_{\\text{CH}}(Q=+1) = \\frac{58{,}100}{680} \\approx 85.44$$\nPositive $Q$ suppresses dark pepper ($0$) values cleanly without zero-division.\n\n**Final Answer:** Median $= 85$, Arithmetic Mean $= 75.56$, Harmonic Mean $= 0$ (fails on zero pixel), Contraharmonic ($Q=+1$) $= 85.44$; **Median** and **Contraharmonic ($Q>0$)** remove pepper noise effectively.",
+      "commonMistakes": "Remember the polarity rule: **positive $Q$** eliminates **pepper** (black, $0$) noise, whereas **negative $Q$** (and Harmonic mean) eliminates **salt** (white, $255$) noise."
+    },
+    {
+      "id": "ip_var_03",
+      "unit": "Unit 4: Frequency Domain Filtering",
+      "topic": "Frequency Domain Low-Pass Filters",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "A centered $128 \\times 128$ image spectrum has frequency coordinates shifted to center $(64, 64)$. For a cutoff frequency $D_0 = 20$, evaluate the filter transfer function $H(u,v)$ at point $(u, v) = (76, 80)$ for **(a)** Ideal LPF, **(b)** Butterworth LPF of order $n = 2$, and **(c)** Gaussian LPF, and compute the output magnitude if $|F(76,80)| = 500$.",
+      "solutionMarkdown": "### Step 1: Distance from Center $(64, 64)$\n$$D(76, 80) = \\sqrt{(76 - 64)^2 + (80 - 64)^2} = \\sqrt{12^2 + 16^2} = \\sqrt{144 + 256} = \\sqrt{400} = 20$$\nNotice $(76, 80)$ lies exactly on the cutoff circle $D = D_0 = 20$!\n\n### Step 2: Evaluate Transfer Functions\n- **(a) Ideal LPF ($D \\le D_0$):** $H_{\\text{ILPF}} = 1.0 \\implies |G| = 1.0 \\times 500 = 500$.\n- **(b) Butterworth LPF ($n = 2$):**\n  $$H_{\\text{BLPF}} = \\frac{1}{1 + (D / D_0)^{2n}} = \\frac{1}{1 + (20/20)^4} = \\frac{1}{2} = 0.5 \\implies |G| = 0.5 \\times 500 = 250$$\n- **(c) Gaussian LPF:**\n  $$H_{\\text{GLPF}} = e^{-D^2 / (2 D_0^2)} = e^{-400 / (2 \\cdot 400)} = e^{-0.5} \\approx 0.6065 \\implies |G| \\approx 0.6065 \\times 500 = 303.27$$\n\n**Final Answer:** At $D = D_0 = 20$: **ILPF** $= 1.0$ ($|G|=500$), **BLPF** $= 0.5$ ($|G|=250$), and **GLPF** $= e^{-0.5} \\approx 0.6065$ ($|G| \\approx 303.27$).",
+      "commonMistakes": "In BLPF, the cutoff $D_0$ always corresponds to the $50\\%$ ($0.5$) gain point regardless of order $n$, whereas GLPF drops to $e^{-0.5} \\approx 0.6065$ at $D = D_0$."
+    },
+    {
+      "id": "ip_var_04",
+      "unit": "Unit 3: 2D Discrete Fourier Transform",
+      "topic": "2D-DFT Computation & Frequency Filtering Pipeline",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Compute the **2D-DFT** of the $2 \\times 2$ image block $f = \\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$ using separability (1D-DFT along rows then columns), verify **Parseval's Energy Theorem** between spatial and frequency domains, and explain the 5-step frequency-domain filtering workflow used to avoid spatial wraparound aliasing.",
+      "solutionMarkdown": "### Step 1: 1D-DFT Along Rows ($N = 2$, $W_2 = e^{-j\\pi} = -1$)\nFor length $2$, $X[0] = x[0] + x[1]$ and $X[1] = x[0] - x[1]$:\n- Row 0 $[1, 2] \\to [1+2,\\ 1-2] = [3,\\ -1]$\n- Row 1 $[3, 4] \\to [3+4,\\ 3-4] = [7,\\ -1]$\n\n### Step 2: 1D-DFT Along Columns\n- Col 0 $[3, 7]^T \\to [3+7,\\ 3-7]^T = [10,\\ -4]^T$\n- Col 1 $[-1, -1]^T \\to [-1+(-1),\\ -1-(-1)]^T = [-2,\\ 0]^T$\nThus:\n$$F = \\begin{bmatrix} 10 & -2 \\\\ -4 & 0 \\end{bmatrix}$$\n\n### Step 3: Verify Parseval's Theorem\n- Spatial energy: $\\sum_{x,y} |f(x,y)|^2 = 1^2 + 2^2 + 3^2 + 4^2 = 1 + 4 + 9 + 16 = 30$.\n- Frequency energy: $\\frac{1}{MN}\\sum_{u,v} |F(u,v)|^2 = \\frac{1}{4}(10^2 + (-2)^2 + (-4)^2 + 0^2) = \\frac{100 + 4 + 16}{4} = \\frac{120}{4} = 30$ (exact match!).\n\n### Step 4: 5-Step Frequency Filtering Workflow (Padding to Avoid Wraparound)\n1. Pad $M \\times N$ image to $P \\times Q$ (with $P \\ge 2M, Q \\ge 2N$) to prevent circular convolution wraparound.\n2. Multiply $f_p(x,y)$ by $(-1)^{x+y}$ to shift the DC term $F(0,0)$ to the center.\n3. Compute centered 2D-DFT $F(u,v)$.\n4. Multiply element-wise by centered filter $H(u,v)$: $G(u,v) = H(u,v)F(u,v)$.\n5. Take real part of IDFT, uncenter by $(-1)^{x+y}$, and crop back to the top-left $M \\times N$ region.\n\n**Final Answer:** $F = \\begin{bmatrix} 10 & -2 \\\\ -4 & 0 \\end{bmatrix}$; both spatial energy and $\\frac{1}{4}\\sum |F|^2$ equal **$30$**; zero-padding to $\\ge 2M \\times 2N$ prevents wraparound error during frequency filtering.",
+      "commonMistakes": "Do not omit the $\\frac{1}{MN}$ factor in Parseval's theorem when using unnormalized forward 2D-DFT."
+    }
+  ]
+}

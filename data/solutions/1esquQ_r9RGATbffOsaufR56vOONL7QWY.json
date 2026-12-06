@@ -1,0 +1,97 @@
+{
+  "driveId": "1esquQ_r9RGATbffOsaufR56vOONL7QWY",
+  "clusterId": "calculus_c5",
+  "subjectSlug": "calculus",
+  "subjectTitle": "Calculus",
+  "courseTitle": "Calculus",
+  "courseCode": "0707220201",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-17",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 15,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 15
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q1",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Partial Derivatives & Identities",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "If $u = (1 - 2xy + y^2)^{-\\frac{1}{2}}$, then prove that $x \\frac{\\partial u}{\\partial x} - x \\frac{\\partial u}{\\partial y} = y^2 u^3$. *(Note: `- x \\frac{\\partial u}{\\partial y}` is printed on the paper for $- y \\frac{\\partial u}{\\partial y}$.)*",
+      "solutionMarkdown": "> **Note on Question Paper Typo:** The printed paper writes $- x\\frac{\\partial u}{\\partial y}$, which would yield $(2xy - x^2)u^3$. The standard intended identity is **$x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = y^2 u^3$**, proved below.\n\n**Step 1: Compute $\\frac{\\partial u}{\\partial x}$ and $\\frac{\\partial u}{\\partial y}$**\nGiven $u = (1 - 2xy + y^2)^{-1/2}$:\n$$\\frac{\\partial u}{\\partial x} = -\\frac{1}{2}(1 - 2xy + y^2)^{-3/2}(-2y) = y(1 - 2xy + y^2)^{-3/2} = y u^3$$\n$$\\frac{\\partial u}{\\partial y} = -\\frac{1}{2}(1 - 2xy + y^2)^{-3/2}(-2x + 2y) = (x - y)(1 - 2xy + y^2)^{-3/2} = (x - y) u^3$$\n\n**Step 2: Form the required linear combination $x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y}$**\n$$x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = x(y u^3) - y((x - y) u^3)$$\n$$= (xy - xy + y^2)u^3 = y^2 u^3$$\n\n**Final Answer:** $x\\frac{\\partial u}{\\partial x} - y\\frac{\\partial u}{\\partial y} = y^2 u^3$ (hence proved).",
+      "commonMistakes": "Notice the typo $-x\\frac{\\partial u}{\\partial y}$ in the second term on this Unit Test paper; the intended coefficient of $\\frac{\\partial u}{\\partial y}$ is $-y$."
+    },
+    {
+      "qNo": "Q2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Differentiation Under Integral Sign",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Evaluate the following integral: $\\int_0^\\infty \\frac{e^{-x} \\sin bx}{x}\\,dx$.",
+      "solutionMarkdown": "**Step 1: Define $I(b)$ and differentiate under the integral sign**\nLet:\n$$I(b) = \\int_0^\\infty \\frac{e^{-x} \\sin(bx)}{x}\\,dx, \\qquad I(0) = 0$$\nDifferentiating with respect to parameter $b$ (valid by Leibniz's rule because $e^{-x}\\cos(bx)$ converges uniformly):\n$$I'(b) = \\int_0^\\infty \\frac{e^{-x}}{x} \\cdot x\\cos(bx)\\,dx = \\int_0^\\infty e^{-x}\\cos(bx)\\,dx$$\n\n**Step 2: Evaluate the Laplace-type cosine integral**\nUsing $\\int e^{ax}\\cos(bx)\\,dx = \\frac{e^{ax}(a\\cos bx + b\\sin bx)}{a^2 + b^2}$ with $a = -1$:\n$$I'(b) = \\left[\\frac{e^{-x}(-\\cos bx + b\\sin bx)}{1 + b^2}\\right]_0^\\infty = 0 - \\frac{-1}{1 + b^2} = \\frac{1}{1 + b^2}$$\n\n**Step 3: Integrate with respect to $b$ and find the constant**\n$$I(b) = \\int \\frac{db}{1 + b^2} = \\tan^{-1} b + C$$\nUsing $I(0) = 0$: $\\tan^{-1}(0) + C = 0 \\implies C = 0$.\n\n**Final Answer:** $\\int_0^\\infty \\frac{e^{-x}\\sin(bx)}{x}\\,dx = \\tan^{-1} b$.",
+      "commonMistakes": "Do not forget to determine the integration constant $C$ using the boundary condition $I(0) = 0$."
+    },
+    {
+      "qNo": "Q3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Maxima and Minima (Two Variables)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Examine $f(x, y) = x^3 + y^3 - 3axy$ for maximum and minimum values.",
+      "solutionMarkdown": "**Step 1: Find first-order partial derivatives and critical points**\nGiven $f(x, y) = x^3 + y^3 - 3axy$:\n$$p = f_x = 3x^2 - 3ay, \\qquad q = f_y = 3y^2 - 3ax$$\nSetting $p = 0$ and $q = 0$ (assuming $a \\neq 0$):\n$$x^2 = ay \\implies y = \\frac{x^2}{a}, \\qquad y^2 = ax$$\nSubstituting $y = \\frac{x^2}{a}$ into $y^2 = ax$:\n$$\\frac{x^4}{a^2} = ax \\implies x(x^3 - a^3) = 0 \\implies x = 0 \\text{ or } x = a$$\n- For $x = 0$, $y = 0$ $\\implies (0, 0)$\n- For $x = a$, $y = a$ $\\implies (a, a)$\n\n**Step 2: Compute second-order partial derivatives**\n$$r = f_{xx} = 6x, \\qquad s = f_{xy} = -3a, \\qquad t = f_{yy} = 6y$$\n\n**Step 3: Classify each critical point using $rt - s^2$**\n\n| Critical Point | $r$ | $s$ | $t$ | $rt - s^2$ | Classification |\n|---|---|---|---|---|---|\n| $(0, 0)$ | $0$ | $-3a$ | $0$ | $-9a^2 < 0$ | Saddle point (no extremum) |\n| $(a, a)$ | $6a$ | $-3a$ | $6a$ | $27a^2 > 0$ | Local min if $a > 0$; Local max if $a < 0$ |\n\n**Step 4: Evaluate the extreme value at $(a, a)$**\n$$f(a, a) = a^3 + a^3 - 3a^3 = -a^3$$\n- If $a > 0$: $r = 6a > 0$, so $f$ has a **local minimum** at $(a, a)$ with value $-a^3$.\n- If $a < 0$: $r = 6a < 0$, so $f$ has a **local maximum** at $(a, a)$ with value $-a^3$.\n- (If $a = 0$, $f(x, y) = x^3 + y^3$ has no extremum at $(0, 0)$.)\n\n**Final Answer:** Saddle point at $(0, 0)$; local minimum $-a^3$ at $(a, a)$ for $a > 0$ (or local maximum $-a^3$ at $(a, a)$ for $a < 0$).",
+      "commonMistakes": "Evaluate $rt - s^2$ at both $(0, 0)$ (saddle) and $(a, a)$, and distinguish $a > 0$ (local min) vs $a < 0$ (local max)."
+    },
+    {
+      "qNo": "Q4",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Integral Calculus, Special Functions & Applications",
+      "topic": "Arc Length of Curves",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the length of the arc of the curve $y = \\log(\\sec x)$ from $x = 0$ to $x = 3$. *(Note: `3` is printed across the line break for $\\frac{\\pi}{3}$.)*",
+      "solutionMarkdown": "> **Note on Question Paper Typo:** The curve $y = \\ln(\\sec x)$ has a vertical asymptote at $x = \\frac{\\pi}{2} \\approx 1.5708$ and is undefined over $\\mathbb{R}$ where $\\sec x < 0$ (including near $x = 3$). The printed upper limit `3` is a line-break truncation of **$\\frac{\\pi}{3}$**, solved below.\n\n**Step 1: Compute $\\frac{dy}{dx}$ and simplify $\\sqrt{1 + (dy/dx)^2}$**\nGiven $y = \\ln(\\sec x)$ for $x \\in [0, \\frac{\\pi}{3}]$:\n$$\\frac{dy}{dx} = \\frac{\\sec x \\tan x}{\\sec x} = \\tan x$$\n$$\\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2} = \\sqrt{1 + \\tan^2 x} = \\sec x \\quad \\left(\\text{since } \\sec x > 0 \\text{ on } \\left[0, \\frac{\\pi}{3}\\right]\\right)$$\n\n**Step 2: Integrate from $x = 0$ to $x = \\frac{\\pi}{3}$**\n$$s = \\int_0^{\\pi/3} \\sec x\\,dx = \\left[\\ln(\\sec x + \\tan x)\\right]_0^{\\pi/3}$$\n$$s = \\ln\\left(\\sec\\frac{\\pi}{3} + \\tan\\frac{\\pi}{3}\\right) - \\ln(\\sec 0 + \\tan 0) = \\ln(2 + \\sqrt{3}) - \\ln(1) = \\ln(2 + \\sqrt{3})$$\n\n**Final Answer:** $s = \\ln(2 + \\sqrt{3})$ units (for the intended upper limit $x = \\frac{\\pi}{3}$).",
+      "commonMistakes": "Recognize that $\\ln(\\sec x)$ blows up at $x = \\pi/2$, so $x = 3$ is physically/mathematically invalid and represents a truncated $\\pi/3$."
+    },
+    {
+      "qNo": "Q5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Multivariable Calculus & Extrema",
+      "topic": "Multivariable Limits",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\lim_{(x,y) \\to (0,0)} \\frac{x^2 y}{x^4 + y^2}$.",
+      "solutionMarkdown": "**Step 1: Check the form at $(0, 0)$**\nDirect substitution gives the indeterminate form $\\frac{0}{0}$. We test limits along different paths approaching $(0, 0)$.\n\n**Step 2: Approach along straight lines $y = mx$**\nFor any real slope $m$:\n$$\\lim_{x \\to 0} \\frac{x^2(mx)}{x^4 + (mx)^2} = \\lim_{x \\to 0} \\frac{m x^3}{x^2(x^2 + m^2)} = \\lim_{x \\to 0} \\frac{mx}{x^2 + m^2}$$\n- If $m \\neq 0$, the limit is $\\frac{0}{m^2} = 0$.\n- Along the coordinate axes ($y = 0$ or $x = 0$), the function is identically $0$, so the limit is also $0$.\n\n**Step 3: Approach along the parabolic path $y = x^2$**\n$$\\lim_{x \\to 0} \\frac{x^2(x^2)}{x^4 + (x^2)^2} = \\lim_{x \\to 0} \\frac{x^4}{2x^4} = \\frac{1}{2}$$\n\n**Step 4: Conclude**\nSince the limit along $y = mx$ is $0$ while along $y = x^2$ it is $\\frac{1}{2} \\neq 0$, the limit depends on the path of approach.\n\n**Final Answer:** The limit does not exist.",
+      "commonMistakes": "Test the parabolic path $y = x^2$ in addition to lines $y = mx$; finding $0$ along $y = mx$ alone is insufficient."
+    }
+  ]
+}

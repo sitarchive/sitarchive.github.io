@@ -1,0 +1,130 @@
+{
+  "driveId": "14MQK7_2z_V8-nGzdqOK0ssm97ZcSj6El",
+  "clusterId": "linear-algebra_c1",
+  "subjectSlug": "linear-algebra",
+  "subjectTitle": "Linear Algebra",
+  "courseTitle": "Linear Algebra",
+  "courseCode": "0707210201",
+  "examType": "End-Sem",
+  "examDate": "2026-06-08",
+  "batch": "2025-29",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (3x3 = 09 Marks)",
+      "totalMarks": 9
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (4x9 = 36 Marks)",
+      "totalMarks": 36
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Matrix Rank & Echelon Form",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Find the rank of the following matrix by reducing to echelon form: $$A = \\begin{bmatrix} 5 & 3 & 14 & 4 \\\\ 0 & 1 & 2 & 1 \\\\ 1 & -1 & 2 & 0 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Swap rows to get a leading $1$ pivot\nApplying $R_1 \\leftrightarrow R_3$:\n$$A \\sim \\begin{bmatrix} 1 & -1 & 2 & 0 \\\\ 0 & 1 & 2 & 1 \\\\ 5 & 3 & 14 & 4 \\end{bmatrix}$$\n\n### Step 2: Eliminate below the first pivot\nApplying $R_3 \\leftarrow R_3 - 5R_1$:\n$$A \\sim \\begin{bmatrix} 1 & -1 & 2 & 0 \\\\ 0 & 1 & 2 & 1 \\\\ 0 & 8 & 4 & 4 \\end{bmatrix}$$\n\n### Step 3: Eliminate below the second pivot\nApplying $R_3 \\leftarrow R_3 - 8R_2$:\n$$A \\sim \\begin{bmatrix} 1 & -1 & 2 & 0 \\\\ 0 & 1 & 2 & 1 \\\\ 0 & 0 & -12 & -4 \\end{bmatrix}$$\n\nThis is in row-echelon form with **3 non-zero rows** (pivots in columns 1, 2, and 3).\n\n**Final Answer:** $\\operatorname{rank}(A) = 3$.",
+      "commonMistakes": "Swapping Row 1 and Row 3 first avoids messy fractions when eliminating the first column."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Eigenvalues, Eigenvectors & Diagonalization",
+      "topic": "Algebraic & Geometric Multiplicity",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Show that the matrix $A = \\begin{bmatrix} 1 & 2 & 2 \\\\ 0 & 2 & 1 \\\\ -1 & 2 & 2 \\end{bmatrix}$ is not diagonalisable.",
+      "solutionMarkdown": "### Step 1: Find the characteristic polynomial and eigenvalues\n$$|A - \\lambda I| = \\begin{vmatrix} 1-\\lambda & 2 & 2 \\\\ 0 & 2-\\lambda & 1 \\\\ -1 & 2 & 2-\\lambda \\end{vmatrix} = 0$$\nExpanding along the first column:\n$$(1-\\lambda)\\big[(2-\\lambda)^2 - 2\\big] - 1\\big[2 - 2(2-\\lambda)\\big] = 0$$\n$$(1-\\lambda)(\\lambda^2 - 4\\lambda + 2) - (2\\lambda - 2) = 0$$\n$$(1-\\lambda)(\\lambda^2 - 4\\lambda + 4) = (1-\\lambda)(\\lambda - 2)^2 = 0$$\nThus the eigenvalues are $\\lambda_1 = 1$ ($\\text{AM} = 1$) and $\\lambda_2 = 2$ ($\\text{AM} = 2$).\n\n### Step 2: Find the geometric multiplicity (GM) for $\\lambda = 2$\nSolve $(A - 2I)X = 0$:\n$$A - 2I = \\begin{bmatrix} -1 & 2 & 2 \\\\ 0 & 0 & 1 \\\\ -1 & 2 & 0 \\end{bmatrix} \\xrightarrow{R_3 \\leftarrow R_3 - R_1} \\begin{bmatrix} -1 & 2 & 2 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -2 \\end{bmatrix} \\xrightarrow{R_3 \\leftarrow R_3 + 2R_2} \\begin{bmatrix} -1 & 2 & 2 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}$$\nSo $\\operatorname{rank}(A - 2I) = 2$, which gives:\n$$\\text{GM}(\\lambda = 2) = n - \\operatorname{rank}(A - 2I) = 3 - 2 = 1$$\n(Eigenspace is 1-dimensional, spanned by $(2, 1, 0)^T$.)\n\n### Step 3: Diagonalizability test\nSince $\\text{GM}(\\lambda = 2) = 1 < 2 = \\text{AM}(\\lambda = 2)$, $A$ does not have 3 linearly independent eigenvectors.\n\n**Final Answer:** Because $\\text{GM}(2) = 1 \\neq \\text{AM}(2) = 2$, the matrix $A$ is **not diagonalisable**.",
+      "commonMistakes": "Do not confuse algebraic multiplicity with geometric multiplicity; a matrix fails to be diagonalizable whenever any eigenvalue has GM < AM."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Quadratic Forms & Canonical Reduction",
+      "topic": "Nature, Index & Signature",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Determine the nature, index, and signature of the quadratic form: $$Q = 6x_1^2 + 3x_2^2 + 3x_3^2 - 4x_1x_2 - 2x_2x_3 + 4x_3x_1$$",
+      "solutionMarkdown": "### Step 1: Write the symmetric matrix $A$ of the quadratic form\n$$A = \\begin{bmatrix} 6 & -2 & 2 \\\\ -2 & 3 & -1 \\\\ 2 & -1 & 3 \\end{bmatrix}$$\n\n### Step 2: Find the eigenvalues of $A$\n$$|A - \\lambda I| = \\begin{vmatrix} 6-\\lambda & -2 & 2 \\\\ -2 & 3-\\lambda & -1 \\\\ 2 & -1 & 3-\\lambda \\end{vmatrix} = 0$$\nUsing $R_2 \\leftarrow R_2 + R_3$:\n$$\\begin{vmatrix} 6-\\lambda & -2 & 2 \\\\ 0 & 2-\\lambda & 2-\\lambda \\\\ 2 & -1 & 3-\\lambda \\end{vmatrix} = (2-\\lambda)\\begin{vmatrix} 6-\\lambda & -2 & 2 \\\\ 0 & 1 & 1 \\\\ 2 & -1 & 3-\\lambda \\end{vmatrix} = 0$$\nApplying $C_3 \\leftarrow C_3 - C_2$:\n$$(2-\\lambda)\\begin{vmatrix} 6-\\lambda & -2 & 4 \\\\ 0 & 1 & 0 \\\\ 2 & -1 & 4-\\lambda \\end{vmatrix} = (2-\\lambda)\\big[(6-\\lambda)(4-\\lambda) - 8\\big] = (2-\\lambda)(\\lambda^2 - 10\\lambda + 16) = 0$$\n$$-(\\lambda - 2)^2(\\lambda - 8) = 0 \\implies \\lambda = 2, 2, 8$$\n\n### Step 3: Compute index, signature, and nature\nAll three eigenvalues ($2, 2, 8$) are strictly positive:\n- **Rank ($r$):** $3$ (number of non-zero eigenvalues)\n- **Index ($p$):** $3$ (number of positive eigenvalues)\n- **Signature ($s$):** $p - (r - p) = 3 - 0 = 3$\n- **Nature (Value Class):** **Positive definite** (since all eigenvalues $\\lambda_i > 0$).\n\n**Final Answer:** Nature = **Positive definite**, Index $= 3$, Signature $= 3$.",
+      "commonMistakes": "Always divide the cross-product coefficients $2a_{ij}$ by 2 when forming off-diagonal entries of the symmetric matrix $A$, and keep their exact signs."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Consistency & Gauss Elimination",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Discuss the consistency of the following system of equations. If consistent, solve the equations: $$4x - 2y + 6z = 8,\\quad x + y - 3z = -1,\\quad 15x - 3y + 9z = 21$$",
+      "solutionMarkdown": "### Step 1: Set up the augmented matrix $[A \\mid B]$\n$$[A \\mid B] = \\begin{bmatrix} 4 & -2 & 6 & \\big| & 8 \\\\ 1 & 1 & -3 & \\big| & -1 \\\\ 15 & -3 & 9 & \\big| & 21 \\end{bmatrix}$$\n\n### Step 2: Reduce to row-echelon form\nSwap $R_1 \\leftrightarrow R_2$:\n$$\\xrightarrow{R_1 \\leftrightarrow R_2} \\begin{bmatrix} 1 & 1 & -3 & \\big| & -1 \\\\ 4 & -2 & 6 & \\big| & 8 \\\\ 15 & -3 & 9 & \\big| & 21 \\end{bmatrix}$$\nApply $R_2 \\leftarrow R_2 - 4R_1$ and $R_3 \\leftarrow R_3 - 15R_1$:\n$$\\sim \\begin{bmatrix} 1 & 1 & -3 & \\big| & -1 \\\\ 0 & -6 & 18 & \\big| & 12 \\\\ 0 & -18 & 54 & \\big| & 36 \\end{bmatrix}$$\nApply $R_2 \\leftarrow -\\frac{1}{6}R_2$ and $R_3 \\leftarrow R_3 - 3R_2$ (after scaling or directly $R_3 - 3R_2$ before scaling):\n$$\\sim \\begin{bmatrix} 1 & 1 & -3 & \\big| & -1 \\\\ 0 & 1 & -3 & \\big| & -2 \\\\ 0 & 0 & 0 & \\big| & 0 \\end{bmatrix}$$\n\n### Step 3: Consistency check (Rouché–Capelli Theorem)\n- $\\operatorname{rank}(A) = 2$\n- $\\operatorname{rank}([A \\mid B]) = 2$\n- Number of unknowns $n = 3$\n\nSince $\\operatorname{rank}(A) = \\operatorname{rank}([A \\mid B]) = 2 < 3$, the system is **consistent** and has **infinitely many solutions** with $3 - 2 = 1$ free variable.\n\n### Step 4: Back-substitution\nFrom Row 2: $y - 3z = -2 \\implies y = 3z - 2$.\nLet $z = t \\in \\mathbb{R}$ (arbitrary parameter). Then $y = 3t - 2$.\nFrom Row 1: $x + y - 3z = -1 \\implies x + (3t - 2) - 3t = -1 \\implies x = 1$.\n\n**Final Answer:** The system is **consistent** with infinitely many solutions: $x = 1,\\ y = 3t - 2,\\ z = t$ for any $t \\in \\mathbb{R}$.",
+      "commonMistakes": "Do not stop after noticing two rows are proportional; explicitly compare $\\operatorname{rank}(A)$ and $\\operatorname{rank}([A|B])$ against $n$ and introduce a parameter $t$ for the free variable."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Eigenvalues, Eigenvectors & Diagonalization",
+      "topic": "Matrix Polynomials & Powers",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "If $A = \\begin{bmatrix} 3 & -1 & 1 \\\\ -1 & 5 & -1 \\\\ 1 & -1 & 3 \\end{bmatrix}$, then find the eigenvalues and eigenvectors of $A^T$, $A^2$, and $A^2 - 2A + I$.",
+      "solutionMarkdown": "### Step 1: Find the eigenvalues and eigenvectors of $A$\nFirst compute $|A - \\lambda I| = 0$:\n$$\\begin{vmatrix} 3-\\lambda & -1 & 1 \\\\ -1 & 5-\\lambda & -1 \\\\ 1 & -1 & 3-\\lambda \\end{vmatrix} = 0$$\nUsing $R_1 \\leftarrow R_1 - R_3$:\n$$\\begin{vmatrix} 2-\\lambda & 0 & \\lambda-2 \\\\ -1 & 5-\\lambda & -1 \\\\ 1 & -1 & 3-\\lambda \\end{vmatrix} = (2-\\lambda)\\begin{vmatrix} 1 & 0 & -1 \\\\ -1 & 5-\\lambda & -1 \\\\ 1 & -1 & 3-\\lambda \\end{vmatrix} = 0$$\nUsing $C_3 \\leftarrow C_3 + C_1$:\n$$(2-\\lambda)\\begin{vmatrix} 1 & 0 & 0 \\\\ -1 & 5-\\lambda & -2 \\\\ 1 & -1 & 4-\\lambda \\end{vmatrix} = (2-\\lambda)\\big[(5-\\lambda)(4-\\lambda) - 2\\big] = (2-\\lambda)(\\lambda^2 - 9\\lambda + 18) = 0$$\n$$-(\\lambda - 2)(\\lambda - 3)(\\lambda - 6) = 0 \\implies \\lambda_1 = 2,\\ \\lambda_2 = 3,\\ \\lambda_3 = 6$$\n\nFind eigenvectors of $A$ by solving $(A - \\lambda I)X = 0$:\n1. **For $\\lambda_1 = 2$:** $A - 2I = \\begin{bmatrix} 1 & -1 & 1 \\\\ -1 & 3 & -1 \\\\ 1 & -1 & 1 \\end{bmatrix} \\sim \\begin{bmatrix} 1 & -1 & 1 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix} \\implies y = 0,\\ x = -z$. Eigenvector: $X_1 = \\begin{bmatrix} -1 \\\\ 0 \\\\ 1 \\end{bmatrix}$.\n2. **For $\\lambda_2 = 3$:** $A - 3I = \\begin{bmatrix} 0 & -1 & 1 \\\\ -1 & 2 & -1 \\\\ 1 & -1 & 0 \\end{bmatrix} \\sim \\begin{bmatrix} 1 & -1 & 0 \\\\ 0 & -1 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix} \\implies x = y = z$. Eigenvector: $X_2 = \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}$.\n3. **For $\\lambda_3 = 6$:** $A - 6I = \\begin{bmatrix} -3 & -1 & 1 \\\\ -1 & -1 & -1 \\\\ 1 & -1 & -3 \\end{bmatrix} \\sim \\begin{bmatrix} 1 & -1 & -3 \\\\ 0 & -2 & -4 \\\\ 0 & 0 & 0 \\end{bmatrix} \\implies y = -2z,\\ x = z$. Eigenvector: $X_3 = \\begin{bmatrix} 1 \\\\ -2 \\\\ 1 \\end{bmatrix}$.\n\n### Step 2: Eigenvalues and eigenvectors of $A^T$\nSince $A$ is symmetric ($A^T = A$), $A^T$ has the **exact same eigenvalues and eigenvectors** as $A$:\n- $\\lambda = 2 \\leftrightarrow (-1, 0, 1)^T$, $\\lambda = 3 \\leftrightarrow (1, 1, 1)^T$, $\\lambda = 6 \\leftrightarrow (1, -2, 1)^T$.\n\n### Step 3: Eigenvalues and eigenvectors of $A^2$\nBy the spectral mapping theorem, if $AX = \\lambda X$, then $A^2 X = \\lambda^2 X$ (same eigenvectors, squared eigenvalues):\n- $\\lambda^2 = 2^2 = 4 \\leftrightarrow (-1, 0, 1)^T$\n- $\\lambda^2 = 3^2 = 9 \\leftrightarrow (1, 1, 1)^T$\n- $\\lambda^2 = 6^2 = 36 \\leftrightarrow (1, -2, 1)^T$\n\n*(Check: $A^2 = \\begin{bmatrix} 11 & -9 & 7 \\\\ -9 & 27 & -9 \\\\ 7 & -9 & 11 \\end{bmatrix}$ satisfies $A^2 X_i = \\lambda_i^2 X_i$.)*\n\n### Step 4: Eigenvalues and eigenvectors of $B = A^2 - 2A + I$\nFor polynomial $p(A) = A^2 - 2A + I$, $p(A)X = (\\lambda^2 - 2\\lambda + 1)X = (\\lambda - 1)^2 X$ (same eigenvectors):\n- For $\\lambda_1 = 2$: $(2 - 1)^2 = 1 \\leftrightarrow (-1, 0, 1)^T$\n- For $\\lambda_2 = 3$: $(3 - 1)^2 = 4 \\leftrightarrow (1, 1, 1)^T$\n- For $\\lambda_3 = 6$: $(6 - 1)^2 = 25 \\leftrightarrow (1, -2, 1)^T$\n\n**Final Answer:**\n- **$A^T$:** Eigenvalues $2, 3, 6$ with eigenvectors $(-1,0,1)^T, (1,1,1)^T, (1,-2,1)^T$.\n- **$A^2$:** Eigenvalues $4, 9, 36$ with the same eigenvectors $(-1,0,1)^T, (1,1,1)^T, (1,-2,1)^T$.\n- **$A^2 - 2A + I$:** Eigenvalues $1, 4, 25$ with the same eigenvectors $(-1,0,1)^T, (1,1,1)^T, (1,-2,1)^T$.",
+      "commonMistakes": "Notice that $A$ is symmetric ($A^T = A$) and all three derived matrices share the exact same eigenvectors; computing $A^2$ and $A^2-2A+I$ from scratch and re-solving three cubics wastes huge exam time."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Quadratic Forms & Canonical Reduction",
+      "topic": "Canonical Reduction (Congruent)",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Reduce the following quadratic form to canonical form by a congruent transformation. Also find its rank, index, signature, and value class (nature): $$Q = x_1^2 + 2x_2^2 + 3x_3^2 + 2x_1x_2 - 2x_1x_3 + 2x_2x_3$$",
+      "solutionMarkdown": "### Step 1: Write the symmetric matrix $A$ and set up $[A \\mid I]$\n$$A = \\begin{bmatrix} 1 & 1 & -1 \\\\ 1 & 2 & 1 \\\\ -1 & 1 & 3 \\end{bmatrix}$$\nWe reduce $A$ to diagonal form by applying matching elementary row and column operations to $A$, while applying only the row operations to $I$ to obtain $P$ with $P A P^T = D$ (and congruent matrix $C = P^T$, $X = CY$):\n$$\\left[\\begin{array}{ccc|ccc} 1 & 1 & -1 & 1 & 0 & 0 \\\\ 1 & 2 & 1 & 0 & 1 & 0 \\\\ -1 & 1 & 3 & 0 & 0 & 1 \\end{array}\\right]$$\n\n### Step 2: Eliminate off-diagonals in row 1 and column 1\nApply $R_2 \\leftarrow R_2 - R_1$, $R_3 \\leftarrow R_3 + R_1$ (on $A$ and $I$), followed by $C_2 \\leftarrow C_2 - C_1$, $C_3 \\leftarrow C_3 + C_1$ (on $A$ only):\n- After row ops: $\\left[\\begin{array}{ccc|ccc} 1 & 1 & -1 & 1 & 0 & 0 \\\\ 0 & 1 & 2 & -1 & 1 & 0 \\\\ 0 & 2 & 2 & 1 & 0 & 1 \\end{array}\\right]$\n- After col ops on $A$: $\\left[\\begin{array}{ccc|ccc} 1 & 0 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & 2 & -1 & 1 & 0 \\\\ 0 & 2 & 2 & 1 & 0 & 1 \\end{array}\\right]$\n\n### Step 3: Eliminate off-diagonals in row 2 and column 2\nApply $R_3 \\leftarrow R_3 - 2R_2$ (on $A$ and $I$), then $C_3 \\leftarrow C_3 - 2C_2$ (on $A$ only):\n- After row ops: $\\left[\\begin{array}{ccc|ccc} 1 & 0 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & 2 & -1 & 1 & 0 \\\\ 0 & 0 & -2 & 3 & -2 & 1 \\end{array}\\right]$\n- After col ops on $A$: $\\left[\\begin{array}{ccc|ccc} 1 & 0 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & 0 & -1 & 1 & 0 \\\\ 0 & 0 & -2 & 3 & -2 & 1 \\end{array}\\right]$\n\nHere $P = \\begin{bmatrix} 1 & 0 & 0 \\\\ -1 & 1 & 0 \\\\ 3 & -2 & 1 \\end{bmatrix}$ satisfies $P A P^T = \\operatorname{diag}(1, 1, -2)$.\nLetting $C = P^T = \\begin{bmatrix} 1 & -1 & 3 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{bmatrix}$, the congruent transformation $X = CY$ is:\n$$x_1 = y_1 - y_2 + 3y_3,\\quad x_2 = y_2 - 2y_3,\\quad x_3 = y_3$$\nSubstituting gives the canonical form:\n$$Q = y_1^2 + y_2^2 - 2y_3^2$$\n*(Check by completing the square: $(x_1 + x_2 - x_3)^2 + (x_2 + 2x_3)^2 - 2x_3^2 = x_1^2 + 2x_2^2 + 3x_3^2 + 2x_1x_2 - 2x_1x_3 + 2x_2x_3$.)*\n\n### Step 4: Rank, index, signature, and nature\n- **Rank ($r$):** $3$ (number of non-zero squares)\n- **Index ($p$):** $2$ (number of positive terms)\n- **Signature ($s$):** $p - (r - p) = 2 - 1 = 1$\n- **Value class (Nature):** **Indefinite** (both positive and negative coefficients appear).\n\n**Final Answer:** Canonical form $= y_1^2 + y_2^2 - 2y_3^2$ under $X = \\begin{bmatrix} 1 & -1 & 3 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{bmatrix} Y$; Rank $= 3$, Index $= 2$, Signature $= 1$, Nature = **Indefinite**.",
+      "commonMistakes": "In a congruent transformation you must apply every row operation together with its corresponding column operation on $A$, whereas $I$ receives only the row operations (so $C = P^T$); orthogonal eigenvectors are not needed here."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Subspaces of Vector Spaces",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Let $\\mathbb{R}$ be the field of real numbers. Then, which of the following are subspaces of $\\mathbb{R}^3$: (a) $\\{(x, 2y, 3z) : x, y, z \\in \\mathbb{R}\\}$, (b) $\\{(x, x, x) : x \\in \\mathbb{R}\\}$, (c) $\\{(5x, 5y, z) : x, y, z \\text{ are rational numbers}\\}$.",
+      "solutionMarkdown": "A non-empty subset $W \\subseteq \\mathbb{R}^3$ is a subspace over $\\mathbb{R}$ iff for all $u, v \\in W$ and $\\alpha, \\beta \\in \\mathbb{R}$, $\\alpha u + \\beta v \\in W$ (contains $0$, closed under addition and real scalar multiplication).\n\n### (a) $W_1 = \\{(x, 2y, 3z) : x, y, z \\in \\mathbb{R}\\}$\n- **Zero vector:** Setting $x = y = z = 0 \\in \\mathbb{R}$ gives $(0, 0, 0) \\in W_1$.\n- **Closure:** Let $u = (x_1, 2y_1, 3z_1), v = (x_2, 2y_2, 3z_2) \\in W_1$ and $\\alpha, \\beta \\in \\mathbb{R}$. Then\n  $$\\alpha u + \\beta v = \\big(\\alpha x_1 + \\beta x_2,\\ 2(\\alpha y_1 + \\beta y_2),\\ 3(\\alpha z_1 + \\beta z_2)\\big) \\in W_1$$\n  since $\\alpha x_1 + \\beta x_2,\\ \\alpha y_1 + \\beta y_2,\\ \\alpha z_1 + \\beta z_2 \\in \\mathbb{R}$. *(In fact, $W_1 = \\mathbb{R}^3$ itself.)*\n- **Conclusion:** $W_1$ **is a subspace** of $\\mathbb{R}^3$.\n\n### (b) $W_2 = \\{(x, x, x) : x \\in \\mathbb{R}\\}$\n- **Zero vector:** Setting $x = 0$ gives $(0, 0, 0) \\in W_2$.\n- **Closure:** Let $u = (x_1, x_1, x_1), v = (x_2, x_2, x_2) \\in W_2$ and $\\alpha, \\beta \\in \\mathbb{R}$. Then\n  $$\\alpha u + \\beta v = (\\alpha x_1 + \\beta x_2,\\ \\alpha x_1 + \\beta x_2,\\ \\alpha x_1 + \\beta x_2) \\in W_2$$\n  since $\\alpha x_1 + \\beta x_2 \\in \\mathbb{R}$.\n- **Conclusion:** $W_2$ **is a subspace** of $\\mathbb{R}^3$ (a 1-dimensional line through the origin).\n\n### (c) $W_3 = \\{(5x, 5y, z) : x, y, z \\in \\mathbb{Q}\\}$\n- Although $(0, 0, 0) \\in W_3$ and $W_3$ is closed under addition ($x_1+x_2, y_1+y_2, z_1+z_2 \\in \\mathbb{Q}$), check **scalar multiplication over $\\mathbb{R}$**:\n- Take $u = (5, 5, 1) \\in W_3$ (with $x = y = z = 1 \\in \\mathbb{Q}$) and real scalar $\\alpha = \\sqrt{2} \\in \\mathbb{R}$.\n- Then $\\alpha u = (5\\sqrt{2}, 5\\sqrt{2}, \\sqrt{2}) \\notin W_3$ because $\\sqrt{2} \\notin \\mathbb{Q}$.\n- **Conclusion:** $W_3$ is **not a subspace** of $\\mathbb{R}^3$ over $\\mathbb{R}$.\n\n**Final Answer:** **(a)** and **(b)** are subspaces of $\\mathbb{R}^3$; **(c)** is **not** a subspace over $\\mathbb{R}$ (fails scalar multiplication for irrational scalars).",
+      "commonMistakes": "Always test closure under scalars from the *given field* $\\mathbb{R}$; sets restricted to rational or integer coordinates contain $(0,0,0)$ and are closed under addition, yet fail real scalar multiplication."
+    }
+  ]
+}

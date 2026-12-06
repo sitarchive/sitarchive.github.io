@@ -1,0 +1,172 @@
+{
+  "driveId": "1LC_85EgjGhLg8AbkQPTp6OnflaptNHwx",
+  "clusterId": "communication-skills_c7",
+  "subjectSlug": "communication-skills",
+  "subjectTitle": "Communication Skills",
+  "courseTitle": "Communication Skills (Dec 2025)",
+  "courseCode": "0707240104",
+  "examType": "Backlog",
+  "examDate": "2025-12-01",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (5 x 1 = 5)",
+      "totalMarks": 5
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (5 x 5 = 25)",
+      "totalMarks": 25
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Purpose of Workplace Communication",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the most essential purpose of communication in a workplace?\nA) Entertainment\nB) Conflict creation\nC) Information sharing\nD) Memory enhancement",
+      "solutionMarkdown": "In professional organizations, the primary function of communication is accurate **information sharing** to coordinate tasks, align teams, and support informed decision-making.\n\n**Final Answer:** C) Information sharing",
+      "commonMistakes": "Keep focus on the core workplace objective—coordinating action through accurate information sharing."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Johari Window Model",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which window in the Johari model represents things unknown to self but known to others?\nA) Arena\nB) Blind\nC) Hidden\nD) Unknown",
+      "solutionMarkdown": "Recall the four Johari Window quadrants:\n- **Arena (Open):** Known to self & known to others.\n- **Blind:** **Unknown to self & known to others** (blind spots revealed through feedback).\n- **Hidden (Facade):** Known to self & unknown to others.\n- **Unknown:** Unknown to both self and others.\n\n**Final Answer:** B) Blind",
+      "commonMistakes": "Do not swap Blind (unknown to self, known to others) with Hidden (known to self, unknown to others)."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Types of Communication",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following is not a type of communication?\nA) Verbal\nB) Non-verbal\nC) Diagonal\nD) Written",
+      "solutionMarkdown": "**Verbal**, **Non-verbal**, and **Written** are primary **types/modes of communication** based on the medium of expression. **Diagonal** refers to a **directional flow/channel** across organizational hierarchies (alongside vertical and horizontal flow) rather than a primary communication type/mode.\n\n**Final Answer:** C) Diagonal",
+      "commonMistakes": "Recognize that Verbal, Non-verbal, and Written group together as media/modes of communication, making 'Diagonal' (an organizational flow direction) the odd one out."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Barriers to Communication",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following is a barrier to effective communication?\nA) Clarity\nB) Active listening\nC) Noise\nD) Feedback",
+      "solutionMarkdown": "Clarity, Active listening, and Feedback enhance communication accuracy. **Noise** (physical, semantic, or psychological interference) is a classic barrier that distorts messages.\n\n**Final Answer:** C) Noise",
+      "commonMistakes": "Remember 'Noise' encompasses not just loud sounds, but any interference disrupting encoding, channel, or decoding."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Formal Email Writing & Etiquette",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following should be avoided in formal email etiquette?\nA) Subject line\nB) Emojis and slang\nC) Salutation\nD) Signature",
+      "solutionMarkdown": "A clear subject line, professional salutation, and formal signature are essential parts of professional email etiquette, whereas **emojis and casual slang** undermine professionalism and create ambiguity.\n\n**Final Answer:** B) Emojis and slang",
+      "commonMistakes": "Formal business emails always require Subject line, Salutation, and Signature, and must avoid slang, textspeak, and emojis."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Communication Styles",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain four types of communication Styles with examples.",
+      "solutionMarkdown": "### Definition\nA **communication style** is the habitual manner in which a person expresses needs, sets boundaries, and interacts with others during workplace and social conversations.\n\n### The Four Communication Styles\n| Style | Characteristics & Body Language | Workplace Example |\n| :--- | :--- | :--- |\n| **1. Passive** | Avoids conflict, fails to express own needs, apologetic tone, weak eye contact | *\"Sure, I'll redo everyone's slides tonight, it's totally fine...\"* (despite being overloaded) |\n| **2. Aggressive** | Dominating, blaming, interrupting, loud tone, rigid/invading posture | *\"That architecture is useless—do it my way or find another team!\"* |\n| **3. Passive-Aggressive** | Appears agreeable on the surface while expressing hostility indirectly via sarcasm or silent sabotage | Saying *\"Sure, great idea\"* in a meeting, then deliberately delaying the task or complaining behind peers' backs |\n| **4. Assertive (Ideal)** | Clear, respectful, direct \"I\" statements; respects both own rights and others'; calm steady eye contact | *\"I can take on the API module by Friday if we defer the UI polish to next sprint.\"* |\n\n**Final Answer:** The four communication styles are Passive, Aggressive, Passive-Aggressive, and Assertive—with Assertive being the most effective professional style for resolving conflict respectfully.",
+      "commonMistakes": "Do not confuse communication 'styles' (Passive, Aggressive, Passive-Aggressive, Assertive) with communication 'types/media' (Verbal, Non-verbal, Written)."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Formal Business Letter Writing",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a business letter to a company requesting a sponsorship for a college event. Include all essential parts of a formal letter.",
+      "solutionMarkdown": "### Essential Parts of a Formal Business Letter\n1. Sender's Letterhead / Address\n2. Date\n3. Receiver's Name, Designation & Address (Inside Address)\n4. Subject Line\n5. Salutation\n6. Structured Body (Purpose → Event Value & Sponsorship Tiers → Action)\n7. Complimentary Close, Signature & Enclosures\n\n### Model Sponsorship Request Letter\n```text\nThe Student Technical Council\nSymbiosis Institute of Technology, Hyderabad\nMamidyala, Rangareddy District - 509217\n\n01 December 2025\n\nThe Head of Corporate Partnerships\nVertex Cloud Technologies Pvt. Ltd.\nGachibowli, Hyderabad - 500032\n\nSubject: Request for Sponsorship for \"TechNova 2026\" Annual Tech Fest\n\nDear Sir/Madam,\n\nOn behalf of the Student Technical Council at Symbiosis Institute of Technology, Hyderabad, I am pleased to invite Vertex Cloud Technologies Pvt. Ltd. to partner with us as a sponsor for our flagship annual technical symposium, \"TechNova 2026,\" scheduled for 20–21 February 2026.\n\nTechNova 2026 will bring together over 1,500 B.Tech students and faculty members across Telangana for a 24-hour AI Hackathon, coding contests, and industry workshops. Partnering with us offers your organization prime brand visibility across event banners, digital campaigns, stage mentions, and direct campus engagement with top engineering talent.\n\nWe offer flexible sponsorship tiers (Title Partner: INR 1,00,000; Gold Partner: INR 50,000; Workshop Partner: INR 25,000), detailed in the enclosed brochure. We would be grateful for a brief meeting next week to discuss a customized partnership that aligns with your outreach goals.\n\nThank you for your time and continued support for student innovation.\n\nYours faithfully,\n(Signature)\nAnanya Deshmukh\nGeneral Secretary, Student Technical Council\nContact: +91-98XXXXXXXX | technova@sithyd.siu.edu.in\n\nEnclosure: TechNova 2026 Sponsorship Brochure\n```\n\n**Final Answer:** A formal sponsorship business letter must include all 7 structural blocks and clearly state mutual value (event reach, audience metrics, and sponsorship deliverables).",
+      "commonMistakes": "Include every formal block (Sender address, Date, Inside address, Subject, Salutation, Body, Close/Signature, Enclosure) and state what benefit the sponsor receives."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Presentation Skills & Components",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss the structure of presentation skills.",
+      "solutionMarkdown": "### Definition\nA well-structured **presentation** organizes content into a clear beginning, middle, and end—supported by effective verbal/non-verbal delivery—so listeners retain the central message effortlessly.\n\n### Three-Part Presentation Structure\n| Phase (~Time Split) | Core Purpose | Key Elements & Techniques |\n| :--- | :--- | :--- |\n| **1. Introduction (15–20%)** | Hook attention & set roadmap | Greeting, compelling hook (question, fact, story), establish credibility, clear thesis statement, and agenda preview |\n| **2. Main Body (65–70%)** | Deliver core arguments & evidence | 2–4 logical sub-points arranged sequentially (problem-solution, chronological, or cause-effect), data/visuals, and smooth signposting transitions |\n| **3. Conclusion & Q&A (10–15%)** | Reinforce takeaway & engage | Concise summary of key points, restatement of thesis, clear call-to-action/clincher, and composed Q&A handling |\n\n### Supporting Delivery Pillars\n- **Visual Support:** Minimalist slides (high contrast, charts over dense text).\n- **Delivery Mechanics:** Steady eye contact, open posture, controlled pacing, and purposeful pauses between sections.\n\n**Final Answer:** Presentation structure follows the classic Introduction (hook + thesis + agenda), Body (2–4 evidence-backed points with transitions), and Conclusion (summary + call-to-action + Q&A) blueprint.",
+      "commonMistakes": "Do not forget transitions/signposting between points and the Q&A wrap-up—abruptly stopping with 'That's all' weakens the structure."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "7 Cs of Communication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "What are the 7C's of communication skills.",
+      "solutionMarkdown": "### Definition\nThe **7 Cs of Communication** are seven universal quality criteria that make professional speaking and writing effective, unambiguous, and persuasive.\n\n### The 7 Cs with Definitions & Examples\n1. **Clear:** Express one clear purpose using simple, direct words (*\"Send the updated budget by 3 PM\"*).\n2. **Concise:** Eliminate wordiness and redundant fillers without losing meaning (*\"in order to\" → \"to\"*).\n3. **Concrete:** Back claims with exact numbers, dates, and vivid facts (*\"Server uptime reached 99.95% in Q3\"*).\n4. **Correct:** Ensure error-free grammar, spelling, facts, and appropriate tone for the audience.\n5. **Coherent:** Present ideas in a logical order with smooth connecting transitions.\n6. **Complete:** Supply every necessary detail (who, what, when, where, action needed) so no follow-up is required.\n7. **Courteous:** Adopt a polite, respectful, and audience-focused tone (*\"Thank you for your prompt feedback\"*).\n\n**Final Answer:** The 7 Cs of communication skills are Clear, Concise, Concrete, Correct, Coherent, Complete, and Courteous.",
+      "commonMistakes": "Remember all seven C-principles distinctly—don't mix up 'Concrete' (specific facts/numbers) with 'Correct' (accurate grammar/facts)."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Phonetic Transcription & IPA",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Transcribe the following words phonetically, without making spelling errors.\n1. /kə mju: nɪˈkeɪ ʃən/\n2. /ˌɪn fə meɪ ʃən/\n3. /ˌæp lɪ keɪ ʃən/\n4. /ɑː tɪk jʊ leɪ ʃən/\n5. /və kæb jə lər i/",
+      "solutionMarkdown": "Decode each phonetic transcription syllable-by-syllable into the exact correctly spelled English word:\n\n| No. | IPA Transcription | Syllable Breakdown | English Word |\n| :---: | :--- | :--- | :--- |\n| 1 | `/kə mju: nɪˈkeɪ ʃən/` | com-mu-ni-ca-tion | **communication** |\n| 2 | `/ˌɪn fə meɪ ʃən/` | in-for-ma-tion | **information** |\n| 3 | `/ˌæp lɪ keɪ ʃən/` | ap-pli-ca-tion | **application** |\n| 4 | `/ɑː tɪk jʊ leɪ ʃən/` | ar-tic-u-la-tion | **articulation** |\n| 5 | `/və kæb jə lər i/` | vo-cab-u-lar-y | **vocabulary** |\n\n**Final Answer:** 1. communication, 2. information, 3. application, 4. articulation, 5. vocabulary",
+      "commonMistakes": "Watch silent or British non-rhotic vowels (e.g., /ɑː/ = 'ar-' in articulation, /fə/ = '-for-' in information) and double consonants ('mm' in communication, 'pp' in application)."
+    }
+  ]
+}

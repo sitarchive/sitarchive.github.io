@@ -1,0 +1,509 @@
+{
+  "slug": "probability-and-random-processes",
+  "title": "Probability and Random Processes",
+  "branches": [
+    "AIML",
+    "CSE-AIML"
+  ],
+  "codes": [
+    "0707220301",
+    "0707250301"
+  ],
+  "distinctPaperCount": 3,
+  "totalFileRefs": 3,
+  "observedFormats": [
+    12,
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "Probability and Random Processes at SIT Hyderabad covers event probability and Bayes' theorem (CO1), Binomial, Poisson, Normal, and Exponential distributions (CO2), discrete contingency tables and continuous 2D joint/marginal PDFs (CO3), and discrete-time Markov chains including stationary distributions and absorbing states (CO4). Across all 3 papers, 2D continuous joint PDFs and discrete contingency table marginals appear in 100% of exams, with 10-mark Markov chain problems dominating the final CO4 section of 45-mark End-Sem and Backlog papers.",
+  "units": [
+    {
+      "unit": "Unit 1: Probability & Bayes' Theorem",
+      "summary": "Covers sample spaces, union/complement/independence rules for events, Law of Total Probability, and posterior probability updates via Bayes' Theorem.",
+      "keyFormulas": [
+        "P(A \\cup B) = P(A) + P(B) - P(A \\cap B),\\quad P((A \\cup B)^c) = 1 - P(A \\cup B)",
+        "P(A_i \\mid B) = \\frac{P(A_i)\\,P(B \\mid A_i)}{\\sum_j P(A_j)\\,P(B \\mid A_j)}\\quad (\\text{Bayes' Theorem})"
+      ]
+    },
+    {
+      "unit": "Unit 2: Probability Distributions",
+      "summary": "Covers discrete and continuous probability distributions including Binomial, Poisson (and Poisson approximation to Binomial), Normal (standard $Z$-score standardization), and Exponential distributions with mean, variance, and CDF.",
+      "keyFormulas": [
+        "\\text{Binomial: } P(X=k) = \\binom{n}{k} p^k (1-p)^{n-k}",
+        "\\text{Poisson: } P(X=k) = \\frac{e^{-\\lambda}\\lambda^k}{k!},\\quad \\lambda = np",
+        "\\text{Normal: } Z = \\frac{X - \\mu}{\\sigma} \\sim N(0, 1)",
+        "\\text{Exponential: } f(x)=\\lambda e^{-\\lambda x}\\ (x \\ge 0),\\ F(x)=1-e^{-\\lambda x},\\ \\mathbb{E}[X]=\\frac{1}{\\lambda},\\ \\text{Var}(X)=\\frac{1}{\\lambda^2}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "summary": "Covers discrete joint PMF contingency tables and continuous 2D joint PDFs over rectangular or triangular regions, normalization constants, marginal PMFs/PDFs/CDFs, independence testing, and event probabilities over 2D regions.",
+      "keyFormulas": [
+        "\\text{Discrete Marginals: } p_X(x) = \\sum_y p(x,y),\\quad p_Y(y) = \\sum_x p(x,y)",
+        "\\text{Continuous Normalization: } \\iint_{\\mathbb{R}^2} f(x,y)\\,dx\\,dy = 1",
+        "\\text{Continuous Marginals: } f_X(x) = \\int_{-\\infty}^{\\infty} f(x,y)\\,dy,\\quad f_Y(y) = \\int_{-\\infty}^{\\infty} f(x,y)\\,dx",
+        "\\text{Independence: } f(x,y) = f_X(x)f_Y(y)\\ \\forall (x,y)"
+      ]
+    },
+    {
+      "unit": "Unit 4: Markov Chains & Random Processes",
+      "summary": "Covers discrete-time Markov chains, construction of one-step transition probability matrices P from state transition counts, stationary state distributions (pi P = pi), and absorption probabilities in absorbing Markov chains.",
+      "keyFormulas": [
+        "P_{ij} = P(X_{t+1}=j \\mid X_t=i) = \\frac{N_{ij}}{\\sum_k N_{ik}},\\quad \\sum_j P_{ij} = 1",
+        "\\text{Stationary Distribution: } \\pi P = \\pi,\\quad \\sum_i \\pi_i = 1",
+        "\\text{Absorbing Chain: } P = \\begin{pmatrix} I & 0 \\\\ R & Q \\end{pmatrix},\\quad N = (I - Q)^{-1},\\quad B = N R"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Continuous 2D Joint PDF & Marginal Distributions",
+      "seenInCount": 3,
+      "outOfDistinct": 3,
+      "notes": "Appears in 100% of papers: Mid-Term Q.2 (3M) and Backlog Q.5 (6M) test the exact same triangular PDF f(x,y)=(x+y)/2, while End-Sem Q.6 (8M) tests rectangular f(x,y)=(2/81)x^2 y.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Discrete Joint PMF Contingency Table, Marginals & Event Probabilities",
+      "seenInCount": 3,
+      "outOfDistinct": 3,
+      "notes": "Appears in 100% of papers: identical smoking-education contingency table in Mid-Term Q.3 (3M) and End-Sem Q.5 (4M), and photocopy machine malfunction table in Backlog Q.6 (8M).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Normal Distribution Standardization & Symmetric Tail Probabilities",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested verbatim in Mid-Term Q.1b (3M) and Backlog Q.3 (7M) with N(30, 5^2) and identical Z-table values.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Binomial Distribution (Examination Pass/Fail Problem)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested verbatim in Mid-Term Q.1a (3M) and End-Sem Q.3 (7M) with 20% failure rate and n = 6 candidates.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Bayes' Theorem Word Problems",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Asked in both End-Sem Q.2 (7M, three urns) and Backlog Q.2 (6M, auto/taxi/bus accident probabilities).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Markov Chain Transition Matrix, Stationary & Absorption Analysis",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Highest-weightage 10M CO4 question in both End-Sem Q.7 (3-state TPM & stationary distribution) and Backlog Q.7 (6-state absorbing Markov chain).",
+      "tier": "long"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "probability-and-random-processes_c1",
+      "representativeDriveId": "1fhWm1VHxLFuN1zIXMj1Mcs4pT0F-nDi8",
+      "driveIds": [
+        "1fhWm1VHxLFuN1zIXMj1Mcs4pT0F-nDi8"
+      ],
+      "branchesCovered": [
+        "CSE-AIML"
+      ],
+      "branch": "CSE-AIML",
+      "batch": "2025-29",
+      "semester": "Sem 3",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Probability and Random Processes",
+      "courseCode": "0707250301",
+      "examDate": "2026-09-21",
+      "maximumMarks": 12,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 12
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1a",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Probability Distributions",
+          "topic": "Binomial Distribution Pass Probability",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "The overall percentage of failures in a certain examination is $20$. If six candidates appear in the examination, what is the probability that at least five candidates pass?",
+          "solutionMarkdown": "Let $X$ denote the number of candidates who **pass** out of $n = 6$.\n- Probability of failure $q = 20\\% = 0.20 \\implies$ Probability of passing $p = 1 - 0.20 = 0.80$.\n- $X \\sim \\text{Binomial}(n = 6,\\, p = 0.80)$:\n  $$P(X = k) = \\binom{6}{k} (0.8)^k (0.2)^{6-k}$$\n\nWe need $P(X \\ge 5) = P(X = 5) + P(X = 6)$:\n- $P(X = 5) = \\binom{6}{5} (0.8)^5 (0.2)^1 = 6 \\times 0.32768 \\times 0.2 = 0.393216$\n- $P(X = 6) = \\binom{6}{6} (0.8)^6 (0.2)^0 = 1 \\times 0.262144 = 0.262144$\n\n$$P(X \\ge 5) = 0.393216 + 0.262144 = 0.65536 = \\frac{2048}{3125}$$\n\n**Final Answer:** $P(\\text{at least 5 pass}) = 0.65536$ (or $\\frac{2048}{3125}$).",
+          "commonMistakes": "Define success carefully: 20% is the failure rate (q = 0.20), so the pass probability is p = 0.80, not 0.20."
+        },
+        {
+          "qNo": "Q.1b",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Probability Distributions",
+          "topic": "Normal Distribution Standardization",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "X is a normal variate with mean $30$ and standard deviation $5$. Find the probabilities that a) $26 \\le X \\le 40$, b) $X \\ge 45$, c) $|X - 30| > 5$.\nGiven that $P(Z \\le 0.8) = 0.7881$, $P(Z \\le 2) = 0.9772$, $P(Z \\le 3) = 0.9987$, $P(Z \\ge 1) = 0.1587$.",
+          "solutionMarkdown": "Given $X \\sim N(\\mu = 30,\\, \\sigma^2 = 5^2)$, standardize via $Z = \\frac{X - 30}{5}$:\n\n### a) $P(26 \\le X \\le 40)$\n- $z_1 = \\frac{26 - 30}{5} = -0.8$, $\\quad z_2 = \\frac{40 - 30}{5} = 2$\n- By symmetry, $P(Z < -0.8) = P(Z > 0.8) = 1 - P(Z \\le 0.8) = 1 - 0.7881 = 0.2119$\n$$P(26 \\le X \\le 40) = P(-0.8 \\le Z \\le 2) = P(Z \\le 2) - P(Z < -0.8) = 0.9772 - 0.2119 = 0.7653$$\n\n### b) $P(X \\ge 45)$\n- $z = \\frac{45 - 30}{5} = 3$\n$$P(X \\ge 45) = P(Z \\ge 3) = 1 - P(Z \\le 3) = 1 - 0.9987 = 0.0013$$\n\n### c) $P(|X - 30| > 5)$\n- Dividing by $\\sigma = 5$: $P\\left(\\left|\\frac{X - 30}{5}\\right| > 1\\right) = P(|Z| > 1) = P(Z > 1) + P(Z < -1)$\n- By symmetry, $P(Z < -1) = P(Z > 1) = P(Z \\ge 1) = 0.1587$:\n$$P(|X - 30| > 5) = 2 \\times 0.1587 = 0.3174$$\n\n**Final Answer:** a) $0.7653$, b) $0.0013$, c) $0.3174$.",
+          "commonMistakes": "Note carefully that P(Z >= 1) = 0.1587 is already a one-tailed probability, so |X - 30| > 5 doubles it to 2 * 0.1587 = 0.3174."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Joint & Marginal Distributions",
+          "topic": "Continuous Joint PDF & Marginals",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Let the joint probability density function for $(X, Y)$ be $$f(x, y) = \\begin{cases} \\dfrac{x+y}{2}, & x > 0,\\, y > 0,\\, 3x + y < 3 \\\\ 0, & \\text{otherwise} \\end{cases}$$ Then find the marginal probability distribution functions of $X$ and $Y$.",
+          "solutionMarkdown": "The support is the triangle bounded by $x > 0$, $y > 0$, and $3x + y < 3$ (vertices $(0,0), (1,0), (0,3)$).\n*(Check normalization: $\\int_0^1 \\int_0^{3-3x} \\frac{x+y}{2}\\,dy\\,dx = 1$.)*\n\n### 1. Marginal Distribution of $X$ ($0 < x < 1$)\nFor fixed $x \\in (0, 1)$, $y$ ranges from $0$ to $3 - 3x$:\n$$f_X(x) = \\int_0^{3-3x} \\frac{x + y}{2}\\,dy = \\frac{1}{2}\\left[xy + \\frac{y^2}{2}\\right]_{0}^{3-3x} = \\frac{1}{2}\\left[x(3-3x) + \\frac{9(1-x)^2}{2}\\right]$$\n$$= \\frac{1}{4}\\left[6x - 6x^2 + 9 - 18x + 9x^2\\right] = \\frac{3x^2 - 12x + 9}{4} = \\frac{3}{4}(1 - x)(3 - x)$$\nThus $f_X(x) = \\frac{3}{4}(x^2 - 4x + 3)$ for $0 < x < 1$ (and $0$ otherwise), with marginal CDF:\n$$F_X(x) = \\int_0^x f_X(t)\\,dt = \\frac{x^3 - 6x^2 + 9x}{4}\\quad (0 < x < 1;\\ 0\\text{ for } x\\le 0,\\ 1\\text{ for } x\\ge 1)$$\n\n### 2. Marginal Distribution of $Y$ ($0 < y < 3$)\nFor fixed $y \\in (0, 3)$, $x$ ranges from $0$ to $\\frac{3-y}{3} = 1 - \\frac{y}{3}$:\n$$f_Y(y) = \\int_0^{(3-y)/3} \\frac{x + y}{2}\\,dx = \\frac{1}{2}\\left[\\frac{x^2}{2} + xy\\right]_0^{(3-y)/3} = \\frac{1}{4}\\left[\\frac{(3-y)^2}{9} + \\frac{2y(3-y)}{3}\\right]$$\n$$= \\frac{(9 - 6y + y^2) + (18y - 6y^2)}{36} = \\frac{9 + 12y - 5y^2}{36}$$\nThus $f_Y(y) = \\frac{9 + 12y - 5y^2}{36}$ for $0 < y < 3$ (and $0$ otherwise), with marginal CDF:\n$$F_Y(y) = \\int_0^y f_Y(t)\\,dt = \\frac{27y + 18y^2 - 5y^3}{108}\\quad (0 < y < 3;\\ 0\\text{ for } y\\le 0,\\ 1\\text{ for } y\\ge 3)$$\n\n**Final Answer:** Marginal PDFs are $f_X(x) = \\frac{3}{4}(x^2 - 4x + 3)$ for $0<x<1$ and $f_Y(y) = \\frac{9 + 12y - 5y^2}{36}$ for $0<y<3$ (with marginal CDFs $F_X(x) = \\frac{x^3-6x^2+9x}{4}$ and $F_Y(y) = \\frac{27y+18y^2-5y^3}{108}$ on their respective supports).",
+          "commonMistakes": "Determine the variable integration limits carefully from 3x + y = 3: y goes from 0 to 3 - 3x (for 0 < x < 1) and x goes from 0 to (3 - y)/3 (for 0 < y < 3)."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Joint & Marginal Distributions",
+          "topic": "Contingency Table Marginals & Probability",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Suppose we have a contingency table on smoking behaviour $X$ ($1=$ never smoking, $2=$ smoking sometimes, and $3=$ smoking regularly) and education level $Y$ ($1=$ primary education, $2=$ secondary education, and $3=$ tertiary education). Find the Marginal distributions of $X$ and $Y$; and evaluate $P((X + Y) \\ge 3)$.\n\n| $X \\backslash Y$ | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: |\n| **$1$** | $0.10$ | $0.20$ | $0.3$ |\n| **$2$** | $0.10$ | $0.10$ | $0.1$ |\n| **$3$** | $0.08$ | $0.01$ | $0.01$ |",
+          "solutionMarkdown": "### 1. Marginal Distributions of $X$ and $Y$\nSumming rows gives $p_X(x)$ and summing columns gives $p_Y(y)$:\n\n- **Marginal Distribution of $X$ (Smoking Behaviour):**\n  - $P(X = 1) = 0.10 + 0.20 + 0.30 = 0.60$\n  - $P(X = 2) = 0.10 + 0.10 + 0.10 = 0.30$\n  - $P(X = 3) = 0.08 + 0.01 + 0.01 = 0.10$\n  *(Total $= 0.60 + 0.30 + 0.10 = 1.00$)*\n\n- **Marginal Distribution of $Y$ (Education Level):**\n  - $P(Y = 1) = 0.10 + 0.10 + 0.08 = 0.28$\n  - $P(Y = 2) = 0.20 + 0.10 + 0.01 = 0.31$\n  - $P(Y = 3) = 0.30 + 0.10 + 0.01 = 0.41$\n  *(Total $= 0.28 + 0.31 + 0.41 = 1.00$)*\n\n### 2. Evaluate $P((X + Y) \\ge 3)$\nSince $X, Y \\in \\{1, 2, 3\\}$, the minimum sum is $1 + 1 = 2$, so the only pair with $X + Y < 3$ is $(X=1, Y=1)$:\n$$P(X + Y \\ge 3) = 1 - P(X = 1,\\, Y = 1) = 1 - 0.10 = 0.90$$\n\n**Final Answer:** $p_X = \\{0.60, 0.30, 0.10\\}$, $p_Y = \\{0.28, 0.31, 0.41\\}$, and $P((X + Y) \\ge 3) = 0.90$.",
+          "commonMistakes": "Use the complement 1 - P(X=1, Y=1) for P(X + Y >= 3) instead of risking arithmetic errors adding eight separate cells."
+        }
+      ]
+    },
+    {
+      "clusterId": "probability-and-random-processes_c2",
+      "representativeDriveId": "1wDYiRcKfGzexdfZZcEGGMMabVAv6Qwli",
+      "driveIds": [
+        "1wDYiRcKfGzexdfZZcEGGMMabVAv6Qwli"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "End-Sem",
+      "courseTitle": "Probability and Random Processes",
+      "courseCode": "0707220301",
+      "examDate": "2025-11-24",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are necessary. Use of calculators is allowed, however sharing of the calculators is not allowed during the exam.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Probability & Bayes' Theorem",
+          "topic": "Independent Events Probability",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "$A$ can hit a target $3$ times in $5$ shots, $B$ $2$ times in $5$ shots and $C$ $3$ times in $4$ shots. All of them fire one shot each simultaneously at the target. Determine the probability that $2$ shots hit the target.",
+          "solutionMarkdown": "Let $A, B, C$ denote the independent events that shooters $A, B, C$ hit the target:\n- $P(A) = \\frac{3}{5} \\implies P(\\bar{A}) = \\frac{2}{5}$\n- $P(B) = \\frac{2}{5} \\implies P(\\bar{B}) = \\frac{3}{5}$\n- $P(C) = \\frac{3}{4} \\implies P(\\bar{C}) = \\frac{1}{4}$\n\nExactly $2$ shots hit the target in three mutually exclusive ways:\n$$P(\\text{exactly 2 hits}) = P(A)P(B)P(\\bar{C}) + P(A)P(\\bar{B})P(C) + P(\\bar{A})P(B)P(C)$$\n$$= \\left(\\frac{3}{5}\\cdot\\frac{2}{5}\\cdot\\frac{1}{4}\\right) + \\left(\\frac{3}{5}\\cdot\\frac{3}{5}\\cdot\\frac{3}{4}\\right) + \\left(\\frac{2}{5}\\cdot\\frac{2}{5}\\cdot\\frac{3}{4}\\right)$$\n$$= \\frac{6 + 27 + 12}{100} = \\frac{45}{100} = \\frac{9}{20} = 0.45$$\n\n**Final Answer:** $P(\\text{2 shots hit}) = \\frac{9}{20} = 0.45$.",
+          "commonMistakes": "Include all three combinations where exactly two hit and the third misses (AB C', A B' C, A' BC), not just one pair."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Probability & Bayes' Theorem",
+          "topic": "Bayes' Theorem Three Urns",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Three urns contain $6$ red, $4$ black; $4$ red, $6$ black; and $5$ red, $5$ black balls respectively. One of the urns is selected at random and a ball is drawn from it. If the ball drawn is red, find the probability that it is from the first urn.",
+          "solutionMarkdown": "Let $U_1, U_2, U_3$ denote selecting Urn 1, Urn 2, Urn 3, and $R$ denote drawing a red ball.\n- **Equal priors:** $P(U_1) = P(U_2) = P(U_3) = \\frac{1}{3}$\n- **Conditional probabilities of drawing Red:**\n  - $P(R \\mid U_1) = \\frac{6}{6+4} = \\frac{6}{10} = 0.6$\n  - $P(R \\mid U_2) = \\frac{4}{4+6} = \\frac{4}{10} = 0.4$\n  - $P(R \\mid U_3) = \\frac{5}{5+5} = \\frac{5}{10} = 0.5$\n\n### 1. Total Probability of Drawing Red\n$$P(R) = \\sum_{i=1}^3 P(U_i)P(R \\mid U_i) = \\frac{1}{3}\\left(\\frac{6}{10} + \\frac{4}{10} + \\frac{5}{10}\\right) = \\frac{1}{3}\\cdot\\frac{15}{10} = \\frac{1}{2}$$\n\n### 2. Bayes' Theorem for $P(U_1 \\mid R)$\n$$P(U_1 \\mid R) = \\frac{P(U_1)P(R \\mid U_1)}{P(R)} = \\frac{\\frac{1}{3} \\cdot \\frac{6}{10}}{\\frac{1}{2}} = \\frac{6/30}{1/2} = \\frac{2}{5} = 0.4$$\n\n**Final Answer:** $P(U_1 \\mid R) = \\frac{2}{5} = 0.4$.",
+          "commonMistakes": "Remember to multiply by the urn selection priors P(Ui) = 1/3 in both the numerator and denominator (here they cancel cleanly because all 3 urns are equally likely and hold 10 balls each)."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Probability Distributions",
+          "topic": "Binomial Distribution Pass Probability",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "The overall percentage of failures in a certain examination is $20$. If six candidates appear in the examination, what is the probability that at least five candidates pass the examination.",
+          "solutionMarkdown": "Let $X$ be the number of candidates who **pass** out of $n = 6$ trials.\n- Failure probability $q = 0.20 \\implies$ Pass probability $p = 1 - 0.20 = 0.80$.\n- $X \\sim \\text{Binomial}(n = 6,\\, p = 0.80)$, with PMF $P(X = k) = \\binom{6}{k}(0.8)^k(0.2)^{6-k}$.\n\nFor at least five candidates to pass ($X \\ge 5$):\n$$P(X \\ge 5) = P(X = 5) + P(X = 6)$$\n- $P(X = 5) = \\binom{6}{5}(0.8)^5(0.2)^1 = 6 \\times 0.32768 \\times 0.2 = 0.393216$\n- $P(X = 6) = \\binom{6}{6}(0.8)^6(0.2)^0 = 1 \\times 0.262144 = 0.262144$\n\n$$P(X \\ge 5) = 0.393216 + 0.262144 = 0.65536 = \\frac{2048}{3125}$$\n\n**Final Answer:** $P(X \\ge 5) = 0.65536$ (or $\\frac{2048}{3125}$).",
+          "commonMistakes": "Use p = 0.80 for passing (since 20% fail) and add both k = 5 and k = 6."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Probability Distributions",
+          "topic": "Poisson Approximation to Binomial",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "If the probability that an individual suffers a bad reaction from a certain injection is $0.001$, determine the probability that out of $2000$ individuals\na. Exactly $3$ individuals will suffer a bad reaction. (2 Marks)\nb. More than $2$ individuals will suffer a bad reaction. (4 Marks)",
+          "solutionMarkdown": "Here $n = 2000$ is large and $p = 0.001$ is very small, so we apply the **Poisson approximation** to the Binomial distribution with mean:\n$$\\lambda = np = 2000 \\times 0.001 = 2$$\nThus $X \\sim \\text{Poisson}(\\lambda = 2)$ with $P(X = k) = \\frac{e^{-2} 2^k}{k!}$ (where $e^{-2} \\approx 0.135335$).\n\n### a. Exactly $3$ individuals suffer a bad reaction (2 Marks)\n$$P(X = 3) = \\frac{e^{-2}\\, 2^3}{3!} = \\frac{8 e^{-2}}{6} = \\frac{4}{3}e^{-2} \\approx \\frac{4}{3}(0.135335) \\approx 0.1804$$\n\n### b. More than $2$ individuals suffer a bad reaction (4 Marks)\n$$P(X > 2) = 1 - P(X \\le 2) = 1 - \\big[P(X=0) + P(X=1) + P(X=2)\\big]$$\n- $P(X = 0) = \\frac{e^{-2} 2^0}{0!} = e^{-2}$\n- $P(X = 1) = \\frac{e^{-2} 2^1}{1!} = 2e^{-2}$\n- $P(X = 2) = \\frac{e^{-2} 2^2}{2!} = 2e^{-2}$\n\n$$P(X > 2) = 1 - (1 + 2 + 2)e^{-2} = 1 - 5e^{-2} \\approx 1 - 5(0.135335) = 1 - 0.676676 \\approx 0.3233$$\n\n**Final Answer:** a. $P(X = 3) = \\frac{4}{3}e^{-2} \\approx 0.1804$; b. $P(X > 2) = 1 - 5e^{-2} \\approx 0.3233$.",
+          "commonMistakes": "For 'more than 2' (X > 2), use the complement 1 - [P(0) + P(1) + P(2)], making sure to include X = 2 inside the subtracted sum."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Joint & Marginal Distributions",
+          "topic": "Contingency Table Marginals & Probability",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Suppose we have a contingency table on smoking behaviour $X$ ($1=$ never smoking, $2=$ smoking sometimes, and $3=$ smoking regularly) and education level $Y$ ($1=$ primary education, $2=$ secondary education, and $3=$ tertiary education). Find the Marginal distributions of $X$ and $Y$; and evaluate $P((X + Y) \\ge 3)$.\n\n| $X \\backslash Y$ | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: |\n| **$1$** | $0.10$ | $0.20$ | $0.3$ |\n| **$2$** | $0.10$ | $0.10$ | $0.1$ |\n| **$3$** | $0.08$ | $0.01$ | $0.01$ |",
+          "solutionMarkdown": "### 1. Marginal Distributions of $X$ and $Y$\n| $X \\backslash Y$ | $1$ | $2$ | $3$ | **$p_X(x)$** |\n| :---: | :---: | :---: | :---: | :---: |\n| **$1$** | $0.10$ | $0.20$ | $0.30$ | **$0.60$** |\n| **$2$** | $0.10$ | $0.10$ | $0.10$ | **$0.30$** |\n| **$3$** | $0.08$ | $0.01$ | $0.01$ | **$0.10$** |\n| **$p_Y(y)$** | **$0.28$** | **$0.31$** | **$0.41$** | **$1.00$** |\n\n- $P(X=1)=0.60,\\ P(X=2)=0.30,\\ P(X=3)=0.10$.\n- $P(Y=1)=0.28,\\ P(Y=2)=0.31,\\ P(Y=3)=0.41$.\n\n### 2. Evaluate $P((X + Y) \\ge 3)$\nAmong $(x, y) \\in \\{1,2,3\\}^2$, only $(1, 1)$ has $X + Y < 3$:\n$$P((X + Y) \\ge 3) = 1 - P(X = 1,\\, Y = 1) = 1 - 0.10 = 0.90$$\n\n**Final Answer:** $p_X = \\{0.60, 0.30, 0.10\\}$, $p_Y = \\{0.28, 0.31, 0.41\\}$, and $P((X + Y) \\ge 3) = 0.90$.",
+          "commonMistakes": "Check that both marginal probability distributions sum to 1.00 and use 1 - P(1,1) for P(X + Y >= 3)."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Joint & Marginal Distributions",
+          "topic": "Continuous Joint PDF Constant & Region Probability",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Consider two continuous random variables $X$ and $Y$ with joint probability distribution function $$f(x, y) = \\begin{cases} \\dfrac{2}{81} x^2 y, & 0 < x < K,\\, 0 < y < K \\\\ 0, & \\text{otherwise} \\end{cases}$$ a. Evaluate the value of $K$ so that $f(x, y)$ is a valid joint probability distribution function. (3 Marks)\nb. Find $P(X > 3Y)$. (5 Marks)",
+          "solutionMarkdown": "### a. Value of $K$ for a Valid Joint PDF (3 Marks)\nThe total probability over $[0, K] \\times [0, K]$ must equal $1$:\n$$\\int_0^K \\int_0^K \\frac{2}{81} x^2 y \\, dy \\, dx = 1$$\n$$\\frac{2}{81} \\left(\\int_0^K x^2\\,dx\\right)\\left(\\int_0^K y\\,dy\\right) = \\frac{2}{81}\\left(\\frac{K^3}{3}\\right)\\left(\\frac{K^2}{2}\\right) = \\frac{K^5}{243} = 1$$\n$$K^5 = 243 = 3^5 \\implies K = 3$$\n*(Note that $f(x, y) \\ge 0$ everywhere for $0 < x, y < 3$, satisfying non-negativity.)*\n\n### b. Evaluate $P(X > 3Y)$ (5 Marks)\nInside the square $0 < x < 3,\\ 0 < y < 3$, the condition $X > 3Y$ gives $0 < y < \\frac{x}{3}$ as $x$ varies from $0$ to $3$ (note that at $x=3$, $y=1 < 3$, so the upper limit of $y$ never hits $3$):\n$$P(X > 3Y) = \\int_0^3 \\int_0^{x/3} \\frac{2}{81} x^2 y \\, dy \\, dx$$\n$$= \\frac{2}{81} \\int_0^3 x^2 \\left[\\frac{y^2}{2}\\right]_0^{x/3} dx = \\frac{1}{81} \\int_0^3 x^2 \\cdot \\frac{x^2}{9}\\,dx = \\frac{1}{729} \\int_0^3 x^4\\,dx$$\n$$= \\frac{1}{729} \\left[\\frac{x^5}{5}\\right]_0^3 = \\frac{243}{729 \\times 5} = \\frac{1}{3 \\times 5} = \\frac{1}{15} \\approx 0.0667$$\n\n**Final Answer:** a. $K = 3$; b. $P(X > 3Y) = \\frac{1}{15} \\approx 0.0667$.",
+          "commonMistakes": "In P(X > 3Y), ensure y integrates from 0 to x/3 (NOT x to 3y without matching the outer x limits 0 to 3)."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 10,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Markov Chains & Random Processes",
+          "topic": "Transition Matrix & Stationary Distribution",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Customers are classified into the following three states by an e-commerce portal:\nState 1: Low frequency customer, State 2: Medium frequency customer, State 3: High frequency customer. At the starting, the number of customers in three states is given as $500$, $250$, and $250$ in State $1$, State $2$, and State $3$ respectively. The following transitions were observed from three states between week $1$ and week $2$.\n\n| States | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: |\n| **$1$** | $300$ | $50$ | $150$ |\n| **$2$** | $100$ | $100$ | $50$ |\n| **$3$** | $50$ | $50$ | $150$ |\n\na. Construct a one-step transition probability matrix. (3 Marks)\nb. Determine whether the Markov chain corresponding to these states has a stationary state distribution? If yes then find the stationary state distribution. (7 Marks)",
+          "solutionMarkdown": "### a. One-Step Transition Probability Matrix $P$ (3 Marks)\nDivide each row of observed transitions by its row total (initial state count: $500, 250, 250$):\n- **Row 1 (total $= 300+50+150 = 500$):** $\\left(\\frac{300}{500},\\, \\frac{50}{500},\\, \\frac{150}{500}\\right) = (0.6,\\, 0.1,\\, 0.3)$\n- **Row 2 (total $= 100+100+50 = 250$):** $\\left(\\frac{100}{250},\\, \\frac{100}{250},\\, \\frac{50}{250}\\right) = (0.4,\\, 0.4,\\, 0.2)$\n- **Row 3 (total $= 50+50+150 = 250$):** $\\left(\\frac{50}{250},\\, \\frac{50}{250},\\, \\frac{150}{250}\\right) = (0.2,\\, 0.2,\\, 0.6)$\n\n$$P = \\begin{pmatrix} 0.6 & 0.1 & 0.3 \\\\ 0.4 & 0.4 & 0.2 \\\\ 0.2 & 0.2 & 0.6 \\end{pmatrix}$$\n\n### b. Existence & Computation of Stationary Distribution (7 Marks)\nSince all entries $P_{ij} > 0$, the finite 3-state Markov chain is **irreducible and aperiodic (ergodic/regular)**, so **yes**, it possesses a **unique stationary state distribution** $\\pi = (\\pi_1, \\pi_2, \\pi_3)$ satisfying $\\pi P = \\pi$ and $\\pi_1 + \\pi_2 + \\pi_3 = 1$:\n\n1. $0.6\\pi_1 + 0.4\\pi_2 + 0.2\\pi_3 = \\pi_1 \\implies -0.4\\pi_1 + 0.4\\pi_2 + 0.2\\pi_3 = 0$\n2. $0.1\\pi_1 + 0.4\\pi_2 + 0.2\\pi_3 = \\pi_2 \\implies 0.1\\pi_1 - 0.6\\pi_2 + 0.2\\pi_3 = 0$\n3. $0.3\\pi_1 + 0.2\\pi_2 + 0.6\\pi_3 = \\pi_3$\n4. $\\pi_1 + \\pi_2 + \\pi_3 = 1$\n\nSubtracting (2) from (1):\n$$-0.5\\pi_1 + 1.0\\pi_2 = 0 \\implies \\pi_1 = 2\\pi_2$$\n\nSubstituting $\\pi_1 = 2\\pi_2$ into (2):\n$$0.1(2\\pi_2) - 0.6\\pi_2 + 0.2\\pi_3 = 0 \\implies -0.4\\pi_2 + 0.2\\pi_3 = 0 \\implies \\pi_3 = 2\\pi_2$$\n\nSubstituting into normalization condition (4):\n$$2\\pi_2 + \\pi_2 + 2\\pi_2 = 1 \\implies 5\\pi_2 = 1 \\implies \\pi_2 = 0.2$$\nThus $\\pi_1 = 0.4$ and $\\pi_3 = 0.4$.\n\n**Final Answer:** a. $P = \\begin{pmatrix} 0.6 & 0.1 & 0.3 \\\\ 0.4 & 0.4 & 0.2 \\\\ 0.2 & 0.2 & 0.6 \\end{pmatrix}$; b. Yes (irreducible, aperiodic finite chain), with stationary distribution $\\pi = (0.4,\\, 0.2,\\, 0.4)$.",
+          "commonMistakes": "Normalize each row by its starting row count (500, 250, 250), and explain why a stationary distribution exists (strictly positive P implies irreducible and aperiodic)."
+        }
+      ]
+    },
+    {
+      "clusterId": "probability-and-random-processes_c3",
+      "representativeDriveId": "1sdK08XTex4lrJSpl6GEb_WWRNgA4J9_Q",
+      "driveIds": [
+        "1sdK08XTex4lrJSpl6GEb_WWRNgA4J9_Q"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 3",
+      "examType": "Backlog",
+      "courseTitle": "Probability and Random Processes",
+      "courseCode": "0707220301",
+      "examDate": "2026-06-11",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are necessary. Use of calculators is allowed, however sharing of the calculators is not allowed during the exam.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Probability & Bayes' Theorem",
+          "topic": "Union and Complement of Events",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "From the past experience, a stockbroker believes that under the current conditions of the economy, an investor will invest in risk-free bonds with probability $0.6$, will invest in risky asset with a probability of $0.15$. Calculate the probability that an investor will invest\na. In either risk free bond or risky asset. (2 Marks)\nb. In neither risk free bonds nor risky asset. (2 Marks)",
+          "solutionMarkdown": "Let $A$ be the event of investing in risk-free bonds ($P(A) = 0.6$) and $B$ be the event of investing in risky assets ($P(B) = 0.15$).\n\n*(Note: The joint probability $P(A \\cap B)$ is not explicitly printed in the problem. Under the standard **mutually exclusive** interpretation where an investor chooses one asset class, $P(A \\cap B) = 0$.)*\n\n### a. Either risk-free bond or risky asset: $P(A \\cup B)$ (2 Marks)\n- **Assuming mutually exclusive events ($P(A \\cap B) = 0$):**\n  $$P(A \\cup B) = P(A) + P(B) = 0.6 + 0.15 = 0.75$$\n- *(Note: If $A$ and $B$ were treated as independent, $P(A \\cap B) = 0.6 \\times 0.15 = 0.09$, giving $P(A \\cup B) = 0.6 + 0.15 - 0.09 = 0.66$.)*\n\n### b. Neither risk-free bonds nor risky asset: $P((A \\cup B)^c)$ (2 Marks)\n- **Under mutually exclusive events:**\n  $$P((A \\cup B)^c) = 1 - P(A \\cup B) = 1 - 0.75 = 0.25$$\n- *(Under independence: $1 - 0.66 = 0.34$.)*\n\n**Final Answer:** Assuming mutually exclusive investments, a. $P(A \\cup B) = 0.75$ and b. $P((A \\cup B)^c) = 0.25$ (or $0.66$ and $0.34$ if treated as independent).",
+          "commonMistakes": "Explicitly state your assumption regarding P(A intersect B) when only marginals P(A) and P(B) are printed, and compute part (b) directly as 1 - P(A union B)."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Probability & Bayes' Theorem",
+          "topic": "Bayes' Theorem Accident Probability",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "There are $2000$ autos, $4000$ taxis, and $6000$ buses in a city. A person can choose any one of these to go from one place to other. The probabilities of an accident involving an auto, taxi, or bus are $0.01$, $0.03$, and $0.15$ respectively. Given that the person met with an accident, find the probability that he chose an auto?",
+          "solutionMarkdown": "Total vehicles $= 2000 + 4000 + 6000 = 12000$. Let $E_1, E_2, E_3$ be choosing an auto, taxi, or bus respectively, and $A$ be the event of meeting with an accident:\n- **Prior probabilities:**\n  $$P(E_1) = \\frac{2000}{12000} = \\frac{1}{6},\\quad P(E_2) = \\frac{4000}{12000} = \\frac{2}{6},\\quad P(E_3) = \\frac{6000}{12000} = \\frac{3}{6}$$\n- **Conditional accident probabilities:**\n  $$P(A \\mid E_1) = 0.01,\\quad P(A \\mid E_2) = 0.03,\\quad P(A \\mid E_3) = 0.15$$\n\n### 1. Total Probability of an Accident $P(A)$\n$$P(A) = \\frac{1}{6}(0.01) + \\frac{2}{6}(0.03) + \\frac{3}{6}(0.15) = \\frac{0.01 + 0.06 + 0.45}{6} = \\frac{0.52}{6}$$\n\n### 2. Bayes' Theorem for $P(E_1 \\mid A)$\n$$P(E_1 \\mid A) = \\frac{P(E_1)P(A \\mid E_1)}{P(A)} = \\frac{\\frac{1}{6}(0.01)}{\\frac{0.52}{6}} = \\frac{0.01}{0.52} = \\frac{1}{52} \\approx 0.01923$$\n\n**Final Answer:** $P(\\text{auto} \\mid \\text{accident}) = \\frac{1}{52} \\approx 0.01923$.",
+          "commonMistakes": "Weight each accident rate by the vehicle fleet share (1/6, 2/6, 3/6) rather than assuming equal 1/3 priors."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Probability Distributions",
+          "topic": "Normal Distribution Standardization",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "$X$ is a normal variate with mean $30$ and standard deviation $5$. Find the probabilities that\ni. $26 \\le X \\le 40$, (2 Marks)\nii. $X \\ge 45$ (2 Marks)\niii. $|X - 30| > 5$ (3 Marks)\nGiven that $P(Z \\le 0.8) = 0.7881$, $P(Z \\le 2) = 0.9772$, $P(Z \\le 3) = 0.9987$, $P(Z \\ge 1) = 0.1587$.",
+          "solutionMarkdown": "Given $X \\sim N(\\mu = 30,\\, \\sigma^2 = 5^2)$, standardize via $Z = \\frac{X - 30}{5}$:\n\n### i. $P(26 \\le X \\le 40)$ (2 Marks)\n$$z_1 = \\frac{26 - 30}{5} = -0.8,\\qquad z_2 = \\frac{40 - 30}{5} = 2$$\nUsing $P(Z < -0.8) = 1 - P(Z \\le 0.8) = 1 - 0.7881 = 0.2119$:\n$$P(-0.8 \\le Z \\le 2) = P(Z \\le 2) - P(Z < -0.8) = 0.9772 - 0.2119 = 0.7653$$\n\n### ii. $P(X \\ge 45)$ (2 Marks)\n$$z = \\frac{45 - 30}{5} = 3$$\n$$P(X \\ge 45) = P(Z \\ge 3) = 1 - P(Z \\le 3) = 1 - 0.9987 = 0.0013$$\n\n### iii. $P(|X - 30| > 5)$ (3 Marks)\n$$P(|X - 30| > 5) = P\\left(\\left|\\frac{X - 30}{5}\\right| > 1\\right) = P(|Z| > 1) = P(Z > 1) + P(Z < -1)$$\nBy symmetry of $Z \\sim N(0,1)$, $P(Z < -1) = P(Z \\ge 1) = 0.1587$:\n$$P(|X - 30| > 5) = 2 \\times 0.1587 = 0.3174$$\n\n**Final Answer:** i. $0.7653$, ii. $0.0013$, iii. $0.3174$.",
+          "commonMistakes": "In (iii), remember |X - 30| > 5 covers BOTH tails (X < 25 and X > 35), giving 2 * P(Z >= 1) = 0.3174."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 4,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Probability Distributions",
+          "topic": "Exponential Distribution Mean Variance CDF",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "The interval, $X$ seconds, between cars passing a point on a motorway follows an exponential distribution with probability density function $$f(x) = \\begin{cases} 2e^{-2x}, & x \\ge 0 \\\\ 0, & \\text{otherwise} \\end{cases}$$ i. Evaluate the mean and variance of $X$. (1 Marks)\nii. Find the cumulative distribution function. (1 Marks)\niii. Calculate the probability that the interval until the next car passes is between $1$ and $2$ seconds. (2 Marks)",
+          "solutionMarkdown": "Comparing $f(x) = 2e^{-2x}\\ (x \\ge 0)$ with $\\text{Exp}(\\lambda)$ gives rate parameter $\\lambda = 2$.\n\n### i. Mean and Variance of $X$ (1 Mark)\n$$\\mathbb{E}[X] = \\int_0^{\\infty} x (2e^{-2x})\\,dx = \\frac{1}{\\lambda} = \\frac{1}{2} = 0.5\\text{ s}$$\n$$\\text{Var}(X) = \\frac{1}{\\lambda^2} = \\frac{1}{4} = 0.25\\text{ s}^2$$\n\n### ii. Cumulative Distribution Function $F(x)$ (1 Mark)\nFor $x \\ge 0$:\n$$F(x) = \\int_0^x 2e^{-2t}\\,dt = \\big[-e^{-2t}\\big]_0^x = 1 - e^{-2x}$$\nHence:\n$$F(x) = \\begin{cases} 1 - e^{-2x}, & x \\ge 0 \\\\ 0, & x < 0 \\end{cases}$$\n\n### iii. Probability $P(1 \\le X \\le 2)$ (2 Marks)\n$$P(1 \\le X \\le 2) = F(2) - F(1) = (1 - e^{-4}) - (1 - e^{-2}) = e^{-2} - e^{-4}$$\n$$\\approx 0.135335 - 0.018316 \\approx 0.1170$$\n\n**Final Answer:** i. $\\text{Mean} = 0.5\\text{ s}$, $\\text{Variance} = 0.25\\text{ s}^2$; ii. $F(x) = 1 - e^{-2x}\\ (x \\ge 0)$, $0\\ (x < 0)$; iii. $e^{-2} - e^{-4} \\approx 0.1170$.",
+          "commonMistakes": "Define the CDF F(x) piecewise (explicitly stating F(x) = 0 for x < 0) and do not forget the negative sign in the exponential integral."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 6,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Joint & Marginal Distributions",
+          "topic": "Continuous Joint PDF & Marginals",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Let the joint probability density function for $(X, Y)$ be $$f(x, y) = \\begin{cases} \\dfrac{x + y}{2}, & x > 0,\\, y > 0,\\, 3x + y < 3 \\\\ 0, & \\text{otherwise} \\end{cases}$$ Then find the marginal probability distribution functions of $X$ and $Y$.",
+          "solutionMarkdown": "The domain is the triangle $x > 0,\\ y > 0,\\ 3x + y < 3$ ($0 < x < 1$ and $0 < y < 3$).\n\n### 1. Marginal Distribution of $X$ ($0 < x < 1$)\nIntegrating over $0 < y < 3 - 3x$:\n$$f_X(x) = \\int_0^{3-3x} \\frac{x + y}{2}\\,dy = \\frac{1}{2}\\left[xy + \\frac{y^2}{2}\\right]_0^{3-3x} = \\frac{1}{4}\\big[2x(3-3x) + (3-3x)^2\\big]$$\n$$= \\frac{1}{4}\\big[6x - 6x^2 + 9 - 18x + 9x^2\\big] = \\frac{3}{4}(x^2 - 4x + 3)\\quad (0 < x < 1,\\ 0\\text{ otherwise})$$\nThe corresponding marginal CDF is:\n$$F_X(x) = \\int_0^x \\frac{3}{4}(t^2 - 4t + 3)\\,dt = \\frac{x^3 - 6x^2 + 9x}{4}\\quad (0 < x < 1;\\ 0\\text{ for }x\\le 0,\\ 1\\text{ for }x\\ge 1)$$\n\n### 2. Marginal Distribution of $Y$ ($0 < y < 3$)\nIntegrating over $0 < x < \\frac{3-y}{3}$:\n$$f_Y(y) = \\int_0^{(3-y)/3} \\frac{x + y}{2}\\,dx = \\frac{1}{2}\\left[\\frac{x^2}{2} + xy\\right]_0^{(3-y)/3} = \\frac{1}{4}\\left[\\frac{(3-y)^2}{9} + \\frac{2y(3-y)}{3}\\right]$$\n$$= \\frac{9 - 6y + y^2 + 18y - 6y^2}{36} = \\frac{9 + 12y - 5y^2}{36}\\quad (0 < y < 3,\\ 0\\text{ otherwise})$$\nThe corresponding marginal CDF is:\n$$F_Y(y) = \\int_0^y \\frac{9 + 12t - 5t^2}{36}\\,dt = \\frac{27y + 18y^2 - 5y^3}{108}\\quad (0 < y < 3;\\ 0\\text{ for }y\\le 0,\\ 1\\text{ for }y\\ge 3)$$\n\n**Final Answer:** $f_X(x) = \\frac{3}{4}(x^2 - 4x + 3)$ for $0<x<1$ ($F_X(x)=\\frac{x^3-6x^2+9x}{4}$) and $f_Y(y) = \\frac{9 + 12y - 5y^2}{36}$ for $0<y<3$ ($F_Y(y)=\\frac{27y+18y^2-5y^3}{108}$).",
+          "commonMistakes": "Check that both marginal PDFs integrate to 1 over their respective intervals [0,1] and [0,3] to catch algebraic errors."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 8,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Joint & Marginal Distributions",
+          "topic": "Discrete Joint PMF & Probability",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Let $X$ denote the number of times a photocopy machine will malfunction: $0, 1, 2,$ or $3$ times, on any given month. Let $Y$ denote the number of times a technician is called on an emergency call. The joint probability mass function $p(x, y)$ is presented in the table below. Calculate $P(Y > X)$, and marginal distributions of $X$ and $Y$.\n\n| $Y \\backslash X$ | $0$ | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: | :---: |\n| **$0$** | $0.15$ | $0.30$ | $0.05$ | $0$ |\n| **$1$** | $0.05$ | $0.15$ | $0.05$ | $0.05$ |\n| **$2$** | $0$ | $0.05$ | $0.10$ | $0.05$ |",
+          "solutionMarkdown": "### 1. Marginal Distributions of $X$ and $Y$\nSum each column for $p_X(x)$ and each row for $p_Y(y)$:\n\n| $Y \\backslash X$ | $0$ | $1$ | $2$ | $3$ | **$p_Y(y)$** |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| **$0$** | $0.15$ | $0.30$ | $0.05$ | $0$ | **$0.50$** |\n| **$1$** | $0.05$ | $0.15$ | $0.05$ | $0.05$ | **$0.30$** |\n| **$2$** | $0$ | $0.05$ | $0.10$ | $0.05$ | **$0.20$** |\n| **$p_X(x)$** | **$0.20$** | **$0.50$** | **$0.20$** | **$0.10$** | **$1.00$** |\n\n- **Marginal PMF of $X$:** $p_X(0)=0.20,\\ p_X(1)=0.50,\\ p_X(2)=0.20,\\ p_X(3)=0.10$.\n- **Marginal PMF of $Y$:** $p_Y(0)=0.50,\\ p_Y(1)=0.30,\\ p_Y(2)=0.20$.\n\n### 2. Compute $P(Y > X)$\nPairs $(x, y)$ satisfying $y > x$ are $(0,1),\\ (0,2),\\ (1,2)$:\n$$P(Y > X) = p(0, 1) + p(0, 2) + p(1, 2) = 0.05 + 0 + 0.05 = 0.10$$\n\n**Final Answer:** $p_X = \\{0.20, 0.50, 0.20, 0.10\\}$, $p_Y = \\{0.50, 0.30, 0.20\\}$, and $P(Y > X) = 0.10$.",
+          "commonMistakes": "Note carefully that X labels the columns (0 to 3) and Y labels the rows (0 to 2) in this table, and exclude Y = X diagonal cells from strict inequality Y > X."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 10,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Markov Chains & Random Processes",
+          "topic": "Absorbing Markov Chain Absorption Probability",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "For a Markov chain with $6$ states, the transition state probability is given as:\n\n| States | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| **$1$** | $1$ | $0$ | $0$ | $0$ | $0$ | $0$ |\n| **$2$** | $0$ | $1$ | $0$ | $0$ | $0$ | $0$ |\n| **$3$** | $0.05$ | $0.05$ | $0.90$ | $0$ | $0$ | $0$ |\n| **$4$** | $0.10$ | $0.05$ | $0$ | $0.80$ | $0.05$ | $0$ |\n| **$5$** | $0.20$ | $0.10$ | $0$ | $0.05$ | $0.06$ | $0.05$ |\n| **$6$** | $0.10$ | $0.20$ | $0$ | $0$ | $0$ | $0.70$ |\n\nIf a customer is in state $6$, calculate the probability of eventual absorption in state $2$.",
+          "solutionMarkdown": "### 1. Classification of States & Note on Row 5\n- **Absorbing states:** States $1$ and $2$ ($P_{11} = 1$, $P_{22} = 1$).\n- **Transient states:** States $\\{3, 4, 5, 6\\}$.\n- *(Note: Row 5 prints $P_{55} = 0.06$, giving row sum $0.46$; clearly a typographic transposition of $0.60$, which makes row 5 sum to $1.00$. Crucially, from state $6$ the transitions are exclusively $P_{61}=0.10$, $P_{62}=0.20$, and $P_{66}=0.70$, so state $6$ never reaches state $5$—the absorption probability starting from state $6$ is completely independent of row 5.)*\n\n### 2. Canonical Form & Fundamental Matrix $N = (I - Q)^{-1}$\nOrdering states as $\\{1, 2 \\mid 3, 4, 5, 6\\}$ gives $P = \\begin{pmatrix} I_2 & 0 \\\\ R & Q \\end{pmatrix}$ where (with corrected stochastic entry $P_{55} = 0.60$):\n$$Q = \\begin{pmatrix} 0.90 & 0 & 0 & 0 \\\\ 0 & 0.80 & 0.05 & 0 \\\\ 0 & 0.05 & 0.60 & 0.05 \\\\ 0 & 0 & 0 & 0.70 \\end{pmatrix}, \\qquad R = \\begin{pmatrix} 0.05 & 0.05 \\\\ 0.10 & 0.05 \\\\ 0.20 & 0.10 \\\\ 0.10 & 0.20 \\end{pmatrix}$$\nSince row $4$ of $I - Q$ (corresponding to state $6$) has only the diagonal entry $1 - 0.70 = 0.30$ and zeros elsewhere, $(I - Q)^{-1}$ has row $4$ equal to $(0, 0, 0, \\frac{1}{0.30}) = (0, 0, 0, \\frac{10}{3})$.\n\n### 3. Absorption Probability $h_6 = B_{6,2}$ (First-Step Analysis)\nLet $h_i = P(\\text{eventual absorption in state } 2 \\mid X_0 = i)$. By boundary conditions, $h_1 = 0$ and $h_2 = 1$.\nFor state $6$:\n$$h_6 = P_{61} h_1 + P_{62} h_2 + P_{66} h_6$$\n$$h_6 = (0.10)(0) + (0.20)(1) + (0.70) h_6$$\n$$0.30\\, h_6 = 0.20 \\implies h_6 = \\frac{0.20}{0.30} = \\frac{2}{3} \\approx 0.6667$$\n*(Confirming via $B = N R$: $B_{6,2} = \\frac{1}{0.30} \\times 0.20 = \\frac{2}{3}$.)*\n\n**Final Answer:** The probability of eventual absorption in state $2$ starting from state $6$ is $\\frac{2}{3} \\approx 0.6667$.",
+          "commonMistakes": "Do not invert the entire 4x4 matrix blindly without noticing that state 6 only communicates with {1, 2, 6}, which gives h6 directly in one linear equation."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "prp_var_1",
+      "unit": "Unit 1: Probability & Bayes' Theorem",
+      "topic": "Bayes' Theorem Machine Defects",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "In a manufacturing plant, machines $M_1$, $M_2$, and $M_3$ produce $30\\%$, $45\\%$, and $25\\%$ of the total bolts respectively. Of their outputs, $2\\%$, $3\\%$, and $4\\%$ are defective respectively. A bolt is drawn at random and found to be defective. Using Bayes' theorem, find the probability that it was produced by machine $M_2$.",
+      "solutionMarkdown": "Let $D$ be the event that the bolt is defective.\n- **Prior probabilities:** $P(M_1) = 0.30$, $P(M_2) = 0.45$, $P(M_3) = 0.25$\n- **Conditional defect probabilities:** $P(D \\mid M_1) = 0.02$, $P(D \\mid M_2) = 0.03$, $P(D \\mid M_3) = 0.04$\n\n### 1. Law of Total Probability\n$$P(D) = P(M_1)P(D \\mid M_1) + P(M_2)P(D \\mid M_2) + P(M_3)P(D \\mid M_3)$$\n$$P(D) = (0.30)(0.02) + (0.45)(0.03) + (0.25)(0.04) = 0.0060 + 0.0135 + 0.0100 = 0.0295$$\n\n### 2. Bayes' Theorem\n$$P(M_2 \\mid D) = \\frac{P(M_2)P(D \\mid M_2)}{P(D)} = \\frac{0.0135}{0.0295} = \\frac{135}{295} = \\frac{27}{59} \\approx 0.4576$$\n\n**Final Answer:** $P(M_2 \\mid D) = \\frac{27}{59} \\approx 0.4576$.",
+      "commonMistakes": "Do not confuse P(D | M2) = 0.03 with the posterior probability P(M2 | D); always normalize by the total probability P(D)."
+    },
+    {
+      "id": "prp_var_2",
+      "unit": "Unit 2: Probability Distributions",
+      "topic": "Exponential Distribution Mean Variance & Tail",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "The time $X$ (in minutes) between incoming server requests follows an exponential distribution with mean $4$ minutes. Determine its rate parameter $\\lambda$, probability density function $f(x)$, variance, and $P(X > 6)$.",
+      "solutionMarkdown": "For $X \\sim \\text{Exp}(\\lambda)$:\n1. **Rate Parameter $\\lambda$:**\n   $$\\mathbb{E}[X] = \\frac{1}{\\lambda} = 4 \\implies \\lambda = \\frac{1}{4} = 0.25\\text{ min}^{-1}$$\n2. **Probability Density Function:**\n   $$f(x) = \\begin{cases} 0.25\\,e^{-0.25x}, & x \\ge 0 \\\\ 0, & \\text{otherwise} \\end{cases}$$\n3. **Variance:**\n   $$\\text{Var}(X) = \\frac{1}{\\lambda^2} = 4^2 = 16\\text{ min}^2$$\n4. **Tail Probability $P(X > 6)$:**\n   $$P(X > 6) = \\int_6^{\\infty} 0.25\\,e^{-0.25x}\\,dx = \\left[-e^{-0.25x}\\right]_6^{\\infty} = e^{-0.25 \\times 6} = e^{-1.5} \\approx 0.2231$$\n\n**Final Answer:** $\\lambda = 0.25$, $f(x) = 0.25e^{-0.25x}\\ (x \\ge 0)$, $\\text{Var}(X) = 16$, and $P(X > 6) = e^{-1.5} \\approx 0.2231$.",
+      "commonMistakes": "Remember that the mean of Exp(lambda) is 1/lambda (not lambda), and the variance is 1/lambda^2 (the square of the mean)."
+    },
+    {
+      "id": "prp_var_3",
+      "unit": "Unit 2: Probability Distributions",
+      "topic": "Normal Distribution Probabilities",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "The lifetime $X$ (in hours) of LED bulbs is normally distributed with mean $\\mu = 1200$ hours and standard deviation $\\sigma = 100$ hours. Using $Z = \\frac{X - \\mu}{\\sigma}$, find (a) $P(1050 \\le X \\le 1350)$, (b) $P(X > 1400)$, and (c) $P(X < 1100)$, given $P(Z \\le 1) = 0.8413$, $P(Z \\le 1.5) = 0.9332$, and $P(Z \\le 2) = 0.9772$.",
+      "solutionMarkdown": "Standardize via $Z = \\frac{X - 1200}{100}$:\n\n1. **(a) $P(1050 \\le X \\le 1350)$:**\n   $$z_1 = \\frac{1050 - 1200}{100} = -1.5, \\quad z_2 = \\frac{1350 - 1200}{100} = 1.5$$\n   $$P(-1.5 \\le Z \\le 1.5) = P(Z \\le 1.5) - P(Z \\le -1.5) = P(Z \\le 1.5) - [1 - P(Z \\le 1.5)]$$\n   $$= 2(0.9332) - 1 = 0.8664$$\n\n2. **(b) $P(X > 1400)$:**\n   $$z = \\frac{1400 - 1200}{100} = 2$$\n   $$P(Z > 2) = 1 - P(Z \\le 2) = 1 - 0.9772 = 0.0228$$\n\n3. **(c) $P(X < 1100)$:**\n   $$z = \\frac{1100 - 1200}{100} = -1$$\n   $$P(Z < -1) = 1 - P(Z \\le 1) = 1 - 0.8413 = 0.1587$$\n\n**Final Answer:** (a) $0.8664$, (b) $0.0228$, (c) $0.1587$.",
+      "commonMistakes": "Use symmetry P(Z <= -a) = 1 - P(Z <= a) when converting negative Z-scores instead of reading P(Z <= +a) directly."
+    },
+    {
+      "id": "prp_var_4",
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "topic": "Continuous Joint PDF Normalization & Marginals",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Hard",
+      "questionText": "Two continuous random variables $(X, Y)$ have joint probability density function $f(x, y) = \\begin{cases} c(x + 2y), & 0 < x < 1,\\ 0 < y < 2 \\\\ 0, & \\text{otherwise} \\end{cases}$. Find (a) the constant $c$, (b) marginal PDFs $f_X(x)$ and $f_Y(y)$, and (c) determine whether $X$ and $Y$ are independent.",
+      "solutionMarkdown": "### (a) Value of $c$\n$$\\int_0^1 \\int_0^2 c(x + 2y)\\,dy\\,dx = 1$$\n$$c \\int_0^1 \\Big[xy + y^2\\Big]_{y=0}^{y=2} dx = c \\int_0^1 (2x + 4)\\,dx = c\\big[x^2 + 4x\\big]_0^1 = 5c = 1 \\implies c = \\frac{1}{5}$$\n\n### (b) Marginal PDFs $f_X(x)$ and $f_Y(y)$\n- **For $0 < x < 1$:**\n  $$f_X(x) = \\int_0^2 \\frac{1}{5}(x + 2y)\\,dy = \\frac{1}{5}(2x + 4) = \\frac{2x + 4}{5}\\quad (0\\text{ otherwise})$$\n- **For $0 < y < 2$:**\n  $$f_Y(y) = \\int_0^1 \\frac{1}{5}(x + 2y)\\,dx = \\frac{1}{5}\\left[\\frac{x^2}{2} + 2xy\\right]_0^1 = \\frac{1}{5}\\left(\\frac{1}{2} + 2y\\right) = \\frac{4y + 1}{10}\\quad (0\\text{ otherwise})$$\n\n### (c) Independence Check\nSince $f_X(x)\\cdot f_Y(y) = \\frac{(2x + 4)(4y + 1)}{50} \\not\\equiv \\frac{x + 2y}{5} = f(x, y)$ (for instance, at $(0.2, 1.5)$ inside the support, $f_X(0.2)f_Y(1.5) = 0.88 \\times 0.70 = 0.616 \\neq 0.64 = f(0.2, 1.5)$), $X$ and $Y$ are **not independent**.\n\n**Final Answer:** $c = \\frac{1}{5}$, $f_X(x) = \\frac{2x+4}{5}\\ (0<x<1)$, $f_Y(y) = \\frac{4y+1}{10}\\ (0<y<2)$, and $X, Y$ are not independent.",
+      "commonMistakes": "Even when the support is a rectangle (0<x<1, 0<y<2), you must check f(x,y) = fX(x)fY(y) identically across the domain—an additive PDF x + 2y does not factor."
+    },
+    {
+      "id": "prp_var_5",
+      "unit": "Unit 3: Joint & Marginal Distributions",
+      "topic": "Discrete Joint PMF & Expectations",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Easy",
+      "questionText": "The joint PMF $p(x, y)$ of discrete random variables $(X, Y)$ is given below. Find the marginal distributions of $X$ and $Y$, $\\mathbb{E}[X]$, $\\mathbb{E}[Y]$, and $P(X + Y \\le 3)$.\n\n| $X \\backslash Y$ | $1$ | $2$ | $3$ |\n| :---: | :---: | :---: | :---: |\n| **$1$** | $0.15$ | $0.25$ | $0.10$ |\n| **$2$** | $0.10$ | $0.20$ | $0.20$ |",
+      "solutionMarkdown": "### 1. Marginal Distributions\n- **Row sums (Marginal of $X$):**\n  - $p_X(1) = 0.15 + 0.25 + 0.10 = 0.50$\n  - $p_X(2) = 0.10 + 0.20 + 0.20 = 0.50$\n- **Column sums (Marginal of $Y$):**\n  - $p_Y(1) = 0.15 + 0.10 = 0.25$\n  - $p_Y(2) = 0.25 + 0.20 = 0.45$\n  - $p_Y(3) = 0.10 + 0.20 = 0.30$\n\n### 2. Expectations $\\mathbb{E}[X]$ and $\\mathbb{E}[Y]$\n$$\\mathbb{E}[X] = 1(0.50) + 2(0.50) = 1.50$$\n$$\\mathbb{E}[Y] = 1(0.25) + 2(0.45) + 3(0.30) = 0.25 + 0.90 + 0.90 = 2.05$$\n\n### 3. Probability $P(X + Y \\le 3)$\nPairs satisfying $X + Y \\le 3$ are $(1,1), (1,2), (2,1)$:\n$$P(X + Y \\le 3) = p(1,1) + p(1,2) + p(2,1) = 0.15 + 0.25 + 0.10 = 0.50$$\n\n**Final Answer:** $p_X = (0.50, 0.50)$, $p_Y = (0.25, 0.45, 0.30)$, $\\mathbb{E}[X] = 1.50$, $\\mathbb{E}[Y] = 2.05$, and $P(X + Y \\le 3) = 0.50$.",
+      "commonMistakes": "Always verify that both marginal distributions sum to 1.00 before computing expectations or event sums."
+    },
+    {
+      "id": "prp_var_6",
+      "unit": "Unit 4: Markov Chains & Random Processes",
+      "topic": "Stationary Distribution & n-Step Transitions",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "A $3$-state Markov chain has one-step transition probability matrix:\n$$P = \\begin{pmatrix} 0.5 & 0.3 & 0.2 \\\\ 0.2 & 0.5 & 0.3 \\\\ 0.3 & 0.3 & 0.4 \\end{pmatrix}$$\n(a) Find the unique stationary state distribution $\\pi = (\\pi_1, \\pi_2, \\pi_3)$.\n(b) Compute the $2$-step transition probability $P^{(2)}_{13}$.",
+      "solutionMarkdown": "### (a) Stationary Distribution ($\\pi P = \\pi$, $\\sum \\pi_i = 1$)\nSince all entries of $P$ are strictly positive, the chain is finite, irreducible, and aperiodic (ergodic), guaranteeing a unique stationary distribution:\n1. $0.5\\pi_1 + 0.2\\pi_2 + 0.3\\pi_3 = \\pi_1 \\implies -0.5\\pi_1 + 0.2\\pi_2 + 0.3\\pi_3 = 0$\n2. $0.3\\pi_1 + 0.5\\pi_2 + 0.3\\pi_3 = \\pi_2 \\implies 0.3\\pi_1 - 0.5\\pi_2 + 0.3\\pi_3 = 0$\n3. $\\pi_1 + \\pi_2 + \\pi_3 = 1$\n\nUsing column $2$ of $P$ ($0.3\\pi_1 + 0.5\\pi_2 + 0.3\\pi_3 = \\pi_2$) together with $\\pi_1 + \\pi_3 = 1 - \\pi_2$ gives:\n$$0.3(1 - \\pi_2) + 0.5\\pi_2 = \\pi_2 \\implies 0.3 + 0.2\\pi_2 = \\pi_2 \\implies 0.8\\pi_2 = 0.3 \\implies \\pi_2 = \\frac{3}{8} = 0.375$$\nSubstituting $\\pi_2 = \\frac{3}{8}$ into (1) along with $\\pi_3 = 1 - \\pi_1 - \\frac{3}{8} = \\frac{5}{8} - \\pi_1$:\n$$0.5\\pi_1 = 0.2\\!\\left(\\frac{3}{8}\\right) + 0.3\\!\\left(\\frac{5}{8} - \\pi_1\\right) \\implies 0.8\\pi_1 = \\frac{0.6 + 1.5}{8} = \\frac{2.1}{8} \\implies \\pi_1 = \\frac{21}{64} = 0.328125$$\n$$\\pi_3 = \\frac{5}{8} - \\frac{21}{64} = \\frac{40 - 21}{64} = \\frac{19}{64} = 0.296875$$\n\n### (b) 2-Step Transition Probability $P^{(2)}_{13}$\n$$P^{(2)}_{13} = \\sum_{k=1}^3 P_{1k} P_{k3} = (0.5)(0.2) + (0.3)(0.3) + (0.2)(0.4) = 0.10 + 0.09 + 0.08 = 0.27$$\n\n**Final Answer:** $\\pi = \\left(\\frac{21}{64},\\, \\frac{3}{8},\\, \\frac{19}{64}\\right) = (0.328125, 0.375, 0.296875)$ and $P^{(2)}_{13} = 0.27$.",
+      "commonMistakes": "Remember that pi P = pi uses row-vector multiplication (dot product of pi with each COLUMN of P), and always drop one redundant balance equation in favor of sum(pi_i) = 1."
+    }
+  ]
+}

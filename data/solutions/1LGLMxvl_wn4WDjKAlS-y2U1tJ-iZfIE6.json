@@ -1,0 +1,111 @@
+{
+  "driveId": "1LGLMxvl_wn4WDjKAlS-y2U1tJ-iZfIE6",
+  "clusterId": "linear-algebra_c8",
+  "subjectSlug": "linear-algebra",
+  "subjectTitle": "Linear Algebra",
+  "courseTitle": "Linear Algebra (June 2026)",
+  "courseCode": "0707220101",
+  "examType": "Backlog",
+  "examDate": "2026-06-11",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary. Use of calculators is not allowed in the exam.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Inverse via Elementary Operations",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the inverse of the matrix $M$ by applying elementary transformations: $$M = \\begin{bmatrix} 0 & 2 & 1 & 3 \\\\ 1 & 1 & -1 & -2 \\\\ 1 & 2 & 0 & 1 \\\\ -1 & 1 & 2 & 6 \\end{bmatrix}$$",
+      "solutionMarkdown": "### Step 1: Set up $[M \\mid I_4]$ and pivot at $(1, 1)$\n$$\\left[\\begin{array}{cccc|cccc} 0 & 2 & 1 & 3 & 1 & 0 & 0 & 0 \\\\ 1 & 1 & -1 & -2 & 0 & 1 & 0 & 0 \\\\ 1 & 2 & 0 & 1 & 0 & 0 & 1 & 0 \\\\ -1 & 1 & 2 & 6 & 0 & 0 & 0 & 1 \\end{array}\\right] \\xrightarrow{R_1 \\leftrightarrow R_2} \\left[\\begin{array}{cccc|cccc} 1 & 1 & -1 & -2 & 0 & 1 & 0 & 0 \\\\ 0 & 2 & 1 & 3 & 1 & 0 & 0 & 0 \\\\ 1 & 2 & 0 & 1 & 0 & 0 & 1 & 0 \\\\ -1 & 1 & 2 & 6 & 0 & 0 & 0 & 1 \\end{array}\\right]$$\n\n### Step 2: Eliminate below column 1 pivot and set up column 2 pivot\nApply $R_3 \\leftarrow R_3 - R_1$ and $R_4 \\leftarrow R_4 + R_1$, then swap $R_2 \\leftrightarrow R_3$:\n$$\\sim \\left[\\begin{array}{cccc|cccc} 1 & 1 & -1 & -2 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & 1 & 3 & 0 & -1 & 1 & 0 \\\\ 0 & 2 & 1 & 3 & 1 & 0 & 0 & 0 \\\\ 0 & 2 & 1 & 4 & 0 & 1 & 0 & 1 \\end{array}\\right]$$\nApply $R_3 \\leftarrow R_3 - 2R_2$ and $R_4 \\leftarrow R_4 - 2R_2$:\n$$\\sim \\left[\\begin{array}{cccc|cccc} 1 & 1 & -1 & -2 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & 1 & 3 & 0 & -1 & 1 & 0 \\\\ 0 & 0 & -1 & -3 & 1 & 2 & -2 & 0 \\\\ 0 & 0 & -1 & -2 & 0 & 3 & -2 & 1 \\end{array}\\right]$$\n\n### Step 3: Reduce to upper-echelon form\nApply $R_3 \\leftarrow -R_3$, then $R_4 \\leftarrow R_4 + R_3$:\n$$\\sim \\left[\\begin{array}{cccc|cccc} 1 & 1 & -1 & -2 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & 1 & 3 & 0 & -1 & 1 & 0 \\\\ 0 & 0 & 1 & 3 & -1 & -2 & 2 & 0 \\\\ 0 & 0 & 0 & 1 & -1 & 1 & 0 & 1 \\end{array}\\right]$$\n\n### Step 4: Back-substitution to $[I_4 \\mid M^{-1}]$\n- Eliminate column 4 ($R_3 \\leftarrow R_3 - 3R_4$, $R_2 \\leftarrow R_2 - 3R_4$, $R_1 \\leftarrow R_1 + 2R_4$):\n  $$\\sim \\left[\\begin{array}{cccc|cccc} 1 & 1 & -1 & 0 & -2 & 3 & 0 & 2 \\\\ 0 & 1 & 1 & 0 & 3 & -4 & 1 & -3 \\\\ 0 & 0 & 1 & 0 & 2 & -5 & 2 & -3 \\\\ 0 & 0 & 0 & 1 & -1 & 1 & 0 & 1 \\end{array}\\right]$$\n- Eliminate column 3 ($R_2 \\leftarrow R_2 - R_3$, $R_1 \\leftarrow R_1 + R_3$) and then column 2 ($R_1 \\leftarrow R_1 - R_2$):\n  $$\\sim \\left[\\begin{array}{cccc|cccc} 1 & 0 & 0 & 0 & -1 & -3 & 3 & -1 \\\\ 0 & 1 & 0 & 0 & 1 & 1 & -1 & 0 \\\\ 0 & 0 & 1 & 0 & 2 & -5 & 2 & -3 \\\\ 0 & 0 & 0 & 1 & -1 & 1 & 0 & 1 \\end{array}\\right]$$\n\n**Final Answer:**\n$$M^{-1} = \\begin{bmatrix} -1 & -3 & 3 & -1 \\\\ 1 & 1 & -1 & 0 \\\\ 2 & -5 & 2 & -3 \\\\ -1 & 1 & 0 & 1 \\end{bmatrix}$$",
+      "commonMistakes": "Do not switch between row operations and column operations mid-way when inverting a $4 \\times 4$ matrix; stick purely to Gauss-Jordan row operations and check $M M^{-1} = I_4$ on one row."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Rank Theorems & Properties",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Prove that for a given matrix $A$, $\\operatorname{rank}(A) = \\operatorname{rank}(A^{-1})$.",
+      "solutionMarkdown": "### Proof\nFor $A^{-1}$ to exist, $A$ must be a square, non-singular (invertible) matrix of order $n \\times n$ with $\\det(A) \\neq 0$, so $A^{-1}$ is also an $n \\times n$ invertible matrix satisfying:\n$$A A^{-1} = A^{-1} A = I_n$$\n\n**Method 1 (Using rank inequality of matrix products):**\nFor any two conformable matrices $X$ and $Y$, $\\operatorname{rank}(XY) \\le \\min\\big(\\operatorname{rank}(X),\\ \\operatorname{rank}(Y)\\big)$.\nApplying this to $I_n = A A^{-1}$:\n1. $n = \\operatorname{rank}(I_n) = \\operatorname{rank}(A A^{-1}) \\le \\operatorname{rank}(A)$. Since $A$ is $n \\times n$, $\\operatorname{rank}(A) \\le n$, hence $\\operatorname{rank}(A) = n$.\n2. $n = \\operatorname{rank}(I_n) = \\operatorname{rank}(A A^{-1}) \\le \\operatorname{rank}(A^{-1})$. Since $A^{-1}$ is $n \\times n$, $\\operatorname{rank}(A^{-1}) \\le n$, hence $\\operatorname{rank}(A^{-1}) = n$.\n\nTherefore,\n$$\\operatorname{rank}(A) = n = \\operatorname{rank}(A^{-1})$$\n\n**Method 2 (Via elementary matrices / row-equivalence):**\nEvery invertible $n \\times n$ matrix $A$ is a product of elementary matrices $A = E_1 E_2 \\cdots E_k$, so $A$ is row-equivalent to $I_n$ and $\\operatorname{rank}(A) = \\operatorname{rank}(I_n) = n$. Similarly, $A^{-1} = E_k^{-1} \\cdots E_2^{-1} E_1^{-1}$ is row-equivalent to $I_n$, so $\\operatorname{rank}(A^{-1}) = n$.\n\n**Final Answer:** Whenever $A$ is invertible of order $n$, both $A$ and $A^{-1}$ have full rank $n$, proving $\\operatorname{rank}(A) = \\operatorname{rank}(A^{-1})$.",
+      "commonMistakes": "State explicitly at the start that $A^{-1}$ exists only when $A$ is square and non-singular ($\\det A \\neq 0$); do not confuse this with $\\operatorname{rank}(A) = \\operatorname{rank}(A^T)$ which holds for arbitrary rectangular matrices."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 1: Matrices, Rank & Linear Systems",
+      "topic": "Consistency & Gauss Elimination",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Applying Gauss elimination method, determine all the solutions of the system of equations $x + 2y - z = 1$, $3x - 2y + 2z = 2$, and $7x - 2y + 3z = 5$.",
+      "solutionMarkdown": "### Step 1: Set up the augmented matrix $[A \\mid B]$\n$$[A \\mid B] = \\begin{bmatrix} 1 & 2 & -1 & \\big| & 1 \\\\ 3 & -2 & 2 & \\big| & 2 \\\\ 7 & -2 & 3 & \\big| & 5 \\end{bmatrix}$$\n\n### Step 2: Eliminate below column 1 and column 2 pivots\nApply $R_2 \\leftarrow R_2 - 3R_1$ and $R_3 \\leftarrow R_3 - 7R_1$:\n$$\\sim \\begin{bmatrix} 1 & 2 & -1 & \\big| & 1 \\\\ 0 & -8 & 5 & \\big| & -1 \\\\ 0 & -16 & 10 & \\big| & -2 \\end{bmatrix}$$\nApply $R_3 \\leftarrow R_3 - 2R_2$:\n$$\\sim \\begin{bmatrix} 1 & 2 & -1 & \\big| & 1 \\\\ 0 & -8 & 5 & \\big| & -1 \\\\ 0 & 0 & 0 & \\big| & 0 \\end{bmatrix}$$\n\n### Step 3: Solve using back-substitution\nSince $\\operatorname{rank}(A) = \\operatorname{rank}([A \\mid B]) = 2 < 3$, the system is consistent with infinitely many solutions ($1$ free variable).\nLet $z = t \\in \\mathbb{R}$:\n- From $R_2$: $-8y + 5t = -1 \\implies y = \\frac{5t + 1}{8}$.\n- From $R_1$: $x = 1 - 2y + t = 1 - \\frac{5t + 1}{4} + t = \\frac{3 - t}{4}$.\n\n**Final Answer:** Infinitely many solutions given by $(x, y, z) = \\left(\\frac{3 - t}{4},\\ \\frac{5t + 1}{8},\\ t\\right)$ for any $t \\in \\mathbb{R}$.",
+      "commonMistakes": "When Row 3 vanishes completely in $[A \\mid B]$, do not declare 'no solution'—instead assign an arbitrary parameter $t$ to $z$ and back-substitute."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 2: Vector Spaces, Basis & Dimension",
+      "topic": "Linear Combination & Span",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Consider the two sets $P$ and $Q$ of $\\mathbb{R}^4$: $P = \\{(1, 2, -1, 3),\\ (2, 4, 1, -2),\\ (3, 6, 3, -7)\\}$, $Q = \\{(1, 2, -4, 11),\\ (2, 4, -5, 14)\\}$. Show that $\\operatorname{Span}(P) = \\operatorname{Span}(Q)$.",
+      "solutionMarkdown": "Two sets span the same subspace iff they reduce to the **same reduced row-echelon form (RREF)** (equivalently, every vector in $P$ is a linear combination of $Q$ and vice versa).\n\n### Method 1: Show row-equivalence to the same RREF\n**For $P$:** Let $p_1 = (1, 2, -1, 3),\\ p_2 = (2, 4, 1, -2),\\ p_3 = (3, 6, 3, -7)$.\n$$\\begin{bmatrix} 1 & 2 & -1 & 3 \\\\ 2 & 4 & 1 & -2 \\\\ 3 & 6 & 3 & -7 \\end{bmatrix} \\xrightarrow{\\substack{R_2 \\leftarrow R_2 - 2R_1 \\\\ R_3 \\leftarrow R_3 - 3R_1}} \\begin{bmatrix} 1 & 2 & -1 & 3 \\\\ 0 & 0 & 3 & -8 \\\\ 0 & 0 & 6 & -16 \\end{bmatrix} \\xrightarrow{\\substack{R_3 \\leftarrow R_3 - 2R_2 \\\\ R_2 \\leftarrow \\frac{1}{3}R_2 \\\\ R_1 \\leftarrow R_1 + R_2}} \\begin{bmatrix} 1 & 2 & 0 & 1/3 \\\\ 0 & 0 & 1 & -8/3 \\\\ 0 & 0 & 0 & 0 \\end{bmatrix}$$\n\n**For $Q$:** Let $q_1 = (1, 2, -4, 11),\\ q_2 = (2, 4, -5, 14)$.\n$$\\begin{bmatrix} 1 & 2 & -4 & 11 \\\\ 2 & 4 & -5 & 14 \\end{bmatrix} \\xrightarrow{R_2 \\leftarrow R_2 - 2R_1} \\begin{bmatrix} 1 & 2 & -4 & 11 \\\\ 0 & 0 & 3 & -8 \\end{bmatrix} \\xrightarrow{\\substack{R_2 \\leftarrow \\frac{1}{3}R_2 \\\\ R_1 \\leftarrow R_1 + 4R_2}} \\begin{bmatrix} 1 & 2 & 0 & 1/3 \\\\ 0 & 0 & 1 & -8/3 \\end{bmatrix}$$\n\nSince both row spaces reduce to the exact same basis $\\{(1, 2, 0, 1/3),\\ (0, 0, 1, -8/3)\\}$, $\\operatorname{Span}(P) = \\operatorname{Span}(Q)$.\n\n### Method 2 (Direct mutual linear combinations check)\n- $p_1 = -q_1 + q_2$,\\quad $p_2 = -4q_1 + 3q_2$,\\quad $p_3 = -7q_1 + 5q_2 \\implies \\operatorname{Span}(P) \\subseteq \\operatorname{Span}(Q)$.\n- $q_1 = 3p_1 - p_2$,\\quad $q_2 = 4p_1 - p_2 \\implies \\operatorname{Span}(Q) \\subseteq \\operatorname{Span}(P)$.\n\n**Final Answer:** Both $\\operatorname{Span}(P)$ and $\\operatorname{Span}(Q)$ equal $\\operatorname{Span}\\{(1, 2, 0, 1/3),\\ (0, 0, 1, -8/3)\\}$ (dimension $2$), hence $\\operatorname{Span}(P) = \\operatorname{Span}(Q)$.",
+      "commonMistakes": "Showing only $\\operatorname{Span}(Q) \\subseteq \\operatorname{Span}(P)$ is not enough; you must prove inclusion in both directions or reduce both matrices to the exact same RREF."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 9,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 3: Eigenvalues, Eigenvectors & Diagonalization",
+      "topic": "Matrix Polynomials & Powers",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "The Matrix $A$ is defined as $A = \\begin{bmatrix} 1 & 2 & -3 \\\\ 0 & 3 & 2 \\\\ 0 & 0 & -2 \\end{bmatrix}$. Find the Eigen values of $3A^3 + 5A^2 - 6A + 2I$.",
+      "solutionMarkdown": "### Step 1: Find the eigenvalues of $A$\nSince $A$ is an **upper-triangular matrix**, its characteristic polynomial is:\n$$|A - \\lambda I| = (1 - \\lambda)(3 - \\lambda)(-2 - \\lambda) = 0$$\nThus the eigenvalues of $A$ are:\n$$\\lambda_1 = 1,\\qquad \\lambda_2 = 3,\\qquad \\lambda_3 = -2$$\n\n### Step 2: Apply the Spectral Mapping Theorem for $p(A) = 3A^3 + 5A^2 - 6A + 2I$\nIf $\\lambda$ is an eigenvalue of $A$ with eigenvector $X$ ($AX = \\lambda X$), then $A^k X = \\lambda^k X$, so:\n$$p(A)X = (3A^3 + 5A^2 - 6A + 2I)X = (3\\lambda^3 + 5\\lambda^2 - 6\\lambda + 2)X$$\nHence the eigenvalues of $p(A)$ are $p(\\lambda) = 3\\lambda^3 + 5\\lambda^2 - 6\\lambda + 2$ evaluated at each $\\lambda_i$:\n1. **For $\\lambda_1 = 1$:**\n   $$p(1) = 3(1)^3 + 5(1)^2 - 6(1) + 2 = 3 + 5 - 6 + 2 = 4$$\n2. **For $\\lambda_2 = 3$:**\n   $$p(3) = 3(27) + 5(9) - 6(3) + 2 = 81 + 45 - 18 + 2 = 110$$\n3. **For $\\lambda_3 = -2$:**\n   $$p(-2) = 3(-8) + 5(4) - 6(-2) + 2 = -24 + 20 + 12 + 2 = 10$$\n\n*(Check: Directly computing $3A^3 + 5A^2 - 6A + 2I$ yields an upper-triangular matrix with diagonal entries $4, 110, 10$.)*\n\n**Final Answer:** The eigenvalues of $3A^3 + 5A^2 - 6A + 2I$ are **$4,\\ 110,\\ 10$**.",
+      "commonMistakes": "Notice $A$ is upper triangular so its eigenvalues are immediately the diagonal entries $1, 3, -2$, and do not forget the $+2I$ constant term gives $+2$ (not $+2\\lambda$) in $p(\\lambda)$."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO6",
+      "unit": "Unit 4: Quadratic Forms & Canonical Reduction",
+      "topic": "Canonical Reduction (Orthogonal)",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Reduce the quadratic form $Q = 6x^2 + 3y^2 + 3z^2 - 4xy - 2yz + 4xz$ in the canonical form.",
+      "solutionMarkdown": "### Step 1: Symmetric matrix $A$ and eigenvalues\n$$A = \\begin{bmatrix} 6 & -2 & 2 \\\\ -2 & 3 & -1 \\\\ 2 & -1 & 3 \\end{bmatrix}$$\nAs found from $|A - \\lambda I| = -(\\lambda - 2)^2(\\lambda - 8) = 0$:\n$$\\lambda_1 = 2,\\quad \\lambda_2 = 2,\\quad \\lambda_3 = 8$$\n\n### Step 2: Find pairwise orthogonal unit eigenvectors\n1. **For $\\lambda_3 = 8$:** $(A - 8I)X = 0 \\implies x = 2z,\\ y = -z \\implies u_3 = \\frac{1}{\\sqrt{6}}\\begin{bmatrix} 2 \\\\ -1 \\\\ 1 \\end{bmatrix}$.\n2. **For $\\lambda = 2$ (multiplicity 2):** $(A - 2I)X = 0$ gives $2x - y + z = 0$.\n   - Take $v_1 = (0, 1, 1)^T \\implies u_1 = \\frac{1}{\\sqrt{2}}\\begin{bmatrix} 0 \\\\ 1 \\\\ 1 \\end{bmatrix}$.\n   - Take $v_2 = (a, b, c)^T$ satisfying $2a - b + c = 0$ and $v_1 \\cdot v_2 = b + c = 0 \\implies c = -b,\\ a = b$. Setting $b = 1$ gives $v_2 = (1, 1, -1)^T \\implies u_2 = \\frac{1}{\\sqrt{3}}\\begin{bmatrix} 1 \\\\ 1 \\\\ -1 \\end{bmatrix}$.\n\n### Step 3: Orthogonal transformation $X = PY$ and canonical form\n$$P = \\begin{bmatrix} 0 & 1/\\sqrt{3} & 2/\\sqrt{6} \\\\ 1/\\sqrt{2} & 1/\\sqrt{3} & -1/\\sqrt{6} \\\\ 1/\\sqrt{2} & -1/\\sqrt{3} & 1/\\sqrt{6} \\end{bmatrix}$$\nSince $P^T A P = \\operatorname{diag}(2, 2, 8)$, substituting $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix} = P \\begin{bmatrix} y_1 \\\\ y_2 \\\\ y_3 \\end{bmatrix}$ gives:\n$$Q = 2y_1^2 + 2y_2^2 + 8y_3^2$$\n*(Rank $= 3$, Index $= 3$, Signature $= 3$, Positive definite.)*\n\n**Final Answer:** Canonical form $= 2y_1^2 + 2y_2^2 + 8y_3^2$ (via orthogonal matrix $P = [u_1\\ u_2\\ u_3]$).",
+      "commonMistakes": "Check that $u_1, u_2, u_3$ are pairwise orthogonal *before* normalizing, especially for the repeated eigenvalue $\\lambda = 2$."
+    }
+  ]
+}

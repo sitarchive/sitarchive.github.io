@@ -1,0 +1,111 @@
+{
+  "driveId": "1zU0-wiVN-7J4C28qWkEEvcmB0JaL_4Fh",
+  "clusterId": "self-management-i_c1",
+  "subjectSlug": "self-management-i",
+  "subjectTitle": "Self Management I",
+  "courseTitle": "Self Management I",
+  "courseCode": "0707250208",
+  "examType": "End-Sem",
+  "examDate": "2026-06-11",
+  "batch": "2025-29",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are necessary.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Wonder, Creation & Human Potential",
+      "topic": "Miracles of Creation & Life",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Discuss the miracles of creation and their influence on human life.",
+      "solutionMarkdown": "### 1. Dimensions of the Miracles of Creation\n- **Cosmic & Natural Precision:** The fine-tuned laws of physics, Earth's protective atmosphere, seasonal rhythms, and self-sustaining ecosystems (water, carbon, and oxygen cycles) provide the exact conditions required for life.\n- **Biological & Human Complexity:** From DNA encoding billions of instructions in microscopic cells to the human brain's ~86 billion neurons enabling consciousness, memory, language, and creativity, human existence itself is extraordinary.\n- **Interdependence of Living Systems:** Plants, microorganisms, oceans, and humans form a delicate symbiotic web where nothing thrives in isolation.\n\n### 2. Influence on Human Life\n1. **Gratitude & Humility:** Recognizing the intricacy of nature and life counters arrogance and fosters daily gratitude.\n2. **Curiosity & Scientific Discovery:** Observing natural patterns inspires science, engineering, and biomimicry.\n3. **Respect for Life & Ecological Responsibility:** Understanding interdependence motivates environmental stewardship and ethical technology design.\n4. **Sense of Purpose & Resilience:** Viewing human potential as uniquely capable encourages meaningful contribution rather than apathy.\n\n**Final Answer:** The miracles of creation—seen in cosmic order, ecosystems, and human consciousness—cultivate gratitude, humility, scientific curiosity, ethical stewardship, and purposeful living.",
+      "commonMistakes": "Connect observations about nature and biology directly back to how they shape human values, mindset, and behavior rather than listing science facts alone."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Holistic Well-Being & Mind-Body Balance",
+      "topic": "Body, Mind, Heart & Spirit Balance",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the importance of balancing body, mind, heart, and spirit for self-development.",
+      "solutionMarkdown": "### The Four Holistic Dimensions\n| Dimension | Focus Area | Role in Self-Development |\n| :--- | :--- | :--- |\n| **Body (Physical)** | Nutrition, sleep, exercise | Provides sustained stamina, immunity, and physiological energy |\n| **Mind (Intellectual)** | Learning, critical thinking, focus | Drives analytical problem-solving, creativity, and skill mastery |\n| **Heart (Emotional/Social)** | Empathy, self-regulation, relationships | Builds trust, teamwork, emotional intelligence, and resilience |\n| **Spirit (Purpose/Values)** | Ethics, inner peace, life meaning | Anchors integrity, motivation, and clarity during hardship |\n\n### Why Balance Matters\nThese four dimensions reinforce one another: poor physical sleep clouds mental focus; unaddressed emotional stress drains physical health; intellectual brilliance without ethical purpose leads to burnout or misaligned choices. Holistic balance ensures sustainable growth rather than short-lived achievement at the cost of well-being.\n\n**Final Answer:** Balancing body, mind, heart, and spirit aligns physical vitality, intellectual growth, emotional intelligence, and purposeful values so that all four reinforce sustained self-development.",
+      "commonMistakes": "Cover all four dimensions explicitly and explain their mutual interdependence instead of focusing only on physical and mental health."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Perception, Mindset & Positive Thinking",
+      "topic": "Nature of Perception & Expectations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the nature of perception and validity of expectations.",
+      "solutionMarkdown": "### 1. Nature of Perception\n- **Subjective & Interpretive:** Perception is not a passive camera recording objective truth; the mind actively filters sensory input through past experiences, beliefs, cultural conditioning, and current mood.\n- **Selective & Malleable:** Two individuals witnessing the same event often interpret it differently; recognizing that our perception is a *lens* rather than absolute fact fosters empathy and openness to feedback.\n\n### 2. Validity of Expectations\n- **Valid (Realistic) Expectations:** Grounded in clear communication, proportional effort, honest self-awareness, and respect for boundaries (e.g., expecting steady progress from consistent daily study).\n- **Invalid (Unrealistic) Expectations:** Rigid demands for instant results, perfection without effort, or unspoken assumptions that others must behave as we imagine—often the root cause of disappointment and conflict.\n\n**Final Answer:** Perception is an active, experience-shaped filter rather than raw reality, and calibrating expectations so they are realistic, communicated, and effort-aligned prevents avoidable frustration and improves relationships.",
+      "commonMistakes": "Explicitly address *both* parts of the question—nature of perception and validity of expectations—rather than treating them as identical."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Nutrition, Fitness & Habit Engineering",
+      "topic": "Role of Food & Fitness",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the role of food and fitness in maintaining a healthy body and mind.",
+      "solutionMarkdown": "### 1. Role of Nutrition (Food)\n- **Sustained Energy & Metabolic Health:** Balanced intake of complex carbohydrates, lean proteins, healthy fats, fiber, vitamins, and hydration prevents blood-sugar spikes and mid-day fatigue.\n- **Brain Function & Mood (Gut–Brain Axis):** Omega-3 fatty acids, B-vitamins, iron, and a healthy gut microbiome support neurotransmitter synthesis (serotonin, dopamine), memory retention, and concentration.\n- **Immunity & Recovery:** Micronutrients repair tissues and protect against illness, whereas excessive ultra-processed sugar and caffeine disrupt sleep and heighten anxiety.\n\n### 2. Role of Physical Fitness\n- **Cardiovascular & Muscular Strength:** Regular aerobic exercise, strength training, and stretching/yoga strengthen the heart, improve posture, and boost daily stamina.\n- **Neurochemical & Cognitive Benefits:** Exercise releases endorphins and Brain-Derived Neurotrophic Factor (BDNF), reduces stress hormone (cortisol) buildup, sharpens executive focus, and promotes deeper restorative sleep.\n\n### 3. Combined Body–Mind Synergy\nGood nutrition supplies the biochemical building blocks while fitness activates circulation, stress clearance, and neural plasticity—together forming the physical foundation for emotional balance and academic performance.\n\n**Final Answer:** Nutrient-dense food fuels cellular repair and neurotransmitter balance while regular physical fitness lowers cortisol, releases endorphins/BDNF, and improves sleep—jointly sustaining a resilient body and sharp mind.",
+      "commonMistakes": "Include cognitive and emotional benefits (focus, mood, sleep, stress hormones) alongside physical health so the 'and mind' requirement is thoroughly answered."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2, CO3, CO4",
+      "unit": "Unit 4: Nutrition, Fitness & Habit Engineering",
+      "topic": "Positive Habits & Stress Management",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Suggest practical methods for developing positive habits and reducing stress in student life.",
+      "solutionMarkdown": "### 1. Practical Methods for Building Positive Habits\n- **Start Small (Two-Minute Rule):** Lower initial friction (e.g., open notes and solve 1 problem daily) so consistency precedes intensity.\n- **Habit Stacking & Time-Blocking:** Anchor new habits onto existing routines (e.g., 25-minute Pomodoro study immediately after breakfast).\n- **Environment Design:** Keep study materials visible and place phone distractions out of reach during focus blocks.\n\n### 2. Practical Stress-Reduction Techniques\n- **Physiological Reset:** Practice 4-4-4-4 box breathing or 10 minutes of mindfulness to calm acute exam anxiety.\n- **Structured Prioritization:** Break large projects into small milestones and prioritize urgent/important tasks using the Eisenhower Matrix to avoid last-minute cramming.\n- **Lifestyle & Support:** Maintain a fixed 7–8 hour sleep schedule, daily movement/sport, screen breaks before bed, and open conversations with peers, family, or mentors.\n\n**Final Answer:** Combining low-friction habit cues (two-minute rule, habit stacking, clean environments) with proactive planning, sleep hygiene, physical movement, and breathing exercises steadily builds positive student habits and controls stress.",
+      "commonMistakes": "Give concrete, actionable student practices rather than vague advice like 'work hard and stop worrying.'"
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Perception, Mindset & Positive Thinking",
+      "topic": "Positive Thinking & Emotional Stability",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Analyse how positive thinking contributes to success and emotional stability.",
+      "solutionMarkdown": "### 1. Meaning of Constructive Positive Thinking\nPositive thinking is not ignoring problems; it is **realistic optimism**—believing that challenges can be navigated through constructive effort, adaptability, and continuous learning.\n\n### 2. Contribution to Emotional Stability\n- **Cognitive Reframing:** Viewing setbacks as temporary and specific rather than permanent personal failures prevents spirals of panic, anger, or helplessness.\n- **Lower Stress Reactivity:** Optimistic appraisal dampens prolonged fight-or-flight responses, keeping judgment calm under high-stakes exams or deadlines.\n- **Self-Compassion & Composure:** Reduces destructive self-criticism and improves interpersonal conflict resolution.\n\n### 3. Contribution to Success\n- **Broadened Problem-Solving:** Calm positive emotion widens attention and creativity, enabling innovative solutions rather than tunnel vision.\n- **Persistence & Growth Mindset:** Encourages deliberate practice after poor results, driving long-term skill compounding.\n- **Stronger Leadership & Collaboration:** Positive, steady individuals inspire confidence and attract supportive teams.\n\n**Final Answer:** Constructive positive thinking stabilizes emotions by reframing setbacks as solvable learning opportunities, which preserves composure under stress and fuels the persistence, creativity, and collaboration required for lasting success.",
+      "commonMistakes": "Distinguish realistic optimism (paired with effort and planning) from passive wishful thinking."
+    }
+  ]
+}

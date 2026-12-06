@@ -1,0 +1,172 @@
+{
+  "driveId": "15l_mgXF-GAYm690jqa8zLMsTeuQUK7x4",
+  "clusterId": "computer-organization_c4",
+  "subjectSlug": "computer-organization",
+  "subjectTitle": "Computer Organization",
+  "courseTitle": "Computer Organization",
+  "courseCode": "0707240302",
+  "examType": "End-Sem",
+  "examDate": "2025-11-25",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are mandatory.",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are mandatory.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Analytical Engine & Computing History",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Who is known as the \"Father of Computers\"? What is the significance of the Analytical Engine?",
+      "solutionMarkdown": "**Charles Babbage** (1791–1871), an English mathematician and mechanical engineer, is widely known as the **\"Father of Computers\"** for conceiving the first mechanical general-purpose programmable computer.\n\n### Significance of the Analytical Engine (1837)\n1. **Blueprint of Modern Architecture:** It separated functional units that directly mirror modern computers: the **Mill** (equivalent to the ALU/CPU for arithmetic), the **Store** (memory holding 1,000 numbers of 50 decimal digits), the **Reader/Control barrel** (control unit), and **Input/Output** (punched cards and printer/card punch).\n2. **Programmability via Punched Cards:** Inspired by the Jacquard loom, it used **Operation Cards** (instructions) and **Variable Cards** (operand addresses), establishing the separation of instructions and data.\n3. **Conditional Branching & Loops:** Unlike earlier fixed-function calculators (such as Pascaline or Babbage's own Difference Engine), it could test conditions and alter instruction flow (looping and branching), making it Turing-complete in design.\n4. **Birth of Computer Programming:** Ada Lovelace wrote the first published algorithm for the Analytical Engine (to compute Bernoulli numbers) and recognized that machines could manipulate general symbols beyond pure arithmetic.\n\n**Final Answer:** Charles Babbage is the Father of Computers; his Analytical Engine (1837) introduced the foundational Store-Mill-Control-I/O separation, punched-card programmability, and conditional branching.",
+      "commonMistakes": "Do not confuse the Difference Engine (fixed polynomial table calculator) with the Analytical Engine (general-purpose programmable computer)."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Microprocessors & Addressing Modes",
+      "topic": "Intel 8086 vs 8088 Microprocessor",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "When was Intel 8086 introduced? Differentiate between 8086 and 8088 microprocessors.",
+      "solutionMarkdown": "The **Intel 8086** microprocessor was introduced on **June 8, 1978** (the **Intel 8088** followed in **1979** as a lower-cost variant used in the original IBM PC).\n\n### Differences Between Intel 8086 and Intel 8088\n\n| Feature | Intel 8086 | Intel 8088 |\n| :--- | :--- | :--- |\n| **External Data Bus** | $16\\text{-bit}$ ($AD_0\\text{–}AD_{15}$) | $8\\text{-bit}$ ($AD_0\\text{–}AD_7$, $A_8\\text{–}A_{15}$ address only) |\n| **Internal Architecture** | $16\\text{-bit}$ ALU and registers | $16\\text{-bit}$ ALU and registers |\n| **Address Bus** | $20\\text{-bit}$ ($1\\text{ MB}$ addressable) | $20\\text{-bit}$ ($1\\text{ MB}$ addressable) |\n| **Instruction Prefetch Queue** | $6\\text{ bytes}$ | $4\\text{ bytes}$ |\n| **16-bit Word Transfer** | $1$ bus cycle (if even-aligned) | Always $2$ bus cycles (byte-by-byte) |\n| **Memory Bank Pin** | Pin 34 is $\\overline{\\text{BHE}}$ (Bus High Enable) for odd/even bank selection | Pin 34 is $\\overline{\\text{SSO}}$ (no odd/even bank split) |\n| **Status Control Pin (Pin 28)** | $M/\\overline{\\text{IO}}$ (High = Memory) | $\\text{IO}/\\overline{M}$ (High = I/O, 8085-compatible) |\n\n**Final Answer:** Intel 8086 was introduced in **1978**; it differs from the 8088 mainly by having a **16-bit external data bus**, a **6-byte instruction queue**, and $\\overline{\\text{BHE}}$/$M/\\overline{\\text{IO}}$ bus control, versus the 8088's **8-bit external data bus**, **4-byte queue**, and $\\overline{\\text{SSO}}$/$\\text{IO}/\\overline{M}$ pins.",
+      "commonMistakes": "Do not claim the 8088 is an 8-bit processor internally—both 8086 and 8088 have identical 16-bit internal registers and 20-bit address buses; only the external data bus differs."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Control Unit & Micro-Operations",
+      "topic": "Hardwired vs Microprogrammed Control",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between Hardwired Control Unit and Microprogrammed Control Unit.",
+      "solutionMarkdown": "### Hardwired vs. Microprogrammed Control Unit\n\n| Parameter | Hardwired Control Unit | Microprogrammed Control Unit |\n| :--- | :--- | :--- |\n| **Implementation** | Fixed combinational and sequential logic circuits (gates, decoders, flip-flops) | Control signals stored as **microinstructions** inside a **Control Memory (ROM/PLA)** |\n| **Speed** | **Faster** (direct gate propagation delay) | **Slower** (requires fetching microinstructions from control memory) |\n| **Flexibility & Modifiability** | **Inflexible**; changing the ISA or fixing bugs requires hardware redesign | **Highly flexible**; control logic can be modified by updating microcode |\n| **Complexity Handling** | Complex to design and debug for large instruction sets | Structured and systematic for complex instruction sets |\n| **Cost & Chip Area** | High design effort for complex ISAs; minimal control-store overhead | Requires extra chip area for Control Memory, CAR, and sequencer |\n| **Typical Architecture** | **RISC** processors (ARM, MIPS, RISC-V) | **CISC** processors (x86, IBM System/360) |\n\n**Final Answer:** Hardwired control uses fixed logic gates for maximum speed (RISC), whereas microprogrammed control fetches control words from a control memory for flexibility and easier handling of complex instructions (CISC).",
+      "commonMistakes": "Avoid stating that microprogrammed control stores user programs in Control Memory; Control Memory holds internal microcode that implements machine instructions."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Memory Hierarchy, Cache & Virtual Memory",
+      "topic": "Paging and Segmentation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define paging and segmentation. How do they differ?",
+      "solutionMarkdown": "### Definitions\n- **Paging:** A non-contiguous memory management scheme that divides a process's logical address space into fixed-size blocks called **pages** and physical RAM into equal-sized blocks called **frames**. Logical address $(p, d)$ translates via a **Page Table** to physical address $(f, d)$.\n- **Segmentation:** A non-contiguous memory management scheme that divides a program into variable-sized logical units called **segments** (such as code, data, stack, and heap) matching the user's logical view. Logical address $(s, d)$ translates via a **Segment Table** checking $d < \\text{Limit}$ and computing $\\text{PA} = \\text{Base} + d$.\n\n### Key Differences\n\n| Parameter | Paging | Segmentation |\n| :--- | :--- | :--- |\n| **Block Size** | **Fixed-size** pages and frames | **Variable-size** segments |\n| **User Visibility** | **Invisible** to the programmer (hardware/OS division) | **Visible** to the programmer/compiler |\n| **Fragmentation** | Suffers **internal fragmentation** (last page); no external fragmentation | Suffers **external fragmentation**; no internal fragmentation |\n| **Mapping Table** | **Page Table** stores frame numbers | **Segment Table** stores `(Base Address, Limit)` pairs |\n| **Protection & Sharing** | Harder to map logical modules cleanly | Easy to assign per-segment permissions (Read/Write/Execute) |\n\n**Final Answer:** Paging uses fixed-size pages/frames (transparent to users, causes internal fragmentation), whereas segmentation uses variable-size logical segments (programmer-visible, causes external fragmentation).",
+      "commonMistakes": "Do not swap internal and external fragmentation: paging eliminates external fragmentation but leaves internal fragmentation; segmentation eliminates internal fragmentation but suffers external fragmentation."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Input/Output Subsystem & Peripherals",
+      "topic": "Keyboard Interface & VDU",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the function of a keyboard interface? Explain the function of a video display unit (VDU).",
+      "solutionMarkdown": "### 1. Function of a Keyboard Interface\nThe **keyboard interface** bridges the physical key switches and the CPU/system bus:\n- **Matrix Scanning:** Periodically scans row and column lines of the key matrix to identify pressed/released keys.\n- **Debouncing & Encoding:** Filters mechanical contact bounce and converts key positions into **make/break scan codes** (or ASCII/USB HID reports).\n- **Buffering & CPU Notification:** Stores keystrokes in an input buffer register and notifies the CPU via a hardware **interrupt (IRQ)** or status flag.\n\n### 2. Function of a Video Display Unit (VDU)\nThe **Video Display Unit (VDU)** converts digital character/pixel data from memory into human-readable visual output:\n- **Video Memory & Display Controller:** Reads character codes or pixel bitmaps from the **frame buffer (VRAM)**.\n- **Character/Pixel Generation & Timing:** Translates codes into pixel intensity/RGB signals using a character generator ROM or DAC and generates **horizontal/vertical synchronization** pulses.\n- **Screen Rendering:** Continuously refreshes the monitor (CRT electron beam or LCD/LED pixel matrix) at a steady refresh rate (e.g., $60\\text{ Hz}$) to display flicker-free text and graphics.\n\n**Final Answer:** The keyboard interface scans key matrices, debounces switches, encodes scan codes, and interrupts the CPU, while the VDU reads VRAM through a display controller to generate synchronized video signals that continuously refresh text and graphics on screen.",
+      "commonMistakes": "Remember that a keyboard interface does not directly write to the monitor; the CPU/OS reads the keyboard buffer and updates display memory (VRAM) for the VDU."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Computer System Structure & Function",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the basic structure and function of a computer system with a neat diagram.",
+      "solutionMarkdown": "A computer system is organized as an interconnected collection of hardware modules that collaborate to process, store, move, and control data.\n\n### Basic Structure (Top-Level Block Diagram)\n```text\n+-------------------------------------------------------------------+\n|                        COMPUTER SYSTEM                            |\n|  +-----------------------------+      +------------------------+  |\n|  |   Central Processing Unit   |      |      Main Memory       |  |\n|  |  +-----------+ +---------+  |      | (Instructions & Data)  |  |\n|  |  |  Control  | |   ALU   |  |      +------------------------+  |\n|  |  |   Unit    | +---------+  |                  ^               |\n|  |  +-----------+              |                  |               |\n|  |  +-----------------------+  |                  v               |\n|  |  |       Registers       |  |<======= System Bus ============> |\n|  |  +-----------------------+  |     (Data, Address, Control)     |\n|  +-----------------------------+                  ^               |\n|                                                   |               |\n|                                                   v               |\n|                                       +------------------------+  |\n|                                       |    I/O Subsystem       |  |\n|                                       | (Keyboard, VDU, Disk)  |  |\n|                                       +------------------------+  |\n+-------------------------------------------------------------------+\n```\n\n### Structural Components\n1. **Central Processing Unit (CPU):** Controls overall operation and performs data processing. Contains:\n   - **Control Unit (CU):** Fetches instructions, decodes opcodes, and generates timing/control signals.\n   - **Arithmetic and Logic Unit (ALU):** Performs arithmetic ($+, -, \\times, \\div$) and bitwise/logical operations.\n   - **Registers:** Ultra-fast internal storage (`PC`, `IR`, `MAR`, `MBR`, general-purpose registers).\n2. **Main Memory:** Stores active program instructions and working data in addressable locations.\n3. **Input/Output (I/O) Modules:** Transfer data between the computer and external peripheral devices.\n4. **System Interconnection (System Bus):** Communication pathways (**Data Bus**, **Address Bus**, **Control Bus**) linking CPU, memory, and I/O.\n\n### Four Basic Functions of a Computer\n1. **Data Processing:** Transforming raw data into results via arithmetic and logical operations inside the ALU.\n2. **Data Storage:** Retaining data both **short-term** (registers/RAM during execution) and **long-term** (SSD/HDD for persistence).\n3. **Data Movement:** Transferring data between peripherals and the computer (**I/O**) or over networks (**data communications**).\n4. **Control:** Directing the sequence of operations across CPU, memory, and I/O via control signals generated by the Control Unit.\n\n**Final Answer:** A computer's **structure** comprises the CPU (CU, ALU, Registers), Main Memory, I/O Modules, and System Bus, which collectively execute four core **functions**: data processing, data storage, data movement, and control.",
+      "commonMistakes": "Do not omit the distinction between Structure (physical components and their interconnection) and Function (the four operations: processing, storage, movement, control)."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Microprocessors & Addressing Modes",
+      "topic": "Addressing Modes",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define Addressing Mode. What is : a) immediate addressing, b) direct addressing, c) indirect addressing, d) register addressing, e) register indirect addressing, f) displacement addressing, g) relative addressing, h) base-register addressing, i) indexed addressing, j) stack addressing mode.",
+      "solutionMarkdown": "An **Addressing Mode** specifies the rule or mechanism by which the CPU interprets an instruction's operand field to determine the **Effective Address ($\\text{EA}$)** or actual value of an operand.\n\nLet $A$ = address/displacement field in the instruction, $R$ = register identifier, $(\\cdot)$ = contents of a register or memory location.\n\n| Mode | Effective Address / Value | Explanation & Example |\n| :--- | :--- | :--- |\n| **a) Immediate** | $\\text{Operand} = A$ | The constant operand itself is embedded in the instruction; no memory fetch for data. Ex: `MOV AX, #25` |\n| **b) Direct (Absolute)** | $\\text{EA} = A$ | The instruction contains the exact memory address of the operand (1 memory reference). Ex: `LOAD R1, [2000H]` |\n| **c) Indirect** | $\\text{EA} = (A)$ | Address field $A$ points to a memory word holding the actual $\\text{EA}$ (2 memory references; supports pointers). Ex: `LOAD R1, @(2000H)` |\n| **d) Register** | $\\text{EA} = R$ | The operand resides directly inside CPU register $R$; fastest access, short instruction bits. Ex: `ADD R1, R2` |\n| **e) Register Indirect** | $\\text{EA} = (R)$ | Register $R$ holds the memory address of the operand (1 memory reference, fewer address bits than direct). Ex: `MOV AL, [BX]` |\n| **f) Displacement** | $\\text{EA} = A + (R)$ | Combines a signed/unsigned offset $A$ with register $(R)$; serves as the general model for relative, base, and indexed modes. Ex: `MOV AX, 8[BX]` |\n| **g) Relative (PC-Relative)** | $\\text{EA} = A + (\\text{PC})$ | Uses the Program Counter (`PC`) as the register plus signed offset $A$; enables position-independent branches. Ex: `JMP +12` |\n| **h) Base-Register** | $\\text{EA} = A + (B)$ | Base register $B$ holds the starting address of a memory segment/struct and $A$ is a small displacement; used for relocation and struct fields. Ex: `MOV AX, [BP + 4]` |\n| **i) Indexed** | $\\text{EA} = A + (I)$ | Address field $A$ specifies the array base address and index register $I$ holds the element offset; ideal for iterating arrays. Ex: `MOV AX, ARR[SI]` |\n| **j) Stack** | $\\text{EA} = (\\text{SP})$ (Top of Stack) | Operands are implicitly popped from/pushed onto the stack pointed to by `SP` (zero-address instructions). Ex: `ADD` (pops 2 operands, pushes sum) |\n\n**Final Answer:** Addressing modes define how instructions locate operands—from zero-memory **immediate/register/stack** modes, to single-reference **direct/register-indirect** modes, double-reference **indirect** mode, and offset-based **displacement** modes (**relative**, **base-register**, and **indexed**).",
+      "commonMistakes": "Do not confuse Indirect addressing (pointer lives in memory, requiring two memory accesses) with Register Indirect addressing (pointer lives in a CPU register, requiring only one memory access)."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Control Unit & Micro-Operations",
+      "topic": "Micro-Operations & Categories",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define Micro operations. Explain various categories",
+      "solutionMarkdown": "A **Micro-operation** is an elementary operation performed in **one clock cycle** on data stored in CPU registers. Complex machine instructions (like `ADD` or `LOAD`) are executed as a sequence of micro-operations described using **Register Transfer Language (RTL)**.\n\n### Categories of Micro-Operations\n\n#### 1. Register Transfer Micro-Operations\nTransfer binary data unchanged from one register to another without altering content.\n- **RTL Example:** $R2 \\leftarrow R1$ (copies contents of $R1$ into $R2$); $\\text{MAR} \\leftarrow \\text{PC}$ (during instruction fetch).\n\n#### 2. Arithmetic Micro-Operations\nPerform basic numerical operations on signed/unsigned integers stored in registers:\n- **Addition:** $R3 \\leftarrow R1 + R2$\n- **Subtraction (via 2's complement):** $R3 \\leftarrow R1 + \\overline{R2} + 1$\n- **Increment / Decrement:** $R1 \\leftarrow R1 + 1$, $R1 \\leftarrow R1 - 1$\n- **Negation (2's complement):** $R2 \\leftarrow \\overline{R2} + 1$\n\n#### 3. Logic Micro-Operations\nPerform bit-by-bit (bitwise) Boolean operations on register contents, treating each bit as an independent binary variable:\n- **Bitwise AND (masking/clearing bits):** $R1 \\leftarrow R1 \\land R2$\n- **Bitwise OR (selective set):** $R1 \\leftarrow R1 \\lor R2$\n- **Bitwise XOR (selective complement/comparison):** $R1 \\leftarrow R1 \\oplus R2$\n- **1's Complement:** $R1 \\leftarrow \\overline{R1}$\n\n#### 4. Shift Micro-Operations\nMove bits left or right within a register for serial transfer, multiplication/division by powers of 2, or bit extraction:\n- **Logical Shift ($\\text{shl}, \\text{shr}$):** Inserts $0$ into the vacated end bit ($R \\leftarrow \\text{shl } R$).\n- **Arithmetic Shift ($\\text{ashl}, \\text{ashr}$):** Preserves the sign bit (MSB) during right shift for signed numbers ($\\div 2$).\n- **Circular / Rotate Shift ($\\text{cil}, \\text{cir}$):** Feeds the shifted-out bit back into the opposite end without losing data.\n\n**Final Answer:** Micro-operations are single-cycle register-level operations grouped into four categories: **Register Transfer**, **Arithmetic**, **Logic**, and **Shift** micro-operations.",
+      "commonMistakes": "Do not treat multiplication and division as single-cycle micro-operations in basic RTL—they are implemented as sequences of add/subtract and shift micro-operations."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Memory Hierarchy, Cache & Virtual Memory",
+      "topic": "Memory Hierarchy & Performance",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the memory hierarchy with a neat diagram. Discuss how it improves system performance.",
+      "solutionMarkdown": "The **Memory Hierarchy** organizes storage technologies in a multi-level pyramid balancing **access speed**, **capacity**, and **cost per bit**.\n\n### Memory Hierarchy Diagram\n```text\n                 /\\                 Faster Access\n                /  \\                Smaller Capacity\n               /Regs\\               Higher Cost/Bit\n              /------\\                    ^\n             / L1/L2  \\                   |\n            /  Cache   \\                  |\n           /------------\\                 |\n          / Main Memory  \\                |\n         /     (DRAM)     \\               v\n        /------------------\\        Slower Access\n       / Secondary Storage  \\       Larger Capacity\n      /     (SSD / HDD)      \\      Lower Cost/Bit\n     /------------------------\\\n    /  Tertiary / Offline Tape \\\n   /____________________________\\\n```\n\n### Levels of the Hierarchy\n1. **CPU Registers:** Built inside the CPU (flip-flops); $<1\\text{ ns}$ access, a few hundred bytes.\n2. **Cache Memory (L1, L2, L3 - SRAM):** Ultra-fast volatile memory ($1\\text{–}10\\text{ ns}$) buffering active instructions/data.\n3. **Main Memory (DRAM):** Primary working store ($50\\text{–}100\\text{ ns}$), several GBs.\n4. **Secondary Storage (NVMe SSD / HDD):** Non-volatile storage ($\\mu\\text{s}$ to $\\text{ms}$), TBs of capacity.\n5. **Tertiary / Offline Storage:** Magnetic tapes, optical disks, cloud archive for backups.\n\n### How It Improves System Performance\n- **Exploits Locality of Reference:** Programs exhibit **Temporal Locality** (recently accessed items are reused soon, e.g., loop counters) and **Spatial Locality** (nearby addresses are accessed together, e.g., array elements and sequential instructions).\n- **Minimizes Average Memory Access Time (AMAT):**\n  $$\\text{AMAT} = T_{\\text{hit}} + (1 - h) \\cdot T_{\\text{miss}}$$\n  With a high cache hit ratio $h$ (typically $90\\%\\text{–}99\\%$), most CPU requests are satisfied at SRAM speed rather than stalling for slow DRAM.\n- **Cost-Performance Optimization:** Provides the illusion of a huge memory running nearly as fast as cache/registers while keeping overall hardware cost low.\n\n**Final Answer:** The memory hierarchy pairs small, fast upper levels (Registers, SRAM Cache) with large, inexpensive lower levels (DRAM, SSD/HDD); by exploiting temporal and spatial locality, it achieves high hit ratios and reduces Average Memory Access Time toward cache speeds.",
+      "commonMistakes": "Remember to explain BOTH Temporal and Spatial Locality of Reference when discussing why the hierarchy actually improves performance."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Input/Output Subsystem & Peripherals",
+      "topic": "Keyboard & Video Display Mechanisms",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the working mechanisms of keyboard and video display.",
+      "solutionMarkdown": "### 1. Working Mechanism of a Keyboard\n```text\nKey Matrix (Rows x Cols) -> Scanner & Debouncer -> Scan Code Encoder -> Buffer/Controller -> Interrupt (IRQ) -> CPU\n```\n1. **Key Matrix Grid:** Keys are arranged in a grid of intersecting **row** and **column** wires (or capacitive pads) rather than separate wires per key.\n2. **Scanning:** An internal microcontroller drives one row line active at a time and reads the column lines; a closed switch (or capacitance change) identifies the $(row, col)$ coordinate.\n3. **Debouncing:** Because mechanical contacts bounce for $5\\text{–}20\\text{ ms}$, firmware/hardware waits for a stable signal so one press is not counted multiple times.\n4. **Scan Code & Host Transfer:** The controller generates a **Make code** (key pressed) and **Break code** (key released), places it in a FIFO buffer, and sends it to the host interface (PS/2 or USB HID), raising an interrupt so the OS maps the scan code to a character/action.\n\n### 2. Working Mechanism of a Video Display Unit (VDU)\n```text\nCPU -> Frame Buffer (VRAM) -> Display Controller / DAC -> H-Sync / V-Sync + RGB Signals -> CRT / LCD Panel\n```\n1. **Frame Buffer (VRAM):** Stores the digital image as character codes (text mode) or RGB pixel values (graphics mode).\n2. **Display Controller & Timing:** Continuously reads VRAM row-by-row (**raster scan**) and generates **Horizontal Sync (HSYNC)** and **Vertical Sync (VSYNC)** signals to align lines and frames.\n3. **Display Technologies:**\n   - **CRT (Cathode Ray Tube):** An electron gun fires a beam steered horizontally and vertically by magnetic deflection coils across a phosphor-coated screen; beam intensity modulates pixel brightness.\n   - **LCD / LED Active-Matrix (TFT):** A uniform LED backlight passes through polarizers and liquid-crystal cells driven by thin-film transistors at row/column addresses; each sub-pixel (R, G, B) rotates light polarization proportionally to voltage to form color images.\n\n**Final Answer:** Keyboards operate via row-column matrix scanning, debouncing, scan-code encoding, and interrupt-driven host transfer, while video displays continuously raster-scan a VRAM frame buffer through a display controller to modulate CRT electron beams or TFT-LCD sub-pixel matrices.",
+      "commonMistakes": "Do not forget contact debouncing in keyboards or the role of VRAM (frame buffer) and HSYNC/VSYNC refresh timing in video displays."
+    }
+  ]
+}

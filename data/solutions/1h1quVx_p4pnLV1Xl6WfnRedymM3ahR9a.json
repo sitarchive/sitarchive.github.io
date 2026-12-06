@@ -1,0 +1,125 @@
+{
+  "driveId": "1h1quVx_p4pnLV1Xl6WfnRedymM3ahR9a",
+  "clusterId": "physics-for-computer-engineers_c6",
+  "subjectSlug": "physics-for-computer-engineers",
+  "subjectTitle": "Physics for Computer Engineers",
+  "courseTitle": "Physics for Computer Engineers",
+  "courseCode": "TE7684",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2024-10-15",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Non-programmable calculators are allowed.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1a",
+      "part": "Main",
+      "marks": 2.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Quantum Mechanics",
+      "topic": "Particle in 1D Box",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write down the Schrodinger's equation and using it derive the expression for wavefunction of a particle of mass $m$.",
+      "solutionMarkdown": "### 1. Time-Independent Schrödinger Equation\nFor a particle of mass $m$ with total energy $E$ in a 1D potential $V(x)$, the time-independent Schrödinger equation is:\n$$-\\frac{\\hbar^2}{2m}\\frac{d^2\\psi(x)}{dx^2} + V(x)\\psi(x) = E\\psi(x) \\quad \\text{or} \\quad \\frac{d^2\\psi}{dx^2} + \\frac{2m}{\\hbar^2}(E - V(x))\\psi = 0.$$\n\n### 2. Derivation of the Wave Function (Particle in a 1D Infinite Potential Well of Width $L$)\nConsider a particle of mass $m$ trapped inside a 1D box of width $L$ ($V(x) = 0$ for $0 < x < L$, and $V(x) = \\infty$ for $x \\le 0$ or $x \\ge L$). Inside the box, $V = 0$:\n$$\\frac{d^2\\psi}{dx^2} + k^2\\psi = 0, \\qquad k^2 = \\frac{2mE}{\\hbar^2}.$$\nThe general solution is:\n$$\\psi(x) = A\\sin(kx) + B\\cos(kx).$$\n\nApplying the boundary conditions:\n1. **At $x = 0$:** $\\psi(0) = 0 \\implies B = 0 \\implies \\psi(x) = A\\sin(kx)$.\n2. **At $x = L$:** $\\psi(L) = 0 \\implies A\\sin(kL) = 0 \\implies kL = n\\pi \\implies k = \\frac{n\\pi}{L}$ ($n = 1, 2, 3, \\dots$).\n\nNormalizing over $[0, L]$:\n$$\\int_0^L |\\psi_n(x)|^2 \\, dx = A^2 \\int_0^L \\sin^2\\left(\\frac{n\\pi x}{L}\\right) dx = A^2 \\left(\\frac{L}{2}\\right) = 1 \\implies A = \\sqrt{\\frac{2}{L}}.$$\n\nThus, the normalized wave function is:\n$$\\psi_n(x) = \\sqrt{\\frac{2}{L}}\\sin\\left(\\frac{n\\pi x}{L}\\right), \\qquad 0 < x < L \\quad (\\text{and } \\psi_n = 0 \\text{ outside}).$$\n\n*(Note: For an unbound free particle where $V(x) = 0$ everywhere with no walls, the general spatial solution is the plane wave $\\psi(x) = A e^{ikx} + B e^{-ikx}$ with $k = \\sqrt{2mE}/\\hbar$.)*\n\n**Final Answer:** From $\\frac{d^2\\psi}{dx^2} + \\frac{2m}{\\hbar^2}(E - V)\\psi = 0$, applying infinite-wall boundary conditions on $[0, L]$ and normalizing gives $\\psi_n(x) = \\sqrt{\\frac{2}{L}}\\sin\\left(\\frac{n\\pi x}{L}\\right)$ for $n = 1, 2, 3, \\dots$",
+      "commonMistakes": "Because the question leaves the box width implicit, explicitly define the standard infinite 1D well $[0, L]$ before applying $\\psi(0) = \\psi(L) = 0$ and normalizing $A = \\sqrt{2/L}$."
+    },
+    {
+      "qNo": "Q.1b",
+      "part": "Main",
+      "marks": 2.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Band Theory & Electron Physics",
+      "topic": "Energy Band Formation & Classification",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Describe the formation of bands in a Carbon atom. Hence distinguish between direct and indirect band gap semiconductors.",
+      "solutionMarkdown": "### 1. Formation of Energy Bands in Carbon (Diamond Crystal)\nAn isolated Carbon atom ($Z = 6$) has electronic configuration $1s^2\\,2s^2\\,2p^2$, with $4$ valence electrons sharing $2$ $2s$-states and $6$ $2p$-states ($8$ total outer states per atom).\n\nWhen $N$ Carbon atoms come together to form a diamond-cubic crystal lattice:\n- Inner $1s^2$ electrons remain tightly bound.\n- Outer $2s$ ($2N$ states) and $2p$ ($6N$ states) orbitals overlap and undergo **$sp^3$ hybridization**, merging into $8N$ states and then splitting at equilibrium interatomic spacing $a_0$ into:\n  - A completely **filled Valence Band** ($4N$ states), and\n  - A completely **empty Conduction Band** ($4N$ states),\n  separated by a wide forbidden energy gap ($E_g \\approx 5.5\\text{ eV}$ in diamond).\n\n### 2. Direct vs. Indirect Band Gap Semiconductors\n\n| Feature | Direct Band Gap Semiconductor | Indirect Band Gap Semiconductor |\n| :--- | :--- | :--- |\n| **Alignment in $k$-space** | Conduction Band Minimum (CBM) and Valence Band Maximum (VBM) occur at the **same wave vector $k$** ($\\Delta k = 0$). | CBM and VBM occur at **different wave vectors $k$** ($\\Delta k \\neq 0$). |\n| **Recombination Mechanism** | Direct radiative transition: electron drops vertically and emits a single **photon** ($h\\nu = E_g$). | Requires simultaneous emission/absorption of a **phonon** (lattice vibration) along with a photon to conserve crystal momentum $\\hbar\\mathbf{k}$. |\n| **Optical Efficiency** | Very high optical emission/absorption efficiency. | Low optical efficiency (most energy lost as heat/phonons). |\n| **Examples** | $\\text{GaAs, InP, GaN}$. | $\\text{Si, Ge}$, Diamond ($\\text{C}$). |\n| **Applications** | LEDs, LASER diodes, high-speed optoelectronics. | MOSFETs, CMOS processors, logic/memory ICs. |\n\n**Final Answer:** In Carbon, $N$ atoms merge $2s$ ($2N$) and $2p$ ($6N$) states via $sp^3$ hybridization and split into a filled $4N$ valence band and empty $4N$ conduction band; direct-gap semiconductors have CBM and VBM at the same $k$ ($\\Delta k = 0$, high photonic efficiency), whereas indirect-gap semiconductors have $\\Delta k \\neq 0$ and require a phonon for transitions.",
+      "commonMistakes": "Do not confuse direct vs. indirect band gap with the *size* of $E_g$: the distinction is strictly whether the CBM and VBM align at the **same $k$-value** in the $E$-$k$ diagram."
+    },
+    {
+      "qNo": "Q.2a",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Quantum Mechanics",
+      "topic": "Time-Dependent Schrödinger Equation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "State the Schrodinger's time-dependent equation for any wavefunction $\\psi$.",
+      "solutionMarkdown": "For a particle of mass $m$ moving in a potential $V(\\mathbf{r}, t)$, Schrödinger's time-dependent wave equation for any wave function $\\psi$ is:\n\n- **In 1D:**\n  $$i\\hbar \\frac{\\partial \\psi(x, t)}{\\partial t} = -\\frac{\\hbar^2}{2m} \\frac{\\partial^2 \\psi(x, t)}{\\partial x^2} + V(x, t)\\psi(x, t)$$\n- **In 3D (general operator form $\\hat{H}\\psi = i\\hbar\\frac{\\partial \\psi}{\\partial t}$):**\n  $$i\\hbar \\frac{\\partial \\psi(\\mathbf{r}, t)}{\\partial t} = \\left[-\\frac{\\hbar^2}{2m}\\nabla^2 + V(\\mathbf{r}, t)\\right]\\psi(\\mathbf{r}, t)$$\nwhere $\\hbar = \\frac{h}{2\\pi}$.\n\n**Final Answer:** $i\\hbar \\frac{\\partial \\psi(\\mathbf{r}, t)}{\\partial t} = \\left[-\\frac{\\hbar^2}{2m}\\nabla^2 + V(\\mathbf{r}, t)\\right]\\psi(\\mathbf{r}, t)$.",
+      "commonMistakes": "Do not state the time-*independent* equation ($\\hat{H}\\psi = E\\psi$) when time-*dependent* is asked."
+    },
+    {
+      "qNo": "Q.2b",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": null,
+      "unit": "Unit 2: Band Theory & Electron Physics",
+      "topic": "Effective Mass & E-k Curvature",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the importance of effective mass?",
+      "solutionMarkdown": "The **effective mass** ($m^* = \\frac{\\hbar^2}{d^2E/dk^2}$) accounts for all internal periodic forces exerted by the crystal lattice on a charge carrier, allowing us to apply Newton's second law ($F_{\\text{ext}} = m^* a$) using only external forces.\n\n### Key Importance\n1. **Determines Carrier Mobility & Device Speed:** Mobility $\\mu = \\frac{e\\tau}{m^*}$ is inversely proportional to $m^*$; materials with smaller $m^*$ (like GaAs or strained Si) achieve faster carrier transport and higher transistor switching speeds.\n2. **Explains Hole Conduction:** Near the top of the valence band where $E$-$k$ curvature is negative ($m^* < 0$), an empty electron state behaves naturally as a positively charged **hole** with positive effective mass $m_h^* > 0$.\n3. **Governs Density of States & Carrier Concentrations:** Effective density of states $N_c, N_v \\propto (m^*)^{3/2}$ directly shapes semiconductor electrical behavior.\n\n**Final Answer:** Effective mass $m^* = \\frac{\\hbar^2}{d^2E/dk^2}$ simplifies crystal electron dynamics to $F_{\\text{ext}} = m^*a$, governs carrier mobility ($\\mu = e\\tau/m^*$) and transistor speed, and explains hole conduction near the valence band top.",
+      "commonMistakes": "Note clearly that $m^*$ is **not** a change in the electron's true rest mass; it is a parameter capturing the lattice interaction via band curvature."
+    },
+    {
+      "qNo": "Q.2c",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Quantum Mechanics",
+      "topic": "Wavefunction Probability Calculation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "The normalized wave function for certain particle is given as $\\psi = \\sqrt{\\frac{3}{\\pi}}\\cos x$ for $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$. Calculate the probability of finding the particle between $0 < x < \\frac{\\pi}{4}$.",
+      "solutionMarkdown": "### Step 1: Probability Integral Using Given Wave Function\nThe probability $P(a < x < b)$ of finding a particle in $[a, b]$ is given by:\n$$P\\left(0 < x < \\frac{\\pi}{4}\\right) = \\int_0^{\\pi/4} |\\psi(x)|^2 \\, dx.$$\n\nSubstituting the wave function printed on the question paper, $\\psi(x) = \\sqrt{\\frac{3}{\\pi}}\\cos x$:\n$$P = \\int_0^{\\pi/4} \\frac{3}{\\pi} \\cos^2 x \\, dx = \\frac{3}{\\pi} \\int_0^{\\pi/4} \\frac{1 + \\cos(2x)}{2} \\, dx.$$\n\n### Step 2: Evaluate the Definite Integral\n$$P = \\frac{3}{2\\pi} \\left[ x + \\frac{\\sin(2x)}{2} \\right]_0^{\\pi/4} = \\frac{3}{2\\pi} \\left( \\frac{\\pi}{4} + \\frac{\\sin(\\pi/2)}{2} - 0 \\right) = \\frac{3}{2\\pi}\\left(\\frac{\\pi}{4} + \\frac{1}{2}\\right)$$\n$$P = \\frac{3}{8} + \\frac{3}{4\\pi} \\approx 0.375 + 0.2387 = 0.6137 \\quad (61.37\\%).$$\n\n### Verification Note on Normalization\nOver the full domain $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, $\\int_{-\\pi/2}^{\\pi/2} \\frac{3}{\\pi}\\cos^2 x\\,dx = \\frac{3}{\\pi}\\cdot\\frac{\\pi}{2} = \\frac{3}{2} \\neq 1$. Thus, the printed prefactor $\\sqrt{\\frac{3}{\\pi}}$ is likely a paper misprint for the truly normalized constant $\\sqrt{\\frac{2}{\\pi}}$. If normalized properly ($\\psi = \\sqrt{\\frac{2}{\\pi}}\\cos x$, or dividing by $\\frac{3}{2}$):\n$$P_{\\text{norm}} = \\frac{2}{\\pi}\\left(\\frac{\\pi}{8} + \\frac{1}{4}\\right) = \\frac{1}{4} + \\frac{1}{2\\pi} \\approx 0.4092 \\quad (40.92\\%).$$\n\n**Final Answer:** Evaluating directly with the given $\\psi = \\sqrt{\\frac{3}{\\pi}}\\cos x$ gives **$P = \\frac{3}{8} + \\frac{3}{4\\pi} \\approx 0.6137$** ($61.37\\%$); if corrected for proper unit normalization ($\\sqrt{\\frac{2}{\\pi}}\\cos x$), **$P = \\frac{1}{4} + \\frac{1}{2\\pi} \\approx 0.4092$** ($40.92\\%$).",
+      "commonMistakes": "Use the identity $\\cos^2 x = \\frac{1 + \\cos(2x)}{2}$ rather than integrating $\\cos x$ instead of $|\\psi|^2 = \\cos^2 x$, and always verify whether the printed coefficient satisfies $\\int |\\psi|^2 dx = 1$."
+    },
+    {
+      "qNo": "Q.2d",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 2: Band Theory & Electron Physics",
+      "topic": "Fermi Surface & Fermi Level",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define Fermi level.",
+      "solutionMarkdown": "The **Fermi level ($E_F$)** is defined in two equivalent ways:\n1. **At absolute zero ($T = 0\\text{ K}$):** It is the **highest occupied energy level** filled by electrons in a solid (all states below $E_F$ are completely filled, and all states above $E_F$ are empty).\n2. **At finite temperature ($T > 0\\text{ K}$):** From the Fermi–Dirac distribution $f(E) = \\frac{1}{e^{(E - E_F)/(k_B T)} + 1}$, it is the **energy level at which the probability of occupation by an electron is exactly $50\\%$ ($0.5$)**.\n\n**Final Answer:** The Fermi level ($E_F$) is the highest occupied electron energy state at $T = 0\\text{ K}$, or equivalently the energy level with $50\\%$ occupation probability ($f(E_F) = 0.5$) for any $T > 0\\text{ K}$.",
+      "commonMistakes": "Give both the $T = 0\\text{ K}$ definition (highest occupied state) and the $T > 0\\text{ K}$ statistical definition ($f(E_F) = 0.5$) so the definition holds at all temperatures."
+    },
+    {
+      "qNo": "Q.2e",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Band Theory & Electron Physics",
+      "topic": "Effective Mass & E-k Curvature",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Semiconductor X has higher curvature in $E$-$k$ diagram as compared with semiconductor Y. Which one is preferable for superior transport applications?",
+      "solutionMarkdown": "Effective mass $m^*$ is inversely proportional to the curvature $\\frac{d^2 E}{dk^2}$ of the $E$-$k$ dispersion curve:\n$$m^* = \\frac{\\hbar^2}{\\left(\\dfrac{d^2 E}{dk^2}\\right)}.$$\nAnd carrier mobility $\\mu$ is inversely proportional to effective mass:\n$$\\mu = \\frac{e\\tau}{m^*}.$$\n\nSince **Semiconductor X** has **higher curvature** ($\\frac{d^2 E}{dk^2}$ is larger), it has a **smaller effective mass** ($m_X^* < m_Y^*$), resulting in **higher carrier mobility** ($\\mu_X > \\mu_Y$), faster drift velocity ($v_d = \\mu\\mathcal{E}$), and faster switching performance.\n\n**Final Answer:** **Semiconductor X** is preferable for superior transport applications because higher $E$-$k$ curvature gives a smaller effective mass $m^*$ and consequently higher carrier mobility $\\mu = e\\tau/m^*$.",
+      "commonMistakes": "Do not confuse curvature with effective mass directly: **higher** curvature means **smaller** effective mass $m^*$, which gives **higher** mobility $\\mu$."
+    }
+  ]
+}

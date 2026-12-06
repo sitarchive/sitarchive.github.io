@@ -1,0 +1,172 @@
+{
+  "driveId": "1yYswsWRRebWHTJX4DhoRDj-P2MUE5vLq",
+  "clusterId": "communication-skills_c6",
+  "subjectSlug": "communication-skills",
+  "subjectTitle": "Communication Skills",
+  "courseTitle": "Communication Skills (June 2026)",
+  "courseCode": "0707240104",
+  "examType": "Backlog",
+  "examDate": "2026-06-15",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. (5 X 1 = 5)",
+      "totalMarks": 5
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory. (5 X 5 = 25)",
+      "totalMarks": 25
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Effective & Active Listening",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Hearing and listening have exactly the same meaning. (True / False)",
+      "solutionMarkdown": "**Hearing** is an involuntary, passive physiological process of perceiving sound waves through the ear, whereas **listening** is an active, voluntary mental process requiring attention, interpretation, and understanding.\n\n**Final Answer:** False",
+      "commonMistakes": "Never treat hearing and listening as synonyms; listening adds conscious cognitive attention and decoding."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Body Language & Non-Verbal Cues",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Conveying messages through body language, gestures, facial expressions, tone of voice, posture, and eye contact is called _______",
+      "solutionMarkdown": "Communicating meaning through physical cues, kinesics (gestures, facial expressions, posture, eye contact), and paralanguage (tone of voice) without spoken or written words is called **Non-verbal communication**.\n\n**Final Answer:** Non-verbal communication",
+      "commonMistakes": "Note that tone of voice (paralanguage) combined with body language falls under Non-verbal communication, not verbal communication."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Types of Communication",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Communication between two or more people is ___\na) Intra-personal communication\nb) interpersonal communication",
+      "solutionMarkdown": "- **Intra-personal:** Communication *within* one's own mind (prefix *intra-* = inside).\n- **Interpersonal:** Communication *between* two or more people (prefix *inter-* = between).\n\n**Final Answer:** b) interpersonal communication",
+      "commonMistakes": "Remember the prefix rule: 'intra-' means within one person, while 'inter-' means between two or more people."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Effective & Active Listening",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Which of the following situations best illustrates biased listening?\nA. Listening carefully to understand all viewpoints before responding\nB. Ignoring a speaker's ideas because of personal prejudice against them\nC. Taking notes while listening to a lecture",
+      "solutionMarkdown": "**Biased (prejudiced) listening** occurs when a listener filters, discounts, or rejects a speaker's message due to stereotypes, personal dislikes, or preconceived opinions rather than evaluating the content objectively.\n\n- **A** illustrates *empathetic/active listening*.\n- **B** illustrates *biased listening*.\n- **C** illustrates *attentive/academic listening*.\n\n**Final Answer:** B. Ignoring a speaker's ideas because of personal prejudice against them",
+      "commonMistakes": "Look for personal prejudice or closed-mindedness as the hallmark of biased listening."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "Phonetic Transcription & IPA",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Transcribe the following words phonetically, without making spelling errors : a) /ˈɪŋɡlɪʃ/  b) /ˌendʒɪˈnɪərɪŋ/",
+      "solutionMarkdown": "Decode each IPA transcription into its exact correctly spelled English word:\n\n- **a) `/ˈɪŋɡlɪʃ/` → English** (`ˈɪŋ` = Eng-, `ɡlɪʃ` = -lish; note capital **E**).\n- **b) `/ˌendʒɪˈnɪərɪŋ/` → engineering** (`ˌen` = en-, `dʒɪ` = -gi-, `ˈnɪə` = -neer-, `rɪŋ` = -ing; watch the double **ee**).\n\n**Final Answer:** a) English, b) engineering",
+      "commonMistakes": "Capitalize proper language names like 'English' and double-check double vowels like 'ee' in 'engineering'."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Barriers to Communication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Elaborate on the barriers of communications.",
+      "solutionMarkdown": "### Definition\n**Communication barriers** are obstacles at any stage of the communication cycle (encoding, transmission, decoding, or feedback) that distort intended meaning or halt effective exchange.\n\n### Classification & Elaboration of Barriers\n| Barrier Type | Core Cause | Example | Remedy |\n| :--- | :--- | :--- | :--- |\n| **1. Physical / Environmental** | Noise, poor acoustics, distance, faulty tech/network | Dropped audio on an online project review | Choose quiet venues, test microphones, summarize key decisions in chat |\n| **2. Semantic / Linguistic** | Ambiguous words, heavy jargon, poor grammar, language gaps | Misinterpreting *\"ASAP\"* or complex legal/code jargon | Use plain, concrete language (7 Cs) and verify terms |\n| **3. Psychological / Emotional** | Stress, prejudice, ego, defensiveness, inattention | Biased listening or ignoring feedback out of anger | Practice emotional regulation and active, open-minded listening |\n| **4. Organizational** | Tall hierarchy, rigid rules, information overload, poor upward channels | Crucial bug warnings delayed across four management levels | Flatten feedback loops and hold concise stand-ups |\n| **5. Cultural** | Differing norms for directness, silence, gestures, or hierarchy | Misreading polite silence as lack of ideas | Cultivate cultural empathy and ask clarifying questions |\n\n**Final Answer:** Communication barriers span Physical, Semantic, Psychological, Organizational, and Cultural categories; elaborating on causes, examples, and remedies ensures complete clarity.",
+      "commonMistakes": "Since the prompt says 'Elaborate', include both definitions/examples and practical ways to overcome each barrier."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "Types of Communication",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Define communication and write the types of communication.",
+      "solutionMarkdown": "### Definition of Communication\n**Communication** (from Latin *communicare*, meaning \"to share\") is the two-way process of exchanging facts, ideas, opinions, and emotions between a sender and receiver using a shared system of symbols to achieve mutual understanding.\n\n### Types of Communication\n1. **Based on Medium:**\n   - **Verbal (Oral):** Spoken exchange using voice and tone (presentations, interviews).\n   - **Written:** Permanent text communication (formal emails, technical documentation).\n   - **Non-Verbal:** Body language, facial expressions, posture, eye contact, and paralanguage.\n   - **Visual:** Charts, flowcharts, infographics, and diagrams.\n2. **Based on Number of Participants:**\n   - **Intrapersonal:** Self-reflection within one's own mind.\n   - **Interpersonal:** Direct exchange between two or a few individuals.\n   - **Group:** Collaborative discussion among team members.\n   - **Mass:** Broadcasting to a large anonymous audience via media.\n3. **Based on Organizational Structure & Flow:**\n   - **Formal vs. Informal (Grapevine):** Official channels vs. social workplace networks.\n   - **Upward, Downward, Horizontal, and Diagonal:** Directional flows across and within hierarchy levels.\n\n**Final Answer:** Communication is the two-way sharing of meaning to build mutual understanding, classified by medium (Verbal, Written, Non-Verbal, Visual), scale (Intrapersonal to Mass), and organizational flow (Formal/Informal; Upward, Downward, Horizontal, Diagonal).",
+      "commonMistakes": "Do not forget to explicitly define 'communication' first before listing its types—the prompt explicitly asks for both."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Group Discussion Strategies",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "List of the strategies of Group Discussion.",
+      "solutionMarkdown": "### Definition\nA **Group Discussion (GD)** is a collaborative, structured evaluation method where 6–12 participants exchange reasoned views on a topic to assess leadership, analytical thinking, teamwork, and communication clarity.\n\n### Key Strategies for Excelling in a Group Discussion\n1. **Strong Initiation (Only When Prepared):**\n   - Open with a crisp definition, quote, or startling statistic to frame the topic—never jump in just to make noise without content.\n2. **Structuring Arguments with Frameworks (PESTEL / Pros-Cons / Facts):**\n   - Organize points logically using evidence, statistics, and real-world examples rather than emotional claims or logical fallacies.\n3. **Active Listening & Referencing Peers:**\n   - Build constructively on previous speakers (*\"Adding to Rahul's economic point, from a technical standpoint...\"*) to show team spirit.\n4. **Polite Interruption & Turn-Taking:**\n   - Wait for a pause or politely interject (*\"Excuse me, may I add a quick data point here?\"*); never shout over others.\n5. **Inclusive Moderation & Encouraging Quiet Members:**\n   - Invite silent teammates into the conversation (*\"Sneha, we haven't heard your view yet\"*), demonstrating mature leadership.\n6. **Positive Body Language & Crisp Summarization:**\n   - Maintain upright posture and inclusive eye contact across the circle, and offer a balanced, unbiased summary at the end if invited.\n\n**Final Answer:** Effective GD strategies combine informed initiation, evidence-backed structured arguments, active peer referencing, polite turn-taking, inclusive leadership, and composed non-verbal presence.",
+      "commonMistakes": "Avoid framing GD as an aggressive debate to 'win' by dominating airtime—evaluators reward collaboration, listening, and structured reasoning."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Formal Email Writing & Etiquette",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write an email to the Electronics Company complaining about a defective piece of gadget you have purchased.",
+      "solutionMarkdown": "### Key Elements of a Formal Complaint Email\n- Clear **Subject** containing Order/Invoice ID and product name\n- Polite yet firm **factual tone** (no abusive or emotional language)\n- **Purchase details** (date, invoice number, model) + clear defect description\n- Specific **resolution requested** (replacement or refund within a reasonable timeframe)\n\n### Model Complaint Email\n```text\nTo: support@novatech-electronics.com\nSubject: Complaint Regarding Defective NovaSound Pro Wireless Headphones (Order #NT-98421)\n\nDear Customer Support Team,\n\nI am writing to report a manufacturing defect in a pair of NovaSound Pro Wireless Headphones (Model: NSP-400) that I purchased through your official online store on 5 June 2026 under Order ID #NT-98421 (Invoice attached).\n\nUpon unboxing and fully charging the unit as instructed in the manual, I encountered the following issues:\n1. The left earcup produces no audio output despite successful Bluetooth pairing across multiple devices.\n2. The battery indicator drops from 100% to 15% within 20 minutes of playback.\n\nSince the product arrived in this faulty condition and is well within the 1-year warranty and 14-day replacement window, I kindly request an immediate replacement with a tested unit or a full refund of INR 4,999 to my original payment method.\n\nPlease arrange for a pickup and confirm the next steps within three business days. You may reach me at +91-98XXXXXXXX or via this email address.\n\nThank you for your prompt attention to this matter.\n\nSincerely,\nKiran Reddy\nHyderabad, Telangana\nContact: +91-98XXXXXXXX\nAttachment: Tax_Invoice_NT98421.pdf\n```\n\n**Final Answer:** A formal complaint email must remain courteous and factual while citing the order number, purchase date, specific defect symptoms, attachment reference, and requested remedy.",
+      "commonMistakes": "Never omit order/invoice identifiers or the exact remedy sought (replacement vs. refund), and keep the tone firm yet professional."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Job Application & Cover Letter",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "You are an Engineering Graduate. Write a job application applying for the post of Executive Engineer.",
+      "solutionMarkdown": "### Structure of a Formal Job Application\n1. **Sender's Address & Date**\n2. **Recipient's Designation & Company Address**\n3. **Subject Line** specifying the post\n4. **Salutation**\n5. **Body (3 Paragraphs):** Opening (post + source) → Qualifications, technical skills & project/internship achievements → Closing & interview request\n6. **Complimentary Close, Signature & Enclosures (Resume/CV)**\n\n### Model Job Application\n```text\nRohan Kulkarni\nH.No. 14-2-88, Madhapur\nHyderabad - 500081\nEmail: rohan.kulkarni@email.com | Phone: +91-98XXXXXXXX\n\n15 June 2026\n\nThe HR Manager\nApex Tech Systems Pvt. Ltd.\nHITEC City, Hyderabad - 500081\n\nSubject: Application for the Post of Executive Engineer\n\nDear Sir/Madam,\n\nWith reference to your recruitment advertisement on LinkedIn dated 10 June 2026, I wish to apply for the position of Executive Engineer at Apex Tech Systems Pvt. Ltd.\n\nI hold a B.Tech degree in Computer Science and Technology from Symbiosis Institute of Technology, Hyderabad, graduating with a CGPA of 8.6/10. During my final year, I completed a six-month engineering internship at GridCore Solutions, where I assisted in deploying automated diagnostic pipelines and reduced system downtime by 18%. My academic foundation in software engineering, system reliability, and cross-functional teamwork equips me to contribute immediately to your operations team.\n\nI have enclosed my detailed Curriculum Vitae for your review. I would welcome the opportunity to discuss how my technical skills and problem-solving approach align with your team's requirements in an interview at your convenience.\n\nThank you for your time and consideration.\n\nYours sincerely,\n(Signature)\nRohan Kulkarni\n\nEnclosure: Curriculum Vitae (Resume)\n```\n\n**Final Answer:** A complete job application follows formal business-letter layout, states the exact post in the subject line, highlights degree and project/internship impact, and cites the enclosed CV.",
+      "commonMistakes": "Do not omit the formal letter headers (sender/receiver address, date, subject) or the Enclosure line mentioning your attached Resume/CV."
+    }
+  ]
+}

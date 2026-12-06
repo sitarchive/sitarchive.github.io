@@ -1,0 +1,97 @@
+{
+  "driveId": "1TwRmYCQvib5fKDOWr-zXu32owDg2fonU",
+  "clusterId": "data-structures_c4",
+  "subjectSlug": "data-structures",
+  "subjectTitle": "Data Structures",
+  "courseTitle": "Data Structures",
+  "courseCode": "0707210304",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-24",
+  "batch": "2025-29",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 12,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Binary Search Trace",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Given the sorted list $A = [5, 15, 25, 35, 45, 55, 65]$, trace the steps of Binary Search to locate the element $45$. List the elements compared during the search.",
+      "solutionMarkdown": "Array $A = [5, 15, 25, 35, 45, 55, 65]$ with indices $0$ through $6$ ($n = 7$), target $= 45$.\n\n| Step | `low` | `high` | `mid = floor((low + high) / 2)` | `A[mid]` | Comparison & Action |\n| :--- | :---: | :---: | :---: | :---: | :--- |\n| 1 | $0$ | $6$ | $3$ | $35$ | $45 > 35 \\implies \\text{low} = 3 + 1 = 4$ |\n| 2 | $4$ | $6$ | $5$ | $55$ | $45 < 55 \\implies \\text{high} = 5 - 1 = 4$ |\n| 3 | $4$ | $4$ | $4$ | $45$ | $45 == 45 \\implies$ **Found at index $4$ (5th element)** |\n\n**Final Answer:** Target **$45$** is found at index **$4$** after $3$ comparisons; the elements compared in order are **`35, 55, 45`**.",
+      "commonMistakes": "Do not forget `mid + 1` and `mid - 1` when narrowing `low` and `high`; keeping `low = mid` risks an infinite loop on 2-element ranges."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Searching & Sorting Algorithms",
+      "topic": "Selection Sort Algorithm & Complexity",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Consider the array $A = [64, 25, 12, 22, 11]$. Apply Selection Sort to arrange the elements in ascending order. Show the array after each pass and mention the time complexity of Selection Sort.",
+      "solutionMarkdown": "Given $A = [64, 25, 12, 22, 11]$ ($n = 5$), Selection Sort performs $n - 1 = 4$ passes:\n\n| Pass | Unsorted Portion | Minimum Element | Swap | Array After Pass |\n| :--- | :--- | :--- | :--- | :--- |\n| **Pass 1 ($i=0$)** | $[64, 25, 12, 22, 11]$ | $11$ (index 4) | $A[0] \\leftrightarrow A[4]$ | $[\\mathbf{11}, 25, 12, 22, 64]$ |\n| **Pass 2 ($i=1$)** | $[25, 12, 22, 64]$ | $12$ (index 2) | $A[1] \\leftrightarrow A[2]$ | $[\\mathbf{11, 12}, 25, 22, 64]$ |\n| **Pass 3 ($i=2$)** | $[25, 22, 64]$ | $22$ (index 3) | $A[2] \\leftrightarrow A[3]$ | $[\\mathbf{11, 12, 22}, 25, 64]$ |\n| **Pass 4 ($i=3$)** | $[25, 64]$ | $25$ (index 3) | No swap ($minIdx = 3$) | $[\\mathbf{11, 12, 22, 25, 64}]$ |\n\n### Time Complexity\n- **Best, Average, and Worst Case:** $\\Theta(n^2)$ (always performs $\\frac{n(n-1)}{2}$ comparisons).\n- **Space Complexity:** $O(1)$ (in-place).\n\n**Final Answer:** The array after passes 1–4 is `[11, 25, 12, 22, 64]`, `[11, 12, 25, 22, 64]`, `[11, 12, 22, 25, 64]`, and **`[11, 12, 22, 25, 64]`**; Selection Sort takes **$\\Theta(n^2)$** time in best, average, and worst cases.",
+      "commonMistakes": "Explicitly state that Best, Average, and Worst time complexities are all $O(n^2)$, rather than claiming $O(n)$ best case."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Stack vs Queue Comparison",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between a Stack and a Queue based on their principle of operation, insertion operation, and deletion operation. Give one real-world application of each.",
+      "solutionMarkdown": "| Criterion | Stack | Queue |\n| :--- | :--- | :--- |\n| **Principle of Operation** | **LIFO** (Last-In, First-Out) | **FIFO** (First-In, First-Out) |\n| **Insertion Operation** | **`push()`** inserts at the **top** end | **`enqueue()`** inserts at the **rear** end |\n| **Deletion Operation** | **`pop()`** deletes from the same **top** end | **`dequeue()`** deletes from the **front** end |\n| **Real-World Application** | Function call stack / Undo-Redo in editors | Printer job spooling / OS CPU ready queue |\n\n**Final Answer:** A **Stack** follows **LIFO** (`push`/`pop` at `top`, e.g., Undo/Redo or call stack), whereas a **Queue** follows **FIFO** (`enqueue` at `rear`, `dequeue` at `front`, e.g., printer spooling or ticket counter).",
+      "commonMistakes": "Address all three requested criteria (principle, insertion, deletion) plus one application for each."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Linear Data Structures & Linked Lists",
+      "topic": "Singly Linked List Operations",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the C code to perform the following operations on a Singly Linked List:\na) Insert a new node at the beginning of the list.\nb) Display all the elements of the list.",
+      "solutionMarkdown": "```c\n#include <stdio.h>\n#include <stdlib.h>\n\nstruct Node {\n    int data;\n    struct Node *next;\n};\n\n// a) Insert a new node at the beginning of the list\nstruct Node* insertAtBeginning(struct Node *head, int value) {\n    struct Node *newNode = (struct Node *)malloc(sizeof(struct Node));\n    if (newNode == NULL) {\n        printf(\"Memory allocation failed\\n\");\n        return head;\n    }\n    newNode->data = value;\n    newNode->next = head;\n    head = newNode;\n    return head;\n}\n\n// b) Display all the elements of the list\nvoid displayList(struct Node *head) {\n    if (head == NULL) {\n        printf(\"List is empty\\n\");\n        return;\n    }\n    struct Node *temp = head;\n    while (temp != NULL) {\n        printf(\"%d -> \", temp->data);\n        temp = temp->next;\n    }\n    printf(\"NULL\\n\");\n}\n```\n\n**Final Answer:** `insertAtBeginning` allocates `newNode`, sets `newNode->next = head`, and returns the updated `head` in $O(1)$ time; `displayList` walks `temp = temp->next` until `NULL` in $O(n)$ time.",
+      "commonMistakes": "If passing `head` by value (`struct Node *head`), always return the new `head` (or pass `struct Node **head`) so the caller sees the updated list head."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Binary Trees, Traversals & BST",
+      "topic": "Binary Tree Traversals",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Consider the following binary tree:\n\n```text\n      50\n     /  \\\n    30   70\n   / \\   / \\\n  20 40 60 80\n```\n\nDetermine the Preorder, and Inorder traversals of the given binary tree. Show the sequence of nodes visited for each traversal.",
+      "solutionMarkdown": "### 1. Preorder Traversal (Root $\\rightarrow$ Left $\\rightarrow$ Right)\n1. Visit root `50`.\n2. Traverse left subtree at `30`: visit `30`, then left `20`, then right `40` $\\rightarrow$ `30, 20, 40`.\n3. Traverse right subtree at `70`: visit `70`, then left `60`, then right `80` $\\rightarrow$ `70, 60, 80`.\n- **Sequence:** `50, 30, 20, 40, 70, 60, 80`\n\n### 2. Inorder Traversal (Left $\\rightarrow$ Root $\\rightarrow$ Right)\n1. Traverse left subtree at `30`: left `20`, root `30`, right `40` $\\rightarrow$ `20, 30, 40`.\n2. Visit root `50`.\n3. Traverse right subtree at `70`: left `60`, root `70`, right `80` $\\rightarrow$ `60, 70, 80`.\n- **Sequence:** `20, 30, 40, 50, 60, 70, 80` *(ascending order, confirming the tree is also a valid BST)*.\n\n**Final Answer:** **Preorder:** `50, 30, 20, 40, 70, 60, 80`; **Inorder:** `20, 30, 40, 50, 60, 70, 80`.",
+      "commonMistakes": "Double-check that Preorder always puts the subtree root first (`50`, `30`, `70`) before its children, while Inorder always places it strictly between its left and right children."
+    }
+  ]
+}

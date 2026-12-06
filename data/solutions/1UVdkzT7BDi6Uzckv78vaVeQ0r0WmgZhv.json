@@ -1,0 +1,172 @@
+{
+  "driveId": "1UVdkzT7BDi6Uzckv78vaVeQ0r0WmgZhv",
+  "clusterId": "chemistry_c4",
+  "subjectSlug": "chemistry",
+  "subjectTitle": "Chemistry",
+  "courseTitle": "Chemistry",
+  "courseCode": "0707250102",
+  "examType": "End-Sem",
+  "examDate": "2025-12-23",
+  "batch": "2025-29",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. Q.1 has an internal choice (OR).",
+      "totalMarks": 18
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": "Q1",
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "EDTA Hardness Titration",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "250 mL of standard hard water (S.H.W) requires 100 mL of EDTA for titration. 100 mL of the sample water requires 50 mL of EDTA solution for titration. After boiling and filtering, the same sample water requires 25 mL of EDTA solution. Calculate the total hardness and temporary hardness of the water sample in ppm (mg/L). (Given: Strength of S.H.W = 50 mg of CaCO3 dissolved in 250 mL distilled water).",
+      "solutionMarkdown": "### Step 1: Strength of Standard Hard Water (S.H.W.)\n$$\\text{Strength of S.H.W.} = \\frac{50\\text{ mg}}{250\\text{ mL}} = 0.2\\text{ mg/mL of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 2: Standardization of EDTA\n$250\\text{ mL}$ of S.H.W. contains $50\\text{ mg}$ of $\\text{CaCO}_3$ eq. and consumes $100\\text{ mL}$ of EDTA:\n$$100\\text{ mL EDTA} \\equiv 50\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\n$$1\\text{ mL EDTA} \\equiv \\frac{50}{100} = 0.5\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 3: Total Hardness\n$100\\text{ mL}$ of unboiled sample water requires $50\\text{ mL}$ of EDTA:\n$$\\text{CaCO}_3\\text{ eq. in }100\\text{ mL} = 50 \\times 0.5 = 25\\text{ mg}$$\n$$\\text{Total Hardness} = \\frac{25\\text{ mg}}{100\\text{ mL}} \\times 1000\\text{ mL/L} = 250\\text{ mg/L} = 250\\text{ ppm}$$\n\n### Step 4: Permanent & Temporary Hardness\n$100\\text{ mL}$ of boiled and filtered sample water requires $25\\text{ mL}$ of EDTA:\n$$\\text{Permanent Hardness} = \\frac{25 \\times 0.5}{100} \\times 1000 = 125\\text{ mg/L} = 125\\text{ ppm}$$\n$$\\text{Temporary Hardness} = \\text{Total Hardness} - \\text{Permanent Hardness} = 250 - 125 = 125\\text{ ppm}$$\n\n**Final Answer:** Total Hardness $= 250\\text{ ppm (mg/L)}$ and Temporary Hardness $= 125\\text{ ppm (mg/L)}$.",
+      "commonMistakes": "Read carefully: this question asks for Total and Temporary hardness (Total minus Permanent), not just Permanent hardness."
+    },
+    {
+      "qNo": "1 (OR)",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": "Q1",
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Zeolite Water Softening",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the Zeolite method of water softening? Explain its working principle, chemical reactions involved along with its regeneration process.",
+      "solutionMarkdown": "### Working Principle\n**Zeolites** (Permutit) are hydrated sodium alumino-silicates with general formula $\\text{Na}_2\\text{O}\\cdot\\text{Al}_2\\text{O}_3\\cdot x\\text{SiO}_2\\cdot y\\text{H}_2\\text{O}$, abbreviated as $\\text{Na}_2\\text{Ze}$. Their porous three-dimensional framework loosely holds $\\text{Na}^+$ ions, which reversibly exchange with hardness-causing $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions as hard water percolates through the zeolite bed.\n\n### Softening Chemical Reactions\n1. **Temporary Hardness Removal:**\n   $$\\text{Ca(HCO}_3)_2 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{CaZe} + 2\\text{NaHCO}_3$$\n   $$\\text{Mg(HCO}_3)_2 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{MgZe} + 2\\text{NaHCO}_3$$\n2. **Permanent Hardness Removal:**\n   $$\\text{CaCl}_2 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{CaZe} + 2\\text{NaCl}$$\n   $$\\text{CaSO}_4 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{CaZe} + \\text{Na}_2\\text{SO}_4$$\n   $$\\text{MgCl}_2 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{MgZe} + 2\\text{NaCl}$$\n   $$\\text{MgSO}_4 + \\text{Na}_2\\text{Ze} \\rightarrow \\text{MgZe} + \\text{Na}_2\\text{SO}_4$$\n\n### Regeneration Process\nWhen the bed becomes exhausted (converted to $\\text{CaZe}$ / $\\text{MgZe}$), water flow is stopped and the bed is flushed with a **$10\\%$ aqueous $\\text{NaCl}$ (brine)** solution to restore $\\text{Na}_2\\text{Ze}$:\n$$\\text{CaZe} + 2\\text{NaCl} \\rightarrow \\text{Na}_2\\text{Ze} + \\text{CaCl}_2\\text{ (washed away)}$$\n$$\\text{MgZe} + 2\\text{NaCl} \\rightarrow \\text{Na}_2\\text{Ze} + \\text{MgCl}_2\\text{ (washed away)}$$\n\n```text\n   Hard Water IN ---> [ Gravel + Zeolite Bed (Na2Ze) ] ---> Soft Water OUT (Na+ salts)\n                      ^ (Regen with 10% NaCl brine) |\n                      +--- CaCl2 / MgCl2 drain <----+\n```\n\n**Final Answer:** The zeolite process swaps $\\text{Ca}^{2+}/\\text{Mg}^{2+}$ for $\\text{Na}^+$ on $\\text{Na}_2\\text{Ze}$ (reducing hardness to $\\sim 10\\text{ ppm}$) and regenerates exhausted $\\text{CaZe}/\\text{MgZe}$ using $10\\%$ brine ($\\text{NaCl}$).",
+      "commonMistakes": "Remember that Zeolite exchanges Ca2+/Mg2+ for Na+ (not H+); thus bicarbonates form NaHCO3 in the effluent and regeneration uses NaCl brine."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Anionic Polymerization of Polypropylene",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write the step-wise synthesis of polypropylene (PP) by anionic addition mechanism. Discuss its properties and application.",
+      "solutionMarkdown": "### Anionic Addition Synthesis of Polypropylene (PP)\nUsing an anionic initiator $\\text{I} = \\text{X}^-$ (e.g., $n$-butyllithium, $\\text{R}^-\\text{Li}^+$) and a protonating terminator $\\text{T} = \\text{H}^+$:\n\n1. **Initiation:**\n   The nucleophile $\\text{X}^-$ attacks the less-substituted methylene carbon of propylene ($\\text{CH}_2=\\text{CH}-\\text{CH}_3$):\n   $$\\text{X}^- + \\text{CH}_2=\\text{CH}(\\text{CH}_3) \\rightarrow \\text{X}-\\text{CH}_2-\\overset{-}{\\text{C}}\\text{H}(\\text{CH}_3)$$\n2. **Propagation:**\n   The carbanion adds to successive propylene molecules in a head-to-tail manner:\n   $$\\text{X}-\\text{CH}_2-\\overset{-}{\\text{C}}\\text{H}(\\text{CH}_3) + n\\,\\text{CH}_2=\\text{CH}(\\text{CH}_3) \\rightarrow \\text{X}-\\big[\\text{CH}_2-\\text{CH}(\\text{CH}_3)\\big]_n-\\text{CH}_2-\\overset{-}{\\text{C}}\\text{H}(\\text{CH}_3)$$\n3. **Termination:**\n   Terminated externally by adding a proton donor ($\\text{H}^+$, e.g., $\\text{CH}_3\\text{OH}$ or $\\text{H}_2\\text{O}$):\n   $$\\text{X}-\\big[\\text{CH}_2-\\text{CH}(\\text{CH}_3)\\big]_n-\\text{CH}_2-\\overset{-}{\\text{C}}\\text{H}(\\text{CH}_3) + \\text{H}^+ \\rightarrow \\text{X}-\\big[\\text{CH}_2-\\text{CH}(\\text{CH}_3)\\big]_n-\\text{CH}_2-\\text{CH}_2(\\text{CH}_3)$$\n\n### Properties of Polypropylene\n- Very low density ($\\sim 0.90\\text{ g/cm}^3$), lighter than water, higher melting point ($\\sim 165^\\circ\\text{C}$) than PE.\n- High tensile strength, fatigue resistance (\"living hinge\" behavior), and chemical/moisture resistance.\n- Excellent electrical insulator.\n\n### Applications\n- **Automotive & Consumer Parts:** Bumpers, dashboards, battery cases, living-hinge caps.\n- **Medical & Labware:** Autoclavable syringes, petri dishes, and surgical sutures.\n- **Fibers & Packaging:** Carpets, ropes, woven sacks, and food containers.\n\n**Final Answer:** Anionic PP synthesis involves nucleophilic attack by $\\text{X}^-$ on propylene, carbanion propagation, and termination with $\\text{H}^+$; PP is lightweight, heat- and fatigue-resistant, and widely used in automotive parts, medical labware, and packaging.",
+      "commonMistakes": "Include the -CH3 pendant group on every repeat unit [-CH2-CH(CH3)-]n and show termination via proton donor H+."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Spectroscopy & X-Ray Techniques",
+      "topic": "IR Vibrations & Petroleum Refining",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "a. Describe different types of possible vibration on interaction of IR radiation with matter. (4 Marks)\nb. List the name of the steps involved in refining of petroleum in the sequential order. (2 Marks)",
+      "solutionMarkdown": "### a) Types of Molecular Vibrations in IR Spectroscopy (4 Marks)\nWhen molecules absorb IR radiation ($4000\\text{--}400\\text{ cm}^{-1}$), they undergo two fundamental modes of vibration (provided there is a change in dipole moment):\n\n1. **Stretching Vibrations (change in interatomic bond length along bond axis; higher energy):**\n   - **Symmetric Stretching:** Both bonds stretch and compress simultaneously in phase ($\\leftarrow\\text{A}\\rightarrow\\text{B}\\leftarrow$).\n   - **Asymmetric Stretching:** One bond stretches while the other compresses out of phase ($\\leftarrow\\text{A}\\leftarrow\\text{B}\\leftarrow$).\n2. **Bending / Deformation Vibrations (change in bond angle; lower energy):**\n   - *In-plane bending:*\n     - **Scissoring:** Two atoms move toward and away from each other like scissor blades.\n     - **Rocking:** Both atoms swing together in the same direction within the molecular plane.\n   - *Out-of-plane bending:*\n     - **Wagging:** Both atoms move simultaneously up and down out of the molecular plane.\n     - **Twisting:** One atom moves above the plane while the other moves below the plane.\n\n### b) Sequential Steps in Refining of Petroleum (2 Marks)\n1. **Separation of Water (Cottrell's Process):** Breaking crude-oil/brine emulsion electrostatically.\n2. **Removal of Harmful Sulfur Compounds (Desulfurization):** Treating with copper oxide ($\text{CuO}$) to precipitate $\\text{CuS}$.\n3. **Fractional Distillation:** Heating crude oil to $\\sim 400^\\circ\\text{C}$ in a bubble-cap fractionating column to separate fractions by boiling point (fuel gas, petrol/gasoline, naphtha, kerosene, diesel, lubricating oil, asphalt).\n4. **Cracking / Reforming & Final Purification:** Converting heavy fractions into gasoline and improving octane number.\n\n**Final Answer:** IR vibrations comprise Stretching (symmetric, asymmetric) and Bending (in-plane scissoring/rocking; out-of-plane wagging/twisting); petroleum refining sequentially involves dewatering (Cottrell's process), desulfurization, fractional distillation, and cracking/purification.",
+      "commonMistakes": "Clearly separate in-plane (scissoring, rocking) from out-of-plane (wagging, twisting) bending vibrations, and keep petroleum refining steps in order."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Boiler Corrosion Reactions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write any two chemical reactions involved in corrosion of boilers.",
+      "solutionMarkdown": "1. **Corrosion by Dissolved Oxygen:**\n   $$2\\text{Fe} + 2\\text{H}_2\\text{O} + \\text{O}_2 \\rightarrow 2\\text{Fe(OH)}_2$$\n   $$4\\text{Fe(OH)}_2 + \\text{O}_2 \\rightarrow 2(\\text{Fe}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O})$$\n2. **Corrosion by Acids (Hydrolysis of $\\text{MgCl}_2$):**\n   $$\\text{MgCl}_2 + 2\\text{H}_2\\text{O} \\rightarrow \\text{Mg(OH)}_2\\downarrow + 2\\text{HCl}$$\n   $$\\text{Fe} + 2\\text{HCl} \\rightarrow \\text{FeCl}_2 + \\text{H}_2\\uparrow$$\n*(Also acceptable: Dissolved $\\text{CO}_2$ forming $\\text{H}_2\\text{CO}_3$, reacting with $\\text{Fe}$ to give $\\text{FeCO}_3 + \\text{H}_2\\uparrow$.)*\n\n**Final Answer:** Two key boiler corrosion reactions are $2\\text{Fe} + 2\\text{H}_2\\text{O} + \\text{O}_2 \\rightarrow 2\\text{Fe(OH)}_2$ (dissolved $\\text{O}_2$) and $\\text{MgCl}_2 + 2\\text{H}_2\\text{O} \\rightarrow \\text{Mg(OH)}_2 + 2\\text{HCl}$ followed by $\\text{Fe} + 2\\text{HCl} \\rightarrow \\text{FeCl}_2 + \\text{H}_2\\uparrow$.",
+      "commonMistakes": "Write balanced chemical equations and name the corroding species (dissolved O2, CO2, or MgCl2-derived HCl)."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Hardness Unit Conversion",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Convert 28 °Cl to °Fr.",
+      "solutionMarkdown": "### Conversion Relation\n$$1\\text{ ppm} = 0.07\\ ^\\circ\\text{Cl} = 0.1\\ ^\\circ\\text{Fr} \\implies 1\\ ^\\circ\\text{Cl} = \\frac{10}{7}\\ ^\\circ\\text{Fr} \\approx 1.4286\\ ^\\circ\\text{Fr}$$\n\n### Step-by-Step Calculation\n1. Convert $\\ ^\\circ\\text{Cl}$ to $\\text{ppm}$:\n   $$28\\ ^\\circ\\text{Cl} = \\frac{28}{0.07}\\text{ ppm} = 400\\text{ ppm}$$\n2. Convert $\\text{ppm}$ to $\\ ^\\circ\\text{Fr}$:\n   $$400\\text{ ppm} = 400 \\times 0.1\\ ^\\circ\\text{Fr} = 40\\ ^\\circ\\text{Fr}$$\n*(Note: Using $1\\ ^\\circ\\text{Cl} = 1.43\\ ^\\circ\\text{Fr}$ gives $28 \\times 1.43 = 40.04\\ ^\\circ\\text{Fr}$.)*\n\n**Final Answer:** $28\\ ^\\circ\\text{Cl} = 40\\ ^\\circ\\text{Fr}$.",
+      "commonMistakes": "Convert via ppm first (divide °Cl by 0.07, then multiply by 0.1) to avoid reversing the 1.43 factor."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Glass Transition Temperature (Tg)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is glass transition temperature (Tg) and what is its significance.",
+      "solutionMarkdown": "### Definition\nThe **Glass Transition Temperature ($T_g$)** is the temperature below which an amorphous polymer (or the amorphous regions of a semi-crystalline polymer) is hard, stiff, and brittle like glass, and above which it becomes soft, flexible, and rubbery due to the onset of segmental chain motion.\n\n### Significance\n1. **Determines Service Temperature & Application:** Rigid structural plastics (e.g., polystyrene $T_g \\approx 100^\\circ\\text{C}$, PVC $T_g \\approx 81^\\circ\\text{C}$) must be used **below $T_g$**, whereas elastomers/rubbers (e.g., natural rubber $T_g \\approx -73^\\circ\\text{C}$) must be used **above $T_g$**.\n2. **Processing & Molding:** Controls molding temperatures, plasticizer selection (plasticizers lower $T_g$), and thermal stability limits.\n3. **Structural Insight:** Reflects chain stiffness, bulky side groups, and intermolecular forces.\n\n**Final Answer:** $T_g$ is the temperature marking the reversible transition of an amorphous polymer from a hard glassy state to a flexible rubbery state; it governs whether a polymer behaves as a rigid plastic ($T < T_g$) or an elastomer ($T > T_g$) at operating temperature.",
+      "commonMistakes": "Do not confuse Tg (amorphous glassy-to-rubbery transition) with Tm (crystalline melting temperature); Tg < Tm."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Polymer Classification & Properties",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Choose the in-correct statement(s) from below:\ni. Cellulose acetate is a natural polymer.\nii. Bakelite polymer can be remolded.\niii. BUNA-N is a co-polymer.",
+      "solutionMarkdown": "Evaluating each statement:\n- **i. Incorrect:** Cellulose acetate is a **semi-synthetic polymer** (made by chemical acetylation of natural cellulose), not purely natural.\n- **ii. Incorrect:** Bakelite is a **thermosetting** cross-linked polymer; once cured, it cannot be softened or remolded on heating.\n- **iii. Correct:** BUNA-N (nitrile rubber) is a copolymer made from two different monomers: 1,3-butadiene and acrylonitrile.\n\n**Final Answer:** Statements **(i)** and **(ii)** are incorrect.",
+      "commonMistakes": "Notice the question asks for the IN-CORRECT statement(s)—select both (i) and (ii), not (iii)."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Spectroscopy & X-Ray Techniques",
+      "topic": "Applications of X-Ray Diffraction",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write any two applications of X-ray diffraction.",
+      "solutionMarkdown": "### Applications of X-Ray Diffraction (XRD)\n1. **Crystal Structure & Lattice Parameter Determination:** Measures interplanar $d$-spacing using Bragg's law ($n\\lambda = 2d\\sin\\theta$) to identify crystal systems and unit-cell dimensions.\n2. **Phase Identification & Crystallinity Measurement:** Distinguishes crystalline phases/polymorphs in alloys, minerals, and pharmaceuticals, and quantifies percent crystallinity vs. amorphous content in polymers.\n*(Other valid applications: determining crystallite grain size via Scherrer equation and measuring residual internal stress.)*\n\n**Final Answer:** Two major applications of XRD are determining crystal structures/lattice parameters (via Bragg's law) and identifying crystalline phases/measuring percent crystallinity.",
+      "commonMistakes": "Mention Bragg's law (nλ = 2d sinθ) or specific structural outcomes rather than vague 'medical imaging' (which is X-ray radiography, not XRD)."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Nanomaterials & Energy Resources",
+      "topic": "Carbon Nanomaterials Comparison",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between graphene, graphite, carbon nanotubes, and fullerene based on their structure and dimension.",
+      "solutionMarkdown": "| Carbon Allotrope | Dimension | Hybridization | Structure & Geometry |\n| :--- | :---: | :---: | :--- |\n| **Fullerene ($\\text{C}_{60}$)** | **0D** | $sp^2$ (slightly strained) | Closed hollow spherical/ellipsoidal cage (\"buckyball\") of **12 pentagons and 20 hexagons**; all 3 dimensions $< 100\\text{ nm}$ |\n| **Carbon Nanotube (CNT)** | **1D** | $sp^2$ | Seamless hollow **cylindrical tube** formed by rolling graphene sheet(s) (SWCNT / MWCNT); diameter in nm, length in $\\mu\\text{m}$ |\n| **Graphene** | **2D** | $sp^2$ | **Single atom-thick flat honeycomb sheet** of hexagonally bonded carbon atoms (thickness $\\sim 0.34\\text{ nm}$) |\n| **Graphite** | **3D** (Bulk) | $sp^2$ | **3D stack of many graphene layers** held together by weak van der Waals forces ($0.335\\text{ nm}$ interlayer spacing) |\n\n**Final Answer:** By structure and dimension, Fullerene is a 0D hollow cage, CNTs are 1D rolled cylinders, Graphene is a 2D single-atom hexagonal sheet, and Graphite is a 3D van-der-Waals-stacked bulk crystal of graphene sheets.",
+      "commonMistakes": "Explicitly state both the dimensionality (0D/1D/2D/3D) and the structural geometry (cage vs tube vs single sheet vs stacked layers)."
+    }
+  ]
+}

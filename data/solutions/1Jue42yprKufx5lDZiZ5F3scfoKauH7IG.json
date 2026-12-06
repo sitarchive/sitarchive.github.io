@@ -1,0 +1,84 @@
+{
+  "driveId": "1Jue42yprKufx5lDZiZ5F3scfoKauH7IG",
+  "clusterId": "mathematics-ii_c2",
+  "subjectSlug": "mathematics-ii",
+  "subjectTitle": "Mathematics II",
+  "courseTitle": "Mathematics-II",
+  "courseCode": "0707210201",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-17",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 15,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 15
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Vector Calculus",
+      "topic": "Line Integrals & Green's Theorem",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\int_C \\vec{F} \\cdot \\overrightarrow{dr}$, where $\\vec{F} = x^2\\hat{i} + xy\\hat{j}$ and $C$ is the boundary of the square in the plane $z = 0$ and bounded by the lines $x = 0$, $y = 0$, $x = a$, and $y = a$.",
+      "solutionMarkdown": "In the plane $z = 0$, $d\\vec{r} = dx\\,\\hat{i} + dy\\,\\hat{j}$, so:\n$$\\int_C \\vec{F} \\cdot \\overrightarrow{dr} = \\oint_C (x^2\\, dx + xy\\, dy)$$\n\n### Method 1: Direct Line Integration around the Square\nTraverse the boundary $C$ positively (counter-clockwise) along its four sides:\n1. **Along $OA$ ($y = 0$, $dy = 0$, $x: 0 \\to a$):**\n   $$I_1 = \\int_0^a x^2\\, dx = \\frac{a^3}{3}$$\n2. **Along $AB$ ($x = a$, $dx = 0$, $y: 0 \\to a$):**\n   $$I_2 = \\int_0^a ay\\, dy = a\\left[\\frac{y^2}{2}\\right]_0^a = \\frac{a^3}{2}$$\n3. **Along $BC$ ($y = a$, $dy = 0$, $x: a \\to 0$):**\n   $$I_3 = \\int_a^0 x^2\\, dx = -\\frac{a^3}{3}$$\n4. **Along $CO$ ($x = 0$, $dx = 0$, $y: a \\to 0$):**\n   $$I_4 = \\int_a^0 0\\, dy = 0$$\n\nSumming the four edges:\n$$\\int_C \\vec{F} \\cdot \\overrightarrow{dr} = \\frac{a^3}{3} + \\frac{a^3}{2} - \\frac{a^3}{3} + 0 = \\frac{a^3}{2}$$\n\n### Method 2: Verification via Green's Theorem\nWith $M = x^2$ and $N = xy$:\n$$\\oint_C (M\\, dx + N\\, dy) = \\int_0^a \\int_0^a \\left(\\frac{\\partial(xy)}{\\partial x} - \\frac{\\partial(x^2)}{\\partial y}\\right) dx\\, dy = \\int_0^a \\int_0^a y\\, dx\\, dy = a \\cdot \\frac{a^2}{2} = \\frac{a^3}{2}$$\n\n**Final Answer:** $\\int_C \\vec{F} \\cdot \\overrightarrow{dr} = \\frac{a^3}{2}$.",
+      "commonMistakes": "Do not forget that along $y = a$ and $x = 0$ the counter-clockwise path runs from $a$ to $0$, not $0$ to $a$; reversing limits changes the sign of $I_3$."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Infinite Series & Fourier Series",
+      "topic": "Comparison Test for Infinite Series",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Test the convergence of the series $(n + 1)^{\\frac{1}{3}} - n^{\\frac{1}{3}}$.",
+      "solutionMarkdown": "Let the $n$-th term of the given series be:\n$$u_n = (n + 1)^{\\frac{1}{3}} - n^{\\frac{1}{3}}$$\n\nNotice that $\\lim_{n\\to\\infty} u_n = 0$, so the $n$-th term divergence test is inconclusive. Rationalize the numerator using the identity $a - b = \\frac{a^3 - b^3}{a^2 + ab + b^2}$ with $a = (n+1)^{1/3}$ and $b = n^{1/3}$:\n$$u_n = \\frac{(n + 1) - n}{(n + 1)^{\\frac{2}{3}} + (n + 1)^{\\frac{1}{3}} n^{\\frac{1}{3}} + n^{\\frac{2}{3}}}$$\n$$u_n = \\frac{1}{n^{\\frac{2}{3}} \\left[ \\left(1 + \\frac{1}{n}\\right)^{\\frac{2}{3}} + \\left(1 + \\frac{1}{n}\\right)^{\\frac{1}{3}} + 1 \\right]}$$\n\nChoose the auxiliary comparison series $\\sum v_n$ where:\n$$v_n = \\frac{1}{n^{\\frac{2}{3}}}$$\n\nNow compute the limit ratio:\n$$\\lim_{n\\to\\infty} \\frac{u_n}{v_n} = \\lim_{n\\to\\infty} \\frac{1}{\\left(1 + \\frac{1}{n}\\right)^{\\frac{2}{3}} + \\left(1 + \\frac{1}{n}\\right)^{\\frac{1}{3}} + 1} = \\frac{1}{1 + 1 + 1} = \\frac{1}{3}$$\n\nSince $\\frac{1}{3}$ is finite and non-zero, both $\\sum u_n$ and $\\sum v_n$ behave alike by the **Limit Comparison Test**.\nHowever, $\\sum v_n = \\sum \\frac{1}{n^{2/3}}$ is a $p$-series with $p = \\frac{2}{3} \\le 1$, which **diverges**.\n\nTherefore, $\\sum u_n$ also **diverges**.\n\n**Final Answer:** The given series $\\sum \\left[(n + 1)^{\\frac{1}{3}} - n^{\\frac{1}{3}}\\right]$ **diverges** (by the Limit Comparison Test against $\\sum n^{-2/3}$, $p = \\frac{2}{3} \\le 1$).",
+      "commonMistakes": "Do not conclude convergence merely because $\\lim_{n\\to\\infty} u_n = 0$; always rationalize using $a^3 - b^3$ to reveal the asymptotic $n^{-2/3}$ decay before applying the $p$-series test."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Vector Calculus",
+      "topic": "Gradient & Unit Normal Vector",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "If $f = 3x^2 y - y^3 z^2$. Then, find the $\\operatorname{grad}(f)$ at the point $(1, -2, -1)$.",
+      "solutionMarkdown": "The gradient of $f(x, y, z) = 3x^2 y - y^3 z^2$ is:\n$$\\operatorname{grad}(f) = \\nabla f = \\frac{\\partial f}{\\partial x}\\hat{i} + \\frac{\\partial f}{\\partial y}\\hat{j} + \\frac{\\partial f}{\\partial z}\\hat{k}$$\n\nCompute the partial derivatives:\n- $\\frac{\\partial f}{\\partial x} = 6xy$\n- $\\frac{\\partial f}{\\partial y} = 3x^2 - 3y^2 z^2$\n- $\\frac{\\partial f}{\\partial z} = -2y^3 z$\n\nEvaluate at the point $(1, -2, -1)$:\n- $\\frac{\\partial f}{\\partial x}\\big|_{(1,-2,-1)} = 6(1)(-2) = -12$\n- $\\frac{\\partial f}{\\partial y}\\big|_{(1,-2,-1)} = 3(1)^2 - 3(-2)^2(-1)^2 = 3 - 12 = -9$\n- $\\frac{\\partial f}{\\partial z}\\big|_{(1,-2,-1)} = -2(-2)^3(-1) = -2(-8)(-1) = -16$\n\n**Final Answer:** $\\operatorname{grad}(f)\\big|_{(1,-2,-1)} = -12\\hat{i} - 9\\hat{j} - 16\\hat{k}$.",
+      "commonMistakes": "Watch the triple negative sign in $-2y^3 z$ at $y = -2, z = -1$: $(-2)(-8)(-1) = -16$, not $+16$."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Infinite Series & Fourier Series",
+      "topic": "Fourier Series Expansion",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the Fourier series expansion of $f(x) = x^2$ in the interval $(0, 2\\pi)$.",
+      "solutionMarkdown": "Since $f(x) = x^2$ is defined on $(0, 2\\pi)$ of length $2\\pi$, its Fourier series is:\n$$f(x) = \\frac{a_0}{2} + \\sum_{n=1}^{\\infty} (a_n \\cos nx + b_n \\sin nx)$$\n\n### 1. Compute $a_0$\n$$a_0 = \\frac{1}{\\pi} \\int_0^{2\\pi} x^2\\, dx = \\frac{1}{\\pi} \\left[\\frac{x^3}{3}\\right]_0^{2\\pi} = \\frac{8\\pi^3}{3\\pi} = \\frac{8\\pi^2}{3}$$\n\n### 2. Compute $a_n$ ($n \\ge 1$)\nUsing integration by parts (tabular/Bernoulli form):\n$$a_n = \\frac{1}{\\pi} \\int_0^{2\\pi} x^2 \\cos nx\\, dx = \\frac{1}{\\pi} \\left[ x^2 \\left(\\frac{\\sin nx}{n}\\right) - 2x \\left(-\\frac{\\cos nx}{n^2}\\right) + 2 \\left(-\\frac{\\sin nx}{n^3}\\right) \\right]_0^{2\\pi}$$\nSince $\\sin(2n\\pi) = \\sin 0 = 0$ and $\\cos(2n\\pi) = 1$:\n$$a_n = \\frac{1}{\\pi} \\left[ 0 + \\frac{2(2\\pi)(1)}{n^2} - 0 - (0 + 0 - 0) \\right] = \\frac{4\\pi}{\\pi n^2} = \\frac{4}{n^2}$$\n\n### 3. Compute $b_n$ ($n \\ge 1$)\n$$b_n = \\frac{1}{\\pi} \\int_0^{2\\pi} x^2 \\sin nx\\, dx = \\frac{1}{\\pi} \\left[ x^2 \\left(-\\frac{\\cos nx}{n}\\right) - 2x \\left(-\\frac{\\sin nx}{n^2}\\right) + 2 \\left(\\frac{\\cos nx}{n^3}\\right) \\right]_0^{2\\pi}$$\nEvaluating at the limits using $\\cos(2n\\pi) = \\cos 0 = 1$ and $\\sin(2n\\pi) = \\sin 0 = 0$:\n$$b_n = \\frac{1}{\\pi} \\left[ \\left(-\\frac{4\\pi^2}{n} + 0 + \\frac{2}{n^3}\\right) - \\left(0 - 0 + \\frac{2}{n^3}\\right) \\right] = -\\frac{4\\pi}{n}$$\n\n### 4. Assemble the Fourier Series\n$$x^2 = \\frac{4\\pi^2}{3} + \\sum_{n=1}^{\\infty} \\left( \\frac{4}{n^2}\\cos nx - \\frac{4\\pi}{n}\\sin nx \\right), \\quad 0 < x < 2\\pi$$\n\n**Final Answer:** $f(x) = \\frac{4\\pi^2}{3} + 4 \\sum_{n=1}^{\\infty} \\left( \\frac{\\cos nx}{n^2} - \\frac{\\pi \\sin nx}{n} \\right)$ for $x \\in (0, 2\\pi)$.",
+      "commonMistakes": "Do not treat $x^2$ on $(0, 2\\pi)$ as an even function ($b_n$ is NOT zero because the interval is $(0, 2\\pi)$, not $(-\\pi, \\pi)$), and remember the constant term is $\\frac{a_0}{2} = \\frac{4\\pi^2}{3}$, not $a_0$."
+    }
+  ]
+}

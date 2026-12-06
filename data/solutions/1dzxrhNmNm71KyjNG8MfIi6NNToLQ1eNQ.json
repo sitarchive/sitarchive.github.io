@@ -1,0 +1,140 @@
+{
+  "driveId": "1dzxrhNmNm71KyjNG8MfIi6NNToLQ1eNQ",
+  "clusterId": "mathematics-i_c2",
+  "subjectSlug": "mathematics-i",
+  "subjectTitle": "Mathematics I",
+  "courseTitle": "Mathematics-I",
+  "courseCode": "TE7680",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2024-10-14",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Differential Calculus & Series Expansions",
+      "topic": "Parametric Differentiation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "If $x = a(\\cos t + t\\sin t)$, $y = a(\\sin t - t\\sin t)$, then $\\frac{d^2y}{dx^2}$ is equal to:\na) $\\frac{1}{at}\\cos t$  b) $\\frac{1}{at}\\cos^2 t$  c) $\\frac{1}{at}\\cos^3 t$  d) $\\frac{1}{at}\\sin^3 t$",
+      "solutionMarkdown": "### Step 1: Standard intended problem vs. printed typo\nOn the printed question paper, $y$ is written as $a(\\sin t - t\\sin t)$, which is a typographical error for the classic involute-of-a-circle curve $y = a(\\sin t - t\\cos t)$ (and option **(c)** has $\\cos^3 t$ typeset in the numerator instead of the denominator $\\frac{1}{at\\cos^3 t}$).\n\n### Step 2: Solve the standard problem $x = a(\\cos t + t\\sin t),\\; y = a(\\sin t - t\\cos t)$\n$$\\frac{dx}{dt} = a(-\\sin t + \\sin t + t\\cos t) = at\\cos t$$\n$$\\frac{dy}{dt} = a(\\cos t - \\cos t + t\\sin t) = at\\sin t$$\n$$\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt} = \\frac{at\\sin t}{at\\cos t} = \\tan t$$\nDifferentiating w.r.t. $x$ using the chain rule:\n$$\\frac{d^2y}{dx^2} = \\frac{d}{dt}(\\tan t) \\cdot \\frac{dt}{dx} = \\sec^2 t \\cdot \\frac{1}{at\\cos t} = \\frac{1}{at\\cos^3 t} = \\frac{\\sec^3 t}{at}$$\n\n*(Note: With the literal printed $y = a(\\sin t - t\\sin t)$, $\\frac{dy}{dt} = a(\\cos t - \\sin t - t\\cos t)$, giving $\\frac{d^2y}{dx^2} = -\\frac{2t + \\cos 2t + \\sin 2t + 1}{2at^3\\cos^3 t}$, which matches none of the choices.)*\n\n**Final Answer:** Intended key is option **c)** (correct mathematical value for $y = a(\\sin t - t\\cos t)$ is $\\frac{1}{at\\cos^3 t}$).",
+      "commonMistakes": "Never forget to multiply by $\\frac{dt}{dx} = \\frac{1}{dx/dt}$ when computing $\\frac{d^2y}{dx^2} = \\frac{d}{dt}\\left(\\frac{dy}{dx}\\right) \\cdot \\frac{1}{dx/dt}$."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Differential Calculus & Series Expansions",
+      "topic": "Successive Differentiation (nth Derivative)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "$D^n[a^{mx}]$ is equal to:\na) $n^m(\\log a)^n \\cdot a^{mx}$  b) $m^n(\\log a)^n \\cdot a^{mx}$  c) $n^m(\\log a)^n \\cdot a^{nx}$  d) None",
+      "solutionMarkdown": "Differentiate $y = a^{mx}$ repeatedly w.r.t. $x$:\n- $y_1 = m(\\log a)\\, a^{mx}$\n- $y_2 = m^2(\\log a)^2\\, a^{mx}$\n- Continuing $n$ times:\n$$D^n[a^{mx}] = m^n(\\log a)^n \\cdot a^{mx}$$\n\n**Final Answer:** **b)** $m^n(\\log a)^n \\cdot a^{mx}$.",
+      "commonMistakes": "Do not confuse the exponent on $m$: each differentiation brings down a factor of $m\\log a$, giving $m^n$, not $n^m$."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Differential Calculus & Series Expansions",
+      "topic": "Indeterminate Forms & Limits",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "The limit of the function $\\lim_{x \\to \\infty} \\frac{\\log x}{x^2}$ is:\na) $1$  b) $0$  c) infinity  d) none of these",
+      "solutionMarkdown": "As $x \\to \\infty$, $\\frac{\\log x}{x^2}$ takes the $\\frac{\\infty}{\\infty}$ indeterminate form. Applying L'Hôpital's rule:\n$$\\lim_{x \\to \\infty} \\frac{\\log x}{x^2} = \\lim_{x \\to \\infty} \\frac{1/x}{2x} = \\lim_{x \\to \\infty} \\frac{1}{2x^2} = 0$$\n\n**Final Answer:** **b)** $0$.",
+      "commonMistakes": "Verify that the limit is $\\infty/\\infty$ (not $0/0$) before applying L'Hôpital's rule."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 0.5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Multivariable Calculus, Jacobians & Extrema",
+      "topic": "Jacobians & Functional Inverse",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "If $x = r\\cos\\theta$, $y = r\\sin\\theta$, then $\\frac{\\partial(x, y)}{\\partial(r, \\theta)}$ is equal to:\na) $r$  b) $-r$  c) $\\frac{1}{r}$  d) $-\\frac{1}{r}$",
+      "solutionMarkdown": "$$\\frac{\\partial(x, y)}{\\partial(r, \\theta)} = \\begin{vmatrix} \\frac{\\partial x}{\\partial r} & \\frac{\\partial x}{\\partial \\theta} \\\\ \\frac{\\partial y}{\\partial r} & \\frac{\\partial y}{\\partial \\theta} \\end{vmatrix} = \\begin{vmatrix} \\cos\\theta & -r\\sin\\theta \\\\ \\sin\\theta & r\\cos\\theta \\end{vmatrix} = r(\\cos^2\\theta + \\sin^2\\theta) = r$$\n\n**Final Answer:** **a)** $r$.",
+      "commonMistakes": "Keep track of the minus sign in $\\frac{\\partial x}{\\partial \\theta} = -r\\sin\\theta$ so that $\\cos^2\\theta - (-\\sin^2\\theta) = +1$."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Multivariable Calculus, Jacobians & Extrema",
+      "topic": "Partial Derivatives & Symmetry",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Find the first and second order partial derivatives of the function $z = x^3 + y^3 - 3axy$.",
+      "solutionMarkdown": "Given $z = x^3 + y^3 - 3axy$.\n\n### First-order partial derivatives\n$$\\frac{\\partial z}{\\partial x} = 3x^2 - 3ay, \\qquad \\frac{\\partial z}{\\partial y} = 3y^2 - 3ax$$\n\n### Second-order partial derivatives\n$$\\frac{\\partial^2 z}{\\partial x^2} = \\frac{\\partial}{\\partial x}(3x^2 - 3ay) = 6x$$\n$$\\frac{\\partial^2 z}{\\partial y^2} = \\frac{\\partial}{\\partial y}(3y^2 - 3ax) = 6y$$\n$$\\frac{\\partial^2 z}{\\partial x \\partial y} = \\frac{\\partial}{\\partial x}(3y^2 - 3ax) = -3a, \\qquad \\frac{\\partial^2 z}{\\partial y \\partial x} = \\frac{\\partial}{\\partial y}(3x^2 - 3ay) = -3a$$\n\n**Final Answer:** $z_x = 3x^2 - 3ay$, $z_y = 3y^2 - 3ax$, $z_{xx} = 6x$, $z_{yy} = 6y$, and $z_{xy} = z_{yx} = -3a$.",
+      "commonMistakes": "Remember that $a$ is a constant and treat $y$ as constant when differentiating partially w.r.t. $x$."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Differential Calculus & Series Expansions",
+      "topic": "Maclaurin's Series Expansion",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Expand $e^{\\sin x}$ by Maclaurin's series or otherwise upto the term containing $x^4$.",
+      "solutionMarkdown": "Let $y(x) = e^{\\sin x}$, so $y(0) = e^0 = 1$.\n\n### Step 1: Compute derivatives at $x = 0$\n- $y_1 = \\cos x \\cdot e^{\\sin x} = y\\cos x \\implies y_1(0) = 1$\n- $y_2 = y_1\\cos x - y\\sin x \\implies y_2(0) = 1(1) - 1(0) = 1$\n- $y_3 = y_2\\cos x - 2y_1\\sin x - y\\cos x \\implies y_3(0) = 1 - 0 - 1 = 0$\n- $y_4 = y_3\\cos x - 3y_2\\sin x - 3y_1\\cos x + y\\sin x \\implies y_4(0) = 0 - 0 - 3(1) + 0 = -3$\n\n### Step 2: Substitute into Maclaurin's series\n$$y(x) = y(0) + x y_1(0) + \\frac{x^2}{2!}y_2(0) + \\frac{x^3}{3!}y_3(0) + \\frac{x^4}{4!}y_4(0) + \\cdots$$\n$$e^{\\sin x} = 1 + x + \\frac{x^2}{2} + 0\\cdot x^3 - \\frac{3}{24}x^4 + \\cdots = 1 + x + \\frac{x^2}{2} - \\frac{x^4}{8} + \\cdots$$\n\n**Final Answer:** $e^{\\sin x} = 1 + x + \\frac{x^2}{2} - \\frac{x^4}{8} + \\cdots$.",
+      "commonMistakes": "Check the $x^3$ term carefully—its coefficient cancels to $0$, and $-\\frac{3}{4!} = -\\frac{1}{8}$."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Multivariable Calculus, Jacobians & Extrema",
+      "topic": "Total Derivative (Implicit Functions)",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "If $u = x\\log(xy)$, where $x^3 + y^3 + 3xy = 1$, then find $\\frac{du}{dx}$.",
+      "solutionMarkdown": "Given $u(x, y) = x\\log(xy) = x(\\log x + \\log y)$ with implicit constraint $f(x, y) = x^3 + y^3 + 3xy - 1 = 0$.\n\n### Step 1: Partial derivatives of $u$\n$$\\frac{\\partial u}{\\partial x} = \\log(xy) + x\\left(\\frac{1}{x}\\right) = \\log(xy) + 1, \\qquad \\frac{\\partial u}{\\partial y} = \\frac{x}{y}$$\n\n### Step 2: Implicit derivative $\\frac{dy}{dx}$\n$$\\frac{dy}{dx} = -\\frac{\\partial f / \\partial x}{\\partial f / \\partial y} = -\\frac{3x^2 + 3y}{3y^2 + 3x} = -\\frac{x^2 + y}{y^2 + x}$$\n\n### Step 3: Total derivative $\\frac{du}{dx}$\n$$\\frac{du}{dx} = \\frac{\\partial u}{\\partial x} + \\frac{\\partial u}{\\partial y}\\frac{dy}{dx} = 1 + \\log(xy) - \\frac{x(x^2 + y)}{y(y^2 + x)}$$\n\n**Final Answer:** $\\frac{du}{dx} = 1 + \\log(xy) - \\frac{x(x^2 + y)}{y(x + y^2)}$.",
+      "commonMistakes": "Do not treat $y$ as independent of $x$; apply the total derivative chain rule $\\frac{du}{dx} = \\frac{\\partial u}{\\partial x} + \\frac{\\partial u}{\\partial y}\\frac{dy}{dx}$."
+    },
+    {
+      "qNo": "8",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Multivariable Calculus, Jacobians & Extrema",
+      "topic": "Maxima, Minima & Lagrange Multipliers",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Find the minimum value of $x^2 + y^2 + z^2$ given that $xyz = a^3$.",
+      "solutionMarkdown": "Let $f(x, y, z) = x^2 + y^2 + z^2$ subject to $g(x, y, z) = xyz - a^3 = 0$ ($a \\neq 0$).\n\n### Step 1: Set up the Lagrangian\n$$L(x, y, z, \\lambda) = x^2 + y^2 + z^2 - \\lambda(xyz - a^3)$$\n\n### Step 2: Equate first partial derivatives to zero\n$$\\frac{\\partial L}{\\partial x} = 2x - \\lambda yz = 0 \\implies 2x^2 = \\lambda xyz = \\lambda a^3$$\n$$\\frac{\\partial L}{\\partial y} = 2y - \\lambda xz = 0 \\implies 2y^2 = \\lambda xyz = \\lambda a^3$$\n$$\\frac{\\partial L}{\\partial z} = 2z - \\lambda xy = 0 \\implies 2z^2 = \\lambda xyz = \\lambda a^3$$\n\nThus $x^2 = y^2 = z^2$. Multiplying: $(xyz)^2 = (x^2)^3 = a^6 \\implies x^2 = y^2 = z^2 = a^2$.\n\n### Step 3: Minimum value\n$$f_{\\min} = a^2 + a^2 + a^2 = 3a^2$$\n*(Since $x^2 + y^2 + z^2 \\to \\infty$ as $|x| \\to \\infty$, this stationary value is the global minimum, also matching AM-GM: $\\frac{x^2+y^2+z^2}{3} \\ge (x^2y^2z^2)^{1/3} = a^2$.)*\n\n**Final Answer:** Minimum value $= 3a^2$.",
+      "commonMistakes": "Multiply each Lagrange equation by $x, y, z$ respectively so that $\\lambda xyz$ appears uniformly on the RHS."
+    }
+  ]
+}

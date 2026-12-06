@@ -1,11 +1,13 @@
-const CACHE_NAME = 'sit-archive-v5';
+const CACHE_NAME = 'sit-archive-v9';
 const URLS_TO_CACHE = [
   '/',
   '/index.html',
   '/browse.html',
-  '/css/tailwind.css',
+  '/mocks.html',
   '/css/animations.css',
-  '/js/data.js',
+  '/js/data.js?v=12',
+  '/js/paper-stats.js?v=3',
+  '/js/study-hub.js?v=4',
   '/js/theme.js?v=2',
   '/js/animations.js?v=2'
 ];
@@ -22,29 +24,40 @@ self.addEventListener('install', event => {
 });
 
 self.addEventListener('activate', event => {
-  event.waitUntil(clients.claim());
   event.waitUntil(
-    caches.keys().then(cacheNames => {
-      return Promise.all(
-        cacheNames.map(cacheName => {
-          if (cacheName !== CACHE_NAME) {
-            return caches.delete(cacheName);
-          }
-        })
-      );
-    })
+    Promise.all([
+      clients.claim(),
+      caches.keys().then(cacheNames =>
+        Promise.all(
+          cacheNames.map(cacheName => {
+            if (cacheName !== CACHE_NAME) {
+              return caches.delete(cacheName);
+            }
+          })
+        )
+      )
+    ])
   );
 });
 
 self.addEventListener('fetch', event => {
-  // Use Network-First (Stale-while-revalidate) for HTML navigation requests
-  if (event.request.mode === 'navigate' || (event.request.headers.get('accept') && event.request.headers.get('accept').includes('text/html'))) {
+  if (event.request.method !== 'GET') return;
+  const reqUrl = new URL(event.request.url);
+  if (reqUrl.origin !== self.location.origin) return;
+
+  const isHtml = event.request.mode === 'navigate' || (event.request.headers.get('accept') && event.request.headers.get('accept').includes('text/html'));
+  const isDynamicDataOrCode = reqUrl.pathname.startsWith('/data/') || reqUrl.pathname.startsWith('/js/') || reqUrl.pathname.startsWith('/css/');
+
+  // Network-First for HTML, JSON study data, and scripts/styles so partial/stale cache never breaks JSON.parse
+  if (isHtml || isDynamicDataOrCode) {
     event.respondWith(
       fetch(event.request).then(response => {
-        const responseClone = response.clone();
-        caches.open(CACHE_NAME).then(cache => {
-          cache.put(event.request, responseClone);
-        });
+        if (response && response.ok && response.status === 200) {
+          const responseClone = response.clone();
+          caches.open(CACHE_NAME).then(cache => {
+            cache.put(event.request, responseClone);
+          });
+        }
         return response;
       }).catch(() => {
         return caches.match(event.request);
@@ -53,7 +66,7 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Cache-first for other static assets
+  // Cache-first for immutable media/icon assets
   event.respondWith(
     caches.match(event.request)
       .then(response => response || fetch(event.request))

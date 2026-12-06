@@ -1,0 +1,378 @@
+{
+  "slug": "computer-networks",
+  "title": "Computer Networks",
+  "branches": [
+    "AIML",
+    "CSE"
+  ],
+  "codes": [
+    "0707210503",
+    "0707220510"
+  ],
+  "distinctPaperCount": 2,
+  "totalFileRefs": 2,
+  "observedFormats": [
+    12
+  ],
+  "defaultTargetMarks": 12,
+  "overview": "Computer Networks at SIT Hyderabad spans foundational protocol concepts and the 7-layer OSI reference model, transmission delay and physical media (guided vs. unguided), Data Link Layer service classes and error control (FEC/BEC and CRC polynomial arithmetic), and Application/Transport layer comparisons (HTTP vs. SMTP, POP3 vs. IMAP, and TCP vs. UDP service guarantees). Both CSE/CST and AIML Mid-Term papers follow a compulsory 12-mark (60-minute) structure weighted across 1M definitions, 2M comparisons/calculations, and 3M protocol/CRC analyses.",
+  "units": [
+    {
+      "unit": "Unit 1: Network Fundamentals & Reference Models",
+      "summary": "Covers network protocols, the distinction between an internetwork ('internet') and the global 'Internet', packet transmission delay calculations, and the 7-layer OSI reference model including layer functions and PDUs.",
+      "keyFormulas": [
+        "d_{\\text{trans}} = \\frac{L\\text{ (bits)}}{R\\text{ (bits/s)}}",
+        "d_{\\text{nodal}} = d_{\\text{proc}} + d_{\\text{queue}} + d_{\\text{trans}} + d_{\\text{prop}}",
+        "\\text{OSI PDUs: Data (L7–L5)} \\to \\text{Segment (L4)} \\to \\text{Packet (L3)} \\to \\text{Frame (L2)} \\to \\text{Bits (L1)}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Physical Layer & Transmission Media",
+      "summary": "Covers Physical Layer responsibilities (bit encoding, synchronization, topology, transmission modes) and guided media (twisted pair, coaxial, optical fiber) versus unguided wireless media (radio, microwave, infrared).",
+      "keyFormulas": [
+        "\\text{Shannon Capacity: } C = B \\log_2(1 + \\text{SNR})",
+        "\\text{Nyquist Bit Rate: } R_{\\max} = 2 B \\log_2 V"
+      ]
+    },
+    {
+      "unit": "Unit 3: Data Link Layer & Error Control",
+      "summary": "Covers Data Link Layer service classes offered to the Network Layer, Backward Error Correction (ARQ) vs. Forward Error Correction (FEC), and Cyclic Redundancy Check (CRC) generator-polynomial division.",
+      "keyFormulas": [
+        "\\text{Transmitted Frame } T(x) = x^r M(x) + R(x), \\quad R(x) = \\bigl(x^r M(x)\\bigr) \\bmod G(x)",
+        "\\text{CRC Degree } r = \\deg(G(x)) \\implies \\text{append } r \\text{ zero bits before mod-2 division}"
+      ]
+    },
+    {
+      "unit": "Unit 4: Application & Transport Layer Services",
+      "summary": "Covers application-layer email and web protocols (HTTP vs. SMTP, POP3 vs. IMAP) and transport-layer application requirements across reliable data transfer, throughput, timing, and security using TCP vs. UDP.",
+      "keyFormulas": [
+        "\\text{HTTP: Pull protocol, 1 object/response, binary-safe};\\quad \\text{SMTP: Push protocol, multipart MIME, 7-bit ASCII}",
+        "\\text{Transport Dimensions} = \\{\\text{Reliability},\\ \\text{Throughput},\\ \\text{Timing},\\ \\text{Security}\\}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Layered Architecture & Protocol Fundamentals (CO2)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Both Mid-Term papers open with foundational networking definitions (internet vs. Internet / network protocol) and core architecture analysis.",
+      "tier": "short"
+    },
+    {
+      "concept": "Physical Layer Responsibilities & Transmission Media (CO2/CO3)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Tested as 2M questions in both papers: Physical Layer responsibilities (CSE/CST) and Guided vs. Unguided media + transmission delay (AIML).",
+      "tier": "short"
+    },
+    {
+      "concept": "Error Control & Cyclic Redundancy Check (CRC)",
+      "seenInCount": 1,
+      "outOfDistinct": 2,
+      "notes": "Carries 4/12 marks in the CSE/CST paper (1M FEC vs. BEC + 3M CRC codeword derivation).",
+      "tier": "short"
+    },
+    {
+      "concept": "Application & Transport Layer Comparisons (HTTP/SMTP, TCP/UDP)",
+      "seenInCount": 1,
+      "outOfDistinct": 2,
+      "notes": "Carries 7/12 marks in the AIML paper (1M POP3 vs. IMAP + 3M HTTP vs. SMTP + 3M TCP vs. UDP service dimensions).",
+      "tier": "short"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "computer-networks_c1",
+      "representativeDriveId": "1LmOLuW7vmbckquL-PjR2sLNU4rpiFvTn",
+      "driveIds": [
+        "1LmOLuW7vmbckquL-PjR2sLNU4rpiFvTn"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 5",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Computer Networks",
+      "courseCode": "0707210503",
+      "examDate": "2026-09-22",
+      "maximumMarks": 12,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 12
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Network Fundamentals & Reference Models",
+          "topic": "internet vs Internet",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "State the difference between an 'internet' (lowercase i) and the 'Internet' (uppercase I).",
+          "solutionMarkdown": "- **An `internet` (lowercase `i` — internetwork):** A generic term for any interconnection of two or more distinct computer networks capable of exchanging data via routers (e.g., an organization's private multi-campus LAN/WAN).\n- **The `Internet` (uppercase `I`):** The specific, worldwide, publicly accessible network of networks interconnected using the standardized **TCP/IP** protocol suite.\n\n**Final Answer:** An `internet` (lowercase) is any generic interconnected set of networks, whereas the `Internet` (uppercase) is the specific global public network running on TCP/IP.",
+          "commonMistakes": "Do not treat the two spellings as synonymous—emphasize generic private/local internetwork vs. the global public TCP/IP network."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Data Link Layer & Error Control",
+          "topic": "Error Control (BEC vs FEC)",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between Backward Error Correction and Forward Error Correction (FEC).",
+          "solutionMarkdown": "| Feature | Backward Error Correction (BEC / ARQ) | Forward Error Correction (FEC) |\n| :--- | :--- | :--- |\n| **Mechanism** | Receiver detects errors (e.g., via CRC) and requests **retransmission** (ACK/NAK) | Sender adds enough redundant error-correcting bits (e.g., Hamming, Reed-Solomon) so receiver **corrects errors locally** |\n| **Return Channel** | Requires a feedback/reverse channel | Works without retransmission or reverse channel |\n| **Best Suited For** | Low-latency wired links (Ethernet, TCP) | Simplex links, deep-space, broadcast, real-time audio/video |\n\n**Final Answer:** **Backward Error Correction** detects errors and requests retransmission from the sender, whereas **Forward Error Correction (FEC)** embeds redundant coding so the receiver corrects errors directly without retransmission.",
+          "commonMistakes": "Explicitly state that BEC relies on retransmission while FEC repairs errors directly at the receiver using redundant parity bits."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Physical Layer & Transmission Media",
+          "topic": "Physical Layer Responsibilities",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Summarize the primary responsibilities of the Physical Layer in the OSI model.",
+          "solutionMarkdown": "The **Physical Layer (Layer 1)** of the OSI model transmits raw unstructured bit streams (`0`s and `1`s) over a physical medium. Its primary responsibilities include:\n\n1. **Physical Characteristics of Interfaces & Media:** Defines mechanical connectors, pinouts, cable specs, and medium types.\n2. **Representation of Bits (Line Coding / Modulation):** Converts binary bits into electrical voltages, optical pulses, or RF waves.\n3. **Data Rate (Bit Rate):** Specifies the duration of each bit (bits per second).\n4. **Synchronization of Bits:** Aligns sender and receiver clocks so bit boundaries are sampled accurately.\n5. **Line Configuration, Physical Topology & Transmission Mode:** Manages point-to-point vs. multipoint links, bus/star/mesh topology, and simplex/half-duplex/full-duplex modes.\n\n**Final Answer:** The Physical Layer manages hardware media/connector interfaces, bit-to-signal encoding, data rate, bit-level clock synchronization, physical topology, and simplex/duplex transmission modes.",
+          "commonMistakes": "Do not assign framing or MAC addressing to the Physical Layer—those belong to Layer 2 (Data Link Layer)."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Data Link Layer & Error Control",
+          "topic": "Data Link Layer Services",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Describe the three distinct service classes provided by the Data Link Layer to the Network Layer.",
+          "solutionMarkdown": "According to standard networking architecture (Tanenbaum), the Data Link Layer offers **three distinct service classes** to the Network Layer:\n\n1. **Unacknowledged Connectionless Service:**\n   - Source sends independent frames without establishing a logical link connection and without waiting for acknowledgments; lost frames are not recovered at Layer 2.\n   - *Use case:* Very low error-rate links (wired Ethernet) or real-time voice/video where higher layers handle recovery.\n\n2. **Acknowledged Connectionless Service:**\n   - No logical connection is established, but every individual frame transmitted is explicitly acknowledged (with timeout retransmission if lost).\n   - *Use case:* Unreliable wireless links such as **IEEE 802.11 (Wi-Fi)**.\n\n3. **Acknowledged Connection-Oriented Service:**\n   - Establishes a connection before transfer, numbers every frame, guarantees each frame arrives **exactly once and in correct order**, and tears down the connection afterward.\n   - *Use case:* High-error long-distance links (satellite or legacy WAN links).\n\n**Final Answer:** The three Data Link Layer service classes are **Unacknowledged Connectionless** (best-effort, e.g., Ethernet), **Acknowledged Connectionless** (per-frame ACKs, e.g., Wi-Fi), and **Acknowledged Connection-Oriented** (guaranteed ordered delivery, e.g., satellite links).",
+          "commonMistakes": "Do not confuse these three DLL service classes with Data Link Layer functions (framing, error control, flow control)."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Network Fundamentals & Reference Models",
+          "topic": "7-Layer OSI Reference Model",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Describe the 7-Layer OSI Reference Model. Detail the specific functions, unit of data, and responsibilities of each layer from Physical to Application.",
+          "solutionMarkdown": "The **OSI (Open Systems Interconnection)** model standardizes network communication into **7 hierarchical layers** from Physical (Layer 1) to Application (Layer 7):\n\n| Layer | Name | Unit of Data (PDU) | Key Functions & Responsibilities |\n| :---: | :--- | :--- | :--- |\n| **1** | **Physical** | **Bits** | Mechanical/electrical specs, signal encoding, bit rate, clock synchronization, transmission mode |\n| **2** | **Data Link** | **Frame** | Framing, MAC physical addressing, hop-to-hop flow control, error detection/correction (CRC) |\n| **3** | **Network** | **Packet** | Logical addressing (IP), path determination/routing across multiple networks, packet forwarding |\n| **4** | **Transport** | **Segment / Datagram** | End-to-end process delivery (port numbers), segmentation/reassembly, reliability (TCP), congestion control |\n| **5** | **Session** | **Data** | Session establishment, maintenance, termination, dialog control (half/full duplex), checkpoints/sync |\n| **6** | **Presentation** | **Data** | Data syntax translation, character encoding, encryption/decryption, compression |\n| **7** | **Application** | **Data / Message** | Direct interface for user/network applications (HTTP, SMTP, FTP, DNS) |\n\n**Final Answer:** From Layer 1 to Layer 7, the OSI model comprises Physical (`Bits`), Data Link (`Frame`), Network (`Packet`), Transport (`Segment`), Session (`Data`), Presentation (`Data`), and Application (`Data`), cleanly separating physical signaling from routing, transport, and user applications.",
+          "commonMistakes": "Follow the question's direction (Physical Layer 1 up to Application Layer 7) and explicitly state the exact PDU for every layer."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Data Link Layer & Error Control",
+          "topic": "Cyclic Redundancy Check (CRC)",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Explain Cyclic Redundancy Check (CRC). Given payload $110010$ and generator polynomial $G(x) = x^3 + x^2 + 1$, derive the Frame Check Sequence (FCS) and transmitted codeword.",
+          "solutionMarkdown": "### 1. What is CRC?\n**Cyclic Redundancy Check (CRC)** is a powerful polynomial error-detection method used at the Data Link Layer. Both sender and receiver agree on a generator polynomial $G(x)$ of degree $r$. The sender appends $r$ zero bits to the payload, divides by $G(x)$ using modulo-2 arithmetic (XOR), replaces the $r$ zeros with the resulting $r$-bit **Frame Check Sequence (FCS)** remainder, and transmits the codeword. The receiver divides by $G(x)$; a non-zero remainder indicates transmission errors.\n\n### 2. Step-by-Step Derivation\n- **Payload ($M$):** `110010` ($6$ bits)\n- **Generator ($G(x)$):** $x^3 + x^2 + 1 = 1\\cdot x^3 + 1\\cdot x^2 + 0\\cdot x^1 + 1\\cdot x^0 \\implies 1101_2$ (degree $r = 3$)\n- **Append $r = 3$ zeros to payload:** `110010000`\n\n**Modulo-2 Division (`110010000 ÷ 1101`):**\n```text\n            100100  (Quotient)\n       -----------\n1101 ) 110010000\n       1101\n       ----\n        001100\n          1101\n          ----\n           00100  -> Remainder (3 bits) = 100\n```\n1. `1100 XOR 1101 = 0001` (quotient bit `1`).\n2. Bring down `1`, `0`, `0` $\\to$ `1100` (quotient bits `0`, `0`, `1`).\n3. `1100 XOR 1101 = 0001`.\n4. Bring down remaining `0`, `0` $\\to$ `100` (quotient bits `0`, `0`). Remainder is `100`.\n\n### 3. Results\n- **Frame Check Sequence (FCS):** `100`\n- **Transmitted Codeword:** `110010` + `100` = `110010100`\n*(Verification: $x^8+x^7+x^4+x^2 = (x^5+x^2)(x^3+x^2+1)$, remainder $= 0$.)*\n\n**Final Answer:** **FCS = `100`** and **Transmitted Codeword = `110010100`**.",
+          "commonMistakes": "Append r = 3 zeros (equal to the highest power of G(x), NOT the 4-bit length of 1101) and perform bit-by-bit XOR without borrows."
+        }
+      ]
+    },
+    {
+      "clusterId": "computer-networks_c2",
+      "representativeDriveId": "1VmS6-yFJEvGDrxvW0tMXQKwSSH1xRmXj",
+      "driveIds": [
+        "1VmS6-yFJEvGDrxvW0tMXQKwSSH1xRmXj"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 5",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Computer Networks",
+      "courseCode": "0707220510",
+      "examDate": "2026-09-28",
+      "maximumMarks": 12,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 12
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Network Fundamentals & Reference Models",
+          "topic": "Network Protocols",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a network protocol?",
+          "solutionMarkdown": "A **network protocol** is a formal set of rules and conventions governing communication between two or more network entities—defining the **format** (syntax), **meaning/order** (semantics) of messages sent and received, and the **timing/actions** taken upon message transmission, receipt, or timeout (e.g., HTTP, TCP, IP).\n\n**Final Answer:** A network protocol defines the format, ordering, and timing/actions for messages exchanged between communicating network entities.",
+          "commonMistakes": "Include all three pillars of a protocol definition: message format (syntax), order/meaning (semantics), and timing/actions."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Application & Transport Layer Services",
+          "topic": "Mail Protocols (POP3 vs IMAP)",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the key functional difference between POP3 and IMAP mail access protocols regarding message organization?",
+          "solutionMarkdown": "- **POP3 (Post Office Protocol v3):** Primarily downloads emails to a single local client and deletes them from the server by default; it maintains **no server-side folder hierarchy** (user folders live only locally).\n- **IMAP (Internet Message Access Protocol):** Keeps messages stored on the **remote mail server** and maintains **synchronized server-side folders and read/status flags** across all connected devices.\n\n**Final Answer:** POP3 organizes downloaded messages strictly locally on a single device with no server-side folders, whereas IMAP maintains and synchronizes hierarchical folders and message states directly on the mail server.",
+          "commonMistakes": "Focus specifically on the prompt's phrase 'regarding message organization' (local-only storage in POP3 vs. synchronized server-side folder hierarchies in IMAP)."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Network Fundamentals & Reference Models",
+          "topic": "Transmission Delay",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Calculate the transmission delay when sending a packet of $1,500$ bytes over a $10\\text{ Mbps}$ Ethernet link.",
+          "solutionMarkdown": "### 1. Given Data\n- Packet length $L = 1,500\\text{ bytes} = 1,500 \\times 8 = 12,000\\text{ bits}$\n- Link transmission rate $R = 10\\text{ Mbps} = 10 \\times 10^6\\text{ bits/s}$\n\n### 2. Formula & Calculation\n$$d_{\\text{trans}} = \\frac{L}{R} = \\frac{12,000\\text{ bits}}{10 \\times 10^6\\text{ bits/s}} = 1.2 \\times 10^{-3}\\text{ s} = 1.2\\text{ ms}$$\n\n**Final Answer:** The transmission delay is **$1.2\\text{ ms}$** ($0.0012\\text{ s}$).",
+          "commonMistakes": "Remember to multiply bytes by 8 (1,500 * 8 = 12,000 bits) and use 10^6 (not 2^20) for Mbps networking link speeds."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Physical Layer & Transmission Media",
+          "topic": "Guided vs Unguided Media",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Compare Guided Media and Unguided Media, providing specific examples and transmission characteristics for each.",
+          "solutionMarkdown": "| Aspect | Guided Media (Wired / Bounded) | Unguided Media (Wireless / Unbounded) |\n| :--- | :--- | :--- |\n| **Propagation Path** | Signals travel confined along a solid physical conductor or fiber | Electromagnetic waves radiate freely through air, vacuum, or water |\n| **Examples** | Twisted-pair cable (UTP/STP), Coaxial cable, Optical fiber | Radio waves (Wi-Fi, Bluetooth), Terrestrial/Satellite Microwaves, Infrared |\n| **Bandwidth & Stability** | High, predictable throughput; low external interference (zero EMI for fiber) | Shared spectrum; prone to attenuation, multipath fading, weather, and interference |\n| **Mobility & Deployment** | Fixed physical cabling; harder to install across terrain | Supports user mobility and rapid deployment |\n\n**Final Answer:** **Guided media** (twisted pair, coaxial, fiber optic) confine signals inside physical cables for high stability and lower interference, whereas **unguided media** (radio/Wi-Fi, microwave, infrared) broadcast signals wirelessly for mobility at the cost of higher interference and attenuation.",
+          "commonMistakes": "Include both concrete examples AND physical transmission characteristics (confinement, interference, mobility, attenuation) for each category."
+        },
+        {
+          "qNo": "Q.5",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 4: Application & Transport Layer Services",
+          "topic": "HTTP vs SMTP",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Differentiate between HTTP and SMTP across three operational dimensions: directional mechanism, object encapsulation, and character encoding.",
+          "solutionMarkdown": "| Operational Dimension | HTTP (Hypertext Transfer Protocol) | SMTP (Simple Mail Transfer Protocol) |\n| :--- | :--- | :--- |\n| **1. Directional Mechanism** | Primarily a **pull protocol** — the client initiates requests to retrieve (pull) web objects from a server. | Primarily a **push protocol** — the sending mail client/server pushes email messages to a receiving mail server. |\n| **2. Object Encapsulation** | Encapsulates **each object separately** in its own HTTP response message (one resource per message). | Encapsulates **all message parts** (body text and attachments via MIME) into a **single multipart message**. |\n| **3. Character Encoding** | **No 7-bit ASCII restriction** on message bodies; directly transfers raw binary files (images, video, UTF-8) via `Content-Type`. | Requires message headers and bodies to be formatted in **7-bit ASCII** (binary attachments must be Base64/MIME-encoded into ASCII). |\n\n**Final Answer:** HTTP is a **pull** protocol sending **one object per response** without 7-bit ASCII body restrictions, whereas SMTP is a **push** protocol bundling all parts into a **single multipart message** encoded in **7-bit ASCII**.",
+          "commonMistakes": "Address the exact three requested dimensions from Kurose & Ross—pull vs push, single-object vs multipart encapsulation, and binary vs 7-bit ASCII encoding—rather than listing generic port numbers."
+        },
+        {
+          "qNo": "Q.6",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Application & Transport Layer Services",
+          "topic": "Transport Layer Services (TCP vs UDP)",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Analyze the four transport-layer service dimensions required by network applications. Compare how TCP and UDP fulfill or fail to fulfill these requirements.",
+          "solutionMarkdown": "According to the Kurose & Ross application-requirement taxonomy, network applications evaluate transport protocols along **four service dimensions**:\n\n1. **Reliable Data Transfer:** Guarantees every byte sent arrives intact and without loss (critical for web, email, file transfer; tolerant apps like VoIP accept small loss).\n2. **Throughput:** Guarantees a minimum available sending/receiving bit rate (important for bandwidth-sensitive streaming vs. elastic transfers).\n3. **Timing:** Bounds maximum end-to-end packet delay/latency (essential for real-time interactive gaming, VoIP, and videoconferencing).\n4. **Security:** Provides confidentiality (encryption), data integrity, and endpoint authentication.\n\n### Comparison: TCP vs. UDP Fulfillment\n\n| Service Dimension | TCP | UDP |\n| :--- | :--- | :--- |\n| **Reliable Data Transfer** | **Fulfills** — provides connection-oriented, ordered, ACK/retransmission-backed reliable delivery. | **Fails** — provides best-effort unreliable datagrams (dropped packets are not retransmitted). |\n| **Throughput** | **Fails** — no minimum bandwidth guarantee (elastic best-effort, throttled by congestion control). | **Fails** — no bandwidth reservation or throughput guarantee. |\n| **Timing** | **Fails** — no delay bound; retransmissions and congestion control introduce variable latency. | **Fails** (no hard bound), though avoids handshake/retransmission stalls for real-time apps. |\n| **Security** | **Fails natively** — sends plaintext (must layer **TLS** over TCP for encryption/authentication). | **Fails natively** — sends plaintext (requires **DTLS** or app-layer encryption). |\n\n**Final Answer:** The four transport dimensions are **Reliability, Throughput, Timing, and Security**: **TCP** fulfills only reliable data transfer (with congestion control and TLS added separately for security), whereas **UDP** provides lightweight, connectionless best-effort service fulfilling none of the four guarantees natively.",
+          "commonMistakes": "Explicitly state that BOTH TCP and UDP lack native throughput, hard timing, and security guarantees—reliability is the sole native guarantee that separates TCP from UDP."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "cn_var_1",
+      "unit": "Unit 1: Network Fundamentals & Reference Models",
+      "topic": "Transmission & Propagation Delay",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "A $2,000\\text{-byte}$ packet is transmitted over a $5\\text{ km}$ point-to-point link at a transmission rate of $16\\text{ Mbps}$ with a signal propagation speed of $2 \\times 10^8\\text{ m/s}$. Calculate (a) the transmission delay and (b) the propagation delay.",
+      "solutionMarkdown": "### (a) Transmission Delay ($d_{\\text{trans}}$)\nConvert packet size to bits: $L = 2,000 \\times 8 = 16,000\\text{ bits}$.\n$$d_{\\text{trans}} = \\frac{L}{R} = \\frac{16,000\\text{ bits}}{16 \\times 10^6\\text{ bits/s}} = 1 \\times 10^{-3}\\text{ s} = 1\\text{ ms}$$\n\n### (b) Propagation Delay ($d_{\\text{prop}}$)\nConvert distance to meters: $d = 5\\text{ km} = 5,000\\text{ m}$.\n$$d_{\\text{prop}} = \\frac{d}{s} = \\frac{5,000\\text{ m}}{2 \\times 10^8\\text{ m/s}} = 2.5 \\times 10^{-5}\\text{ s} = 0.025\\text{ ms} = 25\\ \\mu\\text{s}$$\n\n**Final Answer:** $d_{\\text{trans}} = 1\\text{ ms}$ and $d_{\\text{prop}} = 25\\ \\mu\\text{s}$ ($0.025\\text{ ms}$).",
+      "commonMistakes": "Always convert packet size from bytes to bits (multiply by 8) before dividing by Mbps (10^6 bits/s), and keep transmission delay (L/R) distinct from propagation delay (distance/speed)."
+    },
+    {
+      "id": "cn_var_2",
+      "unit": "Unit 3: Data Link Layer & Error Control",
+      "topic": "Cyclic Redundancy Check (CRC)",
+      "tier": "medium",
+      "baseMarks": 4,
+      "difficulty": "Medium",
+      "questionText": "Using CRC with generator polynomial $G(x) = x^4 + x + 1$, compute the Frame Check Sequence (FCS) and transmitted codeword for the data payload `1011011`. Also verify how the receiver validates an error-free frame.",
+      "solutionMarkdown": "### 1. Setup\n- Payload $M = 1011011$ (7 bits)\n- Generator $G(x) = x^4 + x + 1 \\implies 10011_2$ (degree $r = 4$)\n- Append $r = 4$ zero bits to $M$: `10110110000` (11 bits)\n\n### 2. Modulo-2 Binary Division (`10110110000 ÷ 10011`)\n```text\n              1010100  (Quotient)\n        --------------\n10011 ) 10110110000\n        10011\n        -----\n         010111\n          10011\n          -----\n           010000\n            10011\n            -----\n             001100  -> Remainder (4 bits) = 1100\n```\n- Step 1: `10110 ^ 10011 = 00101`; bring down `1` (quotient `0`), bring down `1` $\\to$ `10111` (quotient `1`).\n- Step 2: `10111 ^ 10011 = 00100`; bring down `0` (quotient `0`), bring down `0` $\\to$ `10000` (quotient `1`).\n- Step 3: `10000 ^ 10011 = 00011`; bring down remaining `0, 0` (quotient `0, 0`) $\\to$ remainder `1100`.\n\n*(Polynomial check: $M(x)x^4 = x^{10}+x^8+x^7+x^5+x^4 = (x^6+x^4+x^2)(x^4+x+1) + (x^3+x^2)$, remainder $x^3+x^2 \\leftrightarrow 1100_2$.)*\n\n### 3. FCS, Codeword & Receiver Check\n- **FCS ($r = 4$ bits):** `1100`\n- **Transmitted Codeword:** `10110111100`\n- **Receiver Verification:** The receiver divides `10110111100` by `10011` using XOR; a remainder of `0000` confirms no detectable transmission error.\n\n**Final Answer:** $\\text{FCS} = 1100$ and transmitted codeword $= 10110111100$; the receiver accepts the frame if modulo-2 division yields remainder `0000`.",
+      "commonMistakes": "Remember that the FCS length must always equal the degree r of G(x) (here 4 bits), and keep careful bit alignment when bringing down trailing zeros in modulo-2 XOR division."
+    },
+    {
+      "id": "cn_var_3",
+      "unit": "Unit 1: Network Fundamentals & Reference Models",
+      "topic": "OSI vs TCP/IP Layer Mapping",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Map each of the 7 layers of the OSI Reference Model to the 4-layer TCP/IP model, specify the Protocol Data Unit (PDU) at each OSI layer, and explain the encapsulation process as data travels down the sender stack.",
+      "solutionMarkdown": "### 1. OSI-to-TCP/IP Mapping & Layer PDUs\n\n| OSI Layer | Layer Name | TCP/IP Equivalent | PDU Name | Key Responsibilities |\n| :---: | :--- | :--- | :--- | :--- |\n| 7 | **Application** | Application | Data / Message | End-user protocols (HTTP, SMTP, DNS) |\n| 6 | **Presentation** | Application | Data | Encryption, compression, data formatting |\n| 5 | **Session** | Application | Data | Dialog control, session setup & synchronization |\n| 4 | **Transport** | Transport | Segment / Datagram | Process-to-process delivery (ports), reliability (TCP/UDP) |\n| 3 | **Network** | Internet | Packet | Logical IP addressing & routing across networks |\n| 2 | **Data Link** | Network Access | Frame | MAC addressing, framing, CRC error detection |\n| 1 | **Physical** | Network Access | Bits | Electrical/optical/RF signaling on the medium |\n\n### 2. Encapsulation Process\nAs application data descends from Layer 7 to Layer 1, each layer prepends its own control header (and Layer 2 appends a trailer/FCS):\n1. Application payload $\\to$ Transport adds **TCP/UDP header** (ports) forming a **Segment**.\n2. Network adds **IP header** (source/dest IP) forming a **Packet**.\n3. Data Link adds **MAC header + FCS trailer** forming a **Frame**.\n4. Physical converts the frame into raw **Bits** on the wire.\n\n**Final Answer:** OSI Layers 7–5 map to TCP/IP Application (`Data`), Layer 4 to Transport (`Segment`), Layer 3 to Internet (`Packet`), and Layers 2–1 to Network Access (`Frame` and `Bits`), encapsulated sequentially from top to bottom.",
+      "commonMistakes": "Remember that Data Link adds both a header and a trailer (FCS), whereas higher layers add headers only."
+    },
+    {
+      "id": "cn_var_4",
+      "unit": "Unit 2: Physical Layer & Transmission Media",
+      "topic": "Guided vs Unguided Media",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Compare Twisted Pair, Coaxial Cable, Optical Fiber, and Microwave wireless links in terms of transmission medium type, bandwidth, EMI immunity, and typical network use.",
+      "solutionMarkdown": "| Medium | Category | Bandwidth / Speed | EMI Immunity | Typical Use |\n| :--- | :--- | :--- | :--- | :--- |\n| **Twisted Pair (UTP/STP)** | Guided (Copper) | Moderate ($10\\text{ Mbps}$–$10\\text{ Gbps}$ short haul) | Low to Moderate (improved via twisting/shielding) | Ethernet LANs (`Cat6`), telephone access |\n| **Coaxial Cable** | Guided (Copper) | Moderate–High | High (braided copper shield) | Cable broadband, CCTV, RF feeds |\n| **Optical Fiber** | Guided (Glass/Plastic) | Ultra-High ($10\\text{ Gbps}$–$\\text{Tbps}$) | Complete immunity (photons, no EMI) | Internet backbones, FTTH, data centers |\n| **Microwave** | Unguided (Wireless RF) | High ($100\\text{ Mbps}$–Gbps, LOS) | Vulnerable to rain fade & interference | Cellular backhaul, satellite links |\n\n**Final Answer:** Guided copper/fiber cables confine signals physically (with optical fiber offering highest bandwidth and full EMI immunity), while unguided microwave links carry line-of-sight RF signals through open space.",
+      "commonMistakes": "Emphasize that optical fiber is completely immune to electromagnetic interference (EMI) because it carries light pulses rather than electrical currents."
+    },
+    {
+      "id": "cn_var_5",
+      "unit": "Unit 4: Application & Transport Layer Services",
+      "topic": "Email Architecture: SMTP vs POP3 vs IMAP",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Trace how an email travels from Alice's mail client to Bob's mail client across different domains, clearly identifying the roles of **SMTP**, **POP3**, and **IMAP** and explaining how POP3 differs from IMAP.",
+      "solutionMarkdown": "### 1. End-to-End Email Delivery Flow\n```text\n[Alice MUA] --(SMTP Push)--> [Alice Mail Server] --(SMTP Push)--> [Bob Mail Server] --(IMAP/POP3 Pull)--> [Bob MUA]\n```\n1. **Sender to Outgoing Mail Server:** Alice's User Agent pushes the message to her mail server over **SMTP** (port 25/587).\n2. **Server-to-Server Relay:** Alice's SMTP client opens a TCP connection to Bob's mail server (resolved via DNS MX record) and pushes the message via **SMTP**.\n3. **Mailbox Retrieval (Receiver Pull):** Because Bob's device may be offline, Bob's client pulls mail from Bob's mail server using **POP3** or **IMAP** (not SMTP, since SMTP is a push protocol).\n\n### 2. POP3 vs. IMAP\n- **POP3 (Post Office Protocol v3):** Simple download-and-delete (or stateless local) model; lacks server-side folder hierarchy, making multi-device sync difficult.\n- **IMAP (Internet Message Access Protocol):** Stores messages and hierarchical folders on the **server**, synchronizing read/unread state and allowing partial header/body fetching across multiple devices.\n\n**Final Answer:** **SMTP** pushes emails from sender client to sender server and onward to the recipient's server, while **POP3** (local download) or **IMAP** (server-side folders and multi-device sync) pulls emails to the recipient's client.",
+      "commonMistakes": "Never write that SMTP is used to download emails from a mailbox server to a receiver's client—SMTP is strictly push-based; mail access requires IMAP or POP3."
+    },
+    {
+      "id": "cn_var_6",
+      "unit": "Unit 4: Application & Transport Layer Services",
+      "topic": "Transport Layer Services (TCP vs UDP)",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Compare **TCP** and **UDP** across connection setup, reliability, ordering, congestion control, header overhead, and the four application service dimensions. Recommend TCP or UDP with justification for: (a) File Transfer (FTP), (b) Live VoIP Call, and (c) DNS Lookup.",
+      "solutionMarkdown": "### 1. Architectural & Service Comparison\n\n| Dimension | TCP | UDP |\n| :--- | :--- | :--- |\n| **Connection Model** | Connection-oriented (3-way handshake) | Connectionless (zero handshake delay) |\n| **Reliable Data Transfer** | **Yes** (sequence numbers, ACKs, retransmissions) | **No** (unreliable best-effort) |\n| **Ordering** | Strictly in-order byte stream | No ordering guarantee |\n| **Flow & Congestion Control** | Yes (sliding window + AIMD congestion control) | None (sends at application rate) |\n| **Header Size** | 20 bytes minimum | 8 bytes fixed |\n| **Throughput Guarantee** | **No** hard bandwidth guarantee | **No** hard bandwidth guarantee |\n| **Timing Guarantee** | **No** (retransmissions add jitter) | **No** hard bound, but lower latency |\n| **Native Security** | **No** (requires TLS on top) | **No** (requires DTLS/app encryption) |\n\n### 2. Application Recommendations\n- **(a) File Transfer (FTP): TCP** — Even a single lost byte corrupts the file; reliability is mandatory while slight handshake latency is acceptable.\n- **(b) Live VoIP Call: UDP** — Voice tolerates tiny packet loss but suffers severely from TCP retransmission pauses and congestion throttling.\n- **(c) DNS Lookup: UDP (default)** — Single-request/single-response query completes in 1 RTT without 3-way handshake overhead (falls back to TCP for large zone transfers/DNSSEC responses).\n\n**Final Answer:** TCP guarantees reliability and in-order delivery via connection setup and congestion control, whereas UDP offers minimal-overhead low-latency datagrams; neither natively guarantees throughput, hard timing, or security (FTP $\\to$ TCP, Live VoIP $\\to$ UDP, DNS $\\to$ UDP).",
+      "commonMistakes": "Avoid claiming that TCP provides throughput or timing guarantees—only reliable data transfer is provided natively by TCP, while security requires TLS."
+    }
+  ]
+}

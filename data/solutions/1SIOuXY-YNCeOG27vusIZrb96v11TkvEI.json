@@ -1,0 +1,139 @@
+{
+  "driveId": "1SIOuXY-YNCeOG27vusIZrb96v11TkvEI",
+  "clusterId": "operating-systems_c2",
+  "subjectSlug": "operating-systems",
+  "subjectTitle": "Operating Systems",
+  "courseTitle": "Operating Systems",
+  "courseCode": "0707210405",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-22",
+  "batch": "2025-29",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CSE"
+  ],
+  "maximumMarks": 20,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 20
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: OS Objectives & System Types",
+      "topic": "Real-Time Operating Systems",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the two real time systems?",
+      "solutionMarkdown": "The two types of Real-Time Operating Systems (RTOS) are:\n1. **Hard Real-Time System:** Guarantees that critical tasks complete strictly within their hard deadline; missing a deadline causes total system failure (e.g., airbag controllers, pacemakers, avionics).\n2. **Soft Real-Time System:** Prioritizes critical tasks over non-critical ones and aims to meet deadlines, though occasional deadline misses only degrade quality rather than causing failure (e.g., video/audio streaming, gaming).\n\n**Final Answer:** The two real-time systems are **Hard Real-Time Systems** (strict mandatory deadlines) and **Soft Real-Time Systems** (priority-based deadlines where rare misses degrade quality without catastrophic failure).",
+      "commonMistakes": "Give a brief distinguishing criterion (deadline strictness) and one example for each of Hard and Soft real-time systems."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Process Management & CPU Scheduling",
+      "topic": "Process States & Diagram",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Name the process states with neat diagram.",
+      "solutionMarkdown": "The five process states are **New**, **Ready**, **Running**, **Waiting (Blocked)**, and **Terminated**:\n\n```text\n           admitted                 interrupt\n[ New ] -------------> [ Ready ] <--------------+\n                         |   ^                  |\n                dispatch |   | I/O complete     |\n                         v   |                  |\n                      [ Running ] --------------+\n                       |      |\n             I/O wait  |      | exit\n                       v      v\n                 [ Waiting ] [ Terminated ]\n```\n\n**Final Answer:** The five process states are **New**, **Ready**, **Running**, **Waiting**, and **Terminated**, as shown in the transition diagram above.",
+      "commonMistakes": "Label transitions clearly and never draw an arrow directly from `Waiting` to `Running`—a process always returns to `Ready` first."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Process Management & CPU Scheduling",
+      "topic": "Types of Schedulers",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the different types of schedulers?",
+      "solutionMarkdown": "There are **three** types of OS schedulers:\n1. **Long-Term (Job) Scheduler:** Selects processes from the disk job pool and loads them into main memory (`New -> Ready`), controlling the degree of multiprogramming.\n2. **Short-Term (CPU) Scheduler:** Selects one process from the `Ready` queue and allocates the CPU to it (`Ready -> Running`) every few milliseconds.\n3. **Medium-Term Scheduler:** Swaps processes out of main memory to disk (and later back in) to adjust the degree of multiprogramming and relieve memory contention.\n\n**Final Answer:** The three types of schedulers are **Long-Term (Job) Scheduler**, **Short-Term (CPU) Scheduler**, and **Medium-Term (Swapping) Scheduler**.",
+      "commonMistakes": "Include all three schedulers (Long-Term, Short-Term, and Medium-Term)—many students omit the Medium-Term scheduler."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+      "topic": "Deadlock Necessary Conditions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are conditions under which a deadlock situation may arise?",
+      "solutionMarkdown": "A deadlock situation arises if and only if the following **four necessary Coffman conditions** hold simultaneously:\n1. **Mutual Exclusion:** Resources are non-sharable (only one process may use a resource at a time).\n2. **Hold and Wait:** A process holds at least one resource while waiting for additional resources held by others.\n3. **No Preemption:** Held resources cannot be forcibly taken away; only the holding process can release them voluntarily.\n4. **Circular Wait:** A closed chain of processes exists where each process waits for a resource held by the next process in the chain.\n\n**Final Answer:** Deadlock may arise when **Mutual Exclusion**, **Hold and Wait**, **No Preemption**, and **Circular Wait** all hold simultaneously.",
+      "commonMistakes": "State explicitly that all four conditions must hold *simultaneously*—breaking any single condition prevents deadlock."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+      "topic": "Safe State vs Unsafe State",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is a safe state and unsafe state?",
+      "solutionMarkdown": "- **Safe State:** A system state is **safe** if there exists at least one **safe sequence** $\\langle P_{i_1}, P_{i_2}, \\dots, P_{i_n} \\rangle$ such that every process can obtain its maximum remaining resource needs using currently available resources plus resources released by preceding processes. A safe state is guaranteed **deadlock-free**.\n- **Unsafe State:** A state is **unsafe** if no such safe completion sequence exists. An unsafe state is **not necessarily already deadlocked**, but the OS can no longer prevent deadlock if processes request their maximum declared resources.\n\n**Final Answer:** A **safe state** guarantees at least one completion sequence for all processes without deadlock, whereas an **unsafe state** has no guaranteed safe sequence and may lead to deadlock.",
+      "commonMistakes": "Do not equate an unsafe state directly with deadlock—every deadlock is unsafe, but an unsafe state only risks deadlock if maximum future requests occur."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Process Management & CPU Scheduling",
+      "topic": "Non-Preemptive SJF Scheduling",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "From the table below, find the arrival time and burst time for five processes P1, P2, P3, P4 and P5. If it is Non-Pre-emptive SJF, calculate Average Turnaround time and average waiting time.\n\n| Process Queue | Burst time | Arrival time |\n| :---: | :---: | :---: |\n| P1 | 6 | 2 |\n| P2 | 2 | 5 |\n| P3 | 8 | 1 |\n| P4 | 3 | 0 |\n| P5 | 4 | 4 |",
+      "solutionMarkdown": "### 1. Reorder & Verify Arrival / Burst Times\nCarefully noting that the middle column is **Burst time** and the right column is **Arrival time**:\n- `P4`: $AT=0, BT=3$\n- `P3`: $AT=1, BT=8$\n- `P1`: $AT=2, BT=6$\n- `P5`: $AT=4, BT=4$\n- `P2`: $AT=5, BT=2$\n\n### 2. Non-Pre-emptive SJF Schedule & Gantt Chart\n- $t=0$: Only `P4` has arrived $\\to$ `P4` runs $[0, 3]$.\n- $t=3$: Arrived processes are `P3` ($BT=8$) and `P1` ($BT=6$) $\\to$ shortest burst is `P1` ($6$), runs $[3, 9]$.\n- $t=9$: All remaining processes `{P3(8), P5(4), P2(2)}` have arrived $\\to$ shortest is `P2` ($2$), runs $[9, 11]$.\n- $t=11$: Remaining `{P3(8), P5(4)}` $\\to$ shortest is `P5` ($4$), runs $[11, 15]$.\n- $t=15$: Last process `P3` ($8$) runs $[15, 23]$.\n\n```text\n| P4 |   P1   | P2 |  P5  |    P3    |\n0    3        9    11     15         23\n```\n\n### 3. Completion, Turnaround & Waiting Times\n\n| Process | Arrival ($AT$) | Burst ($BT$) | Completion ($CT$) | Turnaround ($TAT = CT-AT$) | Waiting ($WT = TAT-BT$) |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| P1 | 2 | 6 | 9 | $9 - 2 = 7$ | $7 - 6 = 1$ |\n| P2 | 5 | 2 | 11 | $11 - 5 = 6$ | $6 - 2 = 4$ |\n| P3 | 1 | 8 | 23 | $23 - 1 = 22$ | $22 - 8 = 14$ |\n| P4 | 0 | 3 | 3 | $3 - 0 = 3$ | $3 - 3 = 0$ |\n| P5 | 4 | 4 | 15 | $15 - 4 = 11$ | $11 - 4 = 7$ |\n| **Total** | | **23** | | **49** | **26** |\n\n$$\\text{Average Turnaround Time} = \\frac{49}{5} = 9.8\\text{ ms}$$\n$$\\text{Average Waiting Time} = \\frac{26}{5} = 5.2\\text{ ms}$$\n\n**Final Answer:** Average Turnaround Time $= 9.8\\text{ ms}$ and Average Waiting Time $= 5.2\\text{ ms}$.",
+      "commonMistakes": "Read the column headers carefully! Here **Burst time** is placed BEFORE **Arrival time**—swapping them is the #1 mistake on this paper."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+      "topic": "Banker's Algorithm Safety Check",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Assume that there are 5 processes, P0 through P4, and 4 types of resources. At $T_0$ we have the following system state. Find whether the system is in a safe state or not, and find the safe sequence.\n\n| Process | Allocation ($A\\ B\\ C\\ D$) | Max ($A\\ B\\ C\\ D$) | Available ($A\\ B\\ C\\ D$) |\n| :---: | :---: | :---: | :---: |\n| $P_0$ | 0 1 1 0 | 0 2 1 0 | 1 5 2 0 |\n| $P_1$ | 1 2 3 1 | 1 6 5 2 | |\n| $P_2$ | 1 3 6 5 | 2 3 6 6 | |\n| $P_3$ | 0 6 3 2 | 0 6 5 2 | |\n| $P_4$ | 0 0 1 4 | 0 6 5 6 | |",
+      "solutionMarkdown": "### 1. Compute `Need` Matrix ($\\text{Need} = \\text{Max} - \\text{Allocation}$)\n\n| Process | Allocation ($A\\ B\\ C\\ D$) | Max ($A\\ B\\ C\\ D$) | **Need** ($A\\ B\\ C\\ D$) |\n| :---: | :---: | :---: | :---: |\n| $P_0$ | 0 1 1 0 | 0 2 1 0 | **0 1 0 0** |\n| $P_1$ | 1 2 3 1 | 1 6 5 2 | **0 4 2 1** |\n| $P_2$ | 1 3 6 5 | 2 3 6 6 | **1 0 0 1** |\n| $P_3$ | 0 6 3 2 | 0 6 5 2 | **0 0 2 0** |\n| $P_4$ | 0 0 1 4 | 0 6 5 6 | **0 6 4 2** |\n\n### 2. Safety Algorithm Execution ($\\text{Work} = \\text{Available} = (1, 5, 2, 0)$)\n1. **Check $P_0$:** $\\text{Need}(0,1,0,0) \\le (1,5,2,0)$ $\\checkmark \\implies$ $P_0$ executes.\n   $$\\text{Work} = (1,5,2,0) + (0,1,1,0) = (1, 6, 3, 0)$$\n   *(Note: Since $D=0$, $P_1, P_2, P_4$ all need $D \\ge 1$ and cannot run yet, whereas $P_3$ needs $D=0$.)*\n2. **Check $P_3$:** $\\text{Need}(0,0,2,0) \\le (1,6,3,0)$ $\\checkmark \\implies$ $P_3$ executes and releases $D=2$.\n   $$\\text{Work} = (1,6,3,0) + (0,6,3,2) = (1, 12, 6, 2)$$\n3. **Check $P_1$:** $\\text{Need}(0,4,2,1) \\le (1,12,6,2)$ $\\checkmark \\implies$ $P_1$ executes.\n   $$\\text{Work} = (1,12,6,2) + (1,2,3,1) = (2, 14, 9, 3)$$\n4. **Check $P_2$:** $\\text{Need}(1,0,0,1) \\le (2,14,9,3)$ $\\checkmark \\implies$ $P_2$ executes.\n   $$\\text{Work} = (2,14,9,3) + (1,3,6,5) = (3, 17, 15, 8)$$\n5. **Check $P_4$:** $\\text{Need}(0,6,4,2) \\le (3,17,15,8)$ $\\checkmark \\implies$ $P_4$ executes.\n   $$\\text{Work} = (3,17,15,8) + (0,0,1,4) = (3, 17, 16, 12)$$\n\nAll processes $P_0, P_1, P_2, P_3, P_4$ complete without deadlock. *(Other valid safe sequences also exist, e.g., $\\langle P_0, P_3, P_2, P_1, P_4 \\rangle$ or $\\langle P_3, P_0, P_1, P_2, P_4 \\rangle$.)*\n\n**Final Answer:** Yes, the system is in a **safe state** with safe sequence $\\langle P_0, P_3, P_1, P_2, P_4 \\rangle$.",
+      "commonMistakes": "Do not try to run `P1`, `P2`, or `P4` before `P3` completes—initially `Available[D] = 0`, so `P3` (which needs 0 of `D`) must execute before any process requiring `D >= 1`."
+    },
+    {
+      "qNo": "Q.8",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: OS Objectives & System Types",
+      "topic": "Types of Operating Systems",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain (i) Batch System (ii) Time Sharing System (iii) Multiprogramming System (iv) Distributed System",
+      "solutionMarkdown": "### (i) Batch Operating System\n- Users submit jobs (program, data, control cards) offline on punched cards/tapes to an operator, who groups similar jobs into **batches** and runs them sequentially without direct user interaction.\n- **Pros/Cons:** High throughput for repetitive payroll/scientific jobs, but poor CPU utilization during slow I/O waits and long turnaround time without interactive debugging.\n\n### (ii) Time-Sharing (Multitasking) System\n- A logical extension of multiprogramming where the CPU switches rapidly among multiple interactive jobs using small fixed **time slices (quanta)** so each user receives immediate interactive response.\n- **Pros/Cons:** Low response time, supports simultaneous multi-user terminals; requires virtual memory, CPU scheduling, and process protection.\n\n### (iii) Multiprogramming System\n- Keeps **multiple jobs in main memory simultaneously**. Whenever the currently executing job pauses for an I/O operation, the OS immediately switches the CPU to another ready job instead of idling.\n- **Pros/Cons:** Maximizes CPU and I/O device utilization; requires memory management and CPU scheduling.\n\n### (iv) Distributed System\n- Connects multiple autonomous physical computers (each with its own local CPU and memory) over a network so they cooperate, share resources, communicate via message passing, and appear to users as a cohesive system.\n- **Pros/Cons:** High reliability (no single point of failure), horizontal scalability, and resource sharing; adds network latency and distributed synchronization complexity.\n\n**Final Answer:** Batch systems execute grouped offline jobs sequentially; Multiprogramming keeps multiple jobs in RAM to eliminate I/O CPU idle time; Time-sharing uses rapid time-slicing for interactive response; Distributed systems coordinate independent networked nodes via message passing.",
+      "commonMistakes": "Clearly distinguish **Multiprogramming** (switching on I/O wait to maximize CPU utilization) from **Time-Sharing** (forced timer-interrupt switching at regular quanta for interactive responsiveness)."
+    }
+  ]
+}

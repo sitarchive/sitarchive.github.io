@@ -1,0 +1,126 @@
+{
+  "driveId": "13yGQCJ0sWEARVxNWCtWUDMJsqemxCD_h",
+  "clusterId": "engineering-mathematics-iii_c1",
+  "subjectSlug": "engineering-mathematics-iii",
+  "subjectTitle": "Engineering Mathematics III",
+  "courseTitle": "Engineering Mathematics III",
+  "courseCode": "0707210401",
+  "examType": "End-Sem",
+  "examDate": "2026-06-08",
+  "batch": "2024-28",
+  "semester": "Sem 4",
+  "branchesCovered": [
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Use of calculator is allowed; sharing of calculators is not allowed.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Complex Variables & Analytic Functions",
+      "topic": "Cauchy-Riemann Equations & Analyticity",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Verify whether the function $f(z) = x^2 - y^2 + i(2xy)$ is analytic using Cauchy-Riemann equations.",
+      "solutionMarkdown": "Given $f(z) = u(x,y) + i\\,v(x,y)$, identify the real and imaginary parts:\n$$u(x,y) = x^2 - y^2, \\qquad v(x,y) = 2xy$$\n\n### Step 1: Compute First-Order Partial Derivatives\n- $\\dfrac{\\partial u}{\\partial x} = 2x, \\qquad \\dfrac{\\partial u}{\\partial y} = -2y$\n- $\\dfrac{\\partial v}{\\partial x} = 2y, \\qquad \\dfrac{\\partial v}{\\partial y} = 2x$\n\n### Step 2: Check Cauchy-Riemann (C-R) Equations\n1. $\\dfrac{\\partial u}{\\partial x} = 2x = \\dfrac{\\partial v}{\\partial y}$ (holds for all $(x,y) \\in \\mathbb{R}^2$).\n2. $\\dfrac{\\partial u}{\\partial y} = -2y = -\\dfrac{\\partial v}{\\partial x}$ (holds for all $(x,y) \\in \\mathbb{R}^2$).\n\n### Step 3: Continuity & Derivative Check\nAll four partial derivatives $u_x, u_y, v_x, v_y$ are continuous polynomial functions everywhere in the complex plane $\\mathbb{C}$. Therefore, by the sufficient condition for differentiability, $f(z)$ is **analytic everywhere** (an entire function, specifically $f(z) = z^2$), with:\n$$f'(z) = u_x + i v_x = 2x + i(2y) = 2(x + iy) = 2z$$\n\n**Final Answer:** **Yes**, $f(z) = x^2 - y^2 + i(2xy)$ satisfies both Cauchy-Riemann equations ($u_x = v_y = 2x$ and $u_y = -v_x = -2y$) with continuous partial derivatives everywhere, so it is **analytic on the entire complex plane $\\mathbb{C}$**.",
+      "commonMistakes": "Watch the negative sign in $u_y = -v_x$, and confirm continuity of the partial derivatives to invoke sufficiency."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Complex Integration & Residues",
+      "topic": "Cauchy's Integral Formula",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\displaystyle \\oint \\frac{z^2 + 1}{z - 1}\\, dz$ over $|z| = 2$ using Cauchy's integral formula.",
+      "solutionMarkdown": "Let $C$ be the positively oriented circle $|z| = 2$, and compare the integrand with Cauchy's Integral Formula:\n$$\\oint_C \\frac{f(z)}{z - a}\\, dz = 2\\pi i\\, f(a)$$\n\n### Step 1: Identify $f(z)$ and Pole Location\n- Numerator $f(z) = z^2 + 1$ is a polynomial, hence **analytic everywhere** inside and on $C$.\n- Singularity (simple pole) occurs at $z = a = 1$.\n- Check position relative to $C$: $|1| = 1 < 2$, so $z = 1$ lies strictly **inside** $|z| = 2$.\n\n### Step 2: Apply Cauchy's Integral Formula\n$$\\oint_{|z|=2} \\frac{z^2 + 1}{z - 1}\\, dz = 2\\pi i\\, f(1) = 2\\pi i\\,(1^2 + 1) = 4\\pi i$$\n\n**Final Answer:** **$4\\pi i$**",
+      "commonMistakes": "Always verify explicitly that the pole $|a| < R$ lies inside the contour before applying $2\\pi i\\,f(a)$."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Complex Integration & Residues",
+      "topic": "Cauchy's Integral & Residue Theorem",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Evaluate $\\displaystyle \\oint \\frac{e^z}{z^2 + \\pi^2}\\, dz$ over the region $|z| = 10$.",
+      "solutionMarkdown": "Let $C$ be the circle $|z| = 10$ (oriented counter-clockwise).\n\n### Step 1: Find Singularities & Check Enclosure\nFactor the denominator:\n$$z^2 + \\pi^2 = (z - i\\pi)(z + i\\pi) = 0 \\implies z = i\\pi, \\quad z = -i\\pi$$\nCheck moduli:\n$$|i\\pi| = |-i\\pi| = \\pi \\approx 3.1416 < 10$$\nBoth simple poles $z = i\\pi$ and $z = -i\\pi$ lie strictly **inside** $C: |z| = 10$.\n\n### Step 2: Evaluate via Partial Fractions & Cauchy's Integral Formula\nDecompose $\\frac{1}{z^2 + \\pi^2}$:\n$$\\frac{1}{(z - i\\pi)(z + i\\pi)} = \\frac{1}{2\\pi i}\\left(\\frac{1}{z - i\\pi} - \\frac{1}{z + i\\pi}\\right)$$\nIntegrating over $C$ with $f(z) = e^z$ (entire):\n$$\\oint_C \\frac{e^z}{z^2 + \\pi^2}\\, dz = \\frac{1}{2\\pi i}\\left[\\oint_C \\frac{e^z}{z - i\\pi}\\, dz - \\oint_C \\frac{e^z}{z + i\\pi}\\, dz\\right]$$\nApplying Cauchy's Integral Formula at $z = i\\pi$ and $z = -i\\pi$:\n$$= \\frac{1}{2\\pi i}\\left[2\\pi i\\, e^{i\\pi} - 2\\pi i\\, e^{-i\\pi}\\right] = e^{i\\pi} - e^{-i\\pi}$$\nUsing Euler's identity $e^{\\pm i\\pi} = \\cos\\pi \\pm i\\sin\\pi = -1$:\n$$= (-1) - (-1) = 0$$\n\n*(Verification via Residue Theorem: $\\operatorname{Res}_{i\\pi} = \\frac{e^{i\\pi}}{2i\\pi} = -\\frac{1}{2\\pi i}$ and $\\operatorname{Res}_{-i\\pi} = \\frac{e^{-i\\pi}}{-2i\\pi} = \\frac{1}{2\\pi i}$, so $2\\pi i(\\text{sum of residues}) = 0$.)*\n\n**Final Answer:** **$0$**",
+      "commonMistakes": "Remember $z^2 + \\pi^2$ factors over $\\mathbb{C}$ into $(z - i\\pi)(z + i\\pi)$—do not miscalculate $e^{i\\pi} - e^{-i\\pi} = -2$ because both $e^{i\\pi}$ and $e^{-i\\pi}$ equal $-1$."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Fourier Transforms",
+      "topic": "Fourier Sine Transform",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the Fourier sine transform of $f(x) = e^{-ax},\\ a > 0$.",
+      "solutionMarkdown": "### Step 1: Definition of Fourier Sine Transform\nUsing the standard engineering definition (without prefactor; see note for symmetric $\\sqrt{2/\\pi}$ form):\n$$F_s(s) = \\mathcal{F}_s\\{f(x)\\} = \\int_0^\\infty f(x)\\sin(sx)\\, dx = \\int_0^\\infty e^{-ax}\\sin(sx)\\, dx, \\qquad a > 0$$\n\n### Step 2: Evaluate the Integral by Parts\nLet $I = \\int e^{-ax}\\sin(sx)\\, dx$. Integrate by parts taking $u = \\sin(sx)$ and $dv = e^{-ax}\\, dx$ ($du = s\\cos(sx)\\, dx$, $v = -\\frac{e^{-ax}}{a}$):\n$$I = -\\frac{e^{-ax}\\sin(sx)}{a} + \\frac{s}{a}\\int e^{-ax}\\cos(sx)\\, dx$$\nIntegrate the second term by parts again with $u = \\cos(sx)$ and $dv = e^{-ax}\\, dx$ ($du = -s\\sin(sx)\\, dx$, $v = -\\frac{e^{-ax}}{a}$):\n$$I = -\\frac{e^{-ax}\\sin(sx)}{a} + \\frac{s}{a}\\left[-\\frac{e^{-ax}\\cos(sx)}{a} - \\frac{s}{a}\\int e^{-ax}\\sin(sx)\\, dx\\right]$$\n$$I = -\\frac{e^{-ax}\\sin(sx)}{a} - \\frac{s\\,e^{-ax}\\cos(sx)}{a^2} - \\frac{s^2}{a^2} I$$\nBring $-\\frac{s^2}{a^2}I$ to the left-hand side:\n$$\\left(1 + \\frac{s^2}{a^2}\\right) I = \\frac{a^2 + s^2}{a^2} I = -\\frac{e^{-ax}}{a^2}\\big(a\\sin(sx) + s\\cos(sx)\\big)$$\n$$I = -\\frac{e^{-ax}\\big(a\\sin(sx) + s\\cos(sx)\\big)}{a^2 + s^2}$$\n\n### Step 3: Apply Limits $x = 0$ to $x \\to \\infty$\nSince $a > 0$, $\\lim_{x \\to \\infty} e^{-ax} = 0$ while $\\sin(sx)$ and $\\cos(sx)$ remain bounded in $[-1, 1]$, so the upper limit vanishes:\n$$F_s(s) = \\left[ -\\frac{e^{-ax}\\big(a\\sin(sx) + s\\cos(sx)\\big)}{a^2 + s^2} \\right]_0^\\infty = 0 - \\left(-\\frac{e^0\\,(a\\cdot 0 + s\\cdot 1)}{a^2 + s^2}\\right) = \\frac{s}{s^2 + a^2}$$\n\n*(Note: Under the unitary $\\sqrt{\\frac{2}{\\pi}}$ normalization convention, $F_s(s) = \\sqrt{\\frac{2}{\\pi}}\\,\\frac{s}{s^2 + a^2}$.)*\n\n**Final Answer:** **$\\mathcal{F}_s\\{e^{-ax}\\} = \\dfrac{s}{s^2 + a^2}$** (or $\\sqrt{\\frac{2}{\\pi}}\\frac{s}{s^2 + a^2}$ under unitary scaling), valid for $a > 0$.",
+      "commonMistakes": "Show the complete two-step integration-by-parts derivation for 8 marks rather than quoting the result directly, and explicitly justify why the upper limit vanishes using $a > 0$."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Z-Transforms & Difference Equations",
+      "topic": "Difference Equations via Z-Transform",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Using Z-transform, solve $y_{n+2} - 3y_{n+1} + 2y_n = 0$, given $y_0 = 1$ and $y_1 = 2$.",
+      "solutionMarkdown": "Let $Y(z) = \\mathcal{Z}\\{y_n\\}$. Using the unilateral Z-transform forward-shifting theorems:\n- $\\mathcal{Z}\\{y_{n+1}\\} = z\\,Y(z) - z\\,y_0 = z\\,Y(z) - z(1) = z\\,Y(z) - z$\n- $\\mathcal{Z}\\{y_{n+2}\\} = z^2 Y(z) - z^2 y_0 - z\\,y_1 = z^2 Y(z) - z^2(1) - z(2) = z^2 Y(z) - z^2 - 2z$\n\n### Step 1: Transform the Difference Equation\nTaking Z-transform of $y_{n+2} - 3y_{n+1} + 2y_n = 0$:\n$$\\big(z^2 Y(z) - z^2 - 2z\\big) - 3\\big(z Y(z) - z\\big) + 2 Y(z) = 0$$\nGroup terms in $Y(z)$:\n$$(z^2 - 3z + 2)\\,Y(z) - z^2 - 2z + 3z = 0$$\n$$(z^2 - 3z + 2)\\,Y(z) = z^2 - z$$\n\n### Step 2: Factor and Simplify $Y(z)$\nFactor $z^2 - 3z + 2 = (z - 1)(z - 2)$ and $z^2 - z = z(z - 1)$:\n$$Y(z) = \\frac{z(z - 1)}{(z - 1)(z - 2)} = \\frac{z}{z - 2}$$\n*(Equivalently, $\\frac{Y(z)}{z} = \\frac{z - 1}{(z-1)(z-2)} = \\frac{0}{z-1} + \\frac{1}{z-2}$.)*\n\n### Step 3: Inverse Z-Transform\nUsing the standard transform pair $\\mathcal{Z}^{-1}\\left\\{\\frac{z}{z - a}\\right\\} = a^n$ with $a = 2$:\n$$y_n = 2^n, \\qquad n \\ge 0$$\n\n### Step 4: Verification\n- $n=0$: $y_0 = 2^0 = 1$ (matches).\n- $n=1$: $y_1 = 2^1 = 2$ (matches).\n- Recurrence: $2^{n+2} - 3(2^{n+1}) + 2(2^n) = 2^n(4 - 6 + 2) = 0$.\n\n**Final Answer:** **$y_n = 2^n$** ($n \\ge 0$).",
+      "commonMistakes": "Watch the signs when expanding $-3(zY(z) - zy_0) = -3zY(z) + 3z$; sign errors on the $-3z$ term fail to cancel the $(z-1)$ factor cleanly."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 7,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: First-Order Partial Differential Equations",
+      "topic": "Orthogonal Family of Surfaces",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the family of surfaces orthogonal to the family of surface given by the differential equation $(y + z) p + (z + x) q = (x + y)$ (Here $p$ and $q$ are standard notations used in PDEs).",
+      "solutionMarkdown": "### Step 1: Geometric Condition for Orthogonality\nLet $S_1$ be any integral surface of the given first-order PDE:\n$$(y + z)p + (z + x)q = x + y$$\nwhere $p = \\frac{\\partial z}{\\partial x}$ and $q = \\frac{\\partial z}{\\partial y}$. The normal vector to $S_1$ at $(x, y, z)$ is proportional to $\\mathbf{n}_1 = (p, q, -1)$, so the PDE states:\n$$\\mathbf{V} \\cdot \\mathbf{n}_1 = 0, \\qquad \\text{where } \\mathbf{V} = (y + z,\\ z + x,\\ x + y)$$\nNow let $\\Phi(x, y, z) = c$ be a family of surfaces $S_2$ orthogonal to every surface $S_1$ of the PDE. Its normal is $\\nabla \\Phi = (\\Phi_x, \\Phi_y, \\Phi_z)$.\n\nFor $\\nabla \\Phi \\cdot \\mathbf{n}_1 = \\Phi_x p + \\Phi_y q - \\Phi_z = 0$ to hold identically for all $(p, q)$ satisfying $(y+z)p + (z+x)q - (x+y) = 0$, $\\nabla \\Phi$ must be parallel to $\\mathbf{V} = (P, Q, R)$:\n$$\\frac{\\Phi_x}{y + z} = \\frac{\\Phi_y}{z + x} = \\frac{\\Phi_z}{x + y}$$\n\n### Step 2: Form & Check the Pfaffian Differential Equation\nAlong any orthogonal surface $\\Phi(x,y,z) = c$, $d\\Phi = \\Phi_x\\,dx + \\Phi_y\\,dy + \\Phi_z\\,dz = 0$, giving:\n$$(y + z)\\,dx + (z + x)\\,dy + (x + y)\\,dz = 0$$\nCheck exactness ($\\mathbf{V} \\cdot (\\nabla \\times \\mathbf{V}) = 0$): here $\\nabla \\times \\mathbf{V} = (1-1,\\ 1-1,\\ 1-1) = \\mathbf{0}$, so the differential form is **exact**!\n\n### Step 3: Integrate to Find the Orthogonal Surface Family\nRegrouping terms:\n$$(y\\,dx + x\\,dy) + (z\\,dy + y\\,dz) + (x\\,dz + z\\,dx) = 0$$\n$$d(xy) + d(yz) + d(zx) = 0 \\implies d(xy + yz + zx) = 0$$\nIntegrating both sides gives:\n$$xy + yz + zx = c$$\n\n*(Verification: $\\nabla(xy+yz+zx) = (y+z,\\ z+x,\\ x+y)$, so any integral surface $z(x,y)$ satisfying $(y+z)p+(z+x)q = x+y$ has normal $(p,q,-1)$ everywhere perpendicular to $\\nabla(xy+yz+zx)$.)*\n\n**Final Answer:** The family of surfaces orthogonal to the given PDE is **$xy + yz + zx = c$** (where $c$ is an arbitrary constant).",
+      "commonMistakes": "Do not confuse solving Lagrange's auxiliary equations $\\frac{dx}{P}=\\frac{dy}{Q}=\\frac{dz}{R}$ (which finds the *original* PDE's integral surfaces) with solving $P\\,dx + Q\\,dy + R\\,dz = 0$ (which finds the *orthogonal* family of surfaces)."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 8,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: First-Order Partial Differential Equations",
+      "topic": "Lagrange Integral Surface Through Curve",
+      "tier": "long",
+      "hasDiagram": false,
+      "questionText": "Find the integral surface of the partial differential equation $(x - y)p + (y - x - z)q = z$ through the circle $z = 1,\\ x^2 + y^2 = 1$.",
+      "solutionMarkdown": "### Step 1: Write Lagrange's Auxiliary Equations\nFor $(x - y)p + (y - x - z)q = z$, the characteristic system is:\n$$\\frac{dx}{x - y} = \\frac{dy}{y - x - z} = \\frac{dz}{z}$$\n\n### Step 2: Find First Independent Integral ($u = c_1$)\nChoose multipliers $(1, 1, 1)$:\n$$(x - y) + (y - x - z) + z = 0$$\nTherefore:\n$$dx + dy + dz = 0 \\implies x + y + z = c_1$$\n\n### Step 3: Find Second Independent Integral ($v = c_2$)\nChoose multipliers $(1, -1, 1)$ for the numerator combination $dx - dy + dz$:\n$$(x - y) - (y - x - z) + z = 2x - 2y + 2z = 2(x - y + z)$$\nEquating this ratio to $\\frac{dz}{z}$:\n$$\\frac{dx - dy + dz}{2(x - y + z)} = \\frac{dz}{z} \\implies \\frac{d(x - y + z)}{x - y + z} = 2\\,\\frac{dz}{z}$$\nIntegrating both sides:\n$$\\ln|x - y + z| = 2\\ln|z| + \\ln|c_2| \\implies \\frac{x - y + z}{z^2} = c_2$$\n\n### Step 4: Apply the Boundary Curve $z = 1,\\ x^2 + y^2 = 1$\nEvaluating $c_1$ and $c_2$ along the circle $z = 1$:\n- $c_1 = x + y + 1 \\implies x + y = c_1 - 1$\n- $c_2 = \\frac{x - y + 1}{1^2} = x - y + 1 \\implies x - y = c_2 - 1$\n\nUsing the algebraic identity $(x + y)^2 + (x - y)^2 = 2(x^2 + y^2)$ and substituting $x^2 + y^2 = 1$:\n$$(c_1 - 1)^2 + (c_2 - 1)^2 = 2(1) = 2$$\n\n### Step 5: Substitute Back $c_1$ and $c_2$\n$$(x + y + z - 1)^2 + \\left(\\frac{x - y + z}{z^2} - 1\\right)^2 = 2$$\nMultiplying through by $z^4$ to clear fractions gives the polynomial form:\n$$z^4(x + y + z - 1)^2 + (x - y + z - z^2)^2 = 2z^4$$\n\n*(Verification: setting $z = 1$ yields $(x+y)^2 + (x-y)^2 = 2 \\iff x^2 + y^2 = 1$, and checking the PDE confirms $(x-y)G_x + (y-x-z)G_y + zG_z = 0$ identically.)*\n\n**Final Answer:** The required integral surface is **$(x + y + z - 1)^2 + \\left(\\dfrac{x - y + z}{z^2} - 1\\right)^2 = 2$** (or **$z^4(x + y + z - 1)^2 + (x - y + z - z^2)^2 = 2z^4$**).",
+      "commonMistakes": "Use the identity $(x+y)^2 + (x-y)^2 = 2(x^2+y^2)$ when eliminating $x$ and $y$ from $x^2+y^2=1$—and double check the factor of $2$ in $\\frac{dx-dy+dz}{2(x-y+z)} = \\frac{dz}{z}$ so you get $z^2$, not $z$, in the denominator of $c_2$."
+    }
+  ]
+}

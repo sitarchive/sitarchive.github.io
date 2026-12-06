@@ -25,8 +25,9 @@ Live site: https://sitarchive.github.io
 - **Offline Accessibility (PWA):** The platform operates as a Progressive Web App (PWA). It can be installed natively on mobile and desktop devices, caching resources for offline access and rapid loading.
 - **Frictionless Sharing:** Direct integration with WhatsApp and Telegram allows for one-tap sharing of specific paper links to study groups.
 - **Batch Downloads:** Download individual papers or fetch entire semesters simultaneously via integrated Google Drive folder links.
-- **Community Contributions:** A streamlined submission pipeline allows students to submit missing papers, with a dedicated dashboard recognizing top contributors.
-- **Real-Time Analytics:** Tracks paper downloads, helpfulness votes, and both site-wide and per-page visitor metrics using Supabase tables and RPCs.
+- **Mock Papers, Pattern Radar & Worked Solutions (`mocks.html`):** View step-by-step KaTeX/Markdown worked solutions directly from paper cards or the Study Hub, inspect historical unit weightage normalized cleanly across variable mark schemes (`10M`, `30M`, `45M`, `60M`) with cross-branch deduplication, and generate timed/printable mocks for any custom mark total (`10M`–`120M`).
+- **Community Contributions:** A streamlined submission pipeline allows students to submit missing papers or verified **Student Solution PDF** walkthroughs, with a dedicated dashboard recognizing top contributors.
+- **Real-Time Analytics & Solution Feedback:** Tracks paper downloads, helpfulness votes, site-wide and per-page visitor metrics, and solution/mock activity & issue reports using Supabase tables and RPCs.
 
 ## Architecture & Technical Implementation
 
@@ -35,8 +36,9 @@ The platform is designed for high availability, zero hosting costs, and minimal 
 ```text
 sitarchive.github.io/
 ├── index.html            Homepage & Search Entrypoint
-├── browse.html           Hierarchical Paper Navigation
-├── submit.html           Resource submission interface
+├── browse.html           Hierarchical Paper Navigation (with Solve modals)
+├── mocks.html            Pattern Radar, Variable-Marks Mock Generator & Worked Solutions
+├── submit.html           Resource & Student Solution submission interface
 ├── contributors.html     Community recognition dashboard
 ├── changelog.html        Platform release notes
 ├── donate.html           Origin story & optional support page
@@ -56,13 +58,21 @@ sitarchive.github.io/
 │   ├── auth.js               Supabase OAuth & bookmarks/history sync
 │   ├── nav-auth.js           Navbar auth state UI
 │   ├── paper-stats.js        Supabase integration for downloads & votes
+│   ├── study-hub.js          Worked solution modal, KaTeX/Markdown renderer & adaptive mock engine
 │   ├── changelog-data.js     Structured release notes data
 │   ├── theme.js              Light/Dark mode & site/page visitor analytics
 │   └── animations.js         UI transitions & newsletter handlers
+├── data/
+│   ├── catalog.json          Subject catalog & Drive file-to-solution index
+│   ├── subjects/*.json       Deduplicated per-subject PYQ banks, pattern weights & mock variants
+│   └── solutions/*.json      Per-paper worked solutions & exam tips
 ├── css/
 │   └── animations.css        UI transition definitions
 ├── sql/
-│   └── setup_page_visitors.sql  Supabase schema & RPCs for per-page visitor tracking
+│   ├── setup_page_visitors.sql       Supabase schema & RPCs for per-page visitor tracking
+│   └── setup_mocks_and_solutions.sql Supabase schema & RPCs for solution votes, reports & mock telemetry
+├── supabase/
+│   └── migrations/           Versioned Supabase SQL migrations
 └── scripts/
     ├── check-duplicates.js   Node script to ensure data integrity
     └── check-links.js        Node script to validate HTTP status of Drive links

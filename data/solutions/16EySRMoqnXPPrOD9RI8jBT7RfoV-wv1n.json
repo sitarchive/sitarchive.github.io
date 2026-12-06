@@ -1,0 +1,125 @@
+{
+  "driveId": "16EySRMoqnXPPrOD9RI8jBT7RfoV-wv1n",
+  "clusterId": "programming-in-c_c7",
+  "subjectSlug": "programming-in-c",
+  "subjectTitle": "Programming in C",
+  "courseTitle": "Programming in C",
+  "courseCode": "TE7288",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-19",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 5: Pointers & Dynamic Memory Allocation",
+      "topic": "Pointers, NULL & Void Pointers",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What will be printed by the following program?\n```c\nint a = 10;\nint *p = &a;\nprintf(\"%p\", p);\n```",
+      "solutionMarkdown": "- `int a = 10;` allocates an integer variable `a` on the stack with value `10`.\n- `int *p = &a;` stores the memory address of `a` inside pointer `p`.\n- `printf(\"%p\", p);` uses the `%p` pointer format specifier to print the **hexadecimal memory address of variable `a`** (e.g., `0x7ffee4b8a9ac`, exact address varies per run/system).\n\n*(Note: Strict ISO C recommends casting `p` to `(void *)p` when passing to `%p`.)*\n\n**Final Answer:** It prints the hexadecimal memory address of variable `a` (stored in pointer `p`), which varies at runtime (e.g., `0x7ffd...`).",
+      "commonMistakes": "Do not write `10` as the output—`printf(\"%p\", p)` prints the address held by `p`, whereas `printf(\"%d\", *p)` prints `10`."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Looping Constructs",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What will be the output of the following loop?\n```c\nfor(int i = 0; i < 5; i++) {\n    printf(\"%d\", i);\n    i++;\n}\n```",
+      "solutionMarkdown": "Notice `i` is incremented **twice** per iteration: once inside the loop body (`i++;`) and once in the `for` header (`i++`).\n\n| Iteration | Check `i < 5` | `printf(\"%d\", i)` | Body `i++` | Header `i++` |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | `0 < 5` (true) | Prints `0` | `i` becomes `1` | `i` becomes `2` |\n| 2 | `2 < 5` (true) | Prints `2` | `i` becomes `3` | `i` becomes `4` |\n| 3 | `4 < 5` (true) | Prints `4` | `i` becomes `5` | `i` becomes `6` |\n| 4 | `6 < 5` (false) | Loop terminates | — | — |\n\nSince there is no space or newline in `\"%d\"`, the digits print consecutively as `024`.\n\n**Final Answer:** `024`",
+      "commonMistakes": "Trace both the body increment `i++` and the `for`-header increment `i++`, and note `\"%d\"` prints without spaces (`024`, not `0 2 4`)."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Decision-Making Statements",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What will be the output of the following program?\n```c\nint a = 5;\nif (a = 0)\n    printf(\"Zero\");\nelse\n    printf(\"Non-zero\");\n```",
+      "solutionMarkdown": "Look closely at the condition `if (a = 0)`:\n1. It uses the **assignment operator `=`**, NOT the equality operator `==`!\n2. `a = 0` assigns the value `0` to `a`, and the assignment expression itself evaluates to **`0`**.\n3. In C, `0` represents **false**, so the `if` branch is skipped and the `else` branch executes, printing `Non-zero`.\n\n**Final Answer:** `Non-zero`",
+      "commonMistakes": "Watch out for the classic `=` vs `==` trap: `if (a = 0)` assigns `0` and evaluates to false (`0`), triggering the `else` branch!"
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Switch Statement & Break",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the purpose of the break statement in C?\na) It skips the current iteration of a loop and moves to the next iteration.\nb) It terminates the loop or switch statement immediately.\nc) It stops program execution completely.\nd) It restarts the loop from the beginning.",
+      "solutionMarkdown": "- **Option (a)** describes `continue`, not `break`.\n- **Option (b)** accurately defines **`break`**: it exits the innermost enclosing loop (`for`, `while`, `do-while`) or `switch` statement immediately.\n- **Option (c)** describes `exit()` or `return` from `main()`.\n- **Option (d)** is incorrect.\n\n**Final Answer:** `b) It terminates the loop or switch statement immediately.`",
+      "commonMistakes": "Do not confuse `break` (exits the innermost loop/switch) with `continue` (skips to the next loop iteration)."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: C Fundamentals, Operators & Control Flow",
+      "topic": "Decision-Making Statements",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the different types of decision-making statements in C? Provide a brief explanation of each.",
+      "solutionMarkdown": "Decision-making statements choose execution paths based on boolean expressions ($0$ = false, non-zero = true):\n\n1. **`if` statement:** Executes a block only when the condition is true.\n2. **`if-else` statement:** Chooses between two branches—one when true, the other when false.\n3. **`else-if` ladder:** Tests multiple mutually exclusive conditions sequentially from top to bottom.\n4. **Nested `if-else`:** Places an `if-else` inside another `if`/`else` for multi-level checks.\n5. **`switch` statement:** Dispatches among constant integer/character `case` labels cleanly using `break`.\n6. **Conditional (Ternary) Operator (`? :`):** Concise expression `cond ? val1 : val2`.\n\n**Final Answer:** The types of decision-making statements in C are `if`, `if-else`, `else-if` ladder, nested `if-else`, `switch-case`, and the ternary `? :` operator.",
+      "commonMistakes": "Include `switch` and `? :` alongside the `if` family for a complete answer."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "1D Array Algorithms",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Complete the missing part of the program that finds the maximum element in an array\n```c\n#include <stdio.h>\nint main() {\n    int arr[] = {1, 44, 24, 69, 34};\n    int size = sizeof(arr) / sizeof(arr[0]);\n    int max = ____________; // Initialize correctly\n    for(int i = 1; i < size; i++) {\n        if (____________) { // Complete the condition\n            max = arr[i];\n        }\n    }\n    printf(\"Maximum value: %d\\n\", max);\n    return 0;\n}\n```",
+      "solutionMarkdown": "1. **First blank (`int max = ____________;`):** Because the loop starts at `i = 1`, `max` must be initialized to the first array element **`arr[0]`** (never `0`, which fails for all-negative arrays!).\n2. **Second blank (`if (____________)`):** Update `max` whenever a larger element is found: **`arr[i] > max`**.\n\n### Completed Program\n```c\n#include <stdio.h>\nint main() {\n    int arr[] = {1, 44, 24, 69, 34};\n    int size = sizeof(arr) / sizeof(arr[0]);\n    int max = arr[0]; // Initialize correctly\n    for(int i = 1; i < size; i++) {\n        if (arr[i] > max) { // Complete the condition\n            max = arr[i];\n        }\n    }\n    printf(\"Maximum value: %d\\n\", max); // Prints 69\n    return 0;\n}\n```\n\n**Final Answer:** Blank 1: `arr[0]`; Blank 2: `arr[i] > max` (outputs `Maximum value: 69`).",
+      "commonMistakes": "Always initialize `max = arr[0]` rather than `0`, since `0` breaks if all array elements are negative."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 2: Arrays & Strings",
+      "topic": "1D Array Algorithms",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Implement a C program that removes duplicate elements from an integer array and prints the updated array.",
+      "solutionMarkdown": "We can remove duplicates **in-place** while preserving the original order of first occurrence by checking if `arr[i]` already exists among the accepted unique prefix `arr[0 .. uniqueCount - 1]`.\n\n### C Program\n```c\n#include <stdio.h>\n\nint main(void) {\n    int arr[] = {10, 20, 10, 30, 20, 40, 30, 50};\n    int n = (int)(sizeof(arr) / sizeof(arr[0]));\n    int uniqueCount = 0;\n\n    for (int i = 0; i < n; i++) {\n        int isDuplicate = 0;\n        for (int j = 0; j < uniqueCount; j++) {\n            if (arr[i] == arr[j]) {\n                isDuplicate = 1;\n                break;\n            }\n        }\n        if (!isDuplicate) {\n            arr[uniqueCount++] = arr[i];\n        }\n    }\n\n    printf(\"Updated array without duplicates: \");\n    for (int i = 0; i < uniqueCount; i++) {\n        printf(\"%d \", arr[i]);\n    }\n    printf(\"\\n\");\n    return 0;\n}\n```\n\n**Output:** `Updated array without duplicates: 10 20 30 40 50`\n\n**Final Answer:** Maintain a unique prefix index `uniqueCount`, copy each `arr[i]` only if not already present in `arr[0 .. uniqueCount-1]`, and print elements `0` to `uniqueCount - 1`.",
+      "commonMistakes": "Remember to update the effective array length (`uniqueCount`) instead of printing up to the original `n` after deduplication."
+    }
+  ]
+}

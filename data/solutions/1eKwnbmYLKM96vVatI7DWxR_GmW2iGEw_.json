@@ -1,0 +1,69 @@
+{
+  "driveId": "1eKwnbmYLKM96vVatI7DWxR_GmW2iGEw_",
+  "clusterId": "physics_c2",
+  "subjectSlug": "physics",
+  "subjectTitle": "Physics",
+  "courseTitle": "Physics",
+  "courseCode": "TE7540",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2025-03-18",
+  "batch": "2024-28",
+  "semester": "Sem 2",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. The use of non-programmable calculators is allowed.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Oscillations, Damping & Waves",
+      "topic": "Damped Harmonic Motion Equation & Graphs",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Set up and solve the differential equation of damped harmonic motion. Draw the displacement time graph for all the cases.",
+      "solutionMarkdown": "### 1. Differential Equation Setup\nA particle of mass $m$ under a restoring force $-kx$ and viscous damping force $-b\\frac{dx}{dt}$ satisfies:\n$$m\\frac{d^2x}{dt^2} + b\\frac{dx}{dt} + kx = 0 \\implies \\frac{d^2x}{dt^2} + 2\\gamma\\frac{dx}{dt} + \\omega_0^2 x = 0$$\nwhere $2\\gamma = \\frac{b}{m}$ and $\\omega_0^2 = \\frac{k}{m}$.\n\n### 2. General Solution (Trial $x = e^{rt}$)\nCharacteristic equation: $r^2 + 2\\gamma r + \\omega_0^2 = 0 \\implies r = -\\gamma \\pm \\sqrt{\\gamma^2 - \\omega_0^2}$.\n\n1. **Overdamped ($\\gamma > \\omega_0$):** Real, distinct negative roots $r_1, r_2$:\n   $$x(t) = e^{-\\gamma t}\\left(C_1 e^{\\sqrt{\\gamma^2-\\omega_0^2}\\,t} + C_2 e^{-\\sqrt{\\gamma^2-\\omega_0^2}\\,t}\\right)$$\n   Sluggish non-oscillatory return to zero.\n2. **Critically Damped ($\\gamma = \\omega_0$):** Repeated root $r = -\\gamma$:\n   $$x(t) = (A + Bt)e^{-\\gamma t}$$\n   Fastest non-oscillatory return to equilibrium.\n3. **Underdamped ($\\gamma < \\omega_0$):** Complex roots $r = -\\gamma \\pm i\\omega_d$ with $\\omega_d = \\sqrt{\\omega_0^2 - \\gamma^2}$:\n   $$x(t) = A_0 e^{-\\gamma t}\\cos(\\omega_d t + \\phi)$$\n   Damped oscillations inside an $e^{-\\gamma t}$ envelope.\n\n### 3. Displacement–Time Graphs for All Three Cases\n```text\nx(t)\n ^\n |*  \\  <-- Underdamped (oscillates with decaying envelope e^{-gamma t})\n | \\  \\       _.-._\n |  \\  \\     /     \\        _.-.\n |---\\--\\---/-------\\------/----\\---------> t\n |    \\  \\_/         \\____/\n |     \\  ^-- Critically Damped (fastest return, zero overshoot)\n |      `------...___  <-- Overdamped (slowest non-oscillatory decay)\n```\n\n**Final Answer:** The damped oscillator equation $\\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0$ yields overdamped ($\\gamma>\\omega_0$, slow exponential decay), critically damped ($\\gamma=\\omega_0$, fastest zero-overshoot decay), and underdamped ($\\gamma<\\omega_0$, exponentially decaying oscillation).",
+      "commonMistakes": "Show the explicit closed-form x(t) solution for all three cases—including the (A + Bt)e^{-gamma t} term for critical damping—alongside the displacement-time plot."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Oscillations, Damping & Waves",
+      "topic": "Progressive Wave Differential Equation",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Deduce the differential equation for a vibrating particle causing a progressive wave travelling with velocity ($v$).",
+      "solutionMarkdown": "Consider a one-dimensional progressive harmonic wave travelling in the $+x$ direction with wave speed $v$, angular frequency $\\omega$, and wave number $k = \\omega / v$:\n$$y(x, t) = A\\sin(kx - \\omega t) = A\\sin\\!\\left[\\frac{2\\pi}{\\lambda}(x - vt)\\right]$$\n\n### 1. Partial Derivatives with Respect to Time ($t$)\n$$\\frac{\\partial y}{\\partial t} = -A\\omega\\cos(kx - \\omega t)$$\n$$\\frac{\\partial^2 y}{\\partial t^2} = -\\omega^2 A\\sin(kx - \\omega t) = -\\omega^2 y$$\n\n### 2. Partial Derivatives with Respect to Position ($x$)\n$$\\frac{\\partial y}{\\partial x} = A k\\cos(kx - \\omega t)$$\n$$\\frac{\\partial^2 y}{\\partial x^2} = -k^2 A\\sin(kx - \\omega t) = -k^2 y$$\n\n### 3. Combining Both Relations\nUsing $v = \\frac{\\omega}{k}$ (so $\\omega^2 = v^2 k^2$):\n$$\\frac{\\partial^2 y}{\\partial t^2} = -v^2 k^2 y = v^2 \\frac{\\partial^2 y}{\\partial x^2}$$\n\n*(Equivalently, for any general travelling pulse $y = f(x - vt)$, $\\frac{\\partial^2 y}{\\partial t^2} = v^2 f''(x-vt) = v^2\\frac{\\partial^2 y}{\\partial x^2}$.)*\n\n**Final Answer:** The 1D differential equation of a progressive wave travelling with velocity $v$ is $\\frac{\\partial^2 y}{\\partial t^2} = v^2 \\frac{\\partial^2 y}{\\partial x^2}$.",
+      "commonMistakes": "Use partial derivatives (∂/∂t and ∂/∂x) rather than ordinary derivatives because wave displacement y depends on both x and t."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Band Theory, Semiconductors & Superconductors",
+      "topic": "Fermi Level & Occupancy Probability",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define Fermi level. Deduce the probability of finding a fermion at the fermi level using appropriate distribution function.",
+      "solutionMarkdown": "### 1. Definition of Fermi Level\nThe **Fermi level ($E_F$)** is the highest energy level occupied by electrons (fermions) at absolute zero temperature ($T = 0\\text{ K}$). More generally, at any finite temperature $T > 0\\text{ K}$, it is the energy level (chemical potential) for which the occupation probability is exactly $\\frac{1}{2}$ ($50\\%$).\n\n### 2. Probability Deduction Using the Fermi-Dirac Distribution\nFermions obey the **Fermi-Dirac distribution function**:\n$$f(E) = \\frac{1}{e^{(E - E_F)/(k_B T)} + 1}$$\nwhere $k_B$ is Boltzmann's constant and $T$ is absolute temperature.\n\nAt the Fermi level, set $E = E_F$ (for $T > 0\\text{ K}$):\n$$f(E_F) = \\frac{1}{e^{(E_F - E_F)/(k_B T)} + 1} = \\frac{1}{e^0 + 1} = \\frac{1}{1 + 1} = \\frac{1}{2} = 0.5$$\n\n**Final Answer:** The Fermi level $E_F$ is the highest filled energy state at $0\\text{ K}$, and from the Fermi-Dirac function $f(E) = \\frac{1}{e^{(E-E_F)/k_B T}+1}$, the probability of finding a fermion at $E = E_F$ (for $T > 0\\text{ K}$) is $\\frac{1}{2}$ ($50\\%$).",
+      "commonMistakes": "Do not use the classical Maxwell-Boltzmann distribution; fermions explicitly require the Fermi-Dirac function with '+ 1' in the denominator."
+    }
+  ]
+}

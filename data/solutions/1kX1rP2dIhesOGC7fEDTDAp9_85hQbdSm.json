@@ -1,0 +1,173 @@
+{
+  "driveId": "1kX1rP2dIhesOGC7fEDTDAp9_85hQbdSm",
+  "clusterId": "chemistry_c1",
+  "subjectSlug": "chemistry",
+  "subjectTitle": "Chemistry",
+  "courseTitle": "Chemistry",
+  "courseCode": "0707220102",
+  "examType": "End-Sem",
+  "examDate": "2024-12-17",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML",
+    "CSE"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. Q.1 has an internal choice (a OR b).",
+      "totalMarks": 18
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1a",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": "Q1",
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "EDTA Hardness Titration",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "100 mL of hard water sample required 50 mL of EDTA. 50 mL of the water sample solution required 25 mL of EDTA solution for titration. After boiling and filtering, the same water sample required 10 mL of EDTA solution. Calculate the total and permanent hardness the water sample in ppm (mg/L). (Given: Strength of hard water = 50 mg / 500 mL).",
+      "solutionMarkdown": "**Note on terminology:** Here, the first sentence (\"100 mL of hard water sample\" with given strength $50\\text{ mg} / 500\\text{ mL}$) refers to the **Standard Hard Water (SHW)** used to standardize EDTA, and \"50 mL of the water sample solution\" (both before and after boiling) refers to the unknown water sample.\n\n### Step 1: Strength of Standard Hard Water (SHW)\n$$\\text{Strength of SHW} = \\frac{50\\text{ mg}}{500\\text{ mL}} = 0.1\\text{ mg/mL of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 2: Standardization of EDTA Solution\nAmount of $\\text{CaCO}_3$ in $100\\text{ mL}$ of SHW:\n$$100\\text{ mL} \\times 0.1\\text{ mg/mL} = 10\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\nSince $100\\text{ mL}$ of SHW requires $50\\text{ mL}$ of EDTA:\n$$50\\text{ mL EDTA} \\equiv 10\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\n$$1\\text{ mL EDTA} \\equiv \\frac{10}{50} = 0.2\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 3: Total Hardness of Water Sample\n$50\\text{ mL}$ of unboiled sample requires $25\\text{ mL}$ of EDTA:\n$$\\text{CaCO}_3\\text{ eq. in }50\\text{ mL} = 25 \\times 0.2 = 5\\text{ mg}$$\n$$\\text{Total Hardness} = \\frac{5\\text{ mg}}{50\\text{ mL}} \\times 1000\\text{ mL/L} = 100\\text{ mg/L} = 100\\text{ ppm}$$\n\n### Step 4: Permanent Hardness of Water Sample\nBoiling precipitates temporary hardness ($\\text{Ca(HCO}_3)_2$ and $\\text{Mg(HCO}_3)_2$). The same $50\\text{ mL}$ boiled and filtered sample requires $10\\text{ mL}$ of EDTA:\n$$\\text{CaCO}_3\\text{ eq. in }50\\text{ mL} = 10 \\times 0.2 = 2\\text{ mg}$$\n$$\\text{Permanent Hardness} = \\frac{2\\text{ mg}}{50\\text{ mL}} \\times 1000\\text{ mL/L} = 40\\text{ mg/L} = 40\\text{ ppm}$$\n\n**Final Answer:** Total Hardness $= 100\\text{ ppm (mg/L)}$ and Permanent Hardness $= 40\\text{ ppm (mg/L)}$.",
+      "commonMistakes": "Do not confuse the 100 mL of standard hard water (used for standardization) with the 50 mL test water sample; always convert to mg per 1000 mL (1 L) for ppm."
+    },
+    {
+      "qNo": "1b",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": "Q1",
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Cold Lime-Soda Softening",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Discuss the cold-lime water softening process with chemical equations and diagram. Write its advantages and limitations.",
+      "solutionMarkdown": "### Principle\nIn the **Cold Lime-Soda process**, calculated quantities of **slaked lime** ($\\text{Ca(OH)}_2$) and **soda ash** ($\\text{Na}_2\\text{CO}_3$) are mixed with hard water at **room temperature ($25\\text{--}30^\\circ\\text{C}$)** to precipitate soluble $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ salts as insoluble $\\text{CaCO}_3$ and $\\text{Mg(OH)}_2$. Because the precipitates formed at low temperature are finely divided, a **coagulant** (such as alum, $\\text{Al}_2(\\text{SO}_4)_3$, or sodium aluminate, $\\text{NaAlO}_2$) is added to promote flocculation and settling.\n\n### Chemical Equations\n1. **Removal of Temporary Hardness (by Lime):**\n   $$\\text{Ca(HCO}_3)_2 + \\text{Ca(OH)}_2 \\rightarrow 2\\text{CaCO}_3\\downarrow + 2\\text{H}_2\\text{O}$$\n   $$\\text{Mg(HCO}_3)_2 + 2\\text{Ca(OH)}_2 \\rightarrow \\text{Mg(OH)}_2\\downarrow + 2\\text{CaCO}_3\\downarrow + 2\\text{H}_2\\text{O}$$\n2. **Removal of Permanent $\\text{Mg}^{2+}$ Hardness (by Lime + Soda):**\n   $$\\text{MgCl}_2 + \\text{Ca(OH)}_2 \\rightarrow \\text{Mg(OH)}_2\\downarrow + \\text{CaCl}_2$$\n   $$\\text{CaCl}_2 + \\text{Na}_2\\text{CO}_3 \\rightarrow \\text{CaCO}_3\\downarrow + 2\\text{NaCl}$$\n   $$\\text{MgSO}_4 + \\text{Ca(OH)}_2 \\rightarrow \\text{Mg(OH)}_2\\downarrow + \\text{CaSO}_4$$\n3. **Removal of Permanent $\\text{Ca}^{2+}$ Hardness (by Soda):**\n   $$\\text{CaSO}_4 + \\text{Na}_2\\text{CO}_3 \\rightarrow \\text{CaCO}_3\\downarrow + \\text{Na}_2\\text{SO}_4$$\n4. **Removal of Dissolved $\\text{CO}_2$ and Acids (by Lime):**\n   $$\\text{CO}_2 + \\text{Ca(OH)}_2 \\rightarrow \\text{CaCO}_3\\downarrow + \\text{H}_2\\text{O}$$\n   $$2\\text{HCl} + \\text{Ca(OH)}_2 \\rightarrow \\text{CaCl}_2 + 2\\text{H}_2\\text{O}$$\n\n### Schematic Diagram (Continuous Cold Lime-Soda Softener)\n```text\n   Raw Water + Chemicals (Lime + Soda + Coagulant)\n                   |     |\n                   v     v\n          +-----------------------+\n          |  Outer Conical Tank   |---> Softened Water Out\n          |  +-----------------+  |     (through Wood-Fibre Filter)\n          |  | Inner Mixing    |  |\n          |  | Chamber +       |  |\n          |  | Stirrer Paddles |  |\n          |  +-----------------+  |\n          |   Sludge settles down |\n          +-----------+-----------+\n                      |\n                      v  Sludge Outlet (CaCO3 + Mg(OH)2)\n```\n\n### Advantages & Limitations\n| Advantages | Limitations |\n| :--- | :--- |\n| Economical and requires no steam heating | Slow reaction; requires coagulant for settling |\n| Reduces dissolved minerals and increases pH (reduces pipe corrosion) | High residual hardness ($50\\text{--}60\\text{ ppm}$), unsuitable for high-pressure boilers |\n| Removes pathogenic bacteria and $\\text{Fe}/\\text{Mn}$ impurities | Produces large sludge disposal volume and requires skilled control of chemical dosing |\n\n**Final Answer:** The cold lime-soda process softens water at $25\\text{--}30^\\circ\\text{C}$ using $\\text{Ca(OH)}_2$, $\\text{Na}_2\\text{CO}_3$, and a coagulant to precipitate $\\text{CaCO}_3$ and $\\text{Mg(OH)}_2$, leaving $50\\text{--}60\\text{ ppm}$ residual hardness.",
+      "commonMistakes": "Remember that Mg(HCO3)2 consumes 2 equivalents of lime (unlike Ca(HCO3)2 which consumes 1), and always mention the coagulant requirement in cold lime-soda."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Polyethylene & Ziegler-Natta Synthesis",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write the uses and applications of polyethylene. Write it's synthesis mechanism using Zeigler Natta Catalyst.",
+      "solutionMarkdown": "### Ziegler-Natta Coordination Polymerization of Ethylene\nZiegler-Natta catalyst is an organometallic complex formed from a transition metal halide (**$\\text{TiCl}_4$**, catalyst) and an organometallic compound (**$\\text{Al(C}_2\\text{H}_5)_3$**, triethylaluminium, co-catalyst) in an inert hydrocarbon solvent at low temperature ($50\\text{--}75^\\circ\\text{C}$) and low pressure ($2\\text{--}10\\text{ atm}$). It produces linear **High-Density Polyethylene (HDPE)**.\n\n#### Step-Wise Mechanism (Cossee-Arlman Monometallic Mechanism)\n1. **Active Catalyst Formation:**\n   $\\text{TiCl}_4$ reacts with $\\text{Al(C}_2\\text{H}_5)_3$ to alkylate titanium and generate an active site with a vacant $d$-orbital:\n   $$\\text{TiCl}_4 + \\text{Al(C}_2\\text{H}_5)_3 \\rightarrow \\text{Cl}_3\\text{Ti}-\\text{C}_2\\text{H}_5\\text{ (with vacant site }\\square\\text{)} + \\text{Al(C}_2\\text{H}_5)_2\\text{Cl}$$\n2. **Initiation ($\\pi$-Complexation & Migratory Insertion):**\n   - Ethylene coordinates via its $\\pi$-electrons to the vacant orbital on Ti:\n     $$\\square\\text{Ti}-\\text{R} + \\text{CH}_2=\\text{CH}_2 \\rightarrow (\\text{CH}_2=\\text{CH}_2)\\cdots\\text{Ti}-\\text{R}$$\n   - Through a 4-membered cyclic transition state, ethylene inserts into the $\\text{Ti}-\\text{R}$ bond, regenerating the vacant site:\n     $$(\\text{CH}_2=\\text{CH}_2)\\cdots\\text{Ti}-\\text{R} \\rightarrow \\square\\text{Ti}-\\text{CH}_2-\\text{CH}_2-\\text{R}$$\n3. **Propagation:**\n   Successive ethylene monomers coordinate at the regenerated vacant site and insert into the growing $\\text{Ti}-\\text{C}$ bond:\n   $$\\square\\text{Ti}-(\\text{CH}_2-\\text{CH}_2)_n-\\text{R} + \\text{CH}_2=\\text{CH}_2 \\rightarrow \\square\\text{Ti}-(\\text{CH}_2-\\text{CH}_2)_{n+1}-\\text{R}$$\n4. **Termination:**\n   Chain growth terminates via $\\beta$-hydride elimination or addition of $\\text{H}_2$ / protic solvent ($\\text{ROH}$):\n   $$\\text{Ti}-(\\text{CH}_2-\\text{CH}_2)_n-\\text{R} + \\text{H}_2 \\rightarrow \\text{Ti}-\\text{H} + \\text{H}-(\\text{CH}_2-\\text{CH}_2)_n-\\text{R}$$\n\n### Uses and Applications of Polyethylene\n- **Packaging:** Carry bags, shrink films, food wrap, and moisture barriers (LDPE).\n- **Rigid Containers & Pipes:** Detergent/milk bottles, chemical storage drums, water/gas distribution pipes (HDPE).\n- **Electrical Insulation:** High-frequency coaxial cable jackets and wire insulation due to low dielectric loss.\n- **Household & Industrial Goods:** Buckets, crates, toys, surgical prosthetics, and wear-resistant liners (UHMWPE).\n\n**Final Answer:** Ziegler-Natta ($\\text{TiCl}_4 + \\text{AlEt}_3$) polymerization yields linear HDPE via $\\pi$-coordination and migratory insertion of ethylene into the $\\text{Ti}-\\text{C}$ bond, widely used in packaging, piping, containers, and electrical insulation.",
+      "commonMistakes": "Do not write free-radical steps for Ziegler-Natta; clearly show the TiCl4 + Al(C2H5)3 catalyst system, pi-coordination, and 4-center insertion."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Spectroscopy & X-Ray Techniques",
+      "topic": "Beer-Lambert Law & IR Applications",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "a) Derive the Beer-Lambert's law? (3 Marks)\nb) Write the applications of IR spectroscopy? (3 Marks)",
+      "solutionMarkdown": "### a) Derivation of Beer-Lambert's Law (3 Marks)\nBeer-Lambert's law combines **Lambert's law** (dependence on path length) and **Beer's law** (dependence on concentration) for monochromatic light passing through an absorbing homogeneous medium.\n\n1. **Lambert's Law:** The rate of decrease in intensity ($-dI$) with thickness ($dx$) of the absorbing medium is proportional to the incident intensity ($I$):\n   $$-\\frac{dI}{dx} \\propto I \\implies -\\frac{dI}{dx} = k_1 I$$\n2. **Beer's Law:** The rate of decrease in intensity is also proportional to the molar concentration ($c$) of the absorbing solute:\n   $$-\\frac{dI}{dx} \\propto c \\cdot I$$\n3. **Combining both laws:**\n   $$-\\frac{dI}{dx} = k \\cdot c \\cdot I$$\n   Separating variables and integrating from $I = I_0$ at $x = 0$ to $I = I_t$ at $x = l$:\n   $$\\int_{I_0}^{I_t} \\frac{dI}{I} = -k c \\int_0^l dx$$\n   $$\\ln\\left(\\frac{I_t}{I_0}\\right) = -k c l \\implies \\ln\\left(\\frac{I_0}{I_t}\\right) = k c l$$\n4. **Converting to base-10 logarithm:**\n   $$\\log_{10}\\left(\\frac{I_0}{I_t}\\right) = \\frac{k}{2.303} c l = \\varepsilon c l$$\n   Defining **Absorbance** $A = \\log_{10}(I_0 / I_t)$ and **molar absorptivity** $\\varepsilon = k / 2.303$:\n   $$A = \\varepsilon c l$$\n\n### b) Applications of IR Spectroscopy (3 Marks)\n1. **Functional Group Identification:** Detects characteristic absorption bands (e.g., $-\\text{OH}$ broad at $3200\\text{--}3600\\text{ cm}^{-1}$, $>\\text{C=O}$ sharp at $1680\\text{--}1750\\text{ cm}^{-1}$, $-\\text{C}\\equiv\\text{N}$ at $\\sim 2250\\text{ cm}^{-1}$).\n2. **Molecular Fingerprinting:** The fingerprint region ($600\\text{--}1400\\text{ cm}^{-1}$) uniquely identifies unknown compounds by comparison with reference spectra.\n3. **Hydrogen Bonding Study:** Distinguishes intramolecular vs. intermolecular H-bonding via peak broadening and frequency shift upon dilution.\n4. **Distinction of Isomers & Purity Check:** Differentiates cis/trans isomers and detects impurities or completion of reactions (disappearance of reactant peaks).\n5. **Quantitative Analysis:** Determines component concentration in mixtures using absorbance $A = \\varepsilon c l$ at a characteristic wavenumber.\n\n**Final Answer:** Beer-Lambert's law is $A = \\log_{10}(I_0/I_t) = \\varepsilon c l$; IR spectroscopy is primarily used for functional group identification, fingerprinting, H-bonding analysis, purity checking, and isomer differentiation.",
+      "commonMistakes": "Remember to include the 2.303 conversion factor between natural log ln(I0/I) and base-10 log10(I0/I) when defining molar absorptivity epsilon."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Hardness Unit Conversion",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Convert 100 °Fr to ppm?",
+      "solutionMarkdown": "### Conversion Relation\n- $1\\ ^\\circ\\text{Fr}$ (French degree) is defined as $1\\text{ part of }\\text{CaCO}_3\\text{ eq. per }10^5\\text{ parts of water}$.\n- $1\\text{ ppm}$ is $1\\text{ part of }\\text{CaCO}_3\\text{ eq. per }10^6\\text{ parts of water}$.\n$$1\\ ^\\circ\\text{Fr} = 10\\text{ ppm} = 10\\text{ mg/L}$$\n\n### Calculation\n$$100\\ ^\\circ\\text{Fr} = 100 \\times 10\\text{ ppm} = 1000\\text{ ppm}$$\n\n**Final Answer:** $100\\ ^\\circ\\text{Fr} = 1000\\text{ ppm}$.",
+      "commonMistakes": "Do not divide by 10; 1 degree French is 10 ppm (larger unit), so multiplying °Fr by 10 gives ppm."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Boiler Corrosion by Dissolved Oxygen",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the chemical equations involved in corrosion of boiler by dissolved oxygen? How can it be prevented?",
+      "solutionMarkdown": "### Chemical Equations (Corrosion by Dissolved Oxygen)\nAt high boiler temperatures, dissolved $\\text{O}_2$ attacks iron boiler walls to form ferrous hydroxide, which oxidizes further to hydrated ferric oxide (rust):\n$$2\\text{Fe} + 2\\text{H}_2\\text{O} + \\text{O}_2 \\rightarrow 2\\text{Fe(OH)}_2$$\n$$4\\text{Fe(OH)}_2 + \\text{O}_2 \\rightarrow 2(\\text{Fe}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O})\\text{ (Rust)}$$\n\n### Prevention Methods\n1. **Chemical Oxygen Scavenging:** Adding calculated amounts of oxygen scavengers to feed water:\n   - **Hydrazine** (preferred as it adds no dissolved solids): $\\text{N}_2\\text{H}_4 + \\text{O}_2 \\rightarrow \\text{N}_2\\uparrow + 2\\text{H}_2\\text{O}$\n   - **Sodium sulphite**: $2\\text{Na}_2\\text{SO}_3 + \\text{O}_2 \\rightarrow 2\\text{Na}_2\\text{SO}_4$\n   - **Sodium sulphide**: $\\text{Na}_2\\text{S} + 2\\text{O}_2 \\rightarrow \\text{Na}_2\\text{SO}_4$\n2. **Mechanical Deaeration:** Pre-heating feed water and spraying it over perforated plates inside a vacuum deaerator tower, where reduced pressure and steam heating expel dissolved $\\text{O}_2$ and $\\text{CO}_2$.\n\n**Final Answer:** Dissolved oxygen corrodes boiler iron via $2\\text{Fe} + 2\\text{H}_2\\text{O} + \\text{O}_2 \\rightarrow 2\\text{Fe(OH)}_2$ and $4\\text{Fe(OH)}_2 + \\text{O}_2 \\rightarrow 2(\\text{Fe}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O})$; it is prevented by mechanical deaeration and chemical scavengers like $\\text{N}_2\\text{H}_4$ or $\\text{Na}_2\\text{SO}_3$.",
+      "commonMistakes": "Always write both steps (Fe to Fe(OH)2 and Fe(OH)2 to rust) and include at least one balanced chemical scavenger equation."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Thermoplastics vs Thermosetting Polymers",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between Thermoplastics and Thermosettings with one example each.",
+      "solutionMarkdown": "### Comparison of Thermoplastics and Thermosetting Polymers\n| Property | Thermoplastics | Thermosetting Polymers |\n| :--- | :--- | :--- |\n| **Polymerization Type** | Usually formed by **addition** polymerization | Usually formed by **condensation** polymerization |\n| **Chain Structure** | Linear or lightly branched long chains | Heavily **3D cross-linked** network structure |\n| **Intermolecular Forces** | Weak van der Waals / dipole forces | Strong covalent cross-links between chains |\n| **Effect of Heat** | Soften on heating, harden on cooling (**reversible**) | Do not soften on heating; char at high temp (**irreversible**) |\n| **Remolding & Recycling** | Can be remolded and reshaped repeatedly | Cannot be remolded or recycled once set |\n| **Solubility** | Soluble in suitable organic solvents | Insoluble in almost all organic solvents |\n| **Example** | **Polyethylene (PE)**, PVC, Polystyrene | **Bakelite**, Urea-formaldehyde, Melamine |\n\n**Final Answer:** Thermoplastics are linear/branched, reversibly softened, and recyclable (e.g., Polyethylene), whereas thermosettings are 3D cross-linked, permanently rigid, and non-remoldable (e.g., Bakelite).",
+      "commonMistakes": "Always highlight chain architecture (linear/branched vs 3D covalent cross-linked) and reversibility on heating, plus one valid example each."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Nanomaterials & Energy Resources",
+      "topic": "Nanomaterials Classification by Dimension",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Give one example each of 0D, 1D, 2D and 3D nanomaterials.",
+      "solutionMarkdown": "### Examples of Nanomaterials by Confinement Dimension\n- **0D (all 3 dimensions $< 100\\text{ nm}$):** Quantum dots (e.g., CdSe nanoparticles), Fullerene ($\\text{C}_{60}$), Gold nanoparticles.\n- **1D (2 dimensions $< 100\\text{ nm}$):** Carbon nanotubes (CNTs), Silicon nanowires, Nanorods.\n- **2D (1 dimension $< 100\\text{ nm}$):** Graphene, $\\text{MoS}_2$ nanosheets, Thin nanofilms.\n- **3D (bulk/assembled nanoscale architectures):** Dendrimers, Graphite / Nanoporous foams, Multi-nanolayer assemblies.\n\n**Final Answer:** 0D: Fullerene ($\\text{C}_{60}$) / Quantum dots; 1D: Carbon nanotubes (CNTs); 2D: Graphene; 3D: Dendrimers / Nanostructured graphite.",
+      "commonMistakes": "Do not mix up 2D graphene (single-atom-thick sheet) with 1D carbon nanotubes (rolled tubes) or 0D fullerene."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Spectroscopy & X-Ray Techniques",
+      "topic": "Chromophore and Auxochrome",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Compare auxochrome and chromophore with examples?",
+      "solutionMarkdown": "### Chromophore vs. Auxochrome in UV-Visible Spectroscopy\n| Feature | Chromophore | Auxochrome |\n| :--- | :--- | :--- |\n| **Definition** | Covalently unsaturated group responsible for **absorption of UV/Vis light** (color-bearing group) | Saturated functional group with **lone pairs** that does not absorb UV/Vis alone, but **enhances color** when attached to a chromophore |\n| **Electronic Transitions** | Undergoes $\\pi \\rightarrow \\pi^*$ or $n \\rightarrow \\pi^*$ transitions | Extends conjugation via $n \\rightarrow \\pi$ resonance, shifting $\\lambda_{\\max}$ to longer wavelength (**bathochromic / red shift**) and increasing intensity (**hyperchromic effect**) |\n| **Examples** | $-\\text{N=N}-$ (azo), $>\\text{C=O}$ (carbonyl), $-\\text{NO}_2$ (nitro), $>\\text{C=C}<$ | $-\\text{OH}$, $-\\text{NH}_2$, $-\\text{OR}$, $-\\text{NR}_2$, $-\\text{Cl}$ |\n\n**Example:** Azobenzene ($\\text{C}_6\\text{H}_5-\\text{N=N}-\\text{C}_6\\text{H}_5$) contains the $-\\text{N=N}-$ chromophore; attaching an $-\\text{NH}_2$ or $-\\text{OH}$ auxochrome deepens its color significantly.\n\n**Final Answer:** A chromophore is an unsaturated light-absorbing group (e.g., $-\\text{N=N}-$, $>\\text{C=O}$), while an auxochrome is a lone-pair-bearing substituent (e.g., $-\\text{OH}$, $-\\text{NH}_2$) that shifts $\\lambda_{\\max}$ higher and intensifies absorption.",
+      "commonMistakes": "Do not claim that an auxochrome causes color by itself; it only intensifies and red-shifts absorption when conjugated to a chromophore."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Nanomaterials & Energy Resources",
+      "topic": "Calorific Value & Conversion",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "a) Define calorific value. Which instrument is used to calculate calorific value.\nb) 100 cal/g = _____ kJ/kg?",
+      "solutionMarkdown": "### a) Definition & Instrument\n- **Calorific Value (CV):** The total amount of heat energy liberated when a unit mass (or unit volume for gaseous fuels) of a fuel is completely burnt in the presence of excess oxygen.\n- **Instrument:** **Bomb Calorimeter** (used for solid and liquid fuels; **Boy's Gas Calorimeter** is used for gaseous fuels).\n\n### b) Unit Conversion ($100\\text{ cal/g}$ to $\\text{kJ/kg}$)\nUsing $1\\text{ cal} = 4.184\\text{ J}$ and $1\\text{ kg} = 1000\\text{ g}$:\n$$100\\text{ cal/g} = \\frac{100 \\times 4.184\\text{ J}}{10^{-3}\\text{ kg}} = 418{,}400\\text{ J/kg} = 418.4\\text{ kJ/kg}$$\n*(Note: Using $1\\text{ cal} = 4.186\\text{ J}$ gives $418.6\\text{ kJ/kg}$; using $4.2\\text{ J}$ gives $420\\text{ kJ/kg}$.)*\n\n**Final Answer:** Calorific value is the heat released per unit mass/volume on complete combustion, measured using a **Bomb Calorimeter**; $100\\text{ cal/g} = 418.4\\text{ kJ/kg}$.",
+      "commonMistakes": "Remember that 1 cal/g equals 1 kcal/kg, so you only multiply by 4.184 (not 4.184 x 1000) to convert cal/g directly into kJ/kg."
+    }
+  ]
+}

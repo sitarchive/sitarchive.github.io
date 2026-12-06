@@ -1,0 +1,172 @@
+{
+  "driveId": "1VGBfIl_cN9TgYvHz9ukQRlWIKz-M_ncf",
+  "clusterId": "computer-organization_c5",
+  "subjectSlug": "computer-organization",
+  "subjectTitle": "Computer Organization",
+  "courseTitle": "Computer Organization",
+  "courseCode": "0707240302",
+  "examType": "Backlog",
+  "examDate": "2026-06-11",
+  "batch": "2024-28",
+  "semester": "Sem 3",
+  "branchesCovered": [
+    "CST"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All the questions are mandatory, no choice.",
+      "totalMarks": 15
+    },
+    {
+      "name": "Section - B",
+      "rule": "All the questions are mandatory, no choice.",
+      "totalMarks": 30
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Role of Operating System",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the role of an operating system in a computer system?",
+      "solutionMarkdown": "An **Operating System (OS)** is system software acting as an intermediary between computer hardware and user/application programs. Its two primary roles are:\n\n1. **Extended (Virtual) Machine:** Hides low-level hardware complexity (interrupts, disk sectors, I/O registers) behind clean abstractions such as files, processes, and virtual memory.\n2. **Resource Manager:** Allocates and schedules hardware resources fairly and securely across competing programs:\n   - **Processor Management:** Schedules processes/threads on CPU cores.\n   - **Memory Management:** Tracks allocation, paging/segmentation, and isolation.\n   - **I/O & File Management:** Coordinates device drivers, buffering, and persistent file hierarchies.\n   - **Protection & Security:** Enforces user/kernel privilege separation and access control.\n\n**Final Answer:** The OS serves as both a **resource manager** (allocating CPU, memory, I/O, and storage) and a **hardware abstraction layer** providing safe, convenient execution for applications.",
+      "commonMistakes": "Do not define an OS solely as a user interface (GUI/shell); emphasize CPU scheduling, memory management, I/O control, and protection."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Sub-divisions of Computer Architecture",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What are the sub-divisions of computer architecture?",
+      "solutionMarkdown": "Computer architecture is classically divided into **three major sub-divisions**:\n\n1. **Instruction Set Architecture (ISA):** The programmer- and compiler-visible boundary of the processor—defining instruction formats, opcodes, data types, registers, addressing modes, and memory/interrupt models (e.g., x86-64, ARMv8, RISC-V).\n2. **Microarchitecture (Computer Organization):** The internal hardware implementation that realizes a given ISA—covering the ALU, datapath, pipelining, branch predictors, control unit, and cache organization.\n3. **System Design (Hardware Architecture):** All remaining system-level hardware components and interconnects outside the core CPU—including system buses, memory controllers, DMA engines, multiprocessor interconnects, and I/O interfaces.\n\n**Final Answer:** The three sub-divisions of computer architecture are **Instruction Set Architecture (ISA)**, **Microarchitecture (Computer Organization)**, and **System Design**.",
+      "commonMistakes": "Do not list only CPU components (ALU, CU, Memory); the question specifically asks for the architectural sub-divisions (ISA, Microarchitecture, System Design)."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Computer System Structure & Function",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the difference between structure and function in computer systems?",
+      "solutionMarkdown": "### Structure vs. Function\n\n| Aspect | Structure | Function |\n| :--- | :--- | :--- |\n| **Definition** | The **way components are interrelated and physically/logically connected** | The **operation of each individual component** as part of the structure |\n| **Focus** | Architecture / layout (\"what it is made of and how parts connect\") | Behavior / activities (\"what actions it performs\") |\n| **Key Elements** | CPU (CU, ALU, Registers, Internal Bus), Main Memory, I/O Modules, System Interconnection | 1) **Data Processing**, 2) **Data Storage**, 3) **Data Movement**, 4) **Control** |\n| **Analogy** | Blueprint/wiring diagram of a machine | Actual tasks executed by the machine |\n\n**Final Answer:** **Structure** describes how hardware components (CPU, memory, I/O, bus) are interconnected, whereas **Function** describes the four operations they perform (data processing, data storage, data movement, and control).",
+      "commonMistakes": "Be sure to state the exact four standard computer functions (Processing, Storage, Movement, Control) rather than giving vague software examples."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Memory Hierarchy, Cache & Virtual Memory",
+      "topic": "SRAM vs DRAM Comparison",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Differentiate between SRAM and DRAM.",
+      "solutionMarkdown": "### SRAM vs. DRAM\n\n| Parameter | SRAM (Static RAM) | DRAM (Dynamic RAM) |\n| :--- | :--- | :--- |\n| **Storage Cell** | **6-transistor flip-flop** latch | **1 transistor + 1 capacitor** (1T1C) |\n| **Refreshing** | **No periodic refresh** needed while powered | **Requires periodic refresh** (every few ms) as charge leaks |\n| **Access Speed** | **Faster** ($1\\text{–}10\\text{ ns}$) | **Slower** ($30\\text{–}60\\text{ ns}$) |\n| **Density & Cost** | Low density, larger cell size, **higher cost/bit** | High density, compact cell, **lower cost/bit** |\n| **Power Consumption** | Lower standby leakage; higher active switching | Continuous refresh power draw |\n| **Primary Use** | **CPU Cache Memory** (L1, L2, L3) | **Main Memory** (DDR4/DDR5 RAM) |\n\n**Final Answer:** SRAM stores bits in flip-flops without refreshing (fast, expensive, used in CPU caches), whereas DRAM stores bits as charge on capacitors requiring periodic refresh (dense, cheaper, used as main memory).",
+      "commonMistakes": "Do not state that SRAM is non-volatile—both SRAM and DRAM are volatile and lose data on power loss."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - A",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Input/Output Subsystem & Peripherals",
+      "topic": "Peripherals & Touch Screen Panel",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define the term \"peripheral.\" Give two examples. What is the working principle of a touch screen panel?",
+      "solutionMarkdown": "### 1. Definition & Examples of a Peripheral\nA **peripheral** is an external or auxiliary hardware device connected to the computer's I/O subsystem to provide input, output, or external storage capabilities (not part of the core CPU/main memory).\n- **Examples:** Keyboard, Mouse, Printer, Monitor (VDU), External SSD/HDD.\n\n### 2. Working Principle of a Touch Screen Panel\nA touch screen detects physical touch coordinates $(X, Y)$ overlaid on a display using one of two primary principles:\n- **Capacitive Touch Screen:** Uses a transparent conductive grid (ITO) holding a uniform electrostatic field. Touching with a conductive finger alters the local **capacitance** at $(X, Y)$ electrodes; the controller measures this change to locate the touch (supports multi-touch).\n- **Resistive Touch Screen:** Uses two flexible conductive sheets separated by microscopic spacer dots. Pressing pushes the layers together, creating a voltage divider whose horizontal and vertical voltage drops give the $(X, Y)$ coordinates.\n\n**Final Answer:** A peripheral is an external I/O or storage device attached via I/O interfaces (e.g., keyboard, printer); touch screens sense $(X, Y)$ contact coordinates via local **capacitance changes** (capacitive) or **pressure-induced voltage division** between two conductive layers (resistive).",
+      "commonMistakes": "Remember to answer all three parts of the question: definition of peripheral, two examples, and touch screen working principle."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Evolution, Structure & Architecture",
+      "topic": "Generations of Computers",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Characteristics, Advantages, and Disadvantages of Each Generation of Computers",
+      "solutionMarkdown": "The evolution of electronic digital computers is organized into **five generations**, each defined by a breakthrough in switching hardware:\n\n| Generation | Technology & Era | Characteristics | Advantages | Disadvantages |\n| :--- | :--- | :--- | :--- | :--- |\n| **1st Gen** | **Vacuum Tubes** (1940s–1956), e.g., ENIAC, UNIVAC | Machine/assembly language, magnetic drums, punched cards | First electronic high-speed calculators | Huge size, massive heat/power, frequent tube failure, expensive cooling |\n| **2nd Gen** | **Transistors** (1956–1963), e.g., IBM 1401, 7094 | Magnetic core memory, assembly & early HLLs (FORTRAN, COBOL), batch OS | Smaller, faster, more reliable, much lower heat than vacuum tubes | Still costly, required AC cooling, manual hardware maintenance |\n| **3rd Gen** | **Integrated Circuits (ICs)** (1964–1971), e.g., IBM System/360 | SSI/MSI silicon chips, multiprogramming OS, keyboard/monitor I/O | Compact, faster, lower power, cheaper mass production | Complex IC fabrication; early ICs still had limited integration |\n| **4th Gen** | **Microprocessors (VLSI)** (1971–Present), e.g., Intel 4004, x86 PCs | Single-chip CPU, personal computers, GUI, networking, semiconductor RAM | Very small, affordable, ultra-fast, highly reliable, portable | Requires advanced semiconductor lithography/fabrication plants |\n| **5th Gen** | **ULSI & Parallel/AI** (Present & Beyond) | Multi-core CPUs, GPUs/NPUs, natural language processing, cloud & quantum | Extremely high parallelism, intelligent automation, massive scalability | High software/model complexity, energy demands for large AI clusters |\n\n**Final Answer:** The five generations progress from **Vacuum Tubes (1st)** $\\rightarrow$ **Transistors (2nd)** $\\rightarrow$ **ICs (3rd)** $\\rightarrow$ **VLSI Microprocessors (4th)** $\\rightarrow$ **ULSI Parallel/AI systems (5th)**, steadily improving speed, miniaturization, reliability, and cost-efficiency.",
+      "commonMistakes": "Do not just list the hardware names—for a 6-mark question, explicitly cover **Characteristics**, **Advantages**, and **Disadvantages** for all five generations."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Microprocessors & Addressing Modes",
+      "topic": "Intel 8086/8088 EU and BIU",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write a note on the Intel 8086/8088 microprocessors. Describe the functions of the Execution Unit (EU) and Bus Interface Unit (BIU).",
+      "solutionMarkdown": "### Overview of Intel 8086 / 8088\n- Introduced in **1978 (8086)** and **1979 (8088)**, both are **16-bit microprocessors** featuring a **20-bit address bus** capable of addressing $2^{20} = 1\\text{ MB}$ of memory via **memory segmentation**.\n- **8086 vs. 8088:** Both share the exact same 16-bit internal architecture; the 8086 has a **16-bit external data bus** and **6-byte instruction queue**, while the 8088 uses a cost-saving **8-bit external data bus** and **4-byte queue**.\n- Internally, they are split into two asynchronously operating pipelined units: **BIU** and **EU**.\n\n### 1. Bus Interface Unit (BIU)\nThe BIU handles all external bus transactions so the EU does not wait on memory fetches:\n- **20-Bit Physical Address Calculation:** Combines a 16-bit Segment Register (`CS`, `DS`, `SS`, `ES`) with a 16-bit offset:\n  $$\\text{Physical Address} = (\\text{Segment} \\times 16_{10}) + \\text{Offset} = (\\text{Segment} \\ll 4) + \\text{Offset}$$\n- **Instruction Prefetch Queue:** Pre-fetches up to **6 bytes (8086)** / **4 bytes (8088)** of upcoming instruction bytes while the EU executes.\n- **Instruction Pointer (`IP`) Management:** Maintains the offset of the next instruction within `CS`.\n- **Bus Control:** Generates read/write signals for memory and I/O devices.\n\n### 2. Execution Unit (EU)\nThe EU decodes and executes instructions retrieved from the BIU's queue:\n- **Instruction Decoding & Control:** Reads opcodes from the prefetch queue and directs internal datapath timing.\n- **16-bit ALU:** Performs arithmetic, logic, shift, and rotate operations.\n- **General Purpose, Pointer & Index Registers:** Holds operands and offsets (`AX, BX, CX, DX`, `SP, BP, SI, DI`).\n- **16-bit Flag Register:** Updates status flags (`CF, PF, AF, ZF, SF, OF`) and honors control flags (`DF, IF, TF`).\n\n**Final Answer:** Intel 8086/8088 are 16-bit segmented processors addressing $1\\text{ MB}$ of memory, using a **BIU** for 20-bit physical address generation, bus transfers, and instruction prefetching, and an **EU** for instruction decoding, ALU execution, register storage, and flag management.",
+      "commonMistakes": "Remember that the 20-bit physical address formula (`Segment * 16 + Offset`) belongs to the **BIU**, while the **ALU and Flag Register** belong to the **EU**."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Control Unit & Micro-Operations",
+      "topic": "Control Unit Architecture & Functions",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the architecture and functions of a Control Unit with a neat block diagram.",
+      "solutionMarkdown": "The **Control Unit (CU)** is the coordinator of the CPU that orchestrates instruction fetching, decoding, and execution by issuing properly timed control signals.\n\n### Control Unit Block Diagram\n```text\n   Clock ----+                                    +--> Internal CPU Control Signals\n             v                                    |    (ALU select, Reg Read/Write)\n   IR -----> +------------------------------------+ \n (Opcode)    |         CONTROL UNIT (CU)          |\n   Flags --> |  [Decoder + Timing/Sequencing      |\n   Control   |   Logic  OR  Control Memory/CAR]   |\n   Bus ----> +------------------------------------+--> External System Bus Signals\n  (INT, DMA)                                           (MEMR, MEMW, IOR, IOW)\n```\n\n### Internal Architecture (Two Approaches)\n1. **Inputs to the CU:**\n   - **Instruction Register (`IR`):** Supplies the opcode and addressing-mode bits.\n   - **Clock:** Provides timing pulses ($T_1, T_2, \\dots$) to sequence micro-operations.\n   - **ALU Flags:** Supplies condition codes (`ZF, CF, SF, OF`) for conditional jumps.\n   - **Control Bus Signals:** Supplies external events such as `INT` (Interrupt Request) and `HOLD`/`DMA`.\n2. **Control Generation Logic:** Either **Hardwired** (step counter + opcode decoder + combinational gate matrix) or **Microprogrammed** (`CAR` + Control Memory storing microinstructions + `CBR`).\n3. **Outputs from the CU:** Internal register/ALU control lines and external memory/I/O bus control lines.\n\n### Primary Functions of the Control Unit\n1. **Instruction Sequencing:** Coordinates fetch-decode-execute and updates `PC` for sequential or branching execution.\n2. **Instruction Decoding:** Translates binary opcodes into specific micro-operation sequences.\n3. **Timing & Synchronization:** Ensures operations occur in strict clock-cycle order without bus conflicts.\n4. **Interrupt & Bus Arbitration Handling:** Suspends normal flow on interrupts or yields the bus during DMA.\n\n**Final Answer:** The Control Unit takes `IR` opcodes, clock pulses, ALU flags, and control-bus signals as inputs to generate internal CPU and external bus control signals via either hardwired logic or microprogrammed control memory.",
+      "commonMistakes": "Do not state that the Control Unit performs arithmetic calculations itself—the CU issues control signals telling the **ALU** which operation to execute."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO4",
+      "unit": "Unit 4: Memory Hierarchy, Cache & Virtual Memory",
+      "topic": "Cache Organization, Mapping & Coherence",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain cache memory organization. Describe various cache mapping techniques and discuss how cache coherence is maintained.",
+      "solutionMarkdown": "### 1. Cache Memory Organization\nCache memory is a small, high-speed **SRAM** layer placed between the CPU and main memory (**DRAM**). Data is transferred in fixed-size **blocks (cache lines)** of $B$ bytes. Each cache line stores:\n- **Valid bit** (whether data is valid), **Dirty bit** (for write-back), **Tag** (identifies which main-memory block is loaded), and the **Data Block**.\n- A physical address splits into: `[ Tag | Index / Set | Block Offset ]`.\n\n### 2. Cache Mapping Techniques\nLet main memory have $M$ blocks and cache have $m$ lines ($m \\ll M$):\n1. **Direct Mapping:** Each main-memory block $i$ maps to **exactly one** cache line $j = i \\bmod m$. Simple and fast lookup ($1$ tag comparison), but suffers **conflict misses** when active blocks map to the same line.\n2. **Fully Associative Mapping:** Any main-memory block can be placed in **any** free cache line. Minimizes conflict misses, but requires expensive **parallel associative hardware** to compare all $m$ tags simultaneously (and needs replacement policies like LRU/FIFO).\n3. **$k$-Way Set-Associative Mapping:** Cache is divided into $v = m / k$ sets of $k$ lines each; block $i$ maps to set $s = i \\bmod v$, and can occupy any of the $k$ lines within set $s$. Balances speed/cost with low conflict misses.\n\n### 3. Maintaining Cache Coherence\n**Cache coherence** issues arise in multiprocessor systems (multiple private caches) or with DMA when one agent updates a shared address and other caches retain stale values. Coherence is maintained using:\n- **Write Policies:** **Write-Through** (immediately updates main memory on every write) vs. **Write-Back** (marks line dirty and updates memory on eviction).\n- **Snooping Protocols (Symmetric Multiprocessors):** Every cache controller monitors (snoops) the shared bus:\n  - **Write-Invalidate (e.g., MSI, MESI):** On a write hit/miss, the writing core broadcasts an invalidate message forcing other caches to mark their copy **Invalid**.\n  - **Write-Update:** Broadcasts the new data word so other caches update their copies in place.\n- **Directory-Based Protocols:** Used in large NUMA systems; a central/distributed directory tracks which cores share each block and sends targeted invalidations.\n\n**Final Answer:** Cache organizes SRAM into tagged lines mapped from DRAM via **Direct**, **Fully Associative**, or **$k$-Way Set-Associative** mapping, and maintains **cache coherence** across cores/DMA using snooping (**Write-Invalidate/MESI** or **Write-Update**) or **Directory-based** protocols.",
+      "commonMistakes": "Do not confuse cache replacement policies (LRU/FIFO) with cache mapping techniques (Direct, Associative, Set-Associative) or cache coherence protocols (MSI/MESI)."
+    },
+    {
+      "qNo": "10",
+      "part": "Section - B",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO5",
+      "unit": "Unit 5: Input/Output Subsystem & Peripherals",
+      "topic": "Synchronous vs Asynchronous Data Transfer",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe synchronous and asynchronous data transfer with suitable timing diagrams.",
+      "solutionMarkdown": "### 1. Synchronous Data Transfer\nBoth the source (transmitter) and destination (receiver) share a **common clock signal**. Data is placed on the bus during a known clock period and latched on a designated clock edge (rising or falling), eliminating per-transfer handshaking overhead.\n\n```text\nClock : ___|‾‾‾|___|‾‾‾|___|‾‾‾|___|‾‾‾|___\n           ^       ^       ^       ^\nData  : ---<  D0   ><  D1  ><  D2  ><  D3  >---\n             (Latched on every rising edge)\n```\n- **Pros/Cons:** High throughput and simple timing logic, but all connected devices must support the shared bus clock frequency and tight propagation skew.\n\n### 2. Asynchronous Data Transfer\nThe sender and receiver operate on **independent clocks**, so they coordinate each transfer via **control signals** using either **Strobe Control** or **Two-Way Handshaking**.\n\n#### (a) Strobe Control (Source-Initiated)\n1. Source places valid data on the data bus.\n2. After settling, source asserts `Strobe` (active-high).\n3. Destination latches data while `Strobe` is active; source then de-asserts `Strobe` and releases data.\n\n#### (b) Handshaking (4-Phase Request / Acknowledge)\nSolves strobe's lack of confirmation by adding an `Acknowledge` (`ACK`) return signal:\n```text\nData Bus : ---<=========== Valid Data ============>---\n              |\nRequest  : ___|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|________\n                         |                   ^\nAck      : ______________|‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾|________\n            1.Data+Req  2.Latch+Ack=1   3.Req=0  4.Ack=0\n```\n1. Source puts data on bus and sets `Request = 1`.\n2. Destination reads data and sets `Ack = 1`.\n3. Source sees `Ack = 1`, drops `Request = 0`, and removes data.\n4. Destination drops `Ack = 0`, completing the cycle.\n\n**Final Answer:** Synchronous transfer latches data on shared clock edges for maximum bus speed, whereas asynchronous transfer uses **Strobe** or **Request/Acknowledge handshaking** so devices of arbitrary speeds can reliably exchange data without a shared clock.",
+      "commonMistakes": "In handshaking timing diagrams, ensure `Data` becomes valid BEFORE `Request` rises and stays valid until `Request` falls after `Ack` arrives."
+    }
+  ]
+}

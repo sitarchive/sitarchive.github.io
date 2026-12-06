@@ -1,0 +1,130 @@
+{
+  "driveId": "13FZr8zJhyAvi10Afmv1mE3peQmzPNLIx",
+  "clusterId": "design-and-analysis-of-algorithms_c2",
+  "subjectSlug": "design-and-analysis-of-algorithms",
+  "subjectTitle": "Design and Analysis of Algorithms",
+  "courseTitle": "Design and Analysis of Algorithms",
+  "courseCode": "T7909",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-03-25",
+  "batch": "2024-28",
+  "semester": "Sem 4",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Part A",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 4
+    },
+    {
+      "name": "Part B",
+      "rule": "Students must answer one question from Q.4 or Q.5, and one question from Q.6 or Q.7.",
+      "totalMarks": 6
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Part A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+      "topic": "Algorithm & Pseudocode Conventions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define Algorithm. List the Pseudocode Conventions.",
+      "solutionMarkdown": "### 1. Definition of an Algorithm\nAn **algorithm** is a finite, well-defined, step-by-step sequence of computational instructions that takes zero or more inputs, transforms them through unambiguous operations, and terminates in finite time to produce at least one output.\n\nFive essential characteristics: **Input**, **Output**, **Definiteness**, **Finiteness**, and **Effectiveness**.\n\n### 2. Standard Pseudocode Conventions (Horowitz–Sahni Style)\n1. **Comments** begin with `//` and continue until the end of the line.\n2. **Blocks** are delimited with matching braces `{` and `}`.\n3. **Identifiers** begin with a letter; simple data types (integer, float, char, boolean) are used without explicit variable declarations where clear.\n4. **Assignment** uses `:=` (e.g., `x := x + 1;`).\n5. **Looping constructs** use `for`, `while`, and `repeat ... until` (e.g., `while (cond) do { ... }`).\n6. **Conditional statements** use `if (cond) then ... else ...` and `case`.\n7. **Array indexing** uses square brackets `A[i]` or `A[i, j]`, and I/O uses `read` / `write`.\n\n**Final Answer:** An algorithm is a finite, unambiguous sequence of steps producing output from inputs in finite time; pseudocode conventions standardize comments (`//`), blocks (`{ }`), assignment (`:=`), loops (`for`, `while`), conditionals (`if-then-else`), and array notation (`A[i]`).",
+      "commonMistakes": "For 1 mark, clearly state the five properties of an algorithm along with concise bullet points for pseudocode syntax conventions."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Part A",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Greedy Method",
+      "topic": "Greedy Fractional Knapsack",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Solve the given knapsack problem using Greedy method. $n = 3, m = 20, (p_1, p_2, p_3) = (25, 24, 15)$, and $(w_1, w_2, w_3) = (18, 15, 10)$.",
+      "solutionMarkdown": "### 1. Compute Profit-to-Weight Ratios ($p_i / w_i$)\n\n| Item ($i$) | Profit ($p_i$) | Weight ($w_i$) | Ratio ($p_i / w_i$) | Priority |\n| :---: | :---: | :---: | :---: | :---: |\n| $1$ | $25$ | $18$ | $25/18 \\approx 1.389$ | 3 |\n| $2$ | $24$ | $15$ | $24/15 = 1.600$ | 1 |\n| $3$ | $15$ | $10$ | $15/10 = 1.500$ | 2 |\n\nOrder by decreasing $p_i / w_i$: **Item 2 $\\to$ Item 3 $\\to$ Item 1**.\n\n### 2. Greedy Selection ($m = 20$)\n1. **Select Item 2 ($w_2 = 15 \\le 20$):** Take completely ($x_2 = 1$).\n   - Remaining capacity $= 20 - 15 = 5$, Profit $= 24$.\n2. **Select Item 3 ($w_3 = 10 > 5$):** Take fraction $x_3 = \\frac{5}{10} = \\frac{1}{2} = 0.5$.\n   - Remaining capacity $= 0$, Profit added $= \\frac{1}{2} \\times 15 = 7.5$.\n3. **Item 1:** Capacity exhausted ($x_1 = 0$).\n\n### 3. Optimal Solution\n- Solution vector: $(x_1, x_2, x_3) = (0, 1, 0.5)$\n- Total weight: $0(18) + 1(15) + 0.5(10) = 20$\n- Maximum profit: $24 + 7.5 = 31.5$\n\n**Final Answer:** Optimal solution vector is $(x_1, x_2, x_3) = (0, 1, 1/2)$ with maximum profit $31.5$ ($\\frac{63}{2}$).",
+      "commonMistakes": "Choosing Item 1 first because it has the highest raw profit (`25`) yields only `25 + (2/15)*24 = 28.2`, which is suboptimal; greedy knapsack must sort by `p_i / w_i`."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Part A",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Dynamic Programming",
+      "topic": "Principle of Optimality",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define principle of optimality.",
+      "solutionMarkdown": "The **Principle of Optimality** (formulated by Richard Bellman) states that an optimal sequence of decisions has the property that, whatever the initial state and initial decision are, the remaining decisions must constitute an optimal decision sequence with regard to the state resulting from the first decision.\n\nEquivalently, a problem exhibits **optimal substructure** if an optimal solution to the overall problem always contains optimal solutions to its subproblems—making Dynamic Programming applicable.\n\n**Final Answer:** The Principle of Optimality states that in an optimal sequence of decisions, regardless of the initial state and first decision, the remaining decisions must form an optimal policy for the resulting state.",
+      "commonMistakes": "State clearly that sub-decisions must remain optimal with respect to the state produced by earlier choices—this distinguishes DP optimal substructure from simple divide-and-conquer."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Part B",
+      "marks": 2,
+      "orGroup": "Q4-Q5",
+      "coTag": "CO1",
+      "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+      "topic": "Asymptotic Notations",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Describe and differentiate the various asymptotic notations: Big O, Omega, Theta, and Little o notations with examples.",
+      "solutionMarkdown": "### Comparison of Asymptotic Notations\n\n| Notation | Bound Type | Formal Definition | Limit Intuition ($n \\to \\infty$) | Example |\n| :--- | :--- | :--- | :--- | :--- |\n| **Big-$O$** | Asymptotic **upper** bound (tight or loose) | $f(n) = O(g(n)) \\iff \\exists\\, c > 0, n_0 \\ge 1 : 0 \\le f(n) \\le c\\,g(n)\\ \\forall n \\ge n_0$ | $\\limsup \\frac{f(n)}{g(n)} < \\infty$ | $3n + 5 = O(n)$ and also $O(n^2)$ |\n| **Big-$\\Omega$** | Asymptotic **lower** bound (tight or loose) | $f(n) = \\Omega(g(n)) \\iff \\exists\\, c > 0, n_0 \\ge 1 : 0 \\le c\\,g(n) \\le f(n)\\ \\forall n \\ge n_0$ | $\\liminf \\frac{f(n)}{g(n)} > 0$ | $3n^2 + 2n = \\Omega(n^2)$ and $\\Omega(n)$ |\n| **Theta ($\\Theta$)** | Asymptotically **tight** bound | $f(n) = \\Theta(g(n)) \\iff c_1 g(n) \\le f(n) \\le c_2 g(n)\\ \\forall n \\ge n_0$ | $0 < \\lim \\frac{f(n)}{g(n)} < \\infty$ | $5n^2 + 3n = \\Theta(n^2)$ |\n| **Little-$o$** | **Strict** upper bound (not asymptotically tight) | $f(n) = o(g(n)) \\iff \\forall c > 0,\\ \\exists n_0 : 0 \\le f(n) < c\\,g(n)\\ \\forall n \\ge n_0$ | $\\lim \\frac{f(n)}{g(n)} = 0$ | $2n = o(n^2)$, but $2n^2 \\ne o(n^2)$ |\n\n**Key Distinction:** Big-$O$ allows $f(n)$ to grow at the *same* rate as $g(n)$ (e.g., $2n^2 = O(n^2)$), whereas Little-$o$ requires $f(n)$ to be *strictly slower* than $g(n)$ ($2n^2 \\ne o(n^2)$). $\\Theta(g(n))$ holds if and only if $f(n) = O(g(n))$ and $f(n) = \\Omega(g(n))$.\n\n**Final Answer:** $O$ gives an upper bound, $\\Omega$ gives a lower bound, $\\Theta$ gives a tight two-sided bound, and $o$ gives a strict upper bound where $f(n)/g(n) \\to 0$.",
+      "commonMistakes": "Do not confuse Big-O (which requires existence of *some* constant `c > 0`, allowing tight bounds) with Little-o (which must hold for *all* `c > 0`, excluding tight bounds)."
+    },
+    {
+      "qNo": "Q.5 (OR)",
+      "part": "Part B",
+      "marks": 2,
+      "orGroup": "Q4-Q5",
+      "coTag": "CO1",
+      "unit": "Unit 1: Algorithm Fundamentals & Asymptotic Analysis",
+      "topic": "Frequency Table Analysis",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Determine the frequency counts for all statements in the following algorithm segment:\n```text\ni := 1;\nwhile (i <= n) do\n{\n    x := x + 1;\n    i := i + 1;\n}\n```",
+      "solutionMarkdown": "### Statement-by-Statement Frequency Table ($n \\ge 1$)\n\n| Statement | Cost / Execution | Frequency Count | Total Steps |\n| :--- | :---: | :---: | :---: |\n| `i := 1;` | $1$ | $1$ | $1$ |\n| `while (i <= n) do` | $1$ | $n + 1$ | $n + 1$ |\n| `{` | $0$ | — | $0$ |\n| `x := x + 1;` | $1$ | $n$ | $n$ |\n| `i := i + 1;` | $1$ | $n$ | $n$ |\n| `}` | $0$ | — | $0$ |\n\n*(Explanation: `i` takes values $1, 2, \\dots, n$ when the loop condition evaluates true ($n$ times), and $i = n + 1$ when it evaluates false once more to exit, giving $n + 1$ checks of `while (i <= n)`.)*\n\nTotal step count:\n$$T(n) = 1 + (n + 1) + n + n = 3n + 2 = \\Theta(n)$$\n*(If $n < 1$, the `while` test executes $1$ time and the body executes $0$ times, giving $T(n) = 2$.)*\n\n**Final Answer:** Statement frequencies are `1`, `n + 1`, `n`, and `n` respectively, yielding total step count $3n + 2$ ($\\Theta(n)$).",
+      "commonMistakes": "The `while (i <= n)` condition is checked `n + 1` times, not `n` times, because the final failing check (`i = n + 1`) is required to exit the loop."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Part B",
+      "marks": 4,
+      "orGroup": "Q6-Q7",
+      "coTag": "CO3",
+      "unit": "Unit 4: Dynamic Programming",
+      "topic": "Optimal Binary Search Tree",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Apply dynamic programming technique to construct the optimal binary search tree OBST by computing $w(i,j), r(i,j)$, and $c(i,j)$, where $0 \\le i < j \\le 4$, for the identifier set $(a_1, a_2, a_3, a_4) = (\\text{cout}, \\text{float}, \\text{if}, \\text{while})$ with successful search probabilities $p(1)= 1/20, p(2) = 1/5, p(3) = 1/10, p(4) = 1/20$, and unsuccessful search probabilities $q(0)= 1/5, q(1) = 1/10, q(2)= 1/5, q(3)= 1/20$, and $q(4) = 1/20$.",
+      "solutionMarkdown": "### 1. Convert Probabilities to Common Denominator ($20$)\nScaling by $20$ (exact fractions $\\times 20$):\n- $p(1..4) = \\left(\\frac{1}{20}, \\frac{4}{20}, \\frac{2}{20}, \\frac{1}{20}\\right)$\n- $q(0..4) = \\left(\\frac{4}{20}, \\frac{2}{20}, \\frac{4}{20}, \\frac{1}{20}, \\frac{1}{20}\\right)$\nCheck: $\\sum p_i + \\sum q_i = \\frac{1+4+2+1 + 4+2+4+1+1}{20} = \\frac{20}{20} = 1$.\n\nRecurrences (Horowitz–Sahni):\n- $w(i,i) = q(i),\\quad c(i,i) = 0,\\quad r(i,i) = 0$\n- $w(i,j) = w(i,j-1) + p(j) + q(j)$\n- $c(i,j) = \\min_{i < k \\le j}\\bigl\\{c(i,k-1) + c(k,j)\\bigr\\} + w(i,j)$\n\n### 2. Computing $w(i,j)$, $c(i,j)$, and $r(i,j)$ (values shown as $\\text{numerator}/20$)\n\n- **$j - i = 0$ (Base Cases):**\n  - $(0,0): w=\\frac{4}{20}, c=0, r=0$\n  - $(1,1): w=\\frac{2}{20}, c=0, r=0$\n  - $(2,2): w=\\frac{4}{20}, c=0, r=0$\n  - $(3,3): w=\\frac{1}{20}, c=0, r=0$\n  - $(4,4): w=\\frac{1}{20}, c=0, r=0$\n\n- **$j - i = 1$:**\n  - $(0,1): w=\\frac{4+1+2}{20}=\\frac{7}{20},\\; c=0+0+\\frac{7}{20}=\\frac{7}{20},\\; r=1$\n  - $(1,2): w=\\frac{2+4+4}{20}=\\frac{10}{20},\\; c=0+0+\\frac{10}{20}=\\frac{10}{20},\\; r=2$\n  - $(2,3): w=\\frac{4+2+1}{20}=\\frac{7}{20},\\; c=0+0+\\frac{7}{20}=\\frac{7}{20},\\; r=3$\n  - $(3,4): w=\\frac{1+1+1}{20}=\\frac{3}{20},\\; c=0+0+\\frac{3}{20}=\\frac{3}{20},\\; r=4$\n\n- **$j - i = 2$:**\n  - $(0,2): w=\\frac{7+4+4}{20}=\\frac{15}{20}$. $k=1: 0+\\frac{10}{20}=\\frac{10}{20}$; $k=2: \\frac{7}{20}+0=\\frac{7}{20}$ (min).\n    $\\implies c(0,2)=\\frac{7+15}{20}=\\frac{22}{20},\\; r(0,2)=2$.\n  - $(1,3): w=\\frac{10+2+1}{20}=\\frac{13}{20}$. $k=2: 0+\\frac{7}{20}=\\frac{7}{20}$ (min); $k=3: \\frac{10}{20}+0=\\frac{10}{20}$.\n    $\\implies c(1,3)=\\frac{7+13}{20}=\\frac{20}{20},\\; r(1,3)=2$.\n  - $(2,4): w=\\frac{7+1+1}{20}=\\frac{9}{20}$. $k=3: 0+\\frac{3}{20}=\\frac{3}{20}$ (min); $k=4: \\frac{7}{20}+0=\\frac{7}{20}$.\n    $\\implies c(2,4)=\\frac{3+9}{20}=\\frac{12}{20},\\; r(2,4)=3$.\n\n- **$j - i = 3$:**\n  - $(0,3): w=\\frac{15+2+1}{20}=\\frac{18}{20}$.\n    - $k=1: 0+\\frac{20}{20}=\\frac{20}{20}$; $k=2: \\frac{7}{20}+\\frac{7}{20}=\\frac{14}{20}$ (min); $k=3: \\frac{22}{20}+0=\\frac{22}{20}$.\n    $\\implies c(0,3)=\\frac{14+18}{20}=\\frac{32}{20},\\; r(0,3)=2$.\n  - $(1,4): w=\\frac{13+1+1}{20}=\\frac{15}{20}$.\n    - $k=2: 0+\\frac{12}{20}=\\frac{12}{20}$ (min); $k=3: \\frac{10}{20}+\\frac{3}{20}=\\frac{13}{20}$; $k=4: \\frac{20}{20}+0=\\frac{20}{20}$.\n    $\\implies c(1,4)=\\frac{12+15}{20}=\\frac{27}{20},\\; r(1,4)=2$.\n\n- **$j - i = 4$:**\n  - $(0,4): w=\\frac{18+1+1}{20}=\\frac{20}{20}=1$.\n    - $k=1: c(0,0)+c(1,4) = 0 + \\frac{27}{20} = \\frac{27}{20}$\n    - $k=2: c(0,1)+c(2,4) = \\frac{7}{20} + \\frac{12}{20} = \\frac{19}{20}$ **(min)**\n    - $k=3: c(0,2)+c(3,4) = \\frac{22}{20} + \\frac{3}{20} = \\frac{25}{20}$\n    - $k=4: c(0,3)+c(4,4) = \\frac{32}{20} + 0 = \\frac{32}{20}$\n    $\\implies c(0,4)=\\frac{19+20}{20}=\\frac{39}{20} = 1.95,\\; r(0,4)=2$.\n\n### 3. Reconstructed OBST\n- Root: $r(0,4) = 2 \\implies a_2 = \\text{float}$\n- Left of `float`: $r(0,1) = 1 \\implies a_1 = \\text{cout}$\n- Right of `float`: $r(2,4) = 3 \\implies a_3 = \\text{if}$, with right child $r(3,4) = 4 \\implies a_4 = \\text{while}$\n\n```text\n          float (a2)\n         /          \\\n     cout (a1)     if (a3)\n     /     \\      /     \\\n    E0     E1    E2    while (a4)\n                       /        \\\n                      E3        E4\n```\n\n**Final Answer:** Optimal cost is $c(0,4) = \\frac{39}{20} = 1.95$ with root $r(0,4) = 2$ ($\\text{float}$), left child $\\text{cout}$, right child $\\text{if}$, and $\\text{if}$'s right child $\\text{while}$.",
+      "commonMistakes": "Expressing every `p(i)` and `q(i)` over common denominator 20 avoids rounding drift; also note `c(i,j)` adds `w(i,j)` once to `c(i,k-1) + c(k,j)`."
+    },
+    {
+      "qNo": "Q.7 (OR)",
+      "part": "Part B",
+      "marks": 4,
+      "orGroup": "Q6-Q7",
+      "coTag": "CO3",
+      "unit": "Unit 4: Dynamic Programming",
+      "topic": "Traveling Salesperson DP",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Solve the given Traveling Salesperson Problem (TSP) by applying dynamic programming using the directed graph and edge length matrix:\n$$C = \\begin{bmatrix} 0 & 10 & 15 & 20 \\\\ 5 & 0 & 9 & 10 \\\\ 6 & 13 & 0 & 12 \\\\ 8 & 8 & 9 & 0 \\end{bmatrix}$$",
+      "solutionMarkdown": "### 1. Dynamic Programming Formulation (Starting at Vertex $1$)\nLet $g(i, S)$ be the minimum cost of a path starting at vertex $i$, visiting every vertex in subset $S$ exactly once, and returning to vertex $1$:\n$$g(i, \\emptyset) = C[i, 1], \\qquad g(i, S) = \\min_{k \\in S}\\bigl\\{C[i, k] + g(k, S \\setminus \\{k\\})\\bigr\\}$$\n\n### 2. Bottom-Up Evaluation\n\n**Stage 1: $|S| = 0$ (Base Cases)**\n- $g(2, \\emptyset) = C[2,1] = 5$\n- $g(3, \\emptyset) = C[3,1] = 6$\n- $g(4, \\emptyset) = C[4,1] = 8$\n\n**Stage 2: $|S| = 1$**\n- $g(2, \\{3\\}) = C[2,3] + g(3, \\emptyset) = 9 + 6 = 15$\n- $g(2, \\{4\\}) = C[2,4] + g(4, \\emptyset) = 10 + 8 = 18$\n- $g(3, \\{2\\}) = C[3,2] + g(2, \\emptyset) = 13 + 5 = 18$\n- $g(3, \\{4\\}) = C[3,4] + g(4, \\emptyset) = 12 + 8 = 20$\n- $g(4, \\{2\\}) = C[4,2] + g(2, \\emptyset) = 8 + 5 = 13$\n- $g(4, \\{3\\}) = C[4,3] + g(3, \\emptyset) = 9 + 6 = 15$\n\n**Stage 3: $|S| = 2$**\n- $g(2, \\{3, 4\\}) = \\min\\begin{cases} C[2,3] + g(3,\\{4\\}) = 9 + 20 = 29 \\\\ C[2,4] + g(4,\\{3\\}) = 10 + 15 = 25 \\end{cases} = 25$ (via $4$)\n- $g(3, \\{2, 4\\}) = \\min\\begin{cases} C[3,2] + g(2,\\{4\\}) = 13 + 18 = 31 \\\\ C[3,4] + g(4,\\{2\\}) = 12 + 13 = 25 \\end{cases} = 25$ (via $4$)\n- $g(4, \\{2, 3\\}) = \\min\\begin{cases} C[4,2] + g(2,\\{3\\}) = 8 + 15 = 23 \\\\ C[4,3] + g(3,\\{2\\}) = 9 + 18 = 27 \\end{cases} = 23$ (via $2$)\n\n**Stage 4: $|S| = 3$ (Start from Vertex $1$)**\n$$g(1, \\{2, 3, 4\\}) = \\min\\begin{cases} C[1,2] + g(2, \\{3,4\\}) = 10 + 25 = 35 \\quad \\text{(min)} \\\\ C[1,3] + g(3, \\{2,4\\}) = 15 + 25 = 40 \\\\ C[1,4] + g(4, \\{2,3\\}) = 20 + 23 = 43 \\end{cases} = 35$$\n\n### 3. Tour Reconstruction\n1. From $1$, choose $2$ (cost $10$).\n2. At $g(2, \\{3,4\\})$, choose $4$ (cost $10$).\n3. At $g(4, \\{3\\})$, choose $3$ (cost $9$).\n4. Return from $3$ to $1$: $C[3,1] = 6$.\n\nTotal tour cost $= 10 + 10 + 9 + 6 = 35$.\n\n**Final Answer:** Optimal TSP tour is $1 \\to 2 \\to 4 \\to 3 \\to 1$ with minimum total cost $35$.",
+      "commonMistakes": "Since the edge-length matrix is asymmetric (`C[i,j] != C[j,i]`), always read row `i` column `j` for directed edge `i -> j`, and do not confuse `g(k, S\\{k})` order."
+    }
+  ]
+}

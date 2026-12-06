@@ -1,0 +1,588 @@
+{
+  "slug": "programming-and-problem-solving",
+  "title": "Programming and Problem Solving",
+  "branches": [
+    "AIML",
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210106",
+    "0707240106",
+    "TE7286"
+  ],
+  "distinctPaperCount": 3,
+  "totalFileRefs": 6,
+  "observedFormats": [
+    10,
+    30
+  ],
+  "defaultTargetMarks": 30,
+  "overview": "Programming and Problem Solving at SIT Hyderabad spans computer fundamentals, computational thinking, flowcharts, Python operators, functions/recursion/modules, and object-oriented programming (encapsulation, classes, and inheritance). End-Sem and Backlog papers follow an identical 30-mark structure (four 2.5M questions in Section A and four 5M questions in Section B mapped 1-to-1 to CO1-CO4), while the 10-mark Unit Test focuses on CO1-CO2 computational thinking, OS basics, and flowchart design.",
+  "units": [
+    {
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "summary": "Covers data vs. information, hardware vs. software, von Neumann computer system components, compiler architecture and translation phases, operating system file management and protection, logical reasoning (premises and inductive arguments), the four pillars of computational thinking, debugging, and flowcharting.",
+      "keyFormulas": [
+        "\\text{Computer System} = \\text{Input} \\to \\text{CPU (ALU + CU + Registers)} + \\text{Memory} \\to \\text{Output}",
+        "\\text{Quadratic Discriminant: } D = b^2 - 4ac \\quad (D > 0 \\text{ real distinct},\\ D = 0 \\text{ equal},\\ D < 0 \\text{ complex})",
+        "\\text{Computational Thinking} = \\{\\text{Decomposition},\\ \\text{Pattern Recognition},\\ \\text{Abstraction},\\ \\text{Algorithm Design}\\}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Python Basics & Operators",
+      "summary": "Covers core features and real-world applications of Python, along with arithmetic, unary, bitwise, shift, and logical operators, precedence rules, and practical expressions.",
+      "keyFormulas": [
+        "\\text{Floor Division & Modulo: } a = (a \\mathbin{//} b)\\cdot b + (a \\bmod b)",
+        "\\text{Bitwise Shifts: } x \\ll n \\equiv x \\times 2^n,\\quad x \\gg n \\equiv \\lfloor x / 2^n \\rfloor",
+        "\\text{Bitwise NOT (2's complement): } \\sim x = -(x + 1)"
+      ]
+    },
+    {
+      "unit": "Unit 3: Functions, Recursion & Modules",
+      "summary": "Covers modular problem decomposition with functions, syntax and semantics of the return statement, recursive function design (base case and recursive case), and creating and importing user-defined Python modules.",
+      "keyFormulas": [
+        "\\text{Function Syntax: } \\texttt{def name(params): ... return expr}",
+        "\\text{Recursion Structure: } f(n) = \\begin{cases} \\text{base value}, & n \\text{ at base case} \\\\ g(n, f(n-1)), & \\text{recursive case} \\end{cases}",
+        "n! = \\begin{cases} 1, & n \\le 1 \\\\ n \\cdot (n-1)!, & n > 1 \\end{cases}"
+      ]
+    },
+    {
+      "unit": "Unit 4: Object-Oriented Programming in Python",
+      "summary": "Covers classes and objects, data encapsulation with access modifiers/name mangling, and code reuse via inheritance including single and multi-level inheritance hierarchies.",
+      "keyFormulas": [
+        "\\text{Encapsulation: private attribute } \\texttt{\\_\\_attr} \\to \\text{mangled as } \\texttt{\\_ClassName\\_\\_attr}",
+        "\\text{Multi-Level Inheritance Chain: } \\text{GrandParent} \\to \\text{Parent} \\to \\text{Child}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Computer Architecture, System Software & Fundamentals (CO1)",
+      "seenInCount": 3,
+      "outOfDistinct": 3,
+      "notes": "Appears in 100% of papers: data/information and computer components (End-Sem), OS/logic fundamentals (Mid-Term), and hardware/software + compiler diagram (Backlog).",
+      "tier": "medium"
+    },
+    {
+      "concept": "OOP Concepts: Classes, Encapsulation & Inheritance (CO4)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Tested in both 30-mark papers: 2.5M short question (encapsulation / class & object) plus 5M long question (multi-level inheritance / inheritance).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Python Operators & Language Fundamentals (CO2)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Both End-Sem and Backlog ask a 2.5M Python intro question (features / applications) and a 5M operator question (unary/bitwise/shift/logical or arithmetic).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Functions, Return Semantics, Recursion & Modules (CO3)",
+      "seenInCount": 2,
+      "outOfDistinct": 3,
+      "notes": "Both 30-mark papers include a 2.5M function basics question (return statement / need for functions) and a 5M applied question (recursion / custom module).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Computational Thinking, Flowcharts & Debugging",
+      "seenInCount": 1,
+      "outOfDistinct": 3,
+      "notes": "Core focus of the 10M Unit Test (pillars of computational thinking, quadratic roots flowchart, logical premises, and debugging).",
+      "tier": "short"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "programming-and-problem-solving_c1",
+      "representativeDriveId": "1-1lPc1h3cTT2UgEc_GY1No0RAOvVuUcg",
+      "driveIds": [
+        "1-1lPc1h3cTT2UgEc_GY1No0RAOvVuUcg",
+        "1uEEm9bccK82y4HVAmCQ2HJpMaUxXa_ke"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "End-Sem",
+      "courseTitle": "Programming and Problem Solving",
+      "courseCode": "0707210106",
+      "examDate": "2024-12-19",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section A",
+          "rule": "All questions are compulsory. (4 x 2.5 = 10 Marks)",
+          "totalMarks": 10
+        },
+        {
+          "name": "Section B",
+          "rule": "All questions are compulsory. (4 x 5 = 20 Marks)",
+          "totalMarks": 20
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1",
+          "part": "Section A",
+          "marks": 2.5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Data and Information",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define data. What is information?",
+          "solutionMarkdown": "### 1. Data\n**Data** refers to raw, unorganized facts, figures, symbols, measurements, or observations collected from a source that do not yet carry explicit meaning on their own.\n- *Examples:* `28`, `\"CSE\"`, `89.5`, `19/12/2024`.\n\n### 2. Information\n**Information** is processed, structured, organized, and contextualized data that conveys meaning and supports decision-making.\n- *Example:* `\"Aarav from CSE scored 89.5% on 19/12/2024.\"`\n\n| Basis | Data | Information |\n| :--- | :--- | :--- |\n| **Form** | Raw, unprocessed facts | Processed, organized, meaningful output |\n| **Dependency** | Independent of information | Derived by processing data |\n| **Decision Use** | Not directly actionable | Directly useful for decisions |\n\n**Final Answer:** Data consists of raw, unorganized facts and figures, whereas information is processed, structured, and contextualized data that has meaning for decision-making.",
+          "commonMistakes": "Include a concrete example and a short comparison table showing how processing transforms raw data into meaningful information."
+        },
+        {
+          "qNo": "Q2",
+          "part": "Section A",
+          "marks": 2.5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Python Basics & Operators",
+          "topic": "Features of Python",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "List the features of Python.",
+          "solutionMarkdown": "Key features of the Python programming language include:\n\n1. **Simple and Readable Syntax:** Uses clean indentation-based blocks resembling English pseudocode, lowering the learning curve.\n2. **Interpreted Language:** Code is compiled to bytecode and executed line by line by the Python Virtual Machine (PVM) without a manual compile/link cycle.\n3. **Dynamically Typed:** Variable types are inferred at runtime (no explicit type declarations required).\n4. **Cross-Platform / Portable:** Python programs run unmodified across Windows, macOS, and Linux.\n5. **Multi-Paradigm Support:** Supports procedural, object-oriented (classes/inheritance), and functional programming styles.\n6. **Rich Standard Library & Ecosystem:** Includes built-in modules (`math`, `os`, `json`) plus vast third-party packages (`NumPy`, `Pandas`, `Django`).\n7. **Free, Open-Source & Extensible:** Freely distributable and easily integrated with C/C++ extensions.\n\n**Final Answer:** Python's core features are simple readable syntax, interpreted execution, dynamic typing, portability, multi-paradigm (OOP/procedural/functional) support, open-source availability, and an extensive standard library.",
+          "commonMistakes": "For a 2.5-mark question, list at least 5–6 distinct technical features with one-line explanations rather than vague single words."
+        },
+        {
+          "qNo": "Q3",
+          "part": "Section A",
+          "marks": 2.5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functions, Recursion & Modules",
+          "topic": "Return Statement in Functions",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Describe the Syntax of `return ()` statement and its importance. With a simple example.",
+          "solutionMarkdown": "### 1. Syntax of `return` Statement\n```python\ndef function_name(parameters):\n    # function body\n    return expression   # parentheses optional: return (expression)\n```\n*(Note: In Python, `return` is a keyword, not a function call, though parentheses such as `return (a + b)` or `return (x, y)` for a tuple are syntactically valid.)*\n\n### 2. Importance of `return`\n- **Sends Results to Caller:** Passes one or multiple computed values back to the calling code so they can be assigned to variables or used in expressions.\n- **Terminates Function Execution:** Immediately exits the function and transfers control back to the caller (skipping any remaining lines in the function).\n- **Default `None` Behavior:** Without a `return` statement (or with bare `return`), Python returns `None`.\n\n### 3. Example\n```python\ndef add_numbers(a, b):\n    total = a + b\n    return (total)\n\nresult = add_numbers(10, 15)\nprint(\"Sum:\", result)   # Output: Sum: 25\n```\n\n**Final Answer:** The `return` statement (`return expression` or `return (expression)`) exits a function immediately and sends the resulting value back to the caller for further computation.",
+          "commonMistakes": "Clarify that return is a Python statement (not a function), and distinguish returning a value from merely printing it inside the function."
+        },
+        {
+          "qNo": "Q4",
+          "part": "Section A",
+          "marks": 2.5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Object-Oriented Programming in Python",
+          "topic": "Data Encapsulation",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is data encapsulation?",
+          "solutionMarkdown": "### Definition\n**Data encapsulation** is a fundamental Object-Oriented Programming (OOP) principle of bundling data (attributes/variables) and the methods (functions) that operate on that data together inside a single unit (a **class**), while restricting direct unauthorized access to internal state.\n\n### Key Benefits & Python Mechanism\n- **Data Hiding & Integrity:** Prevents external code from assigning invalid values directly; state changes go through controlled methods (getters/setters).\n- **Access Conventions in Python:**\n  - Public (`name`): accessible everywhere.\n  - Protected (`_name`): convention indicating internal/subclass use.\n  - Private (`__name`): name-mangled by Python (`_ClassName__name`) to prevent accidental external access.\n\n### Example\n```python\nclass BankAccount:\n    def __init__(self, balance):\n        self.__balance = balance  # Private attribute\n\n    def deposit(self, amount):\n        if amount > 0:\n            self.__balance += amount\n\n    def get_balance(self):\n        return self.__balance\n```\n\n**Final Answer:** Data encapsulation bundles attributes and methods within a class and restricts direct external modification of internal data (using private attributes like `__balance` and public methods in Python).",
+          "commonMistakes": "Do not define encapsulation only as hiding data—emphasize both bundling data with methods in a class and controlling access via public interfaces."
+        },
+        {
+          "qNo": "Q5",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Computer System Components",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Describe the Components and Functions of Computer System with a Basic Flow Diagram.",
+          "solutionMarkdown": "### 1. Basic Flow Diagram (Von Neumann Architecture)\n```text\n                  +-------------------------------------+\n                  |     Central Processing Unit (CPU)   |\n+------------+    |  +---------------+  +------------+  |    +-------------+\n| Input Unit |--->|  | Control Unit  |  |    ALU     |  |--->| Output Unit |\n+------------+    |  |     (CU)      |<-| (Arith/Log)|  |    +-------------+\n                  |  +-------+-------+  +-----+------+  |\n                  |          |                ^         |\n                  |          v                |         |\n                  |  +-------------------------------+  |\n                  |  |     Primary Memory (RAM/ROM)  |  |\n                  |  +---------------+---------------+  |\n                  +------------------|------------------+\n                                     |\n                                     v\n                       +---------------------------+\n                       | Secondary Storage (SSD/HDD)|\n                       +---------------------------+\n     (Solid lines: Data/Instruction flow | CU directs all units)\n```\n\n### 2. Core Components and Functions\n1. **Input Unit:** Accepts raw data and instructions from the user/environment and converts them into binary machine-readable form (e.g., keyboard, mouse, scanner, microphone).\n2. **Central Processing Unit (CPU):** The brain of the computer, consisting of:\n   - **Arithmetic Logic Unit (ALU):** Performs arithmetic operations ($+, -, \\times, \\div$) and logical/comparison operations ($<, >, =, \\text{AND}, \\text{OR}$).\n   - **Control Unit (CU):** Fetches instructions from memory, decodes them, and coordinates timing/control signals across all hardware units.\n   - **Registers:** Ultra-fast small storage locations inside the CPU holding active instructions, addresses, and operands.\n3. **Memory / Storage Unit:**\n   - **Primary Memory (RAM / ROM / Cache):** Holds currently executing programs and active data for fast CPU access (RAM is volatile; ROM stores boot firmware).\n   - **Secondary Storage (SSD / HDD):** Non-volatile long-term storage for files, operating systems, and applications.\n4. **Output Unit:** Converts binary results produced by the CPU back into human-readable form (e.g., monitor, printer, speakers).\n\n**Final Answer:** A computer system operates via four functional units—Input Unit, CPU (ALU, Control Unit, Registers), Memory Unit (Primary + Secondary Storage), and Output Unit—working in an Input $\\to$ Process $\\to$ Store $\\to$ Output cycle.",
+          "commonMistakes": "Clearly separate the Control Unit and ALU inside the CPU block and label both Primary Memory and Secondary Storage in the flow diagram."
+        },
+        {
+          "qNo": "Q6",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Python Basics & Operators",
+          "topic": "Python Operators",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe Unary Operators, Bitwise Operators, Shift Operators and Logical Operators with examples.",
+          "solutionMarkdown": "### 1. Unary Operators\nOperate on a single operand:\n- **Unary Plus (`+x`):** Preserves numeric sign.\n- **Unary Minus (`-x`):** Negates the sign of `x` (e.g., `-(5) == -5`).\n- **Bitwise NOT (`~x`):** Inverts all bits; in Python two's complement `~x = -(x + 1)` (e.g., `~5 == -6`).\n- **Logical `not`:** Inverts Boolean truth value (`not True == False`).\n\n### 2. Bitwise Operators\nOperate bit by bit on integers (let `a = 6` (`0110`), `b = 3` (`0011`)):\n- **Bitwise AND (`&`):** `1` if both bits are `1` $\\implies$ `6 & 3 = 0010 = 2`.\n- **Bitwise OR (`|`):** `1` if either bit is `1` $\\implies$ `6 | 3 = 0111 = 7`.\n- **Bitwise XOR (`^`):** `1` if bits differ $\\implies$ `6 ^ 3 = 0101 = 5`.\n\n### 3. Shift Operators\nShift binary bits left or right:\n- **Left Shift (`<<`):** Shifts bits left and fills right with `0`s (multiplies by $2^n$): `5 << 2 = 0101_2 << 2 = 10100_2 = 20`.\n- **Right Shift (`>>`):** Shifts bits right (integer division by $2^n$): `20 >> 2 = 5`.\n\n### 4. Logical Operators\nCombine Boolean conditions (with short-circuit evaluation):\n- **`and`:** True only if both operands are truthy (`(5 > 2) and (3 < 4)` $\\to$ `True`).\n- **`or`:** True if at least one operand is truthy (`(5 < 2) or (3 < 4)` $\\to$ `True`).\n- **`not`:** Negates truth value (`not (5 > 2)` $\\to$ `False`).\n\n```python\na, b = 6, 3\nprint(-a, ~a)                     # Unary: -6 -7\nprint(a & b, a | b, a ^ b)        # Bitwise: 2 7 5\nprint(a << 1, a >> 1)             # Shift: 12 3\nprint(a > 4 and b < 5, not False) # Logical: True True\n```\n\n**Final Answer:** Python provides unary (`+`, `-`, `~`, `not`), bitwise (`&`, `|`, `^`), shift (`<<`, `>>`), and short-circuit logical (`and`, `or`, `not`) operators for numeric, bit-level, and Boolean operations.",
+          "commonMistakes": "Do not confuse bitwise operators (&, |) with logical operators (and, or) — in Python, `and`/`or` perform short-circuit Boolean logic while `&`/`|` operate bit-by-bit on integers."
+        },
+        {
+          "qNo": "Q7",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functions, Recursion & Modules",
+          "topic": "Recursive Functions",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is a recursive function? Describe the two major cases it has with an example.",
+          "solutionMarkdown": "### 1. Definition\nA **recursive function** is a function that solves a problem by calling itself directly or indirectly on smaller/simpler inputs until a stopping condition is reached.\n\n### 2. The Two Major Cases of Recursion\n1. **Base Case (Termination Case):**\n   - A simple condition whose answer is known directly without making another recursive call.\n   - Prevents infinite recursion and `RecursionError` (stack overflow).\n2. **Recursive Case (General Case):**\n   - Breaks the original problem into one or more smaller subproblems of the same type and invokes the function itself, making steady progress toward the base case.\n\n### 3. Example: Factorial of a Number ($n!$)\n$$n! = \\begin{cases} 1, & \\text{if } n = 0 \\text{ or } n = 1 \\quad (\\text{Base Case}) \\\\ n \\times (n - 1)!, & \\text{if } n > 1 \\quad (\\text{Recursive Case}) \\end{cases}$$\n\n```python\ndef factorial(n):\n    if n <= 1:                 # Base case\n        return 1\n    else:                      # Recursive case\n        return n * factorial(n - 1)\n\nprint(factorial(5))  # Output: 120\n```\n\n**Execution Trace (`factorial(4)`):**\n`factorial(4)` $\\to$ `4 * factorial(3)` $\\to$ `4 * 3 * factorial(2)` $\\to$ `4 * 3 * 2 * factorial(1)` $\\to$ `4 * 3 * 2 * 1 = 24`.\n\n**Final Answer:** A recursive function calls itself to solve smaller subproblems; every valid recursive function requires a **base case** (to stop recursion) and a **recursive case** (to reduce the problem toward the base case).",
+          "commonMistakes": "Always explicitly name both cases (Base Case and Recursive Case) and show the unwinding return trace on a small input like factorial(4) or factorial(5)."
+        },
+        {
+          "qNo": "Q8",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Object-Oriented Programming in Python",
+          "topic": "Inheritance in OOP",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is Multi-Level Inheritance? Give an example.",
+          "solutionMarkdown": "### 1. Definition\n**Multi-Level Inheritance** is a type of OOP inheritance in which a derived class inherits from a base class, and then a third class inherits from that derived class, forming a multi-step parent-child chain (`Class A` $\\to$ `Class B` $\\to$ `Class C`).\n\n```text\n[ Vehicle ]   <-- Base / Grandparent class\n     |\n     v\n[ Car ]       <-- Intermediate / Parent class\n     |\n     v\n[ ElectricCar ] <-- Derived / Child class (inherits from both Car & Vehicle)\n```\n\n### 2. Python Example\n```python\nclass Vehicle:                  # Level 0: Base class\n    def start(self):\n        print(\"Vehicle engine started\")\n\nclass Car(Vehicle):             # Level 1: Inherits from Vehicle\n    def drive(self):\n        print(\"Car is driving on 4 wheels\")\n\nclass ElectricCar(Car):         # Level 2: Inherits from Car (and Vehicle)\n    def charge(self):\n        print(\"Battery charging...\")\n\nev = ElectricCar()\nev.start()   # Inherited from Vehicle\nev.drive()   # Inherited from Car\nev.charge()  # Defined in ElectricCar\n```\n\n### 3. Advantages\n- Promotes hierarchical code reuse across specializations.\n- Allows progressive refinement without duplicating ancestor attributes or methods.\n\n**Final Answer:** Multi-level inheritance forms a sequential inheritance chain (`Grandparent -> Parent -> Child`) where the bottom class inherits features from all ancestor classes above it.",
+          "commonMistakes": "Do not confuse multi-level inheritance (chain A -> B -> C) with multiple inheritance (a single class inheriting directly from two sibling parents class C(A, B))."
+        }
+      ]
+    },
+    {
+      "clusterId": "programming-and-problem-solving_c2",
+      "representativeDriveId": "1pcafGrKledJ8Kv1OHBSaUXgPxpQCeELz",
+      "driveIds": [
+        "1pcafGrKledJ8Kv1OHBSaUXgPxpQCeELz",
+        "1rSMOaHLst_iwMqKPTxUPvUrO-itybljP",
+        "1B0KF7a5BceXXflCFUq_6DmbeHShsqSm-"
+      ],
+      "branchesCovered": [
+        "AIML",
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Programming and Problem Solving",
+      "courseCode": "TE7286",
+      "examDate": "2024-10-17",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1a",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Logical Reasoning & Premises",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "In a logical argument, each individual thing you already know (or assume) is called a\nP) Conclusion\nQ) Premise\nR) Reasoning",
+          "solutionMarkdown": "In formal and computational logic:\n- A **premise** is an individual proposition or statement assumed or known to be true as evidence.\n- **Reasoning** is the process of deriving inferences from premises.\n- A **conclusion** is the final claim deduced or induced from the premises.\n\n**Final Answer:** **Q) Premise**.",
+          "commonMistakes": "Do not confuse the starting assumption (premise) with the derived outcome (conclusion)."
+        },
+        {
+          "qNo": "Q1b",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Operating System Functions",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "In File Management operating system is responsible for\nP) Running applications and accessing files\nQ) Write permission to files and directories\nR) Mapping files onto secondary storage",
+          "solutionMarkdown": "Under standard operating system architecture (Silberschatz), **File-System Management** responsibilities of the OS include:\n- Creating and deleting files and directories\n- Providing primitives for manipulating files and directories\n- **Mapping files onto secondary storage** (e.g., HDD/SSD blocks)\n- Backing up files on stable storage media\n\n*(Running applications belongs to Process Management, and write/access permissions belong to Protection/Security.)*\n\n**Final Answer:** **R) Mapping files onto secondary storage**.",
+          "commonMistakes": "Remember that access permissions fall under Protection & Security while mapping logical files to disk blocks is a core File Management responsibility."
+        },
+        {
+          "qNo": "Q2a",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Logical Reasoning & Premises",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "The premises in __________ will have some level of confidence in them.",
+          "solutionMarkdown": "In **inductive reasoning** (or an **inductive argument**), conclusions are inferred from specific observations or empirical patterns. Unlike deductive reasoning (where true premises yield $100\\%$ certainty), inductive premises only support a conclusion with a **certain level of confidence (probability)**.\n\n**Final Answer:** **inductive reasoning** (or **inductive arguments**).",
+          "commonMistakes": "Contrast deductive reasoning (certainty if premises hold) with inductive reasoning (probabilistic confidence in premises/conclusion)."
+        },
+        {
+          "qNo": "Q2b",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Debugging & Flowcharts",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Finding logical errors is called __________.",
+          "solutionMarkdown": "In software development and problem solving, the process of locating, diagnosing, and resolving defects—especially **logical errors** that cause incorrect outputs without syntax failures—is called **debugging**.\n\n**Final Answer:** **debugging**.",
+          "commonMistakes": "Testing detects the presence of failures, whereas finding and fixing the underlying logical error is specifically called debugging."
+        },
+        {
+          "qNo": "Q2c",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Operating System Functions",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "The operating system uses __________ to protect user data.",
+          "solutionMarkdown": "To safeguard user files and memory from unauthorized access or tampering, an operating system enforces **access control / authentication mechanisms** (such as user IDs, passwords, file permissions/ACLs, and encryption).\n\n**Final Answer:** **access control / authentication (or permissions / encryption)**.",
+          "commonMistakes": "Mention standard OS protection mechanisms—access control (permissions/ACLs), authentication (user IDs & passwords), and encryption—concisely."
+        },
+        {
+          "qNo": "Q3a",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Computational Thinking Pillars",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Briefly discuss about four pillars of Computational thinking. Diagrammatically show the connectivity among the four.",
+          "solutionMarkdown": "### 1. The Four Pillars of Computational Thinking\n1. **Decomposition:** Breaking a large, complex problem into smaller, easier-to-solve subproblems.\n2. **Pattern Recognition:** Identifying recurring similarities, structures, or trends across the subproblems.\n3. **Abstraction:** Filtering out irrelevant details to keep only the essential information and build generalized models.\n4. **Algorithm Design:** Defining a clear, finite, step-by-step sequence of instructions to solve the problem.\n\n### 2. Connectivity Diagram\n```text\n          [ Complex Problem ]\n                   |\n                   v\n         +-------------------+        +-----------------------+\n         | 1. Decomposition  |------->| 2. Pattern Recognition|\n         +-------------------+        +-----------+-----------+\n                   ^                              |\n                   | (Refine subproblems)         v\n         +-------------------+        +-----------------------+\n         | 4. Algorithm      |<-------| 3. Abstraction        |\n         |    Design         |        | (Generalize essentials|\n         +-------------------+        +-----------------------+\n                   |\n                   v\n         [ Executable Solution ]\n```\nEach pillar feeds the next: decomposition creates subproblems where patterns can be recognized; patterns guide abstraction of general rules; and abstraction enables clean, reusable algorithms.\n\n**Final Answer:** The four interconnected pillars of computational thinking are **Decomposition**, **Pattern Recognition**, **Abstraction**, and **Algorithm Design**.",
+          "commonMistakes": "Do not just list the four pillar names—explicitly explain how each stage passes its output to the next in the diagram."
+        },
+        {
+          "qNo": "Q3b",
+          "part": "Main",
+          "marks": 3,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Debugging & Flowcharts",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Draw a flow chart for finding the nature of roots of a quadratic equation.",
+          "solutionMarkdown": "### 1. Mathematical Basis\nFor a quadratic equation $ax^2 + bx + c = 0$ ($a \\neq 0$), the **discriminant** is:\n$$D = b^2 - 4ac$$\n- If $D > 0$: **Two distinct real roots**\n- If $D = 0$: **Two equal (coincident) real roots**\n- If $D < 0$: **Two complex conjugate (imaginary) roots**\n\n### 2. Flowchart\n```text\n             ( Start )\n                 |\n                 v\n          [ Input a, b, c ]\n                 |\n                 v\n           < a == 0 ? >----Yes---->[ Print \"Not Quadratic\" ]----+\n                 | No                                           |\n                 v                                              |\n         [ D = b^2 - 4*a*c ]                                    |\n                 |                                              |\n                 v                                              |\n            < D > 0 ? >----Yes---->[ Print \"Real and Distinct\" ]--+\n                 | No                                           |\n                 v                                              |\n            < D == 0 ? >---Yes---->[ Print \"Real and Equal\" ]-----+\n                 | No                                           |\n                 v                                              |\n     [ Print \"Imaginary / Complex\" ]                            |\n                 |                                              |\n                 +----------------------------------------------+\n                 |\n                 v\n              ( Stop )\n```\n\n**Final Answer:** Compute $D = b^2 - 4ac$ (after checking $a \\neq 0$) and branch on $D > 0$ (real and distinct), $D = 0$ (real and equal), and $D < 0$ (complex/imaginary roots).",
+          "commonMistakes": "Use standard flowchart symbols (oval for Start/Stop, parallelogram for Input/Output, rectangle for calculating D, diamond for decision branches) and check all three cases of D."
+        }
+      ]
+    },
+    {
+      "clusterId": "programming-and-problem-solving_c3",
+      "representativeDriveId": "12o5xKX10Ye_q8aKyBJouXjIkltGVj-gJ",
+      "driveIds": [
+        "12o5xKX10Ye_q8aKyBJouXjIkltGVj-gJ"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Programming and Problem Solving",
+      "courseCode": "0707240106",
+      "examDate": "2025-05-22",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section A",
+          "rule": "All questions are compulsory. (4 x 2.5 = 10 Marks)",
+          "totalMarks": 10
+        },
+        {
+          "name": "Section B",
+          "rule": "All questions are compulsory. (4 x 5 = 20 Marks)",
+          "totalMarks": 20
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1",
+          "part": "Section A",
+          "marks": 2.5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Hardware and Software",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define software. What is Hardware?",
+          "solutionMarkdown": "### 1. Software\n**Software** is a collection of programs, instructions, and associated data that tell computer hardware what tasks to perform and how to perform them.\n- *Categories:* System software (e.g., Windows, Linux, compilers) and Application software (e.g., MS Word, Python IDE, web browsers).\n\n### 2. Hardware\n**Hardware** comprises all the physical, tangible electronic and mechanical components of a computer system that can be touched and seen.\n- *Examples:* CPU, RAM, motherboard, SSD/HDD, keyboard, monitor.\n\n| Basis | Hardware | Software |\n| :--- | :--- | :--- |\n| **Nature** | Physical and tangible | Logical/intangible code & instructions |\n| **Wear & Tear** | Subject to physical wear over time | Does not wear physically (may have bugs) |\n| **Interaction** | Executes electrical operations | Directs hardware operations |\n\n**Final Answer:** Hardware refers to the tangible physical components of a computer (CPU, RAM, I/O devices), whereas software consists of intangible programs and instructions that drive the hardware.",
+          "commonMistakes": "Give concrete examples of both system/application software and physical hardware components to earn full marks."
+        },
+        {
+          "qNo": "Q2",
+          "part": "Section A",
+          "marks": 2.5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Python Basics & Operators",
+          "topic": "Applications of Python",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are the Applications of Python?",
+          "solutionMarkdown": "Python is widely applied across domains due to its rich ecosystem:\n\n1. **Web Development:** Server-side backends and REST APIs using frameworks like `Django`, `Flask`, and `FastAPI`.\n2. **Data Science & Analytics:** Data cleaning, statistical analysis, and visualization using `NumPy`, `Pandas`, and `Matplotlib`.\n3. **Artificial Intelligence & Machine Learning:** Training neural networks and ML pipelines with `scikit-learn`, `TensorFlow`, and `PyTorch`.\n4. **Automation & Scripting:** Automating system administration, file processing, web scraping, and DevOps tasks.\n5. **Desktop GUI & Game Prototyping:** Building interfaces with `Tkinter`/`PyQt` and 2D games with `Pygame`.\n6. **Embedded & IoT Development:** Running lightweight scripts on Raspberry Pi and MicroPython boards.\n\n**Final Answer:** Major applications of Python include web development (`Django`/`Flask`), data science (`Pandas`/`NumPy`), AI/ML (`PyTorch`/`TensorFlow`), automation scripting, desktop GUIs, and IoT/embedded systems.",
+          "commonMistakes": "Name specific libraries or frameworks alongside each application domain rather than writing a bare bullet list."
+        },
+        {
+          "qNo": "Q3",
+          "part": "Section A",
+          "marks": 2.5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functions, Recursion & Modules",
+          "topic": "Functions and Modularity",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define Function, Give the need for functions.",
+          "solutionMarkdown": "### 1. Definition\nA **function** is a named, reusable, self-contained block of code designed to perform a specific, well-defined task when invoked (called).\n\n```python\ndef greet(name):\n    return f\"Hello, {name}!\"\n```\n\n### 2. Need for Functions\n1. **Code Reusability:** Write logic once and call it multiple times without duplication.\n2. **Modularity (Decomposition):** Breaks large programs into small, understandable, manageable units.\n3. **Easier Debugging & Maintenance:** Fixing or updating behavior in one function updates every caller automatically.\n4. **Abstraction & Readability:** Callers only need to know *what* the function does (parameters and return value), not internal implementation details.\n\n**Final Answer:** A function is a named, reusable block of code for a single task; functions are needed for code reuse, modular decomposition, easier debugging/maintenance, and abstraction.",
+          "commonMistakes": "Include a 2-line Python function snippet alongside the definition and list at least three distinct reasons why functions are needed."
+        },
+        {
+          "qNo": "Q4",
+          "part": "Section A",
+          "marks": 2.5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Object-Oriented Programming in Python",
+          "topic": "Classes and Objects",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define class and object.",
+          "solutionMarkdown": "### 1. Class\nA **class** is a user-defined blueprint or template that defines the attributes (data) and methods (behavior) common to a group of entities. Creating a class does not allocate instance memory by itself.\n\n### 2. Object\nAn **object** is a concrete runtime **instance** of a class that occupies memory and holds actual attribute values.\n\n```python\nclass Student:                      # Class (Blueprint)\n    def __init__(self, name, roll):\n        self.name = name\n        self.roll = roll\n\ns1 = Student(\"Riya\", 101)           # Object (Instance)\nprint(s1.name, s1.roll)\n```\n\n**Final Answer:** A **class** is a logical blueprint specifying attributes and methods, whereas an **object** is an actual instantiated entity created from that class with concrete data.",
+          "commonMistakes": "Pair the class/object definitions with a brief instantiation example showing how an object is created from a class."
+        },
+        {
+          "qNo": "Q5",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+          "topic": "Compiler Architecture",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "What is Compiler? Explain it with neat diagram.",
+          "solutionMarkdown": "### 1. Definition\nA **compiler** is a system software translator that converts a complete program written in a **high-level language** (source code, e.g., C, C++, Java) into an equivalent **low-level machine code or target object program** before execution, reporting syntax and semantic errors if found.\n\n### 2. High-Level Compilation Flow Diagram\n```text\n  [ Source Program ] (High-Level Language)\n          |\n          v\n+------------------------------------------------+\n|                   COMPILER                     |\n|  1. Lexical Analysis (Tokens)                  |\n|  2. Syntax Analysis (Parse Tree)               |\n|  3. Semantic Analysis (Type Checking)          |\n|  4. Intermediate Code Generation               |\n|  5. Code Optimization                          |\n|  6. Target Code Generation                     |\n+------------------------------------------------+\n          |                        \\\n          v                         v\n [ Target Machine Code ]    [ Error Messages ]\n          |\n          v\n [ Input ] ---> [ Execution ] ---> [ Output ]\n```\n\n### 3. Major Phases of a Compiler\n1. **Lexical Analysis:** Breaks source characters into tokens (keywords, identifiers, operators).\n2. **Syntax Analysis (Parsing):** Checks grammatical structure against language rules and builds a parse/syntax tree.\n3. **Semantic Analysis:** Verifies meaning such as variable declarations and type compatibility.\n4. **Intermediate Code Generation:** Produces a machine-independent intermediate representation (e.g., three-address code).\n5. **Code Optimization:** Improves speed and reduces memory/instruction count without changing behavior.\n6. **Code Generation:** Emits relocatable machine code or assembly instructions for the target CPU.\n\n**Final Answer:** A compiler translates an entire high-level source program into target machine code through lexical, syntax, semantic, intermediate code, optimization, and code-generation phases before execution.",
+          "commonMistakes": "Include both the outer input-compiler-output flow (showing error handling) and the core compilation phases inside the compiler diagram."
+        },
+        {
+          "qNo": "Q6",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Python Basics & Operators",
+          "topic": "Python Operators",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the different Arithmetic Operators used in Python? Describe them with Simple example code.",
+          "solutionMarkdown": "Python provides **7 arithmetic operators** to perform mathematical computations on numeric values (`a = 15, b = 4`):\n\n| Operator | Name | Description | Example (`a=15, b=4`) | Result |\n| :---: | :--- | :--- | :--- | :---: |\n| `+` | Addition | Adds two operands | `a + b` | `19` |\n| `-` | Subtraction | Subtracts right operand from left | `a - b` | `11` |\n| `*` | Multiplication | Multiplies two operands | `a * b` | `60` |\n| `/` | True Division | Divides and always returns a `float` | `a / b` | `3.75` |\n| `//` | Floor Division | Divides and returns the floored quotient | `a // b` | `3` |\n| `%` | Modulus | Returns the remainder of division | `a % b` | `3` |\n| `**` | Exponentiation | Raises left operand to the power of right | `b ** 2` | `16` |\n\n### Example Code\n```python\na = 15\nb = 4\n\nprint(\"Addition:\", a + b)         # 19\nprint(\"Subtraction:\", a - b)      # 11\nprint(\"Multiplication:\", a * b)   # 60\nprint(\"Division:\", a / b)         # 3.75\nprint(\"Floor Division:\", a // b)  # 3\nprint(\"Modulus:\", a % b)          # 3\nprint(\"Exponent:\", b ** 2)        # 16\n```\n\n**Final Answer:** Python supports seven arithmetic operators—`+`, `-`, `*`, `/` (float division), `//` (floor division), `%` (modulus), and `**` (exponentiation)—following standard PEMDAS precedence.",
+          "commonMistakes": "Remember that `/` in Python 3 always produces a float (e.g., `8 / 2 == 4.0`), whereas `//` performs floor division."
+        },
+        {
+          "qNo": "Q7",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functions, Recursion & Modules",
+          "topic": "Functions and Modularity",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "How to create your own module in the python? Describe with an example.",
+          "solutionMarkdown": "### 1. What is a Python Module?\nA **module** in Python is simply any `.py` file containing Python definitions (functions, classes, and variables) that can be imported and reused across other Python scripts.\n\n### 2. Steps to Create and Use a Custom Module\n1. **Create the module file:** Write reusable functions/variables and save the file with a `.py` extension (e.g., `calc.py`).\n2. **Import the module in another script:** Place the caller script (e.g., `app.py`) in the same folder (or on `sys.path`) and use `import calc`, `import calc as c`, or `from calc import add`.\n3. **Invoke module members:** Call functions using `module_name.function_name(...)`.\n\n### 3. Example\n**Step 1 — Module file (`calc.py`):**\n```python\n# calc.py\nPI = 3.14159\n\ndef add(x, y):\n    return x + y\n\ndef area_circle(r):\n    return PI * r * r\n```\n\n**Step 2 — Main script (`app.py`):**\n```python\n# app.py\nimport calc\nfrom calc import area_circle\n\nprint(\"Sum:\", calc.add(10, 20))          # Output: Sum: 30\nprint(\"Area:\", area_circle(5))           # Output: Area: 78.53975\n```\n\n**Final Answer:** A user-defined module is created by saving functions/variables in a `.py` file (e.g., `calc.py`) and reusing them via `import calc` or `from calc import ...` in another program.",
+          "commonMistakes": "Avoid naming your custom module file the same as a built-in standard library module (like math.py or random.py), which shadows the standard library on import."
+        },
+        {
+          "qNo": "Q8",
+          "part": "Section B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Object-Oriented Programming in Python",
+          "topic": "Inheritance in OOP",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe the Concept of Inheritance with an example.",
+          "solutionMarkdown": "### 1. Concept of Inheritance\n**Inheritance** is an Object-Oriented Programming (OOP) mechanism that allows a new class (**child / derived / subclass**) to acquire attributes and methods from an existing class (**parent / base / superclass**).\n- Represents an **\"is-a\"** relationship (e.g., a `Dog` *is an* `Animal`).\n- Promotes **code reusability**, **extensibility**, and **method overriding** (polymorphism).\n\n### 2. Common Types of Inheritance in Python\n- **Single:** One child inherits from one parent (`B(A)`).\n- **Multi-level:** Chain of inheritance (`C(B)`, where `B(A)`).\n- **Multiple:** One child inherits from multiple parents (`C(A, B)`).\n- **Hierarchical:** Multiple children inherit from one parent (`B(A)`, `C(A)`).\n\n### 3. Python Example\n```python\nclass Animal:                     # Parent / Base class\n    def __init__(self, name):\n        self.name = name\n\n    def speak(self):\n        print(f\"{self.name} makes a sound\")\n\nclass Dog(Animal):                # Child / Derived class\n    def speak(self):              # Overriding parent method\n        print(f\"{self.name} barks\")\n\n    def fetch(self):              # New child-specific method\n        print(f\"{self.name} fetches the ball\")\n\nd = Dog(\"Bruno\")\nd.speak()   # Output: Bruno barks\nd.fetch()   # Output: Bruno fetches the ball\n```\n\n**Final Answer:** Inheritance lets a child class reuse and extend the attributes and methods of a parent class via `class Child(Parent):`, modeling an \"is-a\" relationship.",
+          "commonMistakes": "Use super() when extending a parent constructor or method in a subclass rather than overwriting inherited initialization unintentionally."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "pps_var_1",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Compiler vs Interpreter & Flowcharting",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Differentiate between a compiler and an interpreter, and draw a flowchart to find the largest among three given numbers $A, B, C$.",
+      "solutionMarkdown": "### 1. Compiler vs. Interpreter\n\n| Feature | Compiler | Interpreter |\n| :--- | :--- | :--- |\n| **Translation Unit** | Translates the entire source program at once into machine/object code | Translates and executes the source program line by line |\n| **Execution Speed** | Faster after compilation (runs native binary directly) | Slower during execution due to per-line translation overhead |\n| **Error Reporting** | Lists all syntax errors together after scanning the whole file | Stops immediately at the first encountered error |\n| **Intermediate Output** | Generates standalone executable / object file | Does not produce a standalone machine-code executable |\n| **Examples** | C, C++, Rust | Python (CPython bytecode VM), Ruby |\n\n### 2. Flowchart: Largest of Three Numbers ($A, B, C$)\n```text\n          ( Start )\n              |\n              v\n      [ Input A, B, C ]\n              |\n              v\n         < A >= B ? >\n          /        \\\n       Yes          No\n       /              \\\n      v                v\n < A >= C ? >      < B >= C ? >\n  /       \\         /        \\\nYes       No      Yes         No\n |         |       |           |\n v         v       v           v\n[Print A] [Print C] [Print B] [Print C]\n     \\       |         |         /\n      +------+----+----+--------+\n                  |\n                  v\n               ( Stop )\n```\n\n**Final Answer:** A compiler translates the full program ahead of execution into object code, whereas an interpreter translates and executes statements sequentially; the decision tree above finds $\\max(A, B, C)$ in at most two comparisons.",
+      "commonMistakes": "Use diamond shapes strictly for decision branches (< condition ? >), parallelograms for I/O, and handle equality with >= rather than strict > so equal maxima still print properly."
+    },
+    {
+      "id": "pps_var_2",
+      "unit": "Unit 2: Python Basics & Operators",
+      "topic": "Bitwise, Shift & Operator Precedence",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Evaluate the following Python expressions step by step given $a = 12$ and $b = 5$, and explain each operator involved:\n1. `a & b`\n2. `a | b`\n3. `a ^ b`\n4. `~a`\n5. `b << 2` and `a >> 1`",
+      "solutionMarkdown": "First represent $a = 12$ and $b = 5$ in 8-bit binary:\n- $a = 12_{10} = 00001100_2$\n- $b = 5_{10} = 00000101_2$\n\n| Expression | Operator | Bitwise Operation | Result (Decimal) |\n| :--- | :--- | :--- | :---: |\n| `a & b` | Bitwise AND | `00001100 & 00000101 = 00000100` | `4` |\n| `a \\| b` | Bitwise OR | `00001100 \\| 00000101 = 00001101` | `13` |\n| `a ^ b` | Bitwise XOR | `00001100 ^ 00000101 = 00001001` | `9` |\n| `~a` | Bitwise NOT (Unary) | `-(a + 1) = -(12 + 1)` (two's complement) | `-13` |\n| `b << 2` | Left Shift by 2 | `00000101 << 2 = 00010100` ($5 \\times 2^2$) | `20` |\n| `a >> 1` | Right Shift by 1 | `00001100 >> 1 = 00000110` ($12 // 2^1$) | `6` |\n\n```python\na, b = 12, 5\nprint(a & b, a | b, a ^ b, ~a, b << 2, a >> 1)\n# Output: 4 13 9 -13 20 6\n```\n\n**Final Answer:** The expressions evaluate to `4`, `13`, `9`, `-13`, `20`, and `6` respectively.",
+      "commonMistakes": "In Python, integers have arbitrary precision in two's complement, so ~x always equals -(x + 1) rather than an unsigned 8-bit flip."
+    },
+    {
+      "id": "pps_var_3",
+      "unit": "Unit 3: Functions, Recursion & Modules",
+      "topic": "Recursive Fibonacci & Call Stack",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Write a recursive Python function `fib(n)` to compute the $n$-th Fibonacci number ($\\text{fib}(0)=0, \\text{fib}(1)=1$). Identify its base case(s) and recursive case, and trace `fib(4)`.",
+      "solutionMarkdown": "### 1. Python Recursive Function\n```python\ndef fib(n):\n    if n <= 0:          # Base case 1\n        return 0\n    elif n == 1:        # Base case 2\n        return 1\n    else:               # Recursive case\n        return fib(n - 1) + fib(n - 2)\n\nprint(fib(4))  # Output: 3\n```\n\n### 2. Base Cases vs. Recursive Case\n- **Base Cases ($n = 0$ and $n = 1$):** Terminate recursion immediately by returning $0$ and $1$ without further self-calls.\n- **Recursive Case ($n > 1$):** Breaks the problem into smaller subproblems $\\text{fib}(n-1) + \\text{fib}(n-2)$ progressing toward the base cases.\n\n### 3. Recursion Trace for `fib(4)`\n```text\nfib(4)\n ├── fib(3)\n │    ├── fib(2)\n │    │    ├── fib(1) -> 1\n │    │    └── fib(0) -> 0\n │    │    => 1 + 0 = 1\n │    └── fib(1) -> 1\n │    => 1 + 1 = 2\n └── fib(2)\n      ├── fib(1) -> 1\n      └── fib(0) -> 0\n      => 1 + 0 = 1\n=> fib(4) = 2 + 1 = 3\n```\n\n**Final Answer:** `fib(4)` returns `3`, using two base cases (`n <= 0` and `n == 1`) and the recursive relation `fib(n - 1) + fib(n - 2)`.",
+      "commonMistakes": "Because Fibonacci depends on two previous terms, omitting either n == 0 or n == 1 from the base cases causes infinite recursion and a RecursionError."
+    },
+    {
+      "id": "pps_var_4",
+      "unit": "Unit 3: Functions, Recursion & Modules",
+      "topic": "Custom Python Module & Return Statement",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Explain the difference between `print()` and `return` inside a Python function, and show how to organize a reusable helper function inside a user-defined module `math_utils.py`.",
+      "solutionMarkdown": "### 1. `print()` vs. `return`\n- **`print()`** writes text to standard output (screen) and returns `None` to the caller; its value cannot be reused in further calculations.\n- **`return`** immediately exits the function and sends a computed value back to the caller so it can be stored in variables or passed to other expressions.\n\n### 2. User-Defined Module (`math_utils.py`) and Caller (`main.py`)\n```python\n# File 1: math_utils.py\ndef square(x):\n    return x * x\n```\n```python\n# File 2: main.py\nimport math_utils\n\nans = math_utils.square(6) + 4  # Reuses returned value 36\nprint(ans)                      # Output: 40\n```\n\n**Final Answer:** `return` hands back a reusable value and terminates function execution, whereas `print()` only displays output; saving functions in a `.py` file creates an importable module.",
+      "commonMistakes": "Forgetting the return keyword causes a Python function to return None implicitly, raising a TypeError when the caller tries arithmetic on the result."
+    },
+    {
+      "id": "pps_var_5",
+      "unit": "Unit 4: Object-Oriented Programming in Python",
+      "topic": "Multi-Level Inheritance & Encapsulation",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Design a Python program demonstrating **both** data encapsulation (with private attributes and getter/setter validation) and **multi-level inheritance** across three classes: `Person` $\\to$ `Employee` $\\to$ `Manager`.",
+      "solutionMarkdown": "### 1. Class Hierarchy\n`Person` (base class) $\\to$ `Employee` (intermediate derived class) $\\to$ `Manager` (leaf derived class).\n\n### 2. Python Implementation\n```python\nclass Person:\n    def __init__(self, name, age):\n        self.name = name\n        self.__age = 0              # Private encapsulated attribute\n        self.set_age(age)\n\n    def set_age(self, age):\n        if age > 0:\n            self.__age = age\n        else:\n            raise ValueError(\"Age must be positive\")\n\n    def get_age(self):\n        return self.__age\n\nclass Employee(Person):             # Level 1 inheritance\n    def __init__(self, name, age, emp_id, salary):\n        super().__init__(name, age)\n        self.emp_id = emp_id\n        self.__salary = salary      # Private encapsulated attribute\n\n    def get_salary(self):\n        return self.__salary\n\nclass Manager(Employee):            # Level 2 (Multi-level) inheritance\n    def __init__(self, name, age, emp_id, salary, department):\n        super().__init__(name, age, emp_id, salary)\n        self.department = department\n\n    def summary(self):\n        return (f\"{self.name} (Age {self.get_age()}), ID: {self.emp_id}, \"\n                f\"Dept: {self.department}, Salary: {self.get_salary()}\")\n\nmgr = Manager(\"Ananya\", 34, \"E104\", 95000, \"AI\")\nprint(mgr.summary())\n```\n\n### 3. How Both OOP Principles Work\n- **Data Encapsulation:** `__age` and `__salary` use double-underscore name mangling so external code cannot mutate them to invalid values directly, enforcing validation through `set_age()` / `get_age()`.\n- **Multi-Level Inheritance:** `Manager` inherits from `Employee`, which in turn inherits from `Person`; using `super().__init__(...)` chains constructor initialization cleanly up the hierarchy.\n\n**Final Answer:** The `Person` $\\to$ `Employee` $\\to$ `Manager` chain demonstrates multi-level inheritance while `__age` and `__salary` with accessor methods enforce data encapsulation.",
+      "commonMistakes": "Always invoke super().__init__(...) in derived classes rather than duplicating base-class assignments, and avoid accessing __private attributes directly from subclasses."
+    },
+    {
+      "id": "pps_var_6",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Computational Thinking & Logical Reasoning",
+      "tier": "short",
+      "baseMarks": 2,
+      "difficulty": "Easy",
+      "questionText": "Distinguish between **deductive** and **inductive** reasoning in terms of premises and certainty, and name the four pillars of computational thinking.",
+      "solutionMarkdown": "### 1. Deductive vs. Inductive Reasoning\n- **Deductive Reasoning:** Starts from general rules/axioms; if the premises are true and logic is valid, the conclusion is **guaranteed ($100\\%$ certain)**.\n- **Inductive Reasoning:** Starts from specific observations/examples; premises only carry **some level of confidence (probability)**, so the generalized conclusion is probable rather than guaranteed.\n\n### 2. Four Pillars of Computational Thinking\n1. **Decomposition:** Breaking a complex problem into smaller, manageable subproblems.\n2. **Pattern Recognition:** Finding similarities or recurring trends across subproblems.\n3. **Abstraction:** Filtering out irrelevant details to focus on essential features.\n4. **Algorithm Design:** Writing step-by-step instructions to solve the problem.\n\n**Final Answer:** Deductive reasoning guarantees conclusions from true premises while inductive premises confer probabilistic confidence; the four pillars are decomposition, pattern recognition, abstraction, and algorithm design.",
+      "commonMistakes": "Do not swap deductive (top-down, guaranteed conclusion) and inductive (bottom-up from observations, probabilistic confidence)."
+    }
+  ]
+}

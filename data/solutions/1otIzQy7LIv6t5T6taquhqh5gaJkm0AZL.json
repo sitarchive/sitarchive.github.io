@@ -1,0 +1,139 @@
+{
+  "driveId": "1otIzQy7LIv6t5T6taquhqh5gaJkm0AZL",
+  "clusterId": "discrete-mathematics-and-graph-theory_c4",
+  "subjectSlug": "discrete-mathematics-and-graph-theory",
+  "subjectTitle": "Discrete Mathematics & Graph Theory",
+  "courseTitle": "Discrete Mathematics",
+  "courseCode": "0707220409",
+  "examType": "End-Sem",
+  "examDate": "2026-06-10",
+  "batch": "2024-28",
+  "semester": "Sem 4",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 45,
+  "durationMinutes": 90,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory. Use of calculator is allowed.",
+      "totalMarks": 45
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Main",
+      "marks": 4,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Sets, Relations, Posets & Lattices",
+      "topic": "Properties of Relations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Let $R$ be a relation on the set $A = \\{1, 2, 3, 4\\}$ defined by $R = \\{(1, 1), (1, 2), (2, 2), (3, 3), (4, 4), (2, 1)\\}$. Determine whether $R$ is reflexive, symmetric, antisymmetric and transitive.",
+      "solutionMarkdown": "Check each property on $A = \\{1, 2, 3, 4\\}$:\n\n1. **Reflexive:** We need $(a, a) \\in R$ for all $a \\in A$.\n   Since $(1,1), (2,2), (3,3), (4,4) \\in R$, **$R$ is reflexive**.\n2. **Symmetric:** Whenever $(a, b) \\in R$, we need $(b, a) \\in R$.\n   $(1,2) \\in R$ and $(2,1) \\in R$, and all other pairs have $a = b$. Thus **$R$ is symmetric**.\n3. **Antisymmetric:** If $(a,b) \\in R$ and $(b,a) \\in R$, we must have $a = b$.\n   Here $(1,2) \\in R$ and $(2,1) \\in R$, yet $1 \\neq 2$. Thus **$R$ is NOT antisymmetric**.\n4. **Transitive:** Whenever $(a,b) \\in R$ and $(b,c) \\in R$, we need $(a,c) \\in R$.\n   Checking the non-diagonal pairs:\n   - $(1,2)$ and $(2,1) \\implies (1,1) \\in R$\n   - $(2,1)$ and $(1,2) \\implies (2,2) \\in R$\n   - $(1,1)$ and $(1,2) \\implies (1,2) \\in R$; $(2,1)$ and $(1,1) \\implies (2,1) \\in R$\n   All required pairs belong to $R$, so **$R$ is transitive**.\n\n**Final Answer:** $R$ is **reflexive, symmetric, and transitive** (an equivalence relation), and **not antisymmetric**.",
+      "commonMistakes": "A relation can be both symmetric and antisymmetric only if it contains no pairs $(a,b)$ with $a \\neq b$; here $(1,2)$ and $(2,1)$ break antisymmetry."
+    },
+    {
+      "qNo": "2",
+      "part": "Main",
+      "marks": 5,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 3: Counting, Recurrence Relations & Pigeonhole Principle",
+      "topic": "Recurrence Relations",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Find the solution of the recurrence relation $a_n = 2a_{n-1} + 3$.",
+      "solutionMarkdown": "This is a first-order linear non-homogeneous recurrence relation with constant coefficients:\n$$a_n - 2a_{n-1} = 3$$\n\n### Step 1: Homogeneous Solution $a_n^{(h)}$\nSolve $a_n - 2a_{n-1} = 0$. The characteristic equation is $r - 2 = 0 \\implies r = 2$:\n$$a_n^{(h)} = C \\cdot 2^n$$\n\n### Step 2: Particular Solution $a_n^{(p)}$\nSince the RHS $f(n) = 3 = 3 \\cdot 1^n$ is a constant (and $1$ is not a root of the characteristic equation), try a constant particular solution $a_n^{(p)} = d$:\n$$d = 2d + 3 \\implies d = -3$$\n\n### Step 3: General Solution\n$$a_n = a_n^{(h)} + a_n^{(p)} = C \\cdot 2^n - 3$$\nSince no initial condition is specified, expressing $C$ in terms of $a_0$ gives $a_0 = C \\cdot 2^0 - 3 \\implies C = a_0 + 3$, so:\n$$a_n = (a_0 + 3) \\cdot 2^n - 3 \\quad (n \\ge 0)$$\n\n*(Check by substitution: $2a_{n-1} + 3 = 2[(a_0+3)2^{n-1} - 3] + 3 = (a_0+3)2^n - 6 + 3 = a_n$.)*\n\n**Final Answer:** The general solution is **$a_n = C \\cdot 2^n - 3$**, or **$a_n = (a_0 + 3)2^n - 3$** in terms of $a_0$.",
+      "commonMistakes": "Do not drop the constant $C$ or guess $C=1$ when no initial value $a_0$ is given—write the general solution in terms of $C$ (or $a_0$)."
+    },
+    {
+      "qNo": "3",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Sets, Relations, Posets & Lattices",
+      "topic": "Posets, Hasse Diagrams & Lattices",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Show that $(A, \\mid)$ is a Poset, where $A = \\{1, 2, 3, 6, 12\\}$ and $\\mid$ represents the divisibility relation. Draw the Hasse diagram and determine whether the Poset forms a lattice.",
+      "solutionMarkdown": "### Step 1: Verify Poset Axioms on $A = \\{1, 2, 3, 6, 12\\}$\nLet $x \\mid y$ mean \"$x$ divides $y$\".\n1. **Reflexive:** $x = 1 \\cdot x \\implies x \\mid x$ for all $x \\in A$.\n2. **Antisymmetric:** If $x \\mid y$ and $y \\mid x$ for $x, y \\in \\mathbb{Z}^+$, then $x \\le y$ and $y \\le x \\implies x = y$.\n3. **Transitive:** If $y = k_1 x$ and $z = k_2 y$, then $z = (k_1 k_2) x \\implies x \\mid z$.\n\nThus $(A, \\mid)$ is a **Poset**.\n\n### Step 2: Hasse Diagram\nImmediate covering pairs: $(1,2),\\ (1,3),\\ (2,6),\\ (3,6),\\ (6,12)$.\n\n```text\n       12\n       |\n       6\n      / \\\n     2   3\n      \\ /\n       1\n```\n\n### Step 3: Lattice Verification\nVerify GLB (meet $\\land$) and LUB (join $\\lor$) for every pair $\\{x, y\\} \\subseteq A$:\n- For every comparable pair $x \\mid y$: $\\text{GLB}(x,y) = x \\in A$ and $\\text{LUB}(x,y) = y \\in A$.\n- For the sole incomparable pair $\\{2, 3\\}$:\n  - Common lower bounds: $\\{1\\} \\implies \\text{GLB}(2, 3) = 1 \\in A$.\n  - Common upper bounds: $\\{6, 12\\} \\implies \\text{LUB}(2, 3) = 6 \\in A$.\n\nSince every pair has a unique GLB and LUB in $A$, **$(A, \\mid)$ forms a lattice**.\n\n**Final Answer:** $(A, \\mid)$ is a **Poset** and **forms a lattice**, with greatest element $12$, least element $1$, and $\\text{GLB}(2,3)=1, \\text{LUB}(2,3)=6$.",
+      "commonMistakes": "Make sure $1$ and $12$ are at the bottom and top respectively, and verify the incomparable pair $\\{2, 3\\}$ explicitly rather than stating it is a lattice without justification."
+    },
+    {
+      "qNo": "4",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 3: Counting, Recurrence Relations & Pigeonhole Principle",
+      "topic": "Inclusion-Exclusion Principle",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "In a survey of $120$ students, $65$ students like Cricket, $55$ like Football, and $50$ like Basketball. $30$ students like both Cricket and Football, $25$ like Football and Basketball, $20$ like Cricket and Basketball, and $10$ like all three games. Using the principle of inclusion and exclusion, find the number of students who like **exactly one** game.",
+      "solutionMarkdown": "Let $C$, $F$, and $B$ denote the sets of students who like Cricket, Football, and Basketball:\n- $|U| = 120$\n- $|C| = 65,\\quad |F| = 55,\\quad |B| = 50$\n- $|C \\cap F| = 30,\\quad |F \\cap B| = 25,\\quad |C \\cap B| = 20$\n- $|C \\cap F \\cap B| = 10$\n\n### Step 1: Find Students Who Like **Only One** of Each Game (Inclusion-Exclusion Breakdown)\n- **All three games:** $|C \\cap F \\cap B| = 10$\n- **Exactly two games:**\n  - Only $C$ and $F$: $30 - 10 = 20$\n  - Only $F$ and $B$: $25 - 10 = 15$\n  - Only $C$ and $B$: $20 - 10 = 10$\n- **Only one game per sport:**\n  - Cricket only: $|C| - (20 + 10 + 10) = 65 - 40 = 25$\n  - Football only: $|F| - (20 + 15 + 10) = 55 - 45 = 10$\n  - Basketball only: $|B| - (10 + 15 + 10) = 50 - 35 = 15$\n\n### Step 2: Total Students Liking Exactly One Game\n$$\\text{Exactly one game} = 25 + 10 + 15 = 50$$\n\n*(Direct Inclusion-Exclusion formula check:)*\n$$N_1 = (|C| + |F| + |B|) - 2(|C \\cap F| + |F \\cap B| + |C \\cap B|) + 3|C \\cap F \\cap B|$$\n$$N_1 = (65 + 55 + 50) - 2(30 + 25 + 20) + 3(10) = 170 - 150 + 30 = 50$$\n*(Also $|C \\cup F \\cup B| = 170 - 75 + 10 = 105$, leaving $15$ students who like none of the three games.)*\n\n**Final Answer:** **$50$** students like **exactly one** game ($25$ Cricket only, $10$ Football only, $15$ Basketball only).",
+      "commonMistakes": "Do not confuse 'at least one game' ($105$) with 'exactly one game' ($50$)—when subtracting pairwise overlaps from $|C|+|F|+|B|$, each pairwise overlap is removed **twice** and the triple overlap added **three** times."
+    },
+    {
+      "qNo": "5",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Propositional Logic & Proof Techniques",
+      "topic": "Mathematical Induction",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Using mathematical induction, prove that $6^n - 1$ is divisible by $5$ for all positive integers $n$.",
+      "solutionMarkdown": "Let $P(n)$ be the statement: \"$6^n - 1$ is divisible by $5$\" for all integers $n \\ge 1$.\n\n### Step 1: Base Case ($n = 1$)\n$$6^1 - 1 = 6 - 1 = 5 = 5 \\cdot 1$$\nClearly $5$ divides $5$, so **$P(1)$ is true**.\n\n### Step 2: Inductive Hypothesis\nAssume $P(k)$ holds for an arbitrary positive integer $k \\ge 1$; that is, $5 \\mid (6^k - 1)$, so there exists an integer $m$ such that:\n$$6^k - 1 = 5m \\implies 6^k = 5m + 1$$\n\n### Step 3: Inductive Step (Prove $P(k + 1)$)\nConsider $6^{k+1} - 1$:\n$$\\begin{aligned}\n6^{k+1} - 1 &= 6 \\cdot 6^k - 1 \\\\\n&= 6(5m + 1) - 1 \\quad\\text{(by inductive hypothesis)} \\\\\n&= 30m + 6 - 1 \\\\\n&= 30m + 5 \\\\\n&= 5(6m + 1)\n\\end{aligned}$$\nSince $m \\in \\mathbb{Z}$, $6m + 1$ is an integer, so $5 \\mid (6^{k+1} - 1)$. Hence $P(k+1)$ is true.\n\nBy the Principle of Mathematical Induction, $6^n - 1$ is divisible by $5$ for all positive integers $n$.\n\n**Final Answer:** Proven by induction: base case $6^1 - 1 = 5$, and $6^{k+1}-1 = 6(5m+1)-1 = 5(6m+1)$ completes the inductive step.",
+      "commonMistakes": "Do not write 'assume $6^n - 1$ is divisible by 5 for all $n$'; state the inductive hypothesis for a **fixed arbitrary $k$** and substitute $6^k = 5m+1$ into $6^{k+1}-1$."
+    },
+    {
+      "qNo": "6",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 3: Counting, Recurrence Relations & Pigeonhole Principle",
+      "topic": "Pigeonhole Principle",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Explain the pigeonhole principle and prove that in any group of $13$ people, at least two people have birthdays in the same month.",
+      "solutionMarkdown": "### 1. The Pigeonhole Principle\n- **Basic Form:** If $n$ items (pigeons) are placed into $k$ containers (pigeonholes) with $n > k$, then at least one container must hold **more than one** item (at least $2$ items).\n- **Generalized Form:** If $N$ objects are placed into $k$ boxes, at least one box contains at least $\\lceil N / k \\rceil$ objects.\n\n### 2. Proof for $13$ People and Birthday Months\n- Let the **pigeons** be the $n = 13$ people.\n- Let the **pigeonholes** be the $k = 12$ calendar months (January through December).\n- Assign each person to the month in which their birthday falls.\n\n**Proof by Contradiction:** Suppose for contradiction that no two of the $13$ people share a birth month. Then each of the $12$ months can contain **at most $1$ person**, so the maximum possible number of people would be:\n$$12 \\times 1 = 12 < 13$$\nThis contradicts the fact that there are $13$ people. Therefore, by the Pigeonhole Principle (or $\\lceil 13/12 \\rceil = 2$), at least one month contains at least $2$ people's birthdays.\n\n**Final Answer:** With $n = 13$ people (pigeons) and $k = 12$ birth months (pigeonholes), $13 > 12$ guarantees at least $\\lceil 13/12 \\rceil = 2$ people share a birthday month.",
+      "commonMistakes": "Clearly identify which set plays the role of **pigeons** ($13$ people) and which plays the role of **pigeonholes** ($12$ months)—reversing them gives an invalid argument."
+    },
+    {
+      "qNo": "7",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Graph Theory Fundamentals, Isomorphism & Coloring",
+      "topic": "Adjacency Matrices & Graph Isomorphism",
+      "tier": "medium",
+      "hasDiagram": true,
+      "questionText": "Determine whether given graphs are isomorphic or not.\n\n```text\nGraph G1 (6 vertices {a, b, c, d, e, f}):\n  Edges: (a,f), (f,e), (a,e),  (b,c), (c,d), (b,d),  (a,d), (f,c), (e,b)\n\nGraph G2 (6 vertices {1, 2, 3, 4, 5, 6}):\n  Edges: (1,2), (2,3), (1,3),  (4,5), (5,6), (4,6),  (1,5), (3,4), (2,6)\n```",
+      "solutionMarkdown": "### Step 1: Check Graph Invariants\n- **Vertices:** $|V(G_1)| = |V(G_2)| = 6$.\n- **Edges:** $|E(G_1)| = |E(G_2)| = 9$.\n- **Degrees:** Every vertex in both $G_1$ and $G_2$ has degree $3$ (both are $3$-regular cubic graphs).\n- **Subgraph / Triangle Structure:**\n  - $G_1$ consists of **two disjoint triangles**, $T_1 = \\{a, f, e\\}$ and $T_2 = \\{b, c, d\\}$, connected by a $3$-edge matching $\\{(a,d), (f,c), (e,b)\\}$ (the 3-prism graph $K_3 \\square K_2$).\n  - $G_2$ likewise consists of **two disjoint triangles**, $T_1' = \\{1, 2, 3\\}$ and $T_2' = \\{4, 5, 6\\}$, connected by a $3$-edge matching $\\{(1,5), (3,4), (2,6)\\}$.\n\n### Step 2: Construct Isomorphism Bijection\nMap triangle $\\{a, f, e\\} \\to \\{1, 3, 2\\}$ and follow each matching edge to $T_2'$:\n$$f(a) = 1,\\quad f(f) = 3,\\quad f(e) = 2,\\quad f(d) = 5,\\quad f(c) = 4,\\quad f(b) = 6$$\n\n### Step 3: Verify All $9$ Edges\n| Category | Edge in $G_1$ | Mapped Edge in $G_2$ | Exists in $G_2$? |\n| :--- | :---: | :---: | :---: |\n| Triangle 1 | $(a, f),\\ (f, e),\\ (a, e)$ | $(1, 3),\\ (3, 2),\\ (1, 2)$ | Yes |\n| Triangle 2 | $(d, c),\\ (c, b),\\ (d, b)$ | $(5, 4),\\ (4, 6),\\ (5, 6)$ | Yes |\n| Matching | $(a, d),\\ (f, c),\\ (e, b)$ | $(1, 5),\\ (3, 4),\\ (2, 6)$ | Yes |\n\nAll $9$ edges (and all $6$ non-edges) are preserved.\n\n**Final Answer:** **Yes, $G_1$ and $G_2$ are isomorphic** (both are the $3$-prism graph $K_3 \\square K_2$) under $a \\leftrightarrow 1,\\ f \\leftrightarrow 3,\\ e \\leftrightarrow 2,\\ d \\leftrightarrow 5,\\ c \\leftrightarrow 4,\\ b \\leftrightarrow 6$.",
+      "commonMistakes": "Identify the two disjoint $3$-cycles first ($\\{a,f,e\\}$ and $\\{b,c,d\\}$ in $G_1$, $\\{1,2,3\\}$ and $\\{4,5,6\\}$ in $G_2$) and let the cross-matching uniquely force the second triangle's vertex mapping."
+    },
+    {
+      "qNo": "8",
+      "part": "Main",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Graph Theory Fundamentals, Isomorphism & Coloring",
+      "topic": "Eulerian & Hamiltonian Circuits",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Determine whether the graph with vertices $\\{A, B, C, D, E, F\\}$ and edges $\\{AB, BC, CD, DE, EF, FA, AC, CE\\}$ contains a Euler circuit or Hamiltonian circuit. Justify your answer.",
+      "solutionMarkdown": "Let $G = (V, E)$ with $|V| = 6$ and $|E| = 8$:\n$$E = \\{AB, BC, CD, DE, EF, FA, AC, CE\\}$$\n\n### 1. Check for Euler Circuit\nCompute the degree of every vertex:\n- $\\deg(A) = 3$ (edges $AB, FA, AC$)\n- $\\deg(B) = 2$ (edges $AB, BC$)\n- $\\deg(C) = 4$ (edges $BC, CD, AC, CE$)\n- $\\deg(D) = 2$ (edges $CD, DE$)\n- $\\deg(E) = 3$ (edges $DE, EF, CE$)\n- $\\deg(F) = 2$ (edges $EF, FA$)\n\nBy Euler's Theorem, a connected graph contains an **Euler circuit** if and only if **every vertex has even degree**. Here $\\deg(A) = 3$ and $\\deg(E) = 3$ are odd, so **$G$ does NOT contain an Euler circuit** (though it contains an Euler trail between $A$ and $E$).\n\n### 2. Check for Hamiltonian Circuit\nA **Hamiltonian circuit** visits every vertex of $G$ exactly once and returns to the start vertex. Using the edges $AB, BC, CD, DE, EF, FA \\in E$:\n$$A \\to B \\to C \\to D \\to E \\to F \\to A$$\nThis closed cycle visits all $6$ vertices $\\{A, B, C, D, E, F\\}$ exactly once without repeating any vertex (other than returning to $A$). Thus **$G$ DOES contain a Hamiltonian circuit**.\n\n**Final Answer:** The graph has **NO Euler circuit** (because vertices $A$ and $E$ have odd degree $3$), **but DOES contain a Hamiltonian circuit**: $A \\to B \\to C \\to D \\to E \\to F \\to A$.",
+      "commonMistakes": "Do not confuse Euler circuits (must traverse every **edge** once; requires all even degrees) with Hamiltonian circuits (must visit every **vertex** once; odd degrees are allowed)."
+    }
+  ]
+}

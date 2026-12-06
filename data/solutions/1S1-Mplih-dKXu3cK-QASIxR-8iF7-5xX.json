@@ -1,0 +1,172 @@
+{
+  "driveId": "1S1-Mplih-dKXu3cK-QASIxR-8iF7-5xX",
+  "clusterId": "chemistry_c5",
+  "subjectSlug": "chemistry",
+  "subjectTitle": "Chemistry",
+  "courseTitle": "Chemistry",
+  "courseCode": "0707250102",
+  "examType": "Backlog",
+  "examDate": "2026-06-08",
+  "batch": "2025-29",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "CSE-AIML"
+  ],
+  "maximumMarks": 30,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Section - A",
+      "rule": "All questions are compulsory. Q.1 has an internal choice (OR).",
+      "totalMarks": 18
+    },
+    {
+      "name": "Section - B",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 12
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "1",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": "Q1",
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "EDTA Hardness Titration",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "500 mL of standard hard water (S.H.W) requires 200 mL of EDTA for titration. 50 mL of the sample water requires 25 mL of EDTA solution for titration. After boiling and filtering, the same sample water requires 5 mL of EDTA solution. Calculate the total hardness and permanent hardness of the water sample in ppm (mg/L). (Given: Strength of S.H.W = 100 mg of CaCO3 dissolved in 500 mL distilled water).",
+      "solutionMarkdown": "### Step 1: Strength of Standard Hard Water (S.H.W.)\n$$\\text{Strength of S.H.W.} = \\frac{100\\text{ mg}}{500\\text{ mL}} = 0.2\\text{ mg/mL of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 2: Standardization of EDTA\n$500\\text{ mL}$ of S.H.W. contains $100\\text{ mg}$ of $\\text{CaCO}_3$ eq. and consumes $200\\text{ mL}$ of EDTA:\n$$200\\text{ mL EDTA} \\equiv 100\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\n$$1\\text{ mL EDTA} \\equiv \\frac{100}{200} = 0.5\\text{ mg of }\\text{CaCO}_3\\text{ eq.}$$\n\n### Step 3: Total Hardness\n$50\\text{ mL}$ of unboiled sample water requires $25\\text{ mL}$ of EDTA:\n$$\\text{CaCO}_3\\text{ eq. in }50\\text{ mL} = 25 \\times 0.5 = 12.5\\text{ mg}$$\n$$\\text{Total Hardness} = \\frac{12.5\\text{ mg}}{50\\text{ mL}} \\times 1000\\text{ mL/L} = 250\\text{ mg/L} = 250\\text{ ppm}$$\n\n### Step 4: Permanent Hardness\n$50\\text{ mL}$ of boiled and filtered sample water requires $5\\text{ mL}$ of EDTA:\n$$\\text{CaCO}_3\\text{ eq. in }50\\text{ mL} = 5 \\times 0.5 = 2.5\\text{ mg}$$\n$$\\text{Permanent Hardness} = \\frac{2.5\\text{ mg}}{50\\text{ mL}} \\times 1000\\text{ mL/L} = 50\\text{ mg/L} = 50\\text{ ppm}$$\n\n**Final Answer:** Total Hardness $= 250\\text{ ppm (mg/L)}$ and Permanent Hardness $= 50\\text{ ppm (mg/L)}$.",
+      "commonMistakes": "Note that the sample volume is 50 mL while S.H.W. titration volume is 500 mL—do not mix up the denominators."
+    },
+    {
+      "qNo": "1 (OR)",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": "Q1",
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Hot Lime-Soda Softening",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Describe the hot-lime soda water softening process? Explain its working principle, chemical reactions involved along with its advantages and disadvantages.",
+      "solutionMarkdown": "### Working Principle\nIn the **Hot Lime-Soda process**, hard water is treated with calculated amounts of **slaked lime ($\\text{Ca(OH)}_2$)** and **soda ash ($\\text{Na}_2\\text{CO}_3$)** at **$80\\text{--}100^\\circ\\text{C}$** (using superheated steam) in a reaction tank. Elevated temperature accelerates precipitation, lowers viscosity for rapid settling **without coagulants**, and drives off dissolved $\\text{CO}_2$ and $\\text{O}_2$.\n\n### Chemical Reactions\n1. **Temporary Hardness (by Lime):**\n   $$\\text{Ca(HCO}_3)_2 + \\text{Ca(OH)}_2 \\rightarrow 2\\text{CaCO}_3\\downarrow + 2\\text{H}_2\\text{O}$$\n   $$\\text{Mg(HCO}_3)_2 + 2\\text{Ca(OH)}_2 \\rightarrow \\text{Mg(OH)}_2\\downarrow + 2\\text{CaCO}_3\\downarrow + 2\\text{H}_2\\text{O}$$\n2. **Permanent Hardness (by Lime + Soda):**\n   $$\\text{CaSO}_4 + \\text{Na}_2\\text{CO}_3 \\rightarrow \\text{CaCO}_3\\downarrow + \\text{Na}_2\\text{SO}_4$$\n   $$\\text{MgCl}_2 + \\text{Ca(OH)}_2 \\rightarrow \\text{Mg(OH)}_2\\downarrow + \\text{CaCl}_2$$\n   $$\\text{CaCl}_2 + \\text{Na}_2\\text{CO}_3 \\rightarrow \\text{CaCO}_3\\downarrow + 2\\text{NaCl}$$\n   $$\\text{MgSO}_4 + \\text{Ca(OH)}_2 + \\text{Na}_2\\text{CO}_3 \\rightarrow \\text{Mg(OH)}_2\\downarrow + \\text{CaCO}_3\\downarrow + \\text{Na}_2\\text{SO}_4$$\n3. **Free Acids & Dissolved Gases:**\n   $$2\\text{HCl} + \\text{Ca(OH)}_2 \\rightarrow \\text{CaCl}_2 + 2\\text{H}_2\\text{O}$$\n   $$\\text{CO}_2 + \\text{Ca(OH)}_2 \\rightarrow \\text{CaCO}_3\\downarrow + \\text{H}_2\\text{O}$$\n\n### Advantages & Disadvantages\n| Advantages | Disadvantages |\n| :--- | :--- |\n| Very fast reaction; **no coagulant needed** | Residual hardness is $15\\text{--}30\\text{ ppm}$ (not suitable for ultra-high-pressure boilers) |\n| Lower residual hardness ($15\\text{--}30\\text{ ppm}$) than cold process | Produces large sludge requiring disposal |\n| Expels dissolved gases ($\\text{CO}_2, \\text{O}_2$) reducing boiler corrosion | Needs careful chemical dosing control and steam energy cost |\n\n**Final Answer:** Hot lime-soda softening reacts hard water with $\\text{Ca(OH)}_2$ and $\\text{Na}_2\\text{CO}_3$ at $80\\text{--}100^\\circ\\text{C}$ without coagulants, cutting hardness to $15\\text{--}30\\text{ ppm}$ and expelling dissolved gases, though leaving moderate residual hardness and sludge.",
+      "commonMistakes": "Contrast explicitly with cold lime-soda: hot process runs at 80–100 °C, requires NO coagulant, and gives 15–30 ppm residual hardness."
+    },
+    {
+      "qNo": "2",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Anionic Polymerization of Polyethylene",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "Write the step-wise synthesis of polyethylene (PE) by anionic addition mechanism. Discuss its properties and application.",
+      "solutionMarkdown": "### Step-Wise Anionic Addition Polymerization of Polyethylene (PE)\nInitiated by a strong nucleophile/base $\\text{I} = \\text{X}^-$ (e.g., $n$-butyllithium $\\text{R}^-\\text{Li}^+$ or $\\text{NaNH}_2$) and terminated by a proton donor $\\text{T} = \\text{H}^+$:\n\n1. **Chain Initiation:**\n   $$\\text{X}^- + \\text{CH}_2=\\text{CH}_2 \\rightarrow \\text{X}-\\text{CH}_2-\\overset{-}{\\text{C}}\\text{H}_2$$\n2. **Chain Propagation:**\n   $$\\text{X}-\\text{CH}_2-\\overset{-}{\\text{C}}\\text{H}_2 + n\\,\\text{CH}_2=\\text{CH}_2 \\rightarrow \\text{X}-(\\text{CH}_2-\\text{CH}_2)_n-\\text{CH}_2-\\overset{-}{\\text{C}}\\text{H}_2$$\n3. **Chain Termination (Protonation with $\\text{H}_2\\text{O}$ / $\\text{ROH}$):**\n   $$\\text{X}-(\\text{CH}_2-\\text{CH}_2)_n-\\text{CH}_2-\\overset{-}{\\text{C}}\\text{H}_2 + \\text{H}^+ \\rightarrow \\text{X}-(\\text{CH}_2-\\text{CH}_2)_n-\\text{CH}_2-\\text{CH}_3$$\n\n### Properties of Polyethylene\n- Lightweight, tough, moisture-proof, and resistant to acids, alkalis, and common organic solvents at room temperature.\n- High electrical resistivity and low dielectric loss.\n- Thermoplastic: softens on heating and can be molded repeatedly.\n\n### Applications\n- Packaging films, shopping bags, and food wraps.\n- Water pipes, chemical storage bottles, crates, and household containers.\n- Insulation for electric cables and high-frequency coaxial lines.\n\n**Final Answer:** Anionic PE synthesis proceeds via nucleophilic initiation ($\\text{X}^-$), carbanion propagation, and protonic termination ($\\text{H}^+$); PE is chemically inert, moisture-resistant, and insulating, used in packaging, pipes, containers, and cable insulation.",
+      "commonMistakes": "Use curly/stepwise carbanion equations and terminate with a proton donor (H+), not by joining two carbanions."
+    },
+    {
+      "qNo": "3",
+      "part": "Section - A",
+      "marks": 6,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Spectroscopy & X-Ray Techniques",
+      "topic": "X-Ray Generation & Carbon Nanomaterials",
+      "tier": "medium",
+      "hasDiagram": false,
+      "questionText": "a. Describe the process of X-ray generation. (4 Marks)\nb. List the name of carbon-based nanomaterials and classify them according to their dimension. (2 Marks)",
+      "solutionMarkdown": "### a) Process of X-Ray Generation (Coolidge X-Ray Tube) (4 Marks)\nX-rays ($\\lambda \\approx 0.01\\text{--}10\\text{ nm}$) are generated when high-speed electrons strike a heavy metal target inside an evacuated **Coolidge tube**:\n\n1. **Thermionic Emission:** A tungsten filament (cathode) is heated by a low-voltage current, emitting a beam of electrons.\n2. **Acceleration:** A high potential difference ($20\\text{--}50\\text{ kV}$) accelerates electrons across the evacuated tube toward a water-cooled metal anode target (e.g., $\\text{Cu}, \\text{Mo}, \\text{W}$).\n3. **Collision & X-Ray Emission (two mechanisms):**\n   - **Continuous X-rays (Bremsstrahlung):** Rapid deceleration of electrons in the nuclear Coulomb field of target atoms converts kinetic energy into a continuous spectrum of X-ray photons ($\\lambda_{\\min} = hc / eV$).\n   - **Characteristic X-rays ($K_\\alpha, K_\\beta$):** Incoming high-energy electrons knock out inner-shell ($K$ or $L$) electrons; outer-shell electrons drop down to fill the vacancy, emitting sharp monochromatic X-rays characteristic of the target metal (e.g., $\\text{Cu } K_\\alpha = 1.54\\text{ \\AA}$).\n\n### b) Carbon-Based Nanomaterials Classified by Dimension (2 Marks)\n- **0D:** Fullerene ($\\text{C}_{60}$, buckyball), Carbon Quantum Dots (CQDs), Nanodiamonds.\n- **1D:** Single-Walled and Multi-Walled Carbon Nanotubes (SWCNTs, MWCNTs), Carbon Nanofibers.\n- **2D:** Graphene, Graphene Oxide (GO) nanosheets.\n- **3D:** Graphite (stacked graphene layers), Nanoporous Carbon / Carbon Aerogels.\n\n**Final Answer:** X-rays are produced in an evacuated Coolidge tube when thermionic electrons accelerated by $20\\text{--}50\\text{ kV}$ strike a cooled metal target to emit Bremsstrahlung and characteristic ($K_\\alpha, K_\\beta$) radiation; carbon nanomaterials span 0D (fullerene/CQDs), 1D (CNTs), 2D (graphene), and 3D (graphite/carbon aerogels).",
+      "commonMistakes": "Explain both Bremsstrahlung (deceleration) and Characteristic X-ray (inner-shell electronic transition) mechanisms for full marks."
+    },
+    {
+      "qNo": "4",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Boiler Corrosion Prevention",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "How can corrosion in boilers caused by acidic impurities and dissolved oxygen be prevented?",
+      "solutionMarkdown": "1. **Preventing Corrosion by Acidic Impurities (e.g., $\\text{HCl}$ from $\\text{MgCl}_2$ hydrolysis):**\n   - **Alkali Neutralization:** Add calculated amounts of dilute alkali ($\\text{NaOH}$ or $\\text{NH}_4\\text{OH}$) to neutralize free acids ($\\text{HCl} + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$).\n   - **Pre-softening Feed Water:** Remove $\\text{Mg}^{2+}$ salts beforehand via Ion-Exchange or Lime-Soda softening.\n2. **Preventing Corrosion by Dissolved Oxygen ($\\text{O}_2$):**\n   - **Chemical Oxygen Scavengers:** Add hydrazine ($\\text{N}_2\\text{H}_4 + \\text{O}_2 \\rightarrow \\text{N}_2\\uparrow + 2\\text{H}_2\\text{O}$) or sodium sulphite ($2\\text{Na}_2\\text{SO}_3 + \\text{O}_2 \\rightarrow 2\\text{Na}_2\\text{SO}_4$).\n   - **Mechanical Deaeration:** Spray feed water down a perforated vacuum tower heated by steam to strip out dissolved $\\text{O}_2$.\n\n**Final Answer:** Acid corrosion is prevented by feed-water softening and alkali neutralization ($\\text{NaOH}$), while dissolved $\\text{O}_2$ corrosion is prevented by mechanical deaeration and chemical scavengers ($\\text{N}_2\\text{H}_4$ or $\\text{Na}_2\\text{SO}_3$).",
+      "commonMistakes": "Address BOTH acidic impurities and dissolved oxygen separately with specific chemical reagents/methods."
+    },
+    {
+      "qNo": "5",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Water Technology & Boiler Corrosion",
+      "topic": "Hardness Unit Conversion",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Convert 49 °Cl to ppm.",
+      "solutionMarkdown": "### Conversion Relation\n$$1\\text{ ppm} = 0.07\\ ^\\circ\\text{Cl} \\implies 1\\ ^\\circ\\text{Cl} = \\frac{1}{0.07}\\text{ ppm} \\approx 14.2857\\text{ ppm}$$\n\n### Calculation\n$$49\\ ^\\circ\\text{Cl} = \\frac{49}{0.07}\\text{ ppm} = 700\\text{ ppm}$$\n*(Note: Using $1\\ ^\\circ\\text{Cl} = 14.3\\text{ ppm}$ gives $49 \\times 14.3 = 700.7\\text{ ppm}$.)*\n\n**Final Answer:** $49\\ ^\\circ\\text{Cl} = 700\\text{ ppm}$.",
+      "commonMistakes": "Do not multiply by 10 (that is for °Fr) or divide by 14.3; converting °Cl to ppm increases the numerical value."
+    },
+    {
+      "qNo": "6",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Properties & Applications of PVC & Nylon-6,6",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Write the properties and application of PVC and Nylon-6,6.",
+      "solutionMarkdown": "1. **PVC (Polyvinyl Chloride):**\n   - *Properties:* Rigid, colorless thermoplastic, flame-retardant (high Cl content), chemically resistant to acids/alkalis, good electrical insulator.\n   - *Applications:* Plumbing and drainage pipes, electrical wire/cable insulation, window frames, floor tiles, raincoats (plasticized PVC).\n2. **Nylon-6,6:**\n   - *Properties:* High tensile strength, tough, abrasion-resistant, high melting point ($\\sim 265^\\circ\\text{C}$), resistant to oils and hydrocarbons.\n   - *Applications:* Tire cords, ropes, parachutes, carpets, gears, bearings, and brush bristles.\n\n**Final Answer:** PVC is a flame-retardant, chemically resistant thermoplastic used in pipes and cable insulation, while Nylon-6,6 is a high-strength, abrasion-resistant polyamide used in tire cords, ropes, textiles, and engineering gears.",
+      "commonMistakes": "Mention at least two distinct properties and two applications for EACH polymer (both PVC and Nylon-6,6)."
+    },
+    {
+      "qNo": "7",
+      "part": "Section - B",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Polymers & Polymerization",
+      "topic": "Polymer Classification & Properties",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Choose the correct statement(s) from below:\ni. Cellulose is a natural polymer.\nii. Vulcanized rubber is a cross-linked polymer.\niii. Nylon-6,6 is an addition polymer.",
+      "solutionMarkdown": "Evaluating each statement:\n- **i. Correct:** Cellulose is a naturally occurring polysaccharide polymer found in plant cell walls.\n- **ii. Correct:** Vulcanization introduces sulfur ($-\\text{S}_n-$) bridges between polyisoprene chains, creating a cross-linked polymer.\n- **iii. Incorrect:** Nylon-6,6 is a **condensation** polymer (eliminates $\\text{H}_2\\text{O}$), not an addition polymer.\n\n**Final Answer:** Statements **(i)** and **(ii)** are correct.",
+      "commonMistakes": "Nylon-6,6 is formed by condensation (not addition), whereas both (i) and (ii) are correct."
+    },
+    {
+      "qNo": "8",
+      "part": "Section - B",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 3: Spectroscopy & X-Ray Techniques",
+      "topic": "Vibrational Degrees of Freedom",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Calculate the vibrational degree of freedom for CO2 and NH3 molecules.",
+      "solutionMarkdown": "### Formula\n- Linear molecule: $3N - 5$\n- Non-linear molecule: $3N - 6$\n\n### Calculations\n1. **$\\text{CO}_2$ ($N = 3$, linear $\\text{O=C=O}$):**\n   $$3(3) - 5 = 4\\text{ vibrational modes}$$\n2. **$\\text{NH}_3$ ($N = 4$, non-linear trigonal pyramidal):**\n   $$3(4) - 6 = 6\\text{ vibrational modes}$$\n\n**Final Answer:** Vibrational degrees of freedom are $\\text{CO}_2 = 4$ and $\\text{NH}_3 = 6$.",
+      "commonMistakes": "CO2 is linear (3N - 5 = 4), NOT bent like H2O; NH3 is non-linear pyramidal (3N - 6 = 6)."
+    },
+    {
+      "qNo": "9",
+      "part": "Section - B",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO3",
+      "unit": "Unit 4: Nanomaterials & Energy Resources",
+      "topic": "Fractional Distillation of Petroleum",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Describe the fractional distillation process of petroleum.",
+      "solutionMarkdown": "### Process Overview\nAfter desalting (Cottrell's process) and desulfurization, crude petroleum is heated in a pipe still to **$\\sim 400^\\circ\\text{C}$** and fed into the bottom of a tall steel **fractionating tower** fitted with **bubble-cap trays** that create a temperature gradient (hot at the bottom, cool at the top).\n\n### Separation Mechanism & Major Fractions\nAs hot vapors rise through the bubble caps, components with **higher boiling points condense lower** in the tower, while **lower-boiling volatile fractions rise higher** before condensing:\n\n| Tray Zone (Top $\\to$ Bottom) | Temp. Range | Fraction | Carbon Range | Uses |\n| :--- | :---: | :--- | :---: | :--- |\n| Top | $< 40^\\circ\\text{C}$ | Uncondensed Gases (LPG) | $\\text{C}_1\\text{--}\\text{C}_4$ | Domestic/industrial fuel |\n| Upper | $40\\text{--}120^\\circ\\text{C}$ | Petrol (Gasoline) | $\\text{C}_5\\text{--}\\text{C}_9$ | Spark-ignition motor fuel |\n| Upper-Mid | $120\\text{--}180^\\circ\\text{C}$ | Naphtha | $\\text{C}_8\\text{--}\\text{C}_{12}$ | Petrochemical feedstock |\n| Middle | $180\\text{--}250^\\circ\\text{C}$ | Kerosene | $\\text{C}_{10}\\text{--}\\text{C}_{16}$ | Jet fuel, domestic heating |\n| Lower-Mid | $250\\text{--}350^\\circ\\text{C}$ | Diesel / Gas Oil | $\\text{C}_{15}\\text{--}\\text{C}_{20}$ | Diesel engines |\n| Bottom Residue | $> 350\\text{--}400^\\circ\\text{C}$ | Heavy Oil, Wax, Asphalt | $> \\text{C}_{20}$ | Lubricants, road paving |\n\n**Final Answer:** Fractional distillation separates heated crude oil ($\\sim 400^\\circ\\text{C}$) in a bubble-cap column by boiling point differences, collecting volatile gases/petrol at the cool top and diesel/heavy residue at the hot bottom.",
+      "commonMistakes": "Remember the direction of the column temperature gradient: lowest-boiling fractions (gases, petrol) condense at the COOL TOP, highest-boiling (heavy oil, asphalt) stay at the HOT BOTTOM."
+    }
+  ]
+}

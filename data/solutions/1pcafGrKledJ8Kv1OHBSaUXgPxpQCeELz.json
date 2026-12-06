@@ -1,0 +1,127 @@
+{
+  "driveId": "1pcafGrKledJ8Kv1OHBSaUXgPxpQCeELz",
+  "clusterId": "programming-and-problem-solving_c2",
+  "subjectSlug": "programming-and-problem-solving",
+  "subjectTitle": "Programming and Problem Solving",
+  "courseTitle": "Programming and Problem Solving",
+  "courseCode": "TE7286",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2024-10-17",
+  "batch": "2024-28",
+  "semester": "Sem 1",
+  "branchesCovered": [
+    "AIML",
+    "CSE",
+    "CST"
+  ],
+  "maximumMarks": 10,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 10
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q1a",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Logical Reasoning & Premises",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "In a logical argument, each individual thing you already know (or assume) is called a\nP) Conclusion\nQ) Premise\nR) Reasoning",
+      "solutionMarkdown": "In formal and computational logic:\n- A **premise** is an individual proposition or statement assumed or known to be true as evidence.\n- **Reasoning** is the process of deriving inferences from premises.\n- A **conclusion** is the final claim deduced or induced from the premises.\n\n**Final Answer:** **Q) Premise**.",
+      "commonMistakes": "Do not confuse the starting assumption (premise) with the derived outcome (conclusion)."
+    },
+    {
+      "qNo": "Q1b",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Operating System Functions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "In File Management operating system is responsible for\nP) Running applications and accessing files\nQ) Write permission to files and directories\nR) Mapping files onto secondary storage",
+      "solutionMarkdown": "Under standard operating system architecture (Silberschatz), **File-System Management** responsibilities of the OS include:\n- Creating and deleting files and directories\n- Providing primitives for manipulating files and directories\n- **Mapping files onto secondary storage** (e.g., HDD/SSD blocks)\n- Backing up files on stable storage media\n\n*(Running applications belongs to Process Management, and write/access permissions belong to Protection/Security.)*\n\n**Final Answer:** **R) Mapping files onto secondary storage**.",
+      "commonMistakes": "Remember that access permissions fall under Protection & Security while mapping logical files to disk blocks is a core File Management responsibility."
+    },
+    {
+      "qNo": "Q2a",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Logical Reasoning & Premises",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "The premises in __________ will have some level of confidence in them.",
+      "solutionMarkdown": "In **inductive reasoning** (or an **inductive argument**), conclusions are inferred from specific observations or empirical patterns. Unlike deductive reasoning (where true premises yield $100\\%$ certainty), inductive premises only support a conclusion with a **certain level of confidence (probability)**.\n\n**Final Answer:** **inductive reasoning** (or **inductive arguments**).",
+      "commonMistakes": "Contrast deductive reasoning (certainty if premises hold) with inductive reasoning (probabilistic confidence in premises/conclusion)."
+    },
+    {
+      "qNo": "Q2b",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Debugging & Flowcharts",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Finding logical errors is called __________.",
+      "solutionMarkdown": "In software development and problem solving, the process of locating, diagnosing, and resolving defects—especially **logical errors** that cause incorrect outputs without syntax failures—is called **debugging**.\n\n**Final Answer:** **debugging**.",
+      "commonMistakes": "Testing detects the presence of failures, whereas finding and fixing the underlying logical error is specifically called debugging."
+    },
+    {
+      "qNo": "Q2c",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Operating System Functions",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "The operating system uses __________ to protect user data.",
+      "solutionMarkdown": "To safeguard user files and memory from unauthorized access or tampering, an operating system enforces **access control / authentication mechanisms** (such as user IDs, passwords, file permissions/ACLs, and encryption).\n\n**Final Answer:** **access control / authentication (or permissions / encryption)**.",
+      "commonMistakes": "Mention standard OS protection mechanisms—access control (permissions/ACLs), authentication (user IDs & passwords), and encryption—concisely."
+    },
+    {
+      "qNo": "Q3a",
+      "part": "Main",
+      "marks": 2,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Computational Thinking Pillars",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Briefly discuss about four pillars of Computational thinking. Diagrammatically show the connectivity among the four.",
+      "solutionMarkdown": "### 1. The Four Pillars of Computational Thinking\n1. **Decomposition:** Breaking a large, complex problem into smaller, easier-to-solve subproblems.\n2. **Pattern Recognition:** Identifying recurring similarities, structures, or trends across the subproblems.\n3. **Abstraction:** Filtering out irrelevant details to keep only the essential information and build generalized models.\n4. **Algorithm Design:** Defining a clear, finite, step-by-step sequence of instructions to solve the problem.\n\n### 2. Connectivity Diagram\n```text\n          [ Complex Problem ]\n                   |\n                   v\n         +-------------------+        +-----------------------+\n         | 1. Decomposition  |------->| 2. Pattern Recognition|\n         +-------------------+        +-----------+-----------+\n                   ^                              |\n                   | (Refine subproblems)         v\n         +-------------------+        +-----------------------+\n         | 4. Algorithm      |<-------| 3. Abstraction        |\n         |    Design         |        | (Generalize essentials|\n         +-------------------+        +-----------------------+\n                   |\n                   v\n         [ Executable Solution ]\n```\nEach pillar feeds the next: decomposition creates subproblems where patterns can be recognized; patterns guide abstraction of general rules; and abstraction enables clean, reusable algorithms.\n\n**Final Answer:** The four interconnected pillars of computational thinking are **Decomposition**, **Pattern Recognition**, **Abstraction**, and **Algorithm Design**.",
+      "commonMistakes": "Do not just list the four pillar names—explicitly explain how each stage passes its output to the next in the diagram."
+    },
+    {
+      "qNo": "Q3b",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 1: Computer Fundamentals & Computational Thinking",
+      "topic": "Debugging & Flowcharts",
+      "tier": "short",
+      "hasDiagram": true,
+      "questionText": "Draw a flow chart for finding the nature of roots of a quadratic equation.",
+      "solutionMarkdown": "### 1. Mathematical Basis\nFor a quadratic equation $ax^2 + bx + c = 0$ ($a \\neq 0$), the **discriminant** is:\n$$D = b^2 - 4ac$$\n- If $D > 0$: **Two distinct real roots**\n- If $D = 0$: **Two equal (coincident) real roots**\n- If $D < 0$: **Two complex conjugate (imaginary) roots**\n\n### 2. Flowchart\n```text\n             ( Start )\n                 |\n                 v\n          [ Input a, b, c ]\n                 |\n                 v\n           < a == 0 ? >----Yes---->[ Print \"Not Quadratic\" ]----+\n                 | No                                           |\n                 v                                              |\n         [ D = b^2 - 4*a*c ]                                    |\n                 |                                              |\n                 v                                              |\n            < D > 0 ? >----Yes---->[ Print \"Real and Distinct\" ]--+\n                 | No                                           |\n                 v                                              |\n            < D == 0 ? >---Yes---->[ Print \"Real and Equal\" ]-----+\n                 | No                                           |\n                 v                                              |\n     [ Print \"Imaginary / Complex\" ]                            |\n                 |                                              |\n                 +----------------------------------------------+\n                 |\n                 v\n              ( Stop )\n```\n\n**Final Answer:** Compute $D = b^2 - 4ac$ (after checking $a \\neq 0$) and branch on $D > 0$ (real and distinct), $D = 0$ (real and equal), and $D < 0$ (complex/imaginary roots).",
+      "commonMistakes": "Use standard flowchart symbols (oval for Start/Stop, parallelogram for Input/Output, rectangle for calculating D, diamond for decision branches) and check all three cases of D."
+    }
+  ]
+}

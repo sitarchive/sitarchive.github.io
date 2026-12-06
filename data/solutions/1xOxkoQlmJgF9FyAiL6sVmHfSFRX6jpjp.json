@@ -1,0 +1,153 @@
+{
+  "driveId": "1xOxkoQlmJgF9FyAiL6sVmHfSFRX6jpjp",
+  "clusterId": "ai-ethics_c1",
+  "subjectSlug": "ai-ethics",
+  "subjectTitle": "AI Ethics",
+  "courseTitle": "AI Ethics",
+  "courseCode": "0707220509",
+  "examType": "Mid-Sem (Unit Tests)",
+  "examDate": "2026-09-24",
+  "batch": "2024-28",
+  "semester": "Sem 5",
+  "branchesCovered": [
+    "AIML"
+  ],
+  "maximumMarks": 15,
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "name": "Main",
+      "rule": "All questions are compulsory.",
+      "totalMarks": 15
+    }
+  ],
+  "status": "ai-drafted",
+  "questions": [
+    {
+      "qNo": "Q.1",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: History & Foundations of Artificial Intelligence",
+      "topic": "Birth of AI & Dartmouth Conference",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "In which year was the term \"Artificial Intelligence\" officially introduced, and at which conference?",
+      "solutionMarkdown": "The term **\"Artificial Intelligence\"** was officially introduced in **1956** by John McCarthy (alongside Marvin Minsky, Nathaniel Rochester, and Claude Shannon) at the **Dartmouth Conference** (formally the *Dartmouth Summer Research Project on Artificial Intelligence* at Dartmouth College, Hanover, New Hampshire).\n\n**Final Answer:** **1956** at the **Dartmouth Conference** (*Dartmouth Summer Research Project on Artificial Intelligence*).",
+      "commonMistakes": "Do not confuse 1950 (Alan Turing's paper) with 1956 (Dartmouth Conference where the phrase 'Artificial Intelligence' was coined)."
+    },
+    {
+      "qNo": "Q.2",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: History & Foundations of Artificial Intelligence",
+      "topic": "Modern Generative AI Tools",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Name two modern Generative AI tools.",
+      "solutionMarkdown": "Two widely used modern **Generative AI** tools are:\n1. **ChatGPT (OpenAI)** — Large Language Model assistant for text, code, and multimodal generation.\n2. **DALL-E / Midjourney** (or **Google Gemini** / **Anthropic Claude**) — Generative AI models capable of synthesizing realistic images or natural language text from prompts.\n\n**Final Answer:** **ChatGPT** (OpenAI) and **Google Gemini** (or **Midjourney** / **DALL-E** / **Claude**).",
+      "commonMistakes": "Give concrete generative AI tools (creating new text/images/audio/code), not traditional discriminative classifiers or search engines."
+    },
+    {
+      "qNo": "Q.3",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: History & Foundations of Artificial Intelligence",
+      "topic": "McCarthy Definition of AI",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Define Artificial Intelligence as stated by John McCarthy in 1956.",
+      "solutionMarkdown": "According to **John McCarthy** (coiner of the term AI in 1956), Artificial Intelligence is defined as:\n\n> *\"The science and engineering of making intelligent machines, especially intelligent computer programs.\"*\n\n*(He further noted in the 1955–1956 Dartmouth proposal that it rests on the conjecture that every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it.)*\n\n**Final Answer:** John McCarthy defined Artificial Intelligence as **\"the science and engineering of making intelligent machines, especially intelligent computer programs.\"**",
+      "commonMistakes": "Quote McCarthy's emphasis on *both* science and engineering of intelligent machines/programs accurately."
+    },
+    {
+      "qNo": "Q.4",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: History & Foundations of Artificial Intelligence",
+      "topic": "Turing 1950 Publication",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the title of Alan Turing's 1950 publication, and what concept did it introduce?",
+      "solutionMarkdown": "- **Title of 1950 Publication:** ***\"Computing Machinery and Intelligence\"*** (published in the journal *Mind*, October 1950).\n- **Concept Introduced:** The **Imitation Game**, now universally known as the **Turing Test**, proposed as an operational criterion to evaluate whether a machine can exhibit intelligent behavior indistinguishable from that of a human.\n\n**Final Answer:** Title: ***\"Computing Machinery and Intelligence\"*** (1950); concept introduced: the **Imitation Game (Turing Test)**.",
+      "commonMistakes": "State the exact paper title (*Computing Machinery and Intelligence*) and mention the *Imitation Game* / *Turing Test*."
+    },
+    {
+      "qNo": "Q.5",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Ethical, Legal, Social & Economic Aspects of AI",
+      "topic": "Central Concern of AI Ethics",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "What is the central concern of AI Ethics?",
+      "solutionMarkdown": "The **central concern of AI Ethics** is ensuring that Artificial Intelligence systems are designed, developed, deployed, and governed in ways that **align with human values, protect fundamental human rights, prevent harm and unfair bias, and uphold transparency, privacy, and human accountability**.\n\n**Final Answer:** AI Ethics centers on ensuring AI systems act fairly, safely, transparently, and responsibly in alignment with human values and societal well-being without causing harm or violating rights.",
+      "commonMistakes": "Avoid reducing AI Ethics merely to software bugs or legal compliance—emphasize moral alignment, fairness, safety, human rights, and accountability."
+    },
+    {
+      "qNo": "Q.6",
+      "part": "Main",
+      "marks": 1,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Ethical, Legal, Social & Economic Aspects of AI",
+      "topic": "Transparency vs Explainability",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Distinguish briefly between Transparency and Explainability in AI.",
+      "solutionMarkdown": "- **Transparency:** Focuses on **openness about the system as a whole**—disclosing how an AI model was built, what training data and features were used, its architecture, limitations, and where AI is being used.\n- **Explainability:** Focuses on **making specific model decisions understandable to humans**—explaining *why* a model produced a particular output or prediction (e.g., which input factors caused a loan rejection).\n\n**Final Answer:** **Transparency** is openness about an AI system's design, data, and deployment, whereas **Explainability** is the ability to justify *why* the model produced a specific decision in human-understandable terms.",
+      "commonMistakes": "Do not treat Transparency and Explainability as synonyms—transparency covers openness of process/artifacts, while explainability covers human comprehension of individual decisions."
+    },
+    {
+      "qNo": "Q.7",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO1",
+      "unit": "Unit 1: History & Foundations of Artificial Intelligence",
+      "topic": "Black Boxes & Accountability",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Explain the ethical concerns of Transparency (\"Black Boxes\") and Accountability in AI.",
+      "solutionMarkdown": "### 1. Ethical Concerns of Transparency (\"Black Boxes\")\nMany modern AI models (especially deep neural networks and large language models) behave as **black boxes**: inputs go in and predictions come out, but internal reasoning across millions of weights is opaque even to their creators.\n- **Inability to Contest Decisions:** When individuals are denied loans, medical treatments, or jobs by an opaque system, they cannot inspect or challenge errors or discriminatory logic.\n- **Hidden Bias & Safety Failures:** Without visibility into training data and decision pathways, systemic biases or spurious correlations remain undetected until real-world harm occurs.\n- **Erosion of Public Trust:** Stakeholders hesitate to adopt critical systems in healthcare, justice, or finance if decisions cannot be audited or justified.\n\n### 2. Ethical Concerns of Accountability\n**Accountability** requires that identifiable human actors or organizations remain legally and ethically answerable for an AI system's outcomes.\n- **Responsibility Gap (\"Many Hands\" Problem):** When an autonomous car crashes or a hiring algorithm discriminates, blame diffuses across data collectors, model developers, software vendors, and deploying institutions.\n- **Autonomous Delegation Risk:** Treating algorithms as independent decision-makers risks shielding organizations from legal liability behind \"the algorithm decided.\"\n- **Need for Governance:** Ethical deployment demands clear audit trails, human-in-the-loop oversight, and explicit legal responsibility throughout the AI lifecycle.\n\n**Final Answer:** Black-box opacity prevents users from auditing errors, uncovering hidden bias, or contesting harmful outcomes, while accountability gaps blur legal and moral responsibility among developers, vendors, and deployers—requiring explainability, audit logs, and human oversight.",
+      "commonMistakes": "Address BOTH concepts explicitly—why opaque black boxes harm fairness/contestability AND why accountability requires clear human/organizational liability."
+    },
+    {
+      "qNo": "Q.8",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Ethical, Legal, Social & Economic Aspects of AI",
+      "topic": "Legal Social Economic Impacts",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "Discuss the Legal, Social, and Economic impacts of Artificial Intelligence.",
+      "solutionMarkdown": "### 1. Legal Impacts\n- **Liability & Tort Responsibility:** Determining fault when autonomous vehicles, medical diagnostic tools, or trading bots cause injury or financial loss.\n- **Data Privacy & Intellectual Property:** Enforcing consent and data minimization under privacy laws (GDPR, India's DPDP Act) and resolving copyright questions around training datasets and AI-generated content.\n- **Regulation & Compliance:** Rise of risk-based AI legislation (e.g., EU AI Act) requiring safety testing and transparency.\n\n### 2. Social Impacts\n- **Healthcare, Education & Accessibility:** Improved disease detection, personalized learning, and assistive technologies for people with disabilities.\n- **Bias, Misinformation & Privacy Erosion:** Algorithmic discrimination in hiring/policing, deepfakes weakening public trust, and pervasive surveillance risks.\n- **Digital Divide:** Unequal access to AI tools can widen socio-economic disparities.\n\n### 3. Economic Impacts\n- **Productivity & Innovation:** Automation of repetitive tasks accelerates scientific discovery, logistics optimization, and GDP growth.\n- **Labor Market Disruption:** Displacement of routine cognitive and manual jobs alongside demand for AI-skilled workers, creating transition inequality.\n- **Market Concentration:** High compute and data barriers risk concentrating wealth and power among a few dominant technology firms.\n\n**Final Answer:** AI reshapes society across three axes: **Legal** (liability, privacy, IP, regulation), **Social** (better healthcare/accessibility vs. bias, deepfakes, digital divide), and **Economic** (productivity growth vs. job displacement and market concentration).",
+      "commonMistakes": "Structure your answer into three clearly labeled sections (Legal, Social, Economic) covering both benefits and risks in each."
+    },
+    {
+      "qNo": "Q.9",
+      "part": "Main",
+      "marks": 3,
+      "orGroup": null,
+      "coTag": "CO2",
+      "unit": "Unit 2: Ethical, Legal, Social & Economic Aspects of AI",
+      "topic": "Major Legal Issues in AI",
+      "tier": "short",
+      "hasDiagram": false,
+      "questionText": "List and describe any four major legal issues associated with Artificial Intelligence.",
+      "solutionMarkdown": "### Four Major Legal Issues Associated with AI\n\n1. **Liability and Accountability for AI Harm:** Traditional tort and product-liability laws struggle to assign legal blame among model developers, data suppliers, and end-user deployers when autonomous systems (e.g., self-driving cars or clinical decision tools) cause physical or financial injury.\n2. **Data Privacy and Informed Consent:** Training large models requires massive datasets that often contain personally identifiable information (PII). Scraping or retaining personal data without explicit consent conflicts with privacy laws such as GDPR and India's DPDP Act (e.g., right to erasure / purpose limitation).\n3. **Intellectual Property (IP) and Copyright:** Two unresolved legal questions arise: whether training AI models on copyrighted books, code, and images constitutes infringement or fair use, and whether purely AI-generated works qualify for patent or copyright protection without human authorship.\n4. **Algorithmic Discrimination and Due Process:** Biased automated systems used in hiring, credit scoring, housing, or criminal justice can violate anti-discrimination and equal-opportunity statutes while black-box opacity hinders a citizen's legal right to explanation and due process.\n\n**Final Answer:** Four major AI legal issues are: (1) **Liability & Accountability** for autonomous harm, (2) **Data Privacy & Consent** under data-protection laws, (3) **Intellectual Property & Copyright** over training data and AI outputs, and (4) **Algorithmic Discrimination & Due Process** violations.",
+      "commonMistakes": "List *four distinct* legal issues with concise legal explanations (liability, privacy, IP/copyright, discrimination/due process), not vague ethical wishes."
+    }
+  ]
+}

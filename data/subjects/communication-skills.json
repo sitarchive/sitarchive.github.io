@@ -1,0 +1,1216 @@
+{
+  "slug": "communication-skills",
+  "title": "Communication Skills",
+  "branches": [
+    "AIML",
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210204",
+    "0707220206",
+    "0707240104",
+    "T7383"
+  ],
+  "distinctPaperCount": 7,
+  "totalFileRefs": 9,
+  "observedFormats": [
+    10,
+    30
+  ],
+  "defaultTargetMarks": 30,
+  "overview": "Communication Skills at SIT Hyderabad covers the communication cycle, barriers, styles, and the 7 Cs; interpersonal awareness models (Transactional Analysis and Johari Window) alongside listening sub-skills and SQ3R; English IPA phonetics, word formation, and logical fallacies; non-verbal body language, presentations, and Group Discussions; plus Betty Flowers' writing paradigm and formal emails, business letters, and job applications across 10-mark Unit Tests and 30-mark End-Sem/Backlog exams.",
+  "units": [
+    {
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "summary": "Covers the definition and workplace purpose of communication, the cyclic 8-step communication process (including encoding, decoding, feedback, and noise), classification of types/flows, the 7 Cs framework, four interpersonal communication styles, and categories of communication barriers with remedies.",
+      "keyFormulas": [
+        "Communication Cycle: Sender -> Encoding -> Message -> Channel -> Receiver -> Decoding -> Feedback (with Noise)",
+        "7 Cs: Clear, Concise, Concrete, Correct, Coherent, Complete, Courteous",
+        "4 Styles: Passive | Aggressive | Passive-Aggressive | Assertive (Ideal)",
+        "5 Barrier Classes: Physical, Semantic/Linguistic, Psychological, Organizational, Cultural"
+      ]
+    },
+    {
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "summary": "Covers self-awareness and interpersonal interaction frameworks—Eric Berne's Transactional Analysis (P-A-C ego states and transaction types) and Luft & Ingham's Johari Window—alongside active vs. biased listening, listening sub-skills, and the SQ3R reading strategy.",
+      "keyFormulas": [
+        "Transactional Analysis (P-A-C): Parent, Adult, Child ego states; Complementary, Crossed, Ulterior transactions",
+        "Johari Window (2x2): Arena (Open) | Blind | Hidden (Facade) | Unknown; Feedback shrinks Blind, Self-Disclosure shrinks Hidden",
+        "Listening Sub-Skills: Listening for Gist (Global) & Listening for Specific Information (Scanning)",
+        "SQ3R Reading Method: Survey -> Question -> Read -> Recite -> Review"
+      ]
+    },
+    {
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "summary": "Covers English IPA phonetic transcription and decoding (silent letters, vowel/consonant sounds, stress marks), morphological word-formation processes, linguistic system classification (Open, Closed, and Artificial languages), and common logical fallacies.",
+      "keyFormulas": [
+        "Word Formation: Affixation (Nation+-al), Compounding (software), Blending (Smoke+Fog->Smog), Clipping (lab), Acronyms (LASER)",
+        "Language Systems: Open (productive/natural), Closed (finite signals/function words), Artificial (constructed/formal)",
+        "Key Fallacies: Ad Hominem, Straw Man, False Dilemma, Hasty Generalization, Slippery Slope"
+      ]
+    },
+    {
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "summary": "Covers non-verbal communication and body language (kinesics, eye contact, posture, paralanguage) in interviews, structured presentation design (the 6 vital components, Introduction-Body-Conclusion architecture, speech outlines), and Group Discussion strategies.",
+      "keyFormulas": [
+        "Presentation Architecture: Introduction (15-20%: Hook+Thesis) -> Body (65-70%: 2-4 Points) -> Conclusion (10-15%: Recap+CTA+Q&A)",
+        "6 Vital Presentation Components: Purpose, Audience, Structure, Visual Aids, Delivery (Verbal/Non-Verbal), Time & Q&A",
+        "GD Core Pillars: Informed Initiation, Logic/Rationale (no Fallacies), Active Peer Referencing, Polite Turn-Taking, Inclusive Moderation"
+      ]
+    },
+    {
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "summary": "Covers Dr. Betty Flowers' four-stage writing paradigm (Madman, Architect, Carpenter, Judge) and practical professional writing formats: formal email etiquette (extension and complaint emails), formal business letters (sponsorship requests), and job application cover letters.",
+      "keyFormulas": [
+        "Flowers Writing Paradigm: Madman (Brainstorm) -> Architect (Outline) -> Carpenter (Draft) -> Judge (Edit/Proofread)",
+        "Formal Email Structure: Specific Subject -> Salutation -> Context/Request -> Action/Date -> Courteous Close -> Signature Block",
+        "Business / Job Letter Blocks: Sender Address -> Date -> Inside Address -> Subject -> Salutation -> 3-Para Body -> Sign-off + Enclosures"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Barriers to Effective Communication & Remedies",
+      "seenInCount": 5,
+      "outOfDistinct": 7,
+      "notes": "Tested in 5/7 clusters (c2 Q2, c3 Q7, c5 Q5, c6 Q6, c7 Q4): asked as a direct 5M Section B / Unit Test question in c2, c3, c6 and as a 1M MCQ in c5, c7.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Phonetics & IPA Word Transcription / Sound Classification",
+      "seenInCount": 5,
+      "outOfDistinct": 7,
+      "notes": "Present in 100% (5/5) of 30-mark End-Sem/Backlog papers (c1 Q5, c3 Q2, c5 Q2, c6 Q5, c7 Q10), testing IPA-to-word decoding, silent letters ('knife'), or vowel vs. consonant identification.",
+      "tier": "short"
+    },
+    {
+      "concept": "Types, Styles & Channels of Communication",
+      "seenInCount": 4,
+      "outOfDistinct": 7,
+      "notes": "Appears in 4/7 papers (c1 Q3, c3 Q8, c6 Q2/Q3/Q7, c7 Q3/Q6), covering verbal/non-verbal/written modes, interpersonal vs. intrapersonal, organizational flows, and the four communication styles.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Presentation Skills, Structure & Speech Outlining",
+      "seenInCount": 4,
+      "outOfDistinct": 7,
+      "notes": "Tested in c1 Q10 (5M speech outline), c3 Q9 (5M six vital components), c5 Q3 (1M MCQ), and c7 Q8 (5M presentation structure).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Transactional Analysis (P-A-C Ego States & Transaction Types)",
+      "seenInCount": 3,
+      "outOfDistinct": 7,
+      "notes": "Asked as a 5M Section B / Unit Test question in c1 Q7, c3 Q6, and c4 Q1, plus 1M MCQ in c3 Q1.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Formal Email, Business Letter & Job Application Writing",
+      "seenInCount": 3,
+      "outOfDistinct": 7,
+      "notes": "Appears in c1 Q8 (extension email), c6 Q9/Q10 (complaint email & Executive Engineer job application), and c7 Q5/Q7 (email etiquette MCQ & sponsorship business letter).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Listening Skills (Hearing vs. Listening, Biased Listening & Sub-Skills)",
+      "seenInCount": 3,
+      "outOfDistinct": 7,
+      "notes": "Tested in c1 Q2 (1M active listening), c5 Q5/Q10 (active listening + two sub-skills), and c6 Q1/Q4 (True/False hearing vs. listening + biased listening).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Non-Verbal Communication & Body Language",
+      "seenInCount": 3,
+      "outOfDistinct": 7,
+      "notes": "Tested in c1 Q9 (5M interview body language), c3 Q5 (1M kinesics vs. dress code), and c6 Q2 (1M fill-in-blank).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Communication Process & Feedback Loop",
+      "seenInCount": 2,
+      "outOfDistinct": 7,
+      "notes": "Directly tested as a 5M question in c1 Q6 and c4 Q2, with feedback loop also tested as a 1M MCQ in c1 Q1.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Johari Window Model",
+      "seenInCount": 2,
+      "outOfDistinct": 7,
+      "notes": "Tested in c2 Q1 (5M Unit Test full explanation with example) and c7 Q2 (1M MCQ on Blind quadrant).",
+      "tier": "medium"
+    },
+    {
+      "concept": "7 Cs of Communication",
+      "seenInCount": 2,
+      "outOfDistinct": 7,
+      "notes": "Asked directly as a 5M Section B question in both c5 Q7 and c7 Q9.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Word Formation Processes (Affixation, Blending, Clipping, Compounding)",
+      "seenInCount": 2,
+      "outOfDistinct": 7,
+      "notes": "Tested in c3 Q4 (1M Affixation), c5 Q4 (1M Blending), and c5 Q9 (5M five types with definitions and examples).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Group Discussion Strategies & Logical Fallacies",
+      "seenInCount": 2,
+      "outOfDistinct": 7,
+      "notes": "Tested in c3 Q3/Q10 (1M GD point + 5M fallacies) and c6 Q8 (5M GD strategies).",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "communication-skills_c1",
+      "representativeDriveId": "1QfwdX_W1f7EYpkFVyBaNyHeveFcWwf13",
+      "driveIds": [
+        "1QfwdX_W1f7EYpkFVyBaNyHeveFcWwf13",
+        "1u_BHsLmpKpKcyaKqVcSbp9BoJ-7yls_b"
+      ],
+      "branchesCovered": [
+        "AIML",
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "End-Sem",
+      "courseTitle": "Communication Skills",
+      "courseCode": "0707220206",
+      "examDate": "2025-05-22",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All questions are compulsory. (5 x 1 = 5)",
+          "totalMarks": 5
+        },
+        {
+          "name": "Section - B",
+          "rule": "All questions are compulsory. (5 x 5 = 25)",
+          "totalMarks": 25
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Communication Process & Feedback",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What does feedback in communication ensure?\nA) One-way communication\nB) Message distortion\nC) Closure of the loop\nD) Noise enhancement",
+          "solutionMarkdown": "In the communication cycle, **feedback** is the receiver's verbal or non-verbal response returned to the sender. It confirms whether the message was received and decoded accurately, converting linear transmission into a **two-way closed loop**.\n\n- **A) One-way communication:** Incorrect; feedback creates *two-way* communication.\n- **B) Message distortion & D) Noise enhancement:** Incorrect; feedback helps *detect and correct* noise/distortion.\n- **C) Closure of the loop:** Correct.\n\n**Final Answer:** C) Closure of the loop",
+          "commonMistakes": "Do not confuse feedback with noise; feedback closes the two-way loop and lets the sender verify comprehension."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Effective & Active Listening",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of these is a technique for effective listening?\nA) Multitasking\nB) Avoiding eye contact\nC) Giving undivided attention\nD) Interrupting politely",
+          "solutionMarkdown": "Effective (active) listening requires complete cognitive presence, attentive body language, and allowing the speaker to finish before responding.\n\n- **A) Multitasking:** Splits cognitive focus and creates psychological barriers.\n- **B) Avoiding eye contact:** Signals disengagement.\n- **C) Giving undivided attention:** Core technique of active listening.\n- **D) Interrupting politely:** Still disrupts the speaker's flow of thought.\n\n**Final Answer:** C) Giving undivided attention",
+          "commonMistakes": "Even 'polite' interruption breaks the speaker's train of thought and is not an effective listening technique."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Types of Communication",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following is an example of interpersonal communication?\nA) Memo to a department\nB) WhatsApp chat between two friends\nC) Advertisement on TV\nD) Social media post",
+          "solutionMarkdown": "**Interpersonal communication** is direct, two-way message exchange between two or a small number of people with immediate mutual feedback.\n\n- **A) Memo to a department:** Organizational/one-to-many formal communication.\n- **B) WhatsApp chat between two friends:** Direct dyadic exchange with mutual interaction -> **interpersonal**.\n- **C) Advertisement on TV & D) Social media post:** Mass/broadcast communication.\n\n**Final Answer:** B) WhatsApp chat between two friends",
+          "commonMistakes": "Do not confuse interpersonal (between two/few individuals) with intrapersonal (within oneself) or mass communication (TV/public posts)."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "SQ3R Reading Strategy",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "SQ3R focuses on.\nA) Grammar drills\nB) Vocabulary memorization\nC) Analyzing written text structure\nD) Non-verbal cues",
+          "solutionMarkdown": "**SQ3R** (**S**urvey, **Q**uestion, **R**ead, **R**ecite, **R**eview) is a systematic academic reading comprehension method designed to understand and retain written passages by first surveying headings, summaries, and **text structure**, then generating questions and actively reading.\n\n**Final Answer:** C) Analyzing written text structure",
+          "commonMistakes": "Remember SQ3R is a reading-comprehension study framework (Survey-Question-Read-Recite-Review), not a grammar or vocabulary drill."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Phonetic Transcription & IPA",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Identify the correct English word for the following phonetic transcription:\n/ɪn tə næ ʃə nəl/.\nA) Intervention\nB) International\nC) Interpretation\nD) Intonation",
+          "solutionMarkdown": "Break down the IPA syllables in `/ɪn tə næ ʃə nəl/`:\n- `/ɪn/` = *in-*\n- `/tə/` = *-ter-*\n- `/næ/` = *-na-*\n- `/ʃə/` = *-tio-*\n- `/nəl/` = *-nal*\n\nNotice `/ʃ/` represents the `sh` sound of `-ti-` in *international* (whereas *intervention* ends in `/ˈvenʃən/`, *interpretation* has `/prɪˈteɪ/`, and *intonation* has `/ˈneɪ/`).\n\n**Final Answer:** B) International",
+          "commonMistakes": "Check the stressed middle syllable (/næ/ with the ash vowel /æ/) rather than guessing purely from the prefix /ɪn/."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Communication Process & Feedback",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Describe the process of communication in a professional scenario. Break it down into its components and explain each.",
+          "solutionMarkdown": "### Definition\nThe **communication process** is a dynamic, cyclic two-way exchange in which a sender encodes an idea into a message, transmits it through a channel to a receiver, who decodes it and returns feedback despite potential noise.\n\n### Process Flow\n```text\n[Sender] --> (Encoding) --> [Message] --> [Channel/Medium] --> (Decoding) --> [Receiver]\n   ^                                                                              |\n   +----------------------------- [Feedback] <------------------------------------+\n                          (affected at any stage by Noise)\n```\n\n### Components Explained with a Professional Scenario\n*Scenario:* A Project Manager updating a Software Team about an API security patch deadline.\n\n1. **Sender (Source):** The originator of the message who initiates communication (e.g., the Project Manager identifying the need for an urgent patch).\n2. **Ideation & Encoding:** Converting thoughts into symbols—words, charts, or technical terms—suited to the audience (e.g., drafting a concise sprint ticket and email).\n3. **Message:** The structured content being conveyed (e.g., \"Deploy the OAuth hotfix to staging by 5:00 PM Friday\").\n4. **Channel / Medium:** The pathway carrying the message (e.g., official Slack channel, email, or video stand-up).\n5. **Receiver:** The intended target audience who receives the transmission (e.g., the backend engineering team).\n6. **Decoding:** The receiver's cognitive interpretation of the symbols based on shared domain knowledge (e.g., engineers interpreting scope, branch, and test steps).\n7. **Feedback:** The receiver's response verifying comprehension and closing the loop (e.g., lead developer replying, \"Confirmed, PR #412 will be ready by 4:30 PM\").\n8. **Noise (Context/Barriers):** Any physical, technical, or semantic interference distorting the message (e.g., vague terminology, missed notification, or poor audio on a call).\n\n**Final Answer:** The professional communication process comprises 8 interconnected elements—Sender, Encoding, Message, Channel, Receiver, Decoding, Feedback, and Noise—where feedback closes the two-way loop.",
+          "commonMistakes": "Do not treat communication as one-way; always include Decoding, Feedback, and Noise alongside a concrete workplace example."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Transactional Analysis",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain Transactional Analysis and its types.",
+          "solutionMarkdown": "### Definition\n**Transactional Analysis (TA)**, developed by psychiatrist **Dr. Eric Berne**, is a psychological and communication framework that analyzes social interactions (\"transactions\") by examining the **ego states** from which people speak and respond.\n\n### The Three Ego States (P-A-C Model)\n| Ego State | Core Characteristics | Example Utterance |\n| :--- | :--- | :--- |\n| **Parent (P)** | Learned rules, authority, judgment (*Critical Parent*) or care/protection (*Nurturing Parent*) | \"You should always double-check your report before submitting.\" |\n| **Adult (A)** | Objective, rational, fact-based, calm problem-solving | \"The test logs show a timeout; let's inspect the query at 3:00 PM.\" |\n| **Child (C)** | Emotional, spontaneous, creative (*Free Child*) or defensive/rebellious/compliant (*Adapted Child*) | \"Why do you always blame me when the build fails?!\" |\n\n### Types of Transactions\n1. **Complementary (Parallel) Transactions:**\n   - The communication vectors are **parallel**: the receiver responds from the exact ego state addressed by the sender.\n   - *Result:* Smooth, predictable, and continuing communication (ideal: **Adult → Adult**).\n   - *Example:* Colleague A (Adult): *\"What time is the client demo?\"* → Colleague B (Adult): *\"At 2:30 PM in Room 3.\"* \n2. **Crossed Transactions:**\n   - The vectors **cross**: the receiver replies from an unexpected ego state, different from the one addressed.\n   - *Result:* Communication breaks down, creating friction or defensiveness until one party shifts back to Adult.\n   - *Example:* Manager (Adult): *\"Can we review why the module slipped?\"* → Engineer (Defensive Child): *\"You never give us enough time!\"*\n3. **Ulterior (Hidden) Transactions:**\n   - Involves **two levels simultaneously**: an overt social message (usually Adult-to-Adult) and a covert psychological message underneath (sarcasm, flattery, or guilt-tripping).\n   - *Example:* Saying *\"Great job finishing early—hope you actually tested the edge cases\"* (ostensibly praising, covertly Critical Parent → Child).\n\n**Final Answer:** Transactional Analysis (Eric Berne) models communication through Parent, Adult, and Child ego states and classifies interactions into Complementary, Crossed, and Ulterior transactions.",
+          "commonMistakes": "Do not list only the three ego states (Parent, Adult, Child); when asked for 'types' of TA, you must also explain Complementary, Crossed, and Ulterior transactions."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Professional Writing & Composing Frameworks",
+          "topic": "Formal Email Writing & Etiquette",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Draft a formal email to your project guide seeking an extension on your submission deadline. Ensure appropriate format, tone, and courtesy.",
+          "solutionMarkdown": "### Essential Format & Etiquette Checklist\n- Clear, specific **Subject Line**\n- Respectful **Salutation**\n- Concise statement of **progress made**, **valid reason** for delay, and **specific revised date**\n- Courteous **closing** and complete **student signature block**\n\n### Model Formal Email\n```text\nTo: dr.sharma@sithyd.siu.edu.in\nCc: project.coordinator@sithyd.siu.edu.in\nSubject: Request for 3-Day Extension on Minor Project Final Report Submission (PRN: 24070121045)\n\nRespected Dr. Sharma,\n\nI hope this email finds you well.\n\nI am writing to respectfully request a three-day extension on the final report submission for our minor project titled \"Smart Campus Energy Forecasting,\" currently scheduled for Friday, 23 May 2025.\n\nWe have completed data preprocessing, model training, and 85% of the documentation. However, while running final validation tests on the updated sensor dataset, we noticed an unexpected accuracy discrepancy that requires re-evaluation and additional ablation graphs to ensure our results meet academic standards.\n\nIf granted an extension until Monday, 26 May 2025, by 5:00 PM, we will submit the verified, complete report along with the reproducible codebase. I sincerely apologize for any inconvenience this may cause and appreciate your understanding and continued guidance.\n\nThank you for your time and consideration.\n\nSincerely,\nAarav Mehta\nB.Tech CSE (Batch 2024-28), Semester II\nPRN: 24070121045\nContact: +91-98XXXXXXXX\n```\n\n**Final Answer:** A complete formal extension-request email must include a specific subject line, respectful salutation, transparent progress status, a realistic revised deadline, and a formal student signature.",
+          "commonMistakes": "Avoid vague subjects like 'Help' or 'Extension', never use slang/emojis, and always state an exact new submission date."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Body Language & Non-Verbal Cues",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss the importance of body language during a job interview. Include examples to highlight miscommunication due to non-verbal cues.",
+          "solutionMarkdown": "### Importance of Body Language in a Job Interview\nNon-verbal communication (kinesics, posture, eye contact, paralanguage, and proxemics) accounts for a major share of first impressions and signals credibility long before technical answers are evaluated:\n\n1. **Establishes Confidence & Professionalism:** Upright posture, a firm handshake, and composed entry project preparedness and self-assurance.\n2. **Builds Rapport & Trust:** Steady, natural eye contact (60–70% of the time) and warm, genuine facial expressions show engagement and honesty.\n3. **Reinforces Verbal Answers:** Purposeful open-palm hand gestures emphasize key achievements and signal enthusiasm.\n4. **Demonstrates Composure Under Pressure:** Controlled breathing and minimal fidgeting show emotional stability during challenging technical questions.\n\n### Examples of Miscommunication from Non-Verbal Cues\n| Non-Verbal Cue | Candidate's Intended Meaning | Interviewer's Misinterpretation |\n| :--- | :--- | :--- |\n| **Crossed arms & leaning back** | Trying to stay comfortable or warm in an air-conditioned room | Perceived as defensive, closed-off, or arrogant |\n| **Avoiding eye contact / looking down** | Cultural deference or thinking hard about an algorithm | Perceived as dishonesty, lack of confidence, or disinterest |\n| **Pen-clicking, leg-bouncing, or hair-touching** | Coping with mild interview nervousness | Perceived as impatience, poor self-control, or lack of preparation |\n| **Flat facial expression & monotone voice** | Focusing strictly on giving accurate technical facts | Perceived as boredom or lack of enthusiasm for the role |\n\n**Final Answer:** Body language shapes interviewer impressions of confidence, trustworthiness, and enthusiasm; mismatched cues like crossed arms, averted gaze, or fidgeting can cause negative misinterpretation even when verbal answers are strong.",
+          "commonMistakes": "Do not just define body language generically—specifically tie each cue to a job interview setting and contrast intended vs. perceived meaning."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Speech Outline & Presentation Structure",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "You have to give a talk on \"Communication Skills for the Future Workplace.\" Prepare a structured speech outline, including opening, key points, and conclusion.",
+          "solutionMarkdown": "### Speech Outline: \"Communication Skills for the Future Workplace\"\n**Target Audience:** Engineering undergraduates & early-career professionals | **Duration:** 5–7 minutes\n\n#### 1. Opening (Introduction — ~1 min)\n- **Attention Hook:** *\"In 2030, AI will write half our routine code—so what will separate indispensable engineers from replaceable ones? How clearly they think, collaborate, and communicate across humans and machines.\"* \n- **Relevance & Credibility:** Highlight how hybrid teams, global remote work, and AI copilots have elevated communication from a 'soft skill' to a core engineering competency.\n- **Thesis & Preview:** Today we will explore three pillars of future-ready communication: **Hybrid Clarity, Cross-Cultural Empathy, and AI-Augmented Precision**.\n\n#### 2. Key Points (Body — ~4 min)\n- **Point 1: Asynchronous & Hybrid Written Clarity**\n  - *Explanation:* Distributed teams rely on concise emails, RFCs, and documentation rather than hallway chats.\n  - *Example:* Structuring Slack updates and project proposals using the 7 Cs to prevent timezone delays.\n- **Point 2: Active Listening & Cross-Cultural Emotional Intelligence**\n  - *Explanation:* Collaborating across diverse timezones and disciplines demands empathetic listening and non-verbal awareness on video calls.\n  - *Example:* Paraphrasing requirements in client calls and using Adult-to-Adult Transactional Analysis during code reviews.\n- **Point 3: Human-AI & Data Storytelling**\n  - *Explanation:* Engineers must translate complex AI outputs and metrics into actionable narratives for non-technical stakeholders.\n  - *Example:* Prompt engineering with clear context and presenting concise visual summaries to leadership.\n\n#### 3. Conclusion (~1 min)\n- **Summary of Main Points:** Restate the triad: clear asynchronous writing, empathetic active listening, and persuasive data storytelling.\n- **Call to Action (Clincher):** *\"Start treating every lab report, stand-up, and email this semester as live practice for your career—because technical brilliance only scales when others can understand and trust it. Thank you.\"* \n\n**Final Answer:** A complete speech outline must follow the three-part Opening (hook + thesis + preview), Key Points (3 structured arguments with examples), and Conclusion (recap + call-to-action) framework.",
+          "commonMistakes": "Write an actual structured outline with hook, thesis, signposted key points, examples, and a closing call-to-action—not a single unstructured essay paragraph."
+        }
+      ]
+    },
+    {
+      "clusterId": "communication-skills_c2",
+      "representativeDriveId": "1U5FMc3rvHpwG3REc_a1VIkb3evuRclBl",
+      "driveIds": [
+        "1U5FMc3rvHpwG3REc_a1VIkb3evuRclBl",
+        "1-mK0zn08XGtzFvRcPhrQzy6_Z3WetX79"
+      ],
+      "branchesCovered": [
+        "AIML",
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 2",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Communication Skills",
+      "courseCode": "T7383",
+      "examDate": "2025-03-20",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Johari Window Model",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain JoHari Window Model with example",
+          "solutionMarkdown": "### Definition\nThe **Johari Window**, created in 1955 by psychologists **Joseph Luft** and **Harrington Ingham** (combining *Jo* + *Hari*), is a 2×2 interpersonal awareness model that helps individuals improve self-awareness, trust, and team communication through **feedback** and **self-disclosure**.\n\n### The Four Quadrants (2×2 Matrix)\n| | **Known to Self** | **Unknown to Self** |\n| :--- | :--- | :--- |\n| **Known to Others** | **1. Open Area (Arena)**<br>*Public knowledge shared by both self and peers* | **2. Blind Area (Blind Spot)**<br>*Behaviors/habits others notice that you do not realize* |\n| **Unknown to Others** | **3. Hidden Area (Facade)**<br>*Private thoughts, fears, or skills kept to yourself* | **4. Unknown Area**<br>*Latent talents, unconscious fears, or untapped potential* |\n\n### How the Arena Expands\n- **Asking for Feedback** shrinks the **Blind Spot** (others share constructive observations).\n- **Self-Disclosure** shrinks the **Hidden Area** (you openly share ideas, constraints, or questions).\n- **Shared Exploration** uncovers the **Unknown Area**.\n\n### Concrete Example (Engineering Project Team)\nSuppose **Riya** joins a 4-member hackathon team:\n- **Open (Arena):** Everyone knows she is fluent in Python and punctual.\n- **Blind:** Teammates notice Riya speaks too fast during demos and interrupts when stressed—until a teammate gives gentle **feedback**, allowing her to fix it.\n- **Hidden:** Riya hides that she is anxious about public speaking; once she **discloses** this, the team pairs her with a co-presenter.\n- **Unknown:** During crisis debugging at 2 AM, Riya discovers an unexpected talent for UI design that neither she nor her team knew existed.\n\n**Final Answer:** The Johari Window maps interpersonal awareness across Open (Arena), Blind, Hidden (Facade), and Unknown quadrants, expanding the Open area via constructive feedback and self-disclosure.",
+          "commonMistakes": "Always draw or tabulate the 2x2 grid correctly (Self vs. Others on the two axes) and explain how feedback shrinks the Blind quadrant while self-disclosure shrinks the Hidden quadrant."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Barriers to Communication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the Barriers of Communication",
+          "solutionMarkdown": "### Definition\n**Barriers to communication** are any physical, linguistic, psychological, organizational, or cultural obstacles that distort, block, or delay a message between sender and receiver.\n\n### Major Categories of Communication Barriers\n1. **Physical / Environmental Barriers:** External disturbances such as background noise, poor lighting, faulty microphones, unstable internet, or physical distance.\n   - *Example:* Packet drops during a Zoom interview cutting off key technical answers.\n2. **Semantic / Linguistic Barriers:** Differences in language proficiency, technical jargon, ambiguous phrasing, faulty translations, or unshared abbreviations.\n   - *Example:* Using domain acronyms like *\"K8s RBAC\"* when briefing non-technical finance stakeholders.\n3. **Psychological / Emotional Barriers:** Prejudice, ego, anxiety, anger, premature evaluation, or cognitive overload that filter how messages are encoded or heard.\n   - *Example:* A stressed developer dismissing valid QA bug feedback as personal criticism.\n4. **Organizational Barriers:** Rigid hierarchical chains, excessive bureaucracy, unclear reporting lines, or lack of upward feedback channels.\n   - *Example:* Frontline engineers hesitating to report a design flaw across four management layers.\n5. **Cultural Barriers:** Differences in customs, tone, gestures, directness, or attitudes toward authority across regions.\n   - *Example:* Interpreting silence or averted eye contact in one culture as disrespect when it signals deference in another.\n\n### Brief Remedies\nUse simple jargon-free language, actively listen without premature judgment, pick noise-free channels, and confirm understanding through feedback.\n\n**Final Answer:** Communication barriers fall into five main types—Physical, Semantic/Linguistic, Psychological, Organizational, and Cultural—and are overcome through clarity, active listening, and feedback.",
+          "commonMistakes": "Organize barriers into distinct categories with concrete examples and a brief mitigation tip instead of writing an uncategorized bullet list."
+        }
+      ]
+    },
+    {
+      "clusterId": "communication-skills_c3",
+      "representativeDriveId": "14hfMZEPf9pNn3FvRdAo487nHIO1dAQUx",
+      "driveIds": [
+        "14hfMZEPf9pNn3FvRdAo487nHIO1dAQUx"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "End-Sem",
+      "courseTitle": "Communication Skills",
+      "courseCode": "0707240104",
+      "examDate": "2024-12-18",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All questions are compulsory. (5 x 1 = 5 Marks)",
+          "totalMarks": 5
+        },
+        {
+          "name": "Section - B",
+          "rule": "All questions are compulsory. (5 x 5 = 25 Marks)",
+          "totalMarks": 25
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Transactional Analysis",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following stages is NOT part of the Transactional Analysis?\na. Child Ego\nb. Parent Ego\nc. Elders Ego\nd. Adult Ego",
+          "solutionMarkdown": "Eric Berne's Transactional Analysis defines exactly three ego states (**P-A-C**): **Parent Ego**, **Adult Ego**, and **Child Ego**. **\"Elders Ego\"** is not an ego state in TA.\n\n**Final Answer:** c. Elders Ego",
+          "commonMistakes": "Remember the acronym P-A-C (Parent, Adult, Child); 'Elders Ego' is a distractor."
+        },
+        {
+          "qNo": "Q2",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Phonetic Transcription & IPA",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following represents are not CONSONANT sounds?\na. /k/\nb. /n/\nc. /n/\nd. /ɪ/",
+          "solutionMarkdown": "Analyze each IPA symbol:\n- **a. `/k/`:** Voiceless velar plosive — **consonant** sound (as in *cat*).\n- **b. `/n/` (and duplicate c. `/n/` on paper):** Voiced alveolar nasal — **consonant** sound (as in *net*).\n- **d. `/ɪ/`:** Near-close near-front unrounded **vowel** sound (as in *sit*, *bit*) — **NOT a consonant**.\n\n**Final Answer:** d. /ɪ/",
+          "commonMistakes": "Recognize /ɪ/ as the short vowel sound in 'kit/sit', not a consonant or the letter x."
+        },
+        {
+          "qNo": "Q3",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Group Discussion Strategies",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following is NOT a key point Group Discussion?\na. Argument\nb. logic\nc. rationale\nd. fallacy",
+          "solutionMarkdown": "An effective Group Discussion relies on reasoned **arguments**, sound **logic**, and clear **rationale** (supporting evidence). A **fallacy** is an error in reasoning that weakens arguments and must be avoided.\n\n**Final Answer:** d. fallacy",
+          "commonMistakes": "Do not confuse 'argument' (a reasoned point backed by evidence, which IS essential in GD) with 'fallacy' (flawed reasoning to avoid)."
+        },
+        {
+          "qNo": "Q4",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Word Formation Processes",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following words is formed through Affixation?\na. Smoke + Fog → Smog\nb. Happy + Happier → Happies\nc. Act + Action → Actor\nd. Nation + -al → National",
+          "solutionMarkdown": "**Affixation** forms a new word by attaching a prefix or suffix to a root/base word:\n- **a. `Smoke + Fog → Smog`:** **Blending** (portmanteau).\n- **b. & c.:** Incorrectly written word-formation pairs (`happy + -er → happier`, `act + -or → actor`).\n- **d. `Nation + -al → National`:** Attaches the derivational suffix **`-al`** to the root `Nation` → **Affixation (suffixation)**.\n\n**Final Answer:** d. Nation + -al → National",
+          "commonMistakes": "Check for an explicit prefix or suffix (-al, un-, -ness) added to a root word rather than blending two whole words like Smoke + Fog."
+        },
+        {
+          "qNo": "Q5",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Body Language & Non-Verbal Cues",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following is NOT part Body Language?\na. Gesture\nb. Facial Expression\nc. Eye Contact\nd. Dress Code",
+          "solutionMarkdown": "**Body language (kinesics)** comprises physical movements and expressions of the body such as **gestures**, **facial expressions**, **eye contact**, and posture. **Dress Code** belongs to personal appearance / artifactics (external attire), not kinesics/body language.\n\n**Final Answer:** d. Dress Code",
+          "commonMistakes": "While attire is part of broader non-verbal impression management, it is artifactics/appearance rather than body language (kinesics)."
+        },
+        {
+          "qNo": "Q6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Transactional Analysis",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain Transactional Analysis with example",
+          "solutionMarkdown": "### Definition\n**Transactional Analysis (TA)**, introduced by **Dr. Eric Berne**, is a theory of personality and interpersonal communication that analyzes exchanges (\"transactions\") between individuals through three psychological **ego states**: **Parent**, **Adult**, and **Child**.\n\n### 1. Three Ego States (P-A-C)\n- **Parent (P):** Authoritative, rule-based, judgmental (*Critical Parent*) or protective/supportive (*Nurturing Parent*).\n- **Adult (A):** Objective, logical, unemotional, fact-driven decision-making.\n- **Child (C):** Emotional, creative (*Free Child*) or submissive/rebellious (*Adapted Child*).\n\n### 2. Core Transaction Types\n- **Complementary Transaction (Parallel):** Stimulus and response stay aligned on the same ego-state axis (communication continues smoothly).\n- **Crossed Transaction:** Response comes from an unexpected ego state, causing conflict or communication breakdown.\n- **Ulterior Transaction:** Sends an overt Adult message with a hidden Parent/Child psychological subtext.\n\n### 3. Workplace Example\nSuppose a software lead asks an engineer: *\"Could you share the unit test coverage report by 4 PM?\"* (**Adult → Adult**).\n- **Complementary Response (Adult → Adult):** *\"Sure, currently it is at 78%; I will send the updated report by 4 PM.\"* → Smooth collaboration.\n- **Crossed Response (Child → Parent):** *\"Why are you micromanaging me?!\"* → Conversation stalls.\n\n**Final Answer:** Transactional Analysis explains communication via Parent, Adult, and Child ego states and Complementary, Crossed, and Ulterior transactions, where Adult-to-Adult complementary exchanges sustain productive dialogue.",
+          "commonMistakes": "Include at least one full two-turn dialogue contrasting a Complementary vs. Crossed transaction rather than defining P-A-C alone."
+        },
+        {
+          "qNo": "Q7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Barriers to Communication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "List out any four Barriers of Communication?",
+          "solutionMarkdown": "### Definition\nA **communication barrier** is any obstacle that prevents the receiver from interpreting a message as intended by the sender.\n\n### Four Major Barriers (with Examples)\n1. **Physical / Environmental Barriers:**\n   - *Meaning:* Tangible obstructions such as loud ambient noise, poor internet connectivity, faulty audio, or distance.\n   - *Example:* Construction noise outside a lecture hall drowning out the speaker's instructions.\n2. **Semantic / Language Barriers:**\n   - *Meaning:* Misunderstandings caused by unfamiliar vocabulary, heavy technical jargon, ambiguous words, or grammar errors.\n   - *Example:* A doctor explaining a diagnosis purely in Latin medical terms to a lay patient.\n3. **Psychological / Emotional Barriers:**\n   - *Meaning:* Internal mental blocks like stress, anger, bias, low confidence, or premature evaluation.\n   - *Example:* A defensive employee refusing to hear constructive feedback during an appraisal.\n4. **Organizational / Hierarchical Barriers:**\n   - *Meaning:* Rigid corporate hierarchies, overly formal rules, or too many communication layers that filter or delay messages.\n   - *Example:* An intern's bug alert losing urgency after passing through multiple supervisors.\n\n**Final Answer:** Four key communication barriers are Physical, Semantic (Linguistic), Psychological, and Organizational barriers, each solvable through clearer channels, plain language, active listening, and flatter feedback loops.",
+          "commonMistakes": "Provide definitions and real-world examples for all four barriers—remember the paper instruction to support answers with definitions and examples."
+        },
+        {
+          "qNo": "Q8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Types of Communication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the types of Communication?",
+          "solutionMarkdown": "### Definition\n**Communication** is the structured exchange of ideas, facts, and feelings between individuals. It is classified along three major dimensions:\n\n### 1. Based on Medium / Expression\n| Type | Description | Example |\n| :--- | :--- | :--- |\n| **Verbal (Oral)** | Spoken words, pitch, and tone in real time | Interviews, lectures, team stand-ups |\n| **Written** | Permanent text-based messages | Formal emails, project reports, memos |\n| **Non-Verbal** | Gestures, facial expressions, posture, eye contact, proxemics | Nodding in agreement, confident posture |\n| **Visual** | Charts, diagrams, infographics, UI icons | Architecture block diagrams, pie charts |\n\n### 2. Based on Number of Participants\n- **Intrapersonal:** Internal self-talk and reflection (planning before a talk).\n- **Interpersonal:** Direct exchange between two or a few individuals (peer mentoring).\n- **Group Communication:** Interactive collaboration within a team or committee (Group Discussion).\n- **Mass Communication:** One-to-many broadcast via media (TV, public press releases).\n\n### 3. Based on Organizational Channel & Flow\n- **Formal vs. Informal (Grapevine):** Official documented memos vs. casual hallway chats.\n- **Directional Flows:** **Downward** (manager to team), **Upward** (status report to manager), **Horizontal/Lateral** (peer teams), and **Diagonal** (cross-functional across levels).\n\n**Final Answer:** Communication is categorized by medium (Verbal, Written, Non-Verbal, Visual), participant scope (Intrapersonal, Interpersonal, Group, Mass), and organizational flow (Formal/Informal; Upward, Downward, Horizontal, Diagonal).",
+          "commonMistakes": "Avoid listing only Verbal and Non-verbal; cover participant-based and organizational types as well for full 5-mark depth."
+        },
+        {
+          "qNo": "Q9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Presentation Skills & Components",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the SIX vital components that has to be considered for Presentation?",
+          "solutionMarkdown": "### Definition\nAn effective **presentation** is a planned, audience-centered delivery of structured information using verbal, non-verbal, and visual channels.\n\n### The Six Vital Components of a Presentation\n1. **Clear Purpose & Core Objective:** Define *why* you are speaking—to inform, persuade, demonstrate, or motivate—so every slide supports one thesis.\n   - *Example:* Pitching a cloud migration plan to reduce hosting costs by 25%.\n2. **Audience Analysis:** Tailor depth, jargon, and examples to listeners' backgrounds, expectations, and prior knowledge.\n   - *Example:* Focusing on ROI for executives vs. system architecture for engineers.\n3. **Logical Structure & Organization:** Arrange content into an **Introduction** (hook + agenda), **Body** (2–4 signposted points), and **Conclusion** (recap + call-to-action).\n4. **Visual Aids & Slide Design:** Use clean visuals, charts, and concise keywords (never walls of text) to reinforce spoken ideas.\n5. **Verbal & Non-Verbal Delivery:** Maintain clear voice modulation (pace, volume, pauses), steady eye contact, open posture, and purposeful gestures.\n6. **Time Management & Interactive Q&A:** Rehearse pacing to finish within allotted limits and reserve time to address audience questions confidently.\n\n**Final Answer:** The six vital presentation components are Purpose, Audience Analysis, Logical Structure, Visual Aids, Verbal/Non-Verbal Delivery, and Time Management with Q&A.",
+          "commonMistakes": "Make sure all six distinct components are explicitly numbered and supported with brief rationale or examples."
+        },
+        {
+          "qNo": "Q10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Logical Fallacies in Communication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is fallacy? List any three fallacies and give example.",
+          "solutionMarkdown": "### Definition\nA **logical fallacy** is a flaw or error in reasoning that makes an argument invalid, deceptive, or weak—even if it sounds persuasive on the surface. Recognizing fallacies is essential in Group Discussions, debates, and critical reading.\n\n### Three Common Logical Fallacies (with Examples)\n1. **Ad Hominem (Personal Attack):**\n   - *Meaning:* Attacking the character, motive, or background of the speaker instead of addressing their actual argument.\n   - *Example:* *\"You can't trust Priya's cybersecurity proposal—she only joined the team last month.\"* \n2. **Straw Man Fallacy:**\n   - *Meaning:* Distorting, exaggerating, or oversimplifying an opponent's viewpoint to make it easier to knock down.\n   - *Example:* Person A: *\"We should optimize database queries before buying bigger servers.\"* → Person B: *\"So you want to freeze all infrastructure spending forever?\"*\n3. **False Dilemma (Either-Or Fallacy):**\n   - *Meaning:* Presenting only two extreme alternatives when reasonable middle options exist.\n   - *Example:* *\"Either we launch without automated tests today, or our entire startup goes bankrupt.\"* \n\n*(Other valid examples include **Hasty Generalization**, **Slippery Slope**, and **Appeal to Authority**.)*\n\n**Final Answer:** A fallacy is a flawed reasoning pattern that weakens an argument; three common types are Ad Hominem, Straw Man, and False Dilemma.",
+          "commonMistakes": "Do not confuse a factual falsehood with a logical fallacy; a fallacy specifically concerns broken reasoning between premise and conclusion."
+        }
+      ]
+    },
+    {
+      "clusterId": "communication-skills_c4",
+      "representativeDriveId": "1K1mR_4rIzCTliRozQUFUNEx_q9rkfZEs",
+      "driveIds": [
+        "1K1mR_4rIzCTliRozQUFUNEx_q9rkfZEs"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Communication Skills",
+      "courseCode": "T7383",
+      "examDate": "2024-10-16",
+      "maximumMarks": 10,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 10
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": null,
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Transactional Analysis",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Define Transactional Analysis",
+          "solutionMarkdown": "### Definition\n**Transactional Analysis (TA)** is a communication and behavioral psychology model developed by **Dr. Eric Berne** in the 1950s. It examines interpersonal exchanges—called **transactions**—by identifying which internal **ego state** initiates a stimulus and which responds.\n\n### The Three Ego States (P-A-C Model)\n1. **Parent Ego (P):** Borrowed attitudes and rules from authority figures—either *Nurturing Parent* (caring, encouraging) or *Critical Parent* (controlling, judgmental).\n2. **Adult Ego (A):** Rational, objective, fact-checking state that evaluates evidence calmly in the present.\n3. **Child Ego (C):** Emotional, spontaneous instincts (*Free Child*) or learned defensive/compliant reactions (*Adapted Child*).\n\n### Types of Transactions\n- **Complementary:** Parallel vectors (e.g., **Adult → Adult**); promotes clear, respectful workplace dialogue.\n- **Crossed:** Intersecting vectors (e.g., Adult question met with a Child emotional outburst); halts productive communication.\n- **Ulterior:** Dual-layered message combining a polite surface statement with a covert psychological sting.\n\n### Workplace Example\nWhen a mechanical engineer says calmly, *\"The shaft tolerance exceeded 0.05 mm; let's recalibrate the lathe\"* (**Adult → Adult**), and the technician replies, *\"Agreed, I'll run a test cut now\"* (**Adult → Adult**), the transaction is complementary and constructive.\n\n**Final Answer:** Transactional Analysis (Eric Berne) is an interpersonal framework that diagnoses communication through Parent, Adult, and Child ego states and Complementary, Crossed, and Ulterior transactions.",
+          "commonMistakes": "For 5 marks, go beyond a one-line definition: detail all three ego states, the three transaction types, and a short example."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": null,
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Communication Process & Feedback",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Process of Communication. Explain.",
+          "solutionMarkdown": "### Definition\nThe **process of communication** is a continuous, cyclic sequence of steps through which a sender conveys meaning to a receiver and confirms shared understanding via feedback.\n\n### Step-by-Step Diagram\n```text\nSender --> Ideation --> Encoding --> Message --> Channel --> Receiver --> Decoding --> Feedback\n  ^                                                                                        |\n  +----------------------------------- (Noise may disrupt any step) -----------------------+ \n```\n\n### Core Elements\n1. **Sender (Source):** Initiates the exchange with an intent or piece of information.\n2. **Ideation & Encoding:** Translates the thought into understandable words, diagrams, or gestures.\n3. **Message:** The actual encoded verbal, written, or visual information.\n4. **Channel (Medium):** The vehicle of transmission (face-to-face talk, email, phone call, notice board).\n5. **Receiver:** The person or group targeted by the message.\n6. **Decoding:** The receiver's mental process of interpreting the symbols into meaning.\n7. **Feedback:** The receiver's reply confirming whether decoding matched the sender's intent—closing the loop.\n8. **Noise:** Environmental, semantic, or psychological distractions that degrade message accuracy.\n\n### Brief Example\nA plant supervisor emails a revised safety checklist (**Encoding → Message → Channel**) to technicians (**Receivers**), who read it (**Decoding**) and sign off confirmation (**Feedback**).\n\n**Final Answer:** The communication process moves cyclically through Sender, Encoding, Message, Channel, Receiver, Decoding, and Feedback while managing potential Noise.",
+          "commonMistakes": "Never stop at Receiver/Decoding—Feedback is mandatory to explain why communication is a two-way closed loop rather than one-way broadcasting."
+        }
+      ]
+    },
+    {
+      "clusterId": "communication-skills_c5",
+      "representativeDriveId": "1i9tyM4KhkB9NgWlKYnU_yffypNt_jNB6",
+      "driveIds": [
+        "1i9tyM4KhkB9NgWlKYnU_yffypNt_jNB6"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Communication Skills (May 2025)",
+      "courseCode": "0707240104",
+      "examDate": "2025-05-21",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All questions are compulsory. (5 x 1 = 5 Marks)",
+          "totalMarks": 5
+        },
+        {
+          "name": "Section - B",
+          "rule": "All questions are compulsory. (5 x 5 = 25 Marks)",
+          "totalMarks": 25
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q1",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 5: Professional Writing & Composing Frameworks",
+          "topic": "Flowers Writing Paradigm",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following stages is NOT part of the Flowers Paradigm's four-stage framework in language learning?\na. Architect\nb. Madman\nc. Beggar\nd. Carpenter",
+          "solutionMarkdown": "Dr. Betty Sue Flowers' four-stage writing paradigm consists of **Madman** (brainstorming), **Architect** (outlining/organizing), **Carpenter** (drafting), and **Judge** (editing/polishing). **Beggar** is not part of the framework.\n\n**Final Answer:** c. Beggar",
+          "commonMistakes": "Remember the four exact personas in sequence: Madman -> Architect -> Carpenter -> Judge."
+        },
+        {
+          "qNo": "Q2",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Phonetic Transcription & IPA",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following represents the correct phonetic transcription of the word \"knife\"?\na. /knaɪf/\nb. /naɪf/\nc. /nɪfe/\nd. /kaɪf/",
+          "solutionMarkdown": "In English pronunciation, the initial `k` in **\"knife\"** is **silent**, the vowel `i` (with magic `e`) represents the diphthong `/aɪ/`, and the final `e` is silent. Therefore, the correct IPA transcription is **`/naɪf/`**.\n\n**Final Answer:** b. /naɪf/",
+          "commonMistakes": "Never pronounce silent initial letters (like 'k' in knife/know or 'w' in write) inside phonetic IPA transcriptions."
+        },
+        {
+          "qNo": "Q3",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Presentation Skills & Components",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following is NOT a key point of effective presentation skills?\na. Audience\nb. Facial Expression\nc. Eye Contact\nd. Time Management",
+          "solutionMarkdown": "In standard Communication Skills rubrics that distinguish macro **presentation pillars** (understanding your **Audience**, maintaining **Eye Contact** across the room, and **Time Management**) from micro **body-language/kinesics cues** (gestures, posture, and **Facial Expression**), **b. Facial Expression** is the odd item categorized separately under general body language.\n\n*(Note: In live delivery, natural facial expressions still support engagement, though Audience, Eye Contact, and Time Management are the explicitly highlighted key checkpoints for presentations.)*\n\n**Final Answer:** b. Facial Expression",
+          "commonMistakes": "Recognize how the syllabus separates macro presentation checkpoints (Audience, Structure, Time Management, Eye Contact) from general Body Language cues."
+        },
+        {
+          "qNo": "Q4",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Word Formation Processes",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following words is formed through blending?\na. Smoke + Fog → Smog\nb. Happy + Happier → Happiest\nc. Act + Action → Actor\nd. Nation + -al → National",
+          "solutionMarkdown": "**Blending** merges parts of two separate words (usually the beginning of the first and end of the second) into a single portmanteau word:\n- **a. `Smoke + Fog → Smog`:** Classic blend (`sm-` + `-og`) → **Correct**.\n- **d. `Nation + -al → National`:** Affixation (suffixation).\n\n**Final Answer:** a. Smoke + Fog → Smog",
+          "commonMistakes": "Distinguish blending (fusing fragments of two words like Smoke + Fog = Smog) from compounding (joining whole words like Tooth + Brush) and affixation (Nation + -al)."
+        },
+        {
+          "qNo": "Q5",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Barriers to Communication",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following is NOT a common barrier to effective communication?\na. Language differences\nb. Physical distractions\nc. Active listening\nd. Emotional interference",
+          "solutionMarkdown": "Language differences (semantic barrier), physical distractions (environmental barrier), and emotional interference (psychological barrier) all obstruct communication. **Active listening** is a *remedy/facilitator* that improves understanding, not a barrier.\n\n**Final Answer:** c. Active listening",
+          "commonMistakes": "Read the negative word 'NOT' carefully—Active listening overcomes barriers rather than causing them."
+        },
+        {
+          "qNo": "Q6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 5: Professional Writing & Composing Frameworks",
+          "topic": "Flowers Writing Paradigm",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain Flowers paradigm.",
+          "solutionMarkdown": "### Definition\nThe **Flowers Paradigm** (proposed by **Dr. Betty Sue Flowers** in 1979) is a four-stage creative writing and communication model that cures writer's block by separating **divergent idea generation** from **critical editing** through four sequential personas.\n\n### The Four Stages (Madman → Architect → Carpenter → Judge)\n| Stage | Role & Mindset | Key Action | Example (Drafting a Technical Report) |\n| :--- | :--- | :--- | :--- |\n| **1. Madman** | Creative, uninhibited, playful | Brainstorm raw ideas freely without self-censorship or grammar checks | Jot down every experiment observation, metric, and failure insight |\n| **2. Architect** | Logical, structural, strategic | Group notes, discard clutter, and design a clear outline | Arrange observations into Abstract, Method, Results, Discussion |\n| **3. Carpenter** | Practical, steady builder | Draft sentences and paragraphs following the Architect's blueprint | Write full paragraphs connecting graphs and conclusions cleanly |\n| **4. Judge** | Critical, analytical editor | Proofread grammar, punctuation, tone, formatting, and citations | Verify subject-verb agreement, concise phrasing, and IEEE references |\n\n### Why It Works\nWriters freeze when the **Judge** interrupts the **Madman** prematurely. Separating the four roles builds fluency first and accuracy at the end.\n\n**Final Answer:** The Flowers Paradigm divides writing into four sequential personas—Madman (brainstorm), Architect (organize), Carpenter (draft), and Judge (edit)—to prevent premature self-criticism.",
+          "commonMistakes": "Present the four roles in strict chronological order (Madman -> Architect -> Carpenter -> Judge) and explain why Judge must come last."
+        },
+        {
+          "qNo": "Q7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "7 Cs of Communication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the 7C's of communication?",
+          "solutionMarkdown": "### Definition\nThe **7 Cs of Communication** are seven foundational principles (originated by Cutlip & Center) that ensure written and spoken messages are understood accurately and professionally.\n\n### The 7 Cs Explained with Examples\n| Principle | Meaning | Brief Example |\n| :--- | :--- | :--- |\n| **1. Clear** | Single focused goal; avoid ambiguous phrasing | *\"Submit Lab 4 PDF by 5 PM Friday\"* instead of *\"Send your work soon.\"* |\n| **2. Concise** | Say more in fewer words; remove filler | Replace *\"due to the fact that\"* with *\"because.\"* |\n| **3. Concrete** | Use exact facts, figures, and specifics | *\"Latency dropped from 420 ms to 95 ms\"* instead of *\"It got faster.\"* |\n| **4. Correct** | Accurate grammar, spelling, facts, and data | Double-check dates, recipient titles, and metrics before hitting Send. |\n| **5. Coherent** | Logical sequence where ideas flow smoothly | Group email points chronologically or by priority with transitions. |\n| **6. Complete** | Include all needed details (Who, What, When, Where, Why) | State meeting link, agenda, time, and required prep in an invite. |\n| **7. Courteous** | Respectful, empathetic, non-defensive tone | *\"Thank you for flagging this issue; we will resolve it by noon.\"* |\n\n**Final Answer:** The 7 Cs of effective communication are Clear, Concise, Concrete, Correct, Coherent, Complete, and Courteous.",
+          "commonMistakes": "Do not miss any of the seven C words or confuse 'Coherent' and 'Courteous'—give a concise meaning and example for each."
+        },
+        {
+          "qNo": "Q8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Open, Closed & Artificial Language",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Define Open, Closed and Artificial Language.",
+          "solutionMarkdown": "In linguistics and communication studies, language systems are classified by productivity, lexical flexibility, and origin into **Open**, **Closed**, and **Artificial** languages:\n\n### 1. Open Language (Productive / Natural System)\n- **Definition:** A communication system with **productivity (openness)**—users can continuously invent new words and recombine existing rules to express infinite novel ideas never heard before. In grammar, **open-class words** (nouns, main verbs, adjectives, adverbs) freely accept new additions.\n- **Example:** Natural human languages like English or Telugu, which readily adopt new terms such as *\"chatbot,\" \"selfie,\"* or *\"prompt.\"* \n\n### 2. Closed Language (Finite / Fixed System)\n- **Definition:** A restricted communication system containing a **strictly finite set of signals** with fixed, unchangeable meanings that cannot creatively generate new utterances. In linguistics, **closed-class words** (pronouns, prepositions, articles, conjunctions) form a fixed grammatical set.\n- **Example:** Traffic signals (Red/Amber/Green), animal alarm calls (e.g., bird warning cries), or fixed English prepositions (*in, on, at*).\n\n### 3. Artificial Language (Constructed / Formal System)\n- **Definition:** A language **intentionally designed** by humans with explicit syntax and vocabulary rules for specialized communication rather than evolving organically.\n- **Example:** International auxiliary languages (**Esperanto**), mathematical notation, or computer programming languages (**C, Python, SQL**) that enforce strict unambiguous rules.\n\n**Final Answer:** Open language allows infinite creative expression and expanding vocabulary (natural languages), Closed language uses fixed finite signals or grammatical words (traffic signs/function words), and Artificial language is deliberately engineered with formal rules (Esperanto, C, math notation).",
+          "commonMistakes": "Cover both the Hockett communication-system sense (infinite vs. finite signals) and linguistic open/closed word classes alongside clear examples of artificial languages."
+        },
+        {
+          "qNo": "Q9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Word Formation Processes",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write any five types of word formation. Define and Give Examples",
+          "solutionMarkdown": "### Definition\n**Word formation** (morphology) refers to the linguistic processes by which new words are created from existing roots, morphemes, or borrowed vocabulary.\n\n### Five Types of Word Formation (with Definitions & Examples)\n1. **Affixation (Derivation):** Adding a **prefix** (before) or **suffix** (after) to a root word to alter meaning or word class.\n   - *Examples:* `un- + happy → unhappy`; `nation + -al → national`; `develop + -ment → development`.\n2. **Compounding:** Joining two or more complete independent words to form a new single concept.\n   - *Examples:* `key + board → keyboard`; `soft + ware → software`; `black + board → blackboard`.\n3. **Blending (Portmanteau):** Fusing clipped parts of two separate words (usually start of the first + end of the second).\n   - *Examples:* `smoke + fog → smog`; `breakfast + lunch → brunch`; `web + seminar → webinar`.\n4. **Clipping (Shortening):** Shortening a longer polysyllabic word without changing its core meaning.\n   - *Examples:* `laboratory → lab`; `mathematics → math`; `application → app`; `examination → exam`.\n5. **Acronyms & Initialisms:** Forming a word from the initial letters of a multi-word phrase.\n   - *Examples:* **LASER** (*Light Amplification by Stimulated Emission of Radiation*), **RAM** (*Random Access Memory*), **API** (*Application Programming Interface*).\n\n**Final Answer:** Five major word-formation processes are Affixation (*national*), Compounding (*software*), Blending (*smog*), Clipping (*lab*), and Acronyms/Initialisms (*LASER*).",
+          "commonMistakes": "Always give at least two accurate examples per type and avoid confusing Blending (fusing fragments like smog) with Compounding (fusing full words like software)."
+        },
+        {
+          "qNo": "Q10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Listening Sub-Skills",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the two sub-skills of Listening?",
+          "solutionMarkdown": "### Definition\n**Listening** is an active, purposeful cognitive process of receiving, decoding, and interpreting spoken messages (unlike passive physiological *hearing*). Depending on the listener's goal, listening relies on **two core functional sub-skills**:\n\n### 1. Listening for Gist (Global Listening / Skimming)\n- **Definition:** Listening to grasp the **overall theme, main idea, or general attitude** of a speaker without worrying about every isolated word or minor detail.\n- **Purpose:** Rapidly understanding *what* the conversation or talk is broadly about.\n- **Example:** Listening to the opening two minutes of a tech keynote or radio news bulletin to understand the main topic.\n\n### 2. Listening for Specific Information (Selective Listening / Scanning)\n- **Definition:** Tuning into spoken audio with a **targeted goal** to extract specific facts—such as a date, name, deadline, number, or instruction—while filtering out irrelevant chatter.\n- **Purpose:** Capturing exact actionable data accurately.\n- **Example:** Listening closely to an airport announcement solely for your flight number and boarding gate, or noting an assignment deadline during a lecture.\n\n*(Complementary sub-skills often paired with these include **Listening for Detail / Intensive Listening** for full precision and **Inferring** tone/implied meaning.)*\n\n**Final Answer:** The two primary sub-skills of listening are Listening for Gist (capturing the overall main idea) and Listening for Specific Information (extracting targeted facts or figures).",
+          "commonMistakes": "Do not confuse 'types of listening' (biased, empathetic, critical) with the 'sub-skills of listening' (Listening for Gist vs. Listening for Specific Information)."
+        }
+      ]
+    },
+    {
+      "clusterId": "communication-skills_c6",
+      "representativeDriveId": "1yYswsWRRebWHTJX4DhoRDj-P2MUE5vLq",
+      "driveIds": [
+        "1yYswsWRRebWHTJX4DhoRDj-P2MUE5vLq"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Communication Skills (June 2026)",
+      "courseCode": "0707240104",
+      "examDate": "2026-06-15",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All questions are compulsory. (5 X 1 = 5)",
+          "totalMarks": 5
+        },
+        {
+          "name": "Section - B",
+          "rule": "All questions are compulsory. (5 X 5 = 25)",
+          "totalMarks": 25
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Effective & Active Listening",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Hearing and listening have exactly the same meaning. (True / False)",
+          "solutionMarkdown": "**Hearing** is an involuntary, passive physiological process of perceiving sound waves through the ear, whereas **listening** is an active, voluntary mental process requiring attention, interpretation, and understanding.\n\n**Final Answer:** False",
+          "commonMistakes": "Never treat hearing and listening as synonyms; listening adds conscious cognitive attention and decoding."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Body Language & Non-Verbal Cues",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Conveying messages through body language, gestures, facial expressions, tone of voice, posture, and eye contact is called _______",
+          "solutionMarkdown": "Communicating meaning through physical cues, kinesics (gestures, facial expressions, posture, eye contact), and paralanguage (tone of voice) without spoken or written words is called **Non-verbal communication**.\n\n**Final Answer:** Non-verbal communication",
+          "commonMistakes": "Note that tone of voice (paralanguage) combined with body language falls under Non-verbal communication, not verbal communication."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Types of Communication",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Communication between two or more people is ___\na) Intra-personal communication\nb) interpersonal communication",
+          "solutionMarkdown": "- **Intra-personal:** Communication *within* one's own mind (prefix *intra-* = inside).\n- **Interpersonal:** Communication *between* two or more people (prefix *inter-* = between).\n\n**Final Answer:** b) interpersonal communication",
+          "commonMistakes": "Remember the prefix rule: 'intra-' means within one person, while 'inter-' means between two or more people."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Effective & Active Listening",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following situations best illustrates biased listening?\nA. Listening carefully to understand all viewpoints before responding\nB. Ignoring a speaker's ideas because of personal prejudice against them\nC. Taking notes while listening to a lecture",
+          "solutionMarkdown": "**Biased (prejudiced) listening** occurs when a listener filters, discounts, or rejects a speaker's message due to stereotypes, personal dislikes, or preconceived opinions rather than evaluating the content objectively.\n\n- **A** illustrates *empathetic/active listening*.\n- **B** illustrates *biased listening*.\n- **C** illustrates *attentive/academic listening*.\n\n**Final Answer:** B. Ignoring a speaker's ideas because of personal prejudice against them",
+          "commonMistakes": "Look for personal prejudice or closed-mindedness as the hallmark of biased listening."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Phonetic Transcription & IPA",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Transcribe the following words phonetically, without making spelling errors : a) /ˈɪŋɡlɪʃ/  b) /ˌendʒɪˈnɪərɪŋ/",
+          "solutionMarkdown": "Decode each IPA transcription into its exact correctly spelled English word:\n\n- **a) `/ˈɪŋɡlɪʃ/` → English** (`ˈɪŋ` = Eng-, `ɡlɪʃ` = -lish; note capital **E**).\n- **b) `/ˌendʒɪˈnɪərɪŋ/` → engineering** (`ˌen` = en-, `dʒɪ` = -gi-, `ˈnɪə` = -neer-, `rɪŋ` = -ing; watch the double **ee**).\n\n**Final Answer:** a) English, b) engineering",
+          "commonMistakes": "Capitalize proper language names like 'English' and double-check double vowels like 'ee' in 'engineering'."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Barriers to Communication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Elaborate on the barriers of communications.",
+          "solutionMarkdown": "### Definition\n**Communication barriers** are obstacles at any stage of the communication cycle (encoding, transmission, decoding, or feedback) that distort intended meaning or halt effective exchange.\n\n### Classification & Elaboration of Barriers\n| Barrier Type | Core Cause | Example | Remedy |\n| :--- | :--- | :--- | :--- |\n| **1. Physical / Environmental** | Noise, poor acoustics, distance, faulty tech/network | Dropped audio on an online project review | Choose quiet venues, test microphones, summarize key decisions in chat |\n| **2. Semantic / Linguistic** | Ambiguous words, heavy jargon, poor grammar, language gaps | Misinterpreting *\"ASAP\"* or complex legal/code jargon | Use plain, concrete language (7 Cs) and verify terms |\n| **3. Psychological / Emotional** | Stress, prejudice, ego, defensiveness, inattention | Biased listening or ignoring feedback out of anger | Practice emotional regulation and active, open-minded listening |\n| **4. Organizational** | Tall hierarchy, rigid rules, information overload, poor upward channels | Crucial bug warnings delayed across four management levels | Flatten feedback loops and hold concise stand-ups |\n| **5. Cultural** | Differing norms for directness, silence, gestures, or hierarchy | Misreading polite silence as lack of ideas | Cultivate cultural empathy and ask clarifying questions |\n\n**Final Answer:** Communication barriers span Physical, Semantic, Psychological, Organizational, and Cultural categories; elaborating on causes, examples, and remedies ensures complete clarity.",
+          "commonMistakes": "Since the prompt says 'Elaborate', include both definitions/examples and practical ways to overcome each barrier."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Types of Communication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Define communication and write the types of communication.",
+          "solutionMarkdown": "### Definition of Communication\n**Communication** (from Latin *communicare*, meaning \"to share\") is the two-way process of exchanging facts, ideas, opinions, and emotions between a sender and receiver using a shared system of symbols to achieve mutual understanding.\n\n### Types of Communication\n1. **Based on Medium:**\n   - **Verbal (Oral):** Spoken exchange using voice and tone (presentations, interviews).\n   - **Written:** Permanent text communication (formal emails, technical documentation).\n   - **Non-Verbal:** Body language, facial expressions, posture, eye contact, and paralanguage.\n   - **Visual:** Charts, flowcharts, infographics, and diagrams.\n2. **Based on Number of Participants:**\n   - **Intrapersonal:** Self-reflection within one's own mind.\n   - **Interpersonal:** Direct exchange between two or a few individuals.\n   - **Group:** Collaborative discussion among team members.\n   - **Mass:** Broadcasting to a large anonymous audience via media.\n3. **Based on Organizational Structure & Flow:**\n   - **Formal vs. Informal (Grapevine):** Official channels vs. social workplace networks.\n   - **Upward, Downward, Horizontal, and Diagonal:** Directional flows across and within hierarchy levels.\n\n**Final Answer:** Communication is the two-way sharing of meaning to build mutual understanding, classified by medium (Verbal, Written, Non-Verbal, Visual), scale (Intrapersonal to Mass), and organizational flow (Formal/Informal; Upward, Downward, Horizontal, Diagonal).",
+          "commonMistakes": "Do not forget to explicitly define 'communication' first before listing its types—the prompt explicitly asks for both."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Group Discussion Strategies",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "List of the strategies of Group Discussion.",
+          "solutionMarkdown": "### Definition\nA **Group Discussion (GD)** is a collaborative, structured evaluation method where 6–12 participants exchange reasoned views on a topic to assess leadership, analytical thinking, teamwork, and communication clarity.\n\n### Key Strategies for Excelling in a Group Discussion\n1. **Strong Initiation (Only When Prepared):**\n   - Open with a crisp definition, quote, or startling statistic to frame the topic—never jump in just to make noise without content.\n2. **Structuring Arguments with Frameworks (PESTEL / Pros-Cons / Facts):**\n   - Organize points logically using evidence, statistics, and real-world examples rather than emotional claims or logical fallacies.\n3. **Active Listening & Referencing Peers:**\n   - Build constructively on previous speakers (*\"Adding to Rahul's economic point, from a technical standpoint...\"*) to show team spirit.\n4. **Polite Interruption & Turn-Taking:**\n   - Wait for a pause or politely interject (*\"Excuse me, may I add a quick data point here?\"*); never shout over others.\n5. **Inclusive Moderation & Encouraging Quiet Members:**\n   - Invite silent teammates into the conversation (*\"Sneha, we haven't heard your view yet\"*), demonstrating mature leadership.\n6. **Positive Body Language & Crisp Summarization:**\n   - Maintain upright posture and inclusive eye contact across the circle, and offer a balanced, unbiased summary at the end if invited.\n\n**Final Answer:** Effective GD strategies combine informed initiation, evidence-backed structured arguments, active peer referencing, polite turn-taking, inclusive leadership, and composed non-verbal presence.",
+          "commonMistakes": "Avoid framing GD as an aggressive debate to 'win' by dominating airtime—evaluators reward collaboration, listening, and structured reasoning."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Professional Writing & Composing Frameworks",
+          "topic": "Formal Email Writing & Etiquette",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write an email to the Electronics Company complaining about a defective piece of gadget you have purchased.",
+          "solutionMarkdown": "### Key Elements of a Formal Complaint Email\n- Clear **Subject** containing Order/Invoice ID and product name\n- Polite yet firm **factual tone** (no abusive or emotional language)\n- **Purchase details** (date, invoice number, model) + clear defect description\n- Specific **resolution requested** (replacement or refund within a reasonable timeframe)\n\n### Model Complaint Email\n```text\nTo: support@novatech-electronics.com\nSubject: Complaint Regarding Defective NovaSound Pro Wireless Headphones (Order #NT-98421)\n\nDear Customer Support Team,\n\nI am writing to report a manufacturing defect in a pair of NovaSound Pro Wireless Headphones (Model: NSP-400) that I purchased through your official online store on 5 June 2026 under Order ID #NT-98421 (Invoice attached).\n\nUpon unboxing and fully charging the unit as instructed in the manual, I encountered the following issues:\n1. The left earcup produces no audio output despite successful Bluetooth pairing across multiple devices.\n2. The battery indicator drops from 100% to 15% within 20 minutes of playback.\n\nSince the product arrived in this faulty condition and is well within the 1-year warranty and 14-day replacement window, I kindly request an immediate replacement with a tested unit or a full refund of INR 4,999 to my original payment method.\n\nPlease arrange for a pickup and confirm the next steps within three business days. You may reach me at +91-98XXXXXXXX or via this email address.\n\nThank you for your prompt attention to this matter.\n\nSincerely,\nKiran Reddy\nHyderabad, Telangana\nContact: +91-98XXXXXXXX\nAttachment: Tax_Invoice_NT98421.pdf\n```\n\n**Final Answer:** A formal complaint email must remain courteous and factual while citing the order number, purchase date, specific defect symptoms, attachment reference, and requested remedy.",
+          "commonMistakes": "Never omit order/invoice identifiers or the exact remedy sought (replacement vs. refund), and keep the tone firm yet professional."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Professional Writing & Composing Frameworks",
+          "topic": "Job Application & Cover Letter",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "You are an Engineering Graduate. Write a job application applying for the post of Executive Engineer.",
+          "solutionMarkdown": "### Structure of a Formal Job Application\n1. **Sender's Address & Date**\n2. **Recipient's Designation & Company Address**\n3. **Subject Line** specifying the post\n4. **Salutation**\n5. **Body (3 Paragraphs):** Opening (post + source) → Qualifications, technical skills & project/internship achievements → Closing & interview request\n6. **Complimentary Close, Signature & Enclosures (Resume/CV)**\n\n### Model Job Application\n```text\nRohan Kulkarni\nH.No. 14-2-88, Madhapur\nHyderabad - 500081\nEmail: rohan.kulkarni@email.com | Phone: +91-98XXXXXXXX\n\n15 June 2026\n\nThe HR Manager\nApex Tech Systems Pvt. Ltd.\nHITEC City, Hyderabad - 500081\n\nSubject: Application for the Post of Executive Engineer\n\nDear Sir/Madam,\n\nWith reference to your recruitment advertisement on LinkedIn dated 10 June 2026, I wish to apply for the position of Executive Engineer at Apex Tech Systems Pvt. Ltd.\n\nI hold a B.Tech degree in Computer Science and Technology from Symbiosis Institute of Technology, Hyderabad, graduating with a CGPA of 8.6/10. During my final year, I completed a six-month engineering internship at GridCore Solutions, where I assisted in deploying automated diagnostic pipelines and reduced system downtime by 18%. My academic foundation in software engineering, system reliability, and cross-functional teamwork equips me to contribute immediately to your operations team.\n\nI have enclosed my detailed Curriculum Vitae for your review. I would welcome the opportunity to discuss how my technical skills and problem-solving approach align with your team's requirements in an interview at your convenience.\n\nThank you for your time and consideration.\n\nYours sincerely,\n(Signature)\nRohan Kulkarni\n\nEnclosure: Curriculum Vitae (Resume)\n```\n\n**Final Answer:** A complete job application follows formal business-letter layout, states the exact post in the subject line, highlights degree and project/internship impact, and cites the enclosed CV.",
+          "commonMistakes": "Do not omit the formal letter headers (sender/receiver address, date, subject) or the Enclosure line mentioning your attached Resume/CV."
+        }
+      ]
+    },
+    {
+      "clusterId": "communication-skills_c7",
+      "representativeDriveId": "1LC_85EgjGhLg8AbkQPTp6OnflaptNHwx",
+      "driveIds": [
+        "1LC_85EgjGhLg8AbkQPTp6OnflaptNHwx"
+      ],
+      "branchesCovered": [
+        "CST"
+      ],
+      "branch": "CST",
+      "batch": "2024-28",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Communication Skills (Dec 2025)",
+      "courseCode": "0707240104",
+      "examDate": "2025-12-01",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "All questions are compulsory. (5 x 1 = 5)",
+          "totalMarks": 5
+        },
+        {
+          "name": "Section - B",
+          "rule": "All questions are compulsory. (5 x 5 = 25)",
+          "totalMarks": 25
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Purpose of Workplace Communication",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the most essential purpose of communication in a workplace?\nA) Entertainment\nB) Conflict creation\nC) Information sharing\nD) Memory enhancement",
+          "solutionMarkdown": "In professional organizations, the primary function of communication is accurate **information sharing** to coordinate tasks, align teams, and support informed decision-making.\n\n**Final Answer:** C) Information sharing",
+          "commonMistakes": "Keep focus on the core workplace objective—coordinating action through accurate information sharing."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+          "topic": "Johari Window Model",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which window in the Johari model represents things unknown to self but known to others?\nA) Arena\nB) Blind\nC) Hidden\nD) Unknown",
+          "solutionMarkdown": "Recall the four Johari Window quadrants:\n- **Arena (Open):** Known to self & known to others.\n- **Blind:** **Unknown to self & known to others** (blind spots revealed through feedback).\n- **Hidden (Facade):** Known to self & unknown to others.\n- **Unknown:** Unknown to both self and others.\n\n**Final Answer:** B) Blind",
+          "commonMistakes": "Do not swap Blind (unknown to self, known to others) with Hidden (known to self, unknown to others)."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Types of Communication",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following is not a type of communication?\nA) Verbal\nB) Non-verbal\nC) Diagonal\nD) Written",
+          "solutionMarkdown": "**Verbal**, **Non-verbal**, and **Written** are primary **types/modes of communication** based on the medium of expression. **Diagonal** refers to a **directional flow/channel** across organizational hierarchies (alongside vertical and horizontal flow) rather than a primary communication type/mode.\n\n**Final Answer:** C) Diagonal",
+          "commonMistakes": "Recognize that Verbal, Non-verbal, and Written group together as media/modes of communication, making 'Diagonal' (an organizational flow direction) the odd one out."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Barriers to Communication",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following is a barrier to effective communication?\nA) Clarity\nB) Active listening\nC) Noise\nD) Feedback",
+          "solutionMarkdown": "Clarity, Active listening, and Feedback enhance communication accuracy. **Noise** (physical, semantic, or psychological interference) is a classic barrier that distorts messages.\n\n**Final Answer:** C) Noise",
+          "commonMistakes": "Remember 'Noise' encompasses not just loud sounds, but any interference disrupting encoding, channel, or decoding."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 5: Professional Writing & Composing Frameworks",
+          "topic": "Formal Email Writing & Etiquette",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Which of the following should be avoided in formal email etiquette?\nA) Subject line\nB) Emojis and slang\nC) Salutation\nD) Signature",
+          "solutionMarkdown": "A clear subject line, professional salutation, and formal signature are essential parts of professional email etiquette, whereas **emojis and casual slang** undermine professionalism and create ambiguity.\n\n**Final Answer:** B) Emojis and slang",
+          "commonMistakes": "Formal business emails always require Subject line, Salutation, and Signature, and must avoid slang, textspeak, and emojis."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "Communication Styles",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain four types of communication Styles with examples.",
+          "solutionMarkdown": "### Definition\nA **communication style** is the habitual manner in which a person expresses needs, sets boundaries, and interacts with others during workplace and social conversations.\n\n### The Four Communication Styles\n| Style | Characteristics & Body Language | Workplace Example |\n| :--- | :--- | :--- |\n| **1. Passive** | Avoids conflict, fails to express own needs, apologetic tone, weak eye contact | *\"Sure, I'll redo everyone's slides tonight, it's totally fine...\"* (despite being overloaded) |\n| **2. Aggressive** | Dominating, blaming, interrupting, loud tone, rigid/invading posture | *\"That architecture is useless—do it my way or find another team!\"* |\n| **3. Passive-Aggressive** | Appears agreeable on the surface while expressing hostility indirectly via sarcasm or silent sabotage | Saying *\"Sure, great idea\"* in a meeting, then deliberately delaying the task or complaining behind peers' backs |\n| **4. Assertive (Ideal)** | Clear, respectful, direct \"I\" statements; respects both own rights and others'; calm steady eye contact | *\"I can take on the API module by Friday if we defer the UI polish to next sprint.\"* |\n\n**Final Answer:** The four communication styles are Passive, Aggressive, Passive-Aggressive, and Assertive—with Assertive being the most effective professional style for resolving conflict respectfully.",
+          "commonMistakes": "Do not confuse communication 'styles' (Passive, Aggressive, Passive-Aggressive, Assertive) with communication 'types/media' (Verbal, Non-verbal, Written)."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Professional Writing & Composing Frameworks",
+          "topic": "Formal Business Letter Writing",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a business letter to a company requesting a sponsorship for a college event. Include all essential parts of a formal letter.",
+          "solutionMarkdown": "### Essential Parts of a Formal Business Letter\n1. Sender's Letterhead / Address\n2. Date\n3. Receiver's Name, Designation & Address (Inside Address)\n4. Subject Line\n5. Salutation\n6. Structured Body (Purpose → Event Value & Sponsorship Tiers → Action)\n7. Complimentary Close, Signature & Enclosures\n\n### Model Sponsorship Request Letter\n```text\nThe Student Technical Council\nSymbiosis Institute of Technology, Hyderabad\nMamidyala, Rangareddy District - 509217\n\n01 December 2025\n\nThe Head of Corporate Partnerships\nVertex Cloud Technologies Pvt. Ltd.\nGachibowli, Hyderabad - 500032\n\nSubject: Request for Sponsorship for \"TechNova 2026\" Annual Tech Fest\n\nDear Sir/Madam,\n\nOn behalf of the Student Technical Council at Symbiosis Institute of Technology, Hyderabad, I am pleased to invite Vertex Cloud Technologies Pvt. Ltd. to partner with us as a sponsor for our flagship annual technical symposium, \"TechNova 2026,\" scheduled for 20–21 February 2026.\n\nTechNova 2026 will bring together over 1,500 B.Tech students and faculty members across Telangana for a 24-hour AI Hackathon, coding contests, and industry workshops. Partnering with us offers your organization prime brand visibility across event banners, digital campaigns, stage mentions, and direct campus engagement with top engineering talent.\n\nWe offer flexible sponsorship tiers (Title Partner: INR 1,00,000; Gold Partner: INR 50,000; Workshop Partner: INR 25,000), detailed in the enclosed brochure. We would be grateful for a brief meeting next week to discuss a customized partnership that aligns with your outreach goals.\n\nThank you for your time and continued support for student innovation.\n\nYours faithfully,\n(Signature)\nAnanya Deshmukh\nGeneral Secretary, Student Technical Council\nContact: +91-98XXXXXXXX | technova@sithyd.siu.edu.in\n\nEnclosure: TechNova 2026 Sponsorship Brochure\n```\n\n**Final Answer:** A formal sponsorship business letter must include all 7 structural blocks and clearly state mutual value (event reach, audience metrics, and sponsorship deliverables).",
+          "commonMistakes": "Include every formal block (Sender address, Date, Inside address, Subject, Salutation, Body, Close/Signature, Enclosure) and state what benefit the sponsor receives."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+          "topic": "Presentation Skills & Components",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Discuss the structure of presentation skills.",
+          "solutionMarkdown": "### Definition\nA well-structured **presentation** organizes content into a clear beginning, middle, and end—supported by effective verbal/non-verbal delivery—so listeners retain the central message effortlessly.\n\n### Three-Part Presentation Structure\n| Phase (~Time Split) | Core Purpose | Key Elements & Techniques |\n| :--- | :--- | :--- |\n| **1. Introduction (15–20%)** | Hook attention & set roadmap | Greeting, compelling hook (question, fact, story), establish credibility, clear thesis statement, and agenda preview |\n| **2. Main Body (65–70%)** | Deliver core arguments & evidence | 2–4 logical sub-points arranged sequentially (problem-solution, chronological, or cause-effect), data/visuals, and smooth signposting transitions |\n| **3. Conclusion & Q&A (10–15%)** | Reinforce takeaway & engage | Concise summary of key points, restatement of thesis, clear call-to-action/clincher, and composed Q&A handling |\n\n### Supporting Delivery Pillars\n- **Visual Support:** Minimalist slides (high contrast, charts over dense text).\n- **Delivery Mechanics:** Steady eye contact, open posture, controlled pacing, and purposeful pauses between sections.\n\n**Final Answer:** Presentation structure follows the classic Introduction (hook + thesis + agenda), Body (2–4 evidence-backed points with transitions), and Conclusion (summary + call-to-action + Q&A) blueprint.",
+          "commonMistakes": "Do not forget transitions/signposting between points and the Q&A wrap-up—abruptly stopping with 'That's all' weakens the structure."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+          "topic": "7 Cs of Communication",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What are the 7C's of communication skills.",
+          "solutionMarkdown": "### Definition\nThe **7 Cs of Communication** are seven universal quality criteria that make professional speaking and writing effective, unambiguous, and persuasive.\n\n### The 7 Cs with Definitions & Examples\n1. **Clear:** Express one clear purpose using simple, direct words (*\"Send the updated budget by 3 PM\"*).\n2. **Concise:** Eliminate wordiness and redundant fillers without losing meaning (*\"in order to\" → \"to\"*).\n3. **Concrete:** Back claims with exact numbers, dates, and vivid facts (*\"Server uptime reached 99.95% in Q3\"*).\n4. **Correct:** Ensure error-free grammar, spelling, facts, and appropriate tone for the audience.\n5. **Coherent:** Present ideas in a logical order with smooth connecting transitions.\n6. **Complete:** Supply every necessary detail (who, what, when, where, action needed) so no follow-up is required.\n7. **Courteous:** Adopt a polite, respectful, and audience-focused tone (*\"Thank you for your prompt feedback\"*).\n\n**Final Answer:** The 7 Cs of communication skills are Clear, Concise, Concrete, Correct, Coherent, Complete, and Courteous.",
+          "commonMistakes": "Remember all seven C-principles distinctly—don't mix up 'Concrete' (specific facts/numbers) with 'Correct' (accurate grammar/facts)."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+          "topic": "Phonetic Transcription & IPA",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Transcribe the following words phonetically, without making spelling errors.\n1. /kə mju: nɪˈkeɪ ʃən/\n2. /ˌɪn fə meɪ ʃən/\n3. /ˌæp lɪ keɪ ʃən/\n4. /ɑː tɪk jʊ leɪ ʃən/\n5. /və kæb jə lər i/",
+          "solutionMarkdown": "Decode each phonetic transcription syllable-by-syllable into the exact correctly spelled English word:\n\n| No. | IPA Transcription | Syllable Breakdown | English Word |\n| :---: | :--- | :--- | :--- |\n| 1 | `/kə mju: nɪˈkeɪ ʃən/` | com-mu-ni-ca-tion | **communication** |\n| 2 | `/ˌɪn fə meɪ ʃən/` | in-for-ma-tion | **information** |\n| 3 | `/ˌæp lɪ keɪ ʃən/` | ap-pli-ca-tion | **application** |\n| 4 | `/ɑː tɪk jʊ leɪ ʃən/` | ar-tic-u-la-tion | **articulation** |\n| 5 | `/və kæb jə lər i/` | vo-cab-u-lar-y | **vocabulary** |\n\n**Final Answer:** 1. communication, 2. information, 3. application, 4. articulation, 5. vocabulary",
+          "commonMistakes": "Watch silent or British non-rhotic vowels (e.g., /ɑː/ = 'ar-' in articulation, /fə/ = '-for-' in information) and double consonants ('mm' in communication, 'pp' in application)."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "comm_var_1",
+      "unit": "Unit 1: Fundamentals, Process & Barriers of Communication",
+      "topic": "7 Cs & Communication Barriers",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "An engineering lead sends the following Slack message to a new intern: \"Fix that API bug quickly before deployment so client isn't mad.\" Identify two communication barriers/7-C violations in this message and rewrite it to satisfy Clear, Concrete, and Complete criteria.",
+      "solutionMarkdown": "### 1. Identified Barriers / 7-C Violations (1.5 Marks)\n- **Lack of Clarity & Completeness (Semantic Barrier):** *\"That API bug\"* and *\"quickly\"* do not specify which endpoint, repository, or exact deadline.\n- **Lack of Courtesy / Concrete Detail (Psychological Barrier):** *\"So client isn't mad\"* creates anxiety without stating objective test criteria.\n\n### 2. Rewritten Message (Clear, Concrete & Complete) (1.5 Marks)\n> *\"Hi Aarav, please resolve the HTTP 500 timeout bug on `/api/v1/orders` (Issue #142) and submit your pull request before **4:00 PM today** so our staging deployment stays on track for tomorrow's client demo. Let me know if you need the error logs.\"*\n\n**Final Answer:** The original message suffers from semantic vagueness (violating Clear, Concrete, and Complete) and unnecessary tension; specifying the endpoint, issue ID, exact deadline, and polite tone resolves all three.",
+      "commonMistakes": "Always name the exact missing 7-C principles (Clear, Concrete, Complete) and show a concrete, polite rewrite with exact facts."
+    },
+    {
+      "id": "comm_var_2",
+      "unit": "Unit 2: Interpersonal Models & Listening/Reading Skills",
+      "topic": "Johari Window & Transactional Analysis",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "During a sprint retrospective, a team lead says: \"Why didn't you test the edge cases properly? You always rush your commits!\" The developer replies: \"Why do you always pick on me in front of everyone?\"\na) Identify the ego states and type of transaction in this exchange using Transactional Analysis. (2 Marks)\nb) Rewrite the dialogue as a constructive Adult-to-Adult transaction and explain how it expands the Open (Arena) quadrant of the Johari Window. (3 Marks)",
+      "solutionMarkdown": "### a) Transactional Analysis Diagnosis (2 Marks)\n- **Team Lead's Ego State:** **Critical Parent (P)** — judgmental, generalizing (*\"Why didn't you... You always...\"*).\n- **Developer's Ego State:** **Adapted / Defensive Child (C)** — hurt, reactive (*\"Why do you always pick on me...\"*).\n- **Transaction Type:** **Complementary Parent-Child conflict** (or **Crossed** relative to a professional Adult-Adult expectation), escalating defensiveness instead of solving the bug.\n\n### b) Adult-to-Adult Rewrite & Johari Window Impact (3 Marks)\n- **Lead (Adult → Adult):** *\"Our test log shows two null-input failures in the payment module. How can we update our pre-merge checklist so those are caught earlier?\"*\n- **Developer (Adult → Adult):** *\"Thanks for flagging that—I wasn't aware null payloads weren't covered in the mock suite. I will add unit tests today and run them before every push.\"*\n- **Johari Window Connection:** Constructive **feedback** from the lead shrinks the developer's **Blind Area** (unnoticed testing gap), while transparent **self-disclosure** shrinks the **Hidden Area**, expanding mutual trust in the **Open (Arena)** quadrant.\n\n**Final Answer:** The original dialogue is a Critical Parent-to-Defensive Child exchange; shifting to Adult-to-Adult objective problem-solving delivers feedback that shrinks the Blind spot and enlarges the Johari Arena.",
+      "commonMistakes": "Explicitly connect 'feedback' to shrinking the Blind Spot and 'self-disclosure' to shrinking the Hidden Area when linking TA to the Johari Window."
+    },
+    {
+      "id": "comm_var_3",
+      "unit": "Unit 3: Phonetics, Word Formation & Language Systems",
+      "topic": "IPA Phonetics, Word Formation & Fallacies",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "a) Write the correctly spelled English words for: (i) `/ˈnɒlɪdʒ/` and (ii) `/ˌkɒmprɪˈhenʃən/`. (2 Marks)\nb) Identify the word-formation process in each: `motel` (`motor + hotel`), `flu` (`influenza`), and `cybersecurity` (`cyber + security`). (1.5 Marks)\nc) Name the logical fallacy in: \"Don't follow Arjun's coding standards; he failed his first semester math quiz.\" (1.5 Marks)",
+      "solutionMarkdown": "### a) Phonetic Decoding (2 Marks)\n- **(i) `/ˈnɒlɪdʒ/` → knowledge** (initial `k` and `-w-` are silent; `-dge` = `/dʒ/`).\n- **(ii) `/ˌkɒmprɪˈhenʃən/` → comprehension** (`-tion` = `/ʃən/`).\n\n### b) Word-Formation Processes (1.5 Marks)\n- **`motel` (`motor + hotel`):** **Blending** (portmanteau combining `mo-` + `-tel`).\n- **`flu` (`influenza`):** **Clipping** (medial shortening of a longer word).\n- **`cybersecurity` (`cyber + security`):** **Compounding** (joining two full lexical units).\n\n### c) Logical Fallacy Identification (1.5 Marks)\n- **Fallacy:** **Ad Hominem** (attacking Arjun's past academic record instead of evaluating the merit of his coding standards).\n\n**Final Answer:** a) (i) knowledge, (ii) comprehension; b) Blending, Clipping, Compounding; c) Ad Hominem.",
+      "commonMistakes": "Watch silent letters when spelling from IPA (such as 'k' and 'w' in 'knowledge'), and don't confuse Blending with Compounding."
+    },
+    {
+      "id": "comm_var_4",
+      "unit": "Unit 4: Non-Verbal Communication, Presentations & Group Discussions",
+      "topic": "Presentation Design & GD Strategy",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "You are invited to a campus placement Group Discussion on \"AI Tools Should Be Allowed in University Exams\" and later to deliver a 5-minute presentation summarizing your team's stance.\na) List three Group Discussion strategies you would apply during the round. (2.5 Marks)\nb) Sketch a 3-part presentation outline applying the core structure of effective presentations. (2.5 Marks)",
+      "solutionMarkdown": "### a) Three Group Discussion Strategies (2.5 Marks)\n1. **Balanced Framing:** Define the scope early (e.g., open-book conceptual design vs. rote recall) using logical rationale rather than absolute extremes or False Dilemma fallacies.\n2. **Constructive Peer Referencing:** Link your point to another speaker's contribution (*\"Building on Aditi's concern about integrity, structured oral vivas can verify true understanding...\"*).\n3. **Polite Turn-Taking & Inclusive Moderation:** Use calm hand cues, never interrupt aggressively, and invite quieter peers to weigh in before concluding.\n\n### b) 3-Part Presentation Outline (2.5 Marks)\n- **Introduction (1 min):** Hook (*\"Calculators didn't ruin engineering—they shifted exams from arithmetic to design\"*), thesis (*\"Guided AI use paired with viva assessments upgrades academic rigor\"*), and 2-point roadmap.\n- **Body (3 min):**\n  1. *Point 1 (Real-World Alignment):* Engineers collaborate with AI daily; testing problem framing and debugging beats memorization.\n  2. *Point 2 (Integrity Safeguards):* Controlled sandbox environments + follow-up defense questions prevent blind copy-pasting.\n- **Conclusion (1 min):** Recap both points, issue a clear recommendation for pilot labs, and open for Q&A.\n\n**Final Answer:** Apply balanced framing, peer referencing, and inclusive moderation in GD, then structure the presentation into Hook+Thesis Introduction, 2-Point Evidence Body, and Recommendation+Q&A Conclusion.",
+      "commonMistakes": "Always support GD opinions with balanced rationale and safeguards rather than one-sided claims, and keep the presentation outline strictly split into Introduction, Body, and Conclusion."
+    },
+    {
+      "id": "comm_var_5",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Flowers Paradigm & Formal Email",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Easy",
+      "questionText": "a) Briefly explain how the four stages of the Flowers Paradigm help you write a high-stakes formal email without writer's block. (2 Marks)\nb) Draft a formal email to a senior alumnus requesting a 20-minute informational career mentorship call. (3 Marks)",
+      "solutionMarkdown": "### a) Applying Flowers Paradigm to Email Drafting (2 Marks)\n- **Madman:** Quickly dump your background, motivation, and exact ask without worrying about tone.\n- **Architect:** Sequence the email logically (Reason for writing → Relevance/Shared Connection → Specific 20-min Ask → Courtesy Close).\n- **Carpenter:** Draft clear, polite sentences obeying the 7 Cs (concise and complete).\n- **Judge:** Proofread subject line, recipient title, grammar, and signature block before clicking Send.\n\n### b) Model Mentorship Request Email (3 Marks)\n```text\nTo: vikram.rao@cloudscale.com\nSubject: SIT Hyderabad B.Tech Student Requesting 20-Min Career Mentorship Call\n\nDear Mr. Rao,\n\nI hope you are doing well. I am a second-year B.Tech CSE student at Symbiosis Institute of Technology, Hyderabad, and found your profile via our college alumni network.\n\nYour transition from campus software projects to Distributed Systems Engineering at CloudScale closely aligns with my career goals. I would be deeply grateful for 20 minutes of your time next week to ask two brief questions about building strong backend fundamentals and preparing for summer internships.\n\nI am flexible on Tuesday or Thursday after 5:30 PM IST, and I completely understand if your schedule is tight. Thank you for considering my request.\n\nWarm regards,\nMeera Nair\nB.Tech CSE (Batch 2024-28), SIT Hyderabad\nLinkedIn: linkedin.com/in/meeranair-sit\n```\n\n**Final Answer:** Using Madman-Architect-Carpenter-Judge separates brainstorming from proofreading, producing a concise, respectful mentorship email with a clear subject, low-friction time slot, and signature.",
+      "commonMistakes": "Keep mentorship emails under 150 words and propose specific flexible time windows rather than open-ended requests like 'whenever you are free'."
+    },
+    {
+      "id": "comm_var_6",
+      "unit": "Unit 5: Professional Writing & Composing Frameworks",
+      "topic": "Job Application & Interview Body Language",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "a) You are a final-year B.Tech (CSE/AIML) student applying for the role of Junior Software Engineer at NovaData Systems. Draft a complete formal job application letter with all essential parts. (5 Marks)\nb) Once shortlisted for the technical interview, describe three non-verbal body language practices you should maintain and two negative cues you must avoid to prevent miscommunication. (3 Marks)",
+      "solutionMarkdown": "### a) Formal Job Application Letter (5 Marks)\n```text\nSiddharth Verma\nFlat 302, Green Park Residency, Kondapur\nHyderabad - 500084\nEmail: siddharth.verma@email.com | Phone: +91-98XXXXXXXX\n\n10 May 2026\n\nThe Talent Acquisition Lead\nNovaData Systems Pvt. Ltd.\nFinancial District, Hyderabad - 500032\n\nSubject: Application for the Position of Junior Software Engineer\n\nDear Hiring Manager,\n\nI am writing to express my enthusiastic interest in the Junior Software Engineer position advertised on the SIT Hyderabad Campus Placement Portal.\n\nCurrently in my final semester of B.Tech (CSE - AIML) at Symbiosis Institute of Technology, Hyderabad (CGPA: 8.8/10), I have built strong proficiency in Python, C, SQL, and RESTful backend architecture. In my capstone project, I engineered an automated log-anomaly classifier that improved alert triage speed by 30% during campus lab benchmarks. Alongside my coursework, a summer internship at PulseTech Labs strengthened my collaborative skills across Agile sprints and code reviews.\n\nMy resume is enclosed for your review. I would welcome the opportunity to discuss how my software engineering background and enthusiasm for scalable data systems can contribute to NovaData Systems.\n\nThank you for your time and consideration.\n\nYours sincerely,\n(Signature)\nSiddharth Verma\n\nEnclosure: Curriculum Vitae\n```\n\n### b) Interview Non-Verbal Communication Guide (3 Marks)\n**Three Practices to Maintain:**\n1. **Steady, Natural Eye Contact:** Maintain calm eye contact with each panelist to project honesty, confidence, and engagement.\n2. **Open, Upright Posture:** Sit slightly forward without slouching to convey attentiveness and readiness.\n3. **Measured Open-Palm Gestures:** Use subtle hand movements when explaining system architecture to emphasize clarity.\n\n**Two Negative Cues to Avoid:**\n1. **Crossed Arms / Slouching:** Often misinterpreted as defensiveness, disinterest, or arrogance.\n2. **Fidgeting (Pen-clicking, leg-bouncing) & Averted Gaze:** Distracts interviewers and projects anxiety or lack of preparation.\n\n**Final Answer:** Combine a structured formal job application (with sender/receiver blocks, clear subject, quantified technical impact, and CV enclosure) with open posture, steady eye contact, and fidget-free non-verbal composure during the interview.",
+      "commonMistakes": "Include every formal business-letter block in Part (a) and provide specific interviewer interpretations for negative cues in Part (b)."
+    }
+  ]
+}

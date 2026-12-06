@@ -1,0 +1,318 @@
+{
+  "slug": "unsupervised-learning",
+  "title": "Unsupervised Learning",
+  "branches": [
+    "AIML"
+  ],
+  "codes": [
+    "0707220406"
+  ],
+  "distinctPaperCount": 1,
+  "totalFileRefs": 1,
+  "observedFormats": [
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "Unsupervised Learning (0707220406) spans distance metrics (Minkowski, Manhattan, Euclidean, Chebyshev), dimensionality reduction and Principal Component Analysis (eigen-decomposition & variance retention), hierarchical and density-based clustering (agglomerative vs. divisive, DBSCAN), large-scale & graph-based clustering (CURE, degree/Laplacian spectral clustering), and generative representation learning (Autoencoders vs. GANs, minimax adversarial training, and mode collapse). The 45-mark, 90-minute End-Sem paper pairs five 2-mark Part A questions with five 7-mark Part B questions.",
+  "units": [
+    {
+      "unit": "Unit 1: Distance & Proximity Measures",
+      "summary": "Covers Minkowski distance parameterization across L1 (Manhattan), L2 (Euclidean), and L_infinity (Chebyshev) metrics and how p alters geometry and sensitivity to large coordinate differences.",
+      "keyFormulas": [
+        "D_p(x, y) = \\left(\\sum_{i=1}^d |x_i - y_i|^p\\right)^{1/p}",
+        "p=1\\text{ (Manhattan)}: \\sum |x_i - y_i|;\\quad p=2\\text{ (Euclidean)}: \\sqrt{\\sum(x_i - y_i)^2};\\quad p\\to\\infty\\text{ (Chebyshev)}: \\max_i |x_i - y_i|"
+      ]
+    },
+    {
+      "unit": "Unit 2: Dimensionality Reduction & PCA",
+      "summary": "Covers dimensionality reduction motivation and Principal Component Analysis (PCA) via covariance matrix eigenvalues, eigenvectors, and cumulative explained variance.",
+      "keyFormulas": [
+        "\\det(\\Sigma - \\lambda I) = 0 \\implies \\text{eigenvalues } \\lambda_1 \\ge \\lambda_2 \\ge \\dots \\ge \\lambda_d",
+        "\\text{Variance Ratio of } \\text{PC}_k = \\frac{\\lambda_k}{\\sum_{j=1}^d \\lambda_j} \\times 100\\%"
+      ]
+    },
+    {
+      "unit": "Unit 3: Hierarchical & Density-Based Clustering (DBSCAN)",
+      "summary": "Covers agglomerative vs. divisive hierarchical clustering and DBSCAN definitions (epsilon, MinPts, core/border/noise points, reachability, connectivity) plus varying-density failure modes.",
+      "keyFormulas": [
+        "\\varepsilon\\text{-Neighborhood: } N_\\varepsilon(p) = \\{q \\in D \\mid d(p,q) \\le \\varepsilon\\}",
+        "\\text{Core Point Condition: } |N_\\varepsilon(p)| \\ge \\text{MinPts}"
+      ]
+    },
+    {
+      "unit": "Unit 4: Scalable & Spectral Clustering (CURE & Graph Laplacian)",
+      "summary": "Covers CURE (Clustering Using REpresentatives) vs. centroid methods and Spectral Clustering pipeline via similarity matrix W, degree matrix D, and unnormalized graph Laplacian L = D - W.",
+      "keyFormulas": [
+        "\\text{Degree Matrix: } D_{ii} = \\sum_{j} W_{ij},\\quad D_{ij}=0\\ (i\\ne j)",
+        "\\text{Unnormalized Graph Laplacian: } L = D - W",
+        "\\text{Quadratic Form: } f^T L f = \\frac{1}{2}\\sum_{i,j} W_{ij}(f_i - f_j)^2 \\ge 0"
+      ]
+    },
+    {
+      "unit": "Unit 5: Generative Models (Autoencoders & GANs)",
+      "summary": "Covers Autoencoder reconstruction vs. Generative Adversarial Networks (GANs), Generator/Discriminator adversarial minimax training, and mode collapse.",
+      "keyFormulas": [
+        "\\text{Autoencoder Loss: } \\mathcal{L}_{\\text{AE}} = \\|x - D(E(x))\\|^2",
+        "\\text{GAN Minimax: } \\min_G \\max_D V(D,G) = \\mathbb{E}_{x\\sim p_{\\text{data}}}[\\log D(x)] + \\mathbb{E}_{z\\sim p_z}[\\log(1 - D(G(z)))]"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Minkowski Distance Family & Geometry of Parameter p",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested in both Part A (Q1, 2M) and Part B (Q6, 7M) on CO1—9/45 marks total, covering L1, L2, L_infinity and effects of varying p.",
+      "tier": "long"
+    },
+    {
+      "concept": "PCA Eigenvalue Decomposition & Variance Explained",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested across Q2 (2M) and Q7 (7M) on CO2—requiring exact eigenvalue solving on a 2x2 covariance matrix and judging 2D-to-1D reduction viability.",
+      "tier": "long"
+    },
+    {
+      "concept": "Hierarchical & Density-Based Clustering (DBSCAN)",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested across Q3 (2M) and Q8 (7M) on CO3—covering agglomerative vs. divisive trees and all 7 DBSCAN density concepts.",
+      "tier": "long"
+    },
+    {
+      "concept": "CURE & Spectral Clustering Graph Laplacian",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested across Q4 (2M) and Q9 (7M) on CO4—requiring manual computation of D and L = D - W plus explaining spectral embeddings before k-means.",
+      "tier": "long"
+    },
+    {
+      "concept": "Autoencoders vs. GAN Architecture, Minimax Loss & Mode Collapse",
+      "seenInCount": 1,
+      "outOfDistinct": 1,
+      "notes": "Tested across Q5 (2M, tagged CO6) and Q10 (7M, tagged CO5)—contrasting deterministic reconstruction with adversarial generation.",
+      "tier": "long"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "unsupervised-learning_c1",
+      "representativeDriveId": "1UJRzJqOIZMjfSA_IOjkTaXjHpiJfW6EN",
+      "driveIds": [
+        "1UJRzJqOIZMjfSA_IOjkTaXjHpiJfW6EN"
+      ],
+      "branchesCovered": [
+        "AIML"
+      ],
+      "branch": "AIML",
+      "batch": "2024-28",
+      "semester": "Sem 4",
+      "examType": "End-Sem",
+      "courseTitle": "Unsupervised Learning",
+      "courseCode": "0707220406",
+      "examDate": "2026-06-09",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Part A",
+          "rule": "Answer all questions. (5 x 2 = 10)",
+          "totalMarks": 10
+        },
+        {
+          "name": "Part B",
+          "rule": "Answer all questions. (5 x 7 = 35)",
+          "totalMarks": 35
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Distance & Proximity Measures",
+          "topic": "Minkowski Distance & Special Cases",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define Minkowski distance. Mention the special cases obtained when $p = 1$, $p = 2$, and $p$ tends to infinity.",
+          "solutionMarkdown": "**Minkowski Distance** of order $p \\ge 1$ between two $d$-dimensional vectors $\\mathbf{x} = (x_1, \\dots, x_d)$ and $\\mathbf{y} = (y_1, \\dots, y_d)$ is defined as:\n$$D_p(\\mathbf{x}, \\mathbf{y}) = \\left(\\sum_{i=1}^{d} |x_i - y_i|^p\\right)^{1/p}$$\n\n**Special Cases:**\n- **$p = 1$:** **Manhattan ($L_1$) Distance**, $\\sum_{i=1}^d |x_i - y_i|$.\n- **$p = 2$:** **Euclidean ($L_2$) Distance**, $\\sqrt{\\sum_{i=1}^d (x_i - y_i)^2}$.\n- **$p \\to \\infty$:** **Chebyshev ($L_\\infty$) Distance**, $\\max_{1 \\le i \\le d} |x_i - y_i|$.\n\n**Final Answer:** $D_p(\\mathbf{x}, \\mathbf{y}) = (\\sum |x_i - y_i|^p)^{1/p}$, yielding **Manhattan** ($p=1$), **Euclidean** ($p=2$), and **Chebyshev** ($p \\to \\infty$).",
+          "commonMistakes": "Include the outer $1/p$ root in the Minkowski formula—missing it gives $\\sum |x_i - y_i|^p$ rather than a true distance metric."
+        },
+        {
+          "qNo": "2",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Dimensionality Reduction & PCA",
+          "topic": "Dimensionality Reduction Techniques",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is dimensionality reduction? Mention any two dimensionality reduction techniques.",
+          "solutionMarkdown": "**Dimensionality Reduction** is the process of transforming high-dimensional data from $\\mathbb{R}^D$ into a compact lower-dimensional representation $\\mathbb{R}^k$ ($k \\ll D$) while retaining as much meaningful variance, structure, or discriminative information as possible—reducing noise, storage, compute, and the curse of dimensionality.\n\n**Two Techniques:**\n1. **Principal Component Analysis (PCA)** (linear orthogonal projection maximizing variance).\n2. **t-SNE / UMAP / Autoencoders / LDA** (e.g., t-SNE for non-linear neighborhood visualization or Autoencoders for non-linear neural compression).\n\n**Final Answer:** Dimensionality reduction maps data from $D$ features down to $k \\ll D$ features while preserving key structure; examples include **PCA** and **t-SNE** (or Autoencoders).",
+          "commonMistakes": "Distinguish feature extraction/projection (PCA, Autoencoders) or mention two recognized techniques accurately."
+        },
+        {
+          "qNo": "3",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Hierarchical & Density-Based Clustering (DBSCAN)",
+          "topic": "Hierarchical Clustering",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Define hierarchical clustering. Mention one difference between agglomerative and divisive hierarchical clustering.",
+          "solutionMarkdown": "**Hierarchical Clustering** is an unsupervised clustering method that organizes data points into a nested hierarchy of clusters represented by a tree structure (**dendrogram**), allowing clusters to be inspected at any granularity without pre-specifying $k$.\n\n**Key Difference (Agglomerative vs. Divisive):**\n- **Agglomerative (Bottom-Up):** Starts with $N$ individual singleton clusters and iteratively **merges** the two closest clusters until one root cluster remains.\n- **Divisive (Top-Down):** Starts with all $N$ points in one single cluster and recursively **splits** it into smaller sub-clusters.\n\n**Final Answer:** Hierarchical clustering builds a nested dendrogram of clusters; agglomerative works bottom-up by merging singletons, whereas divisive works top-down by splitting one all-data cluster.",
+          "commonMistakes": "Do not reverse the directions—agglomerative = merge (bottom-up), divisive = divide/split (top-down)."
+        },
+        {
+          "qNo": "4",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Scalable & Spectral Clustering (CURE & Graph Laplacian)",
+          "topic": "CURE Clustering Advantages",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "State any two advantages of CURE over centroid-based clustering methods such as k-means.",
+          "solutionMarkdown": "**CURE (Clustering Using REpresentatives)** represents each cluster using multiple well-scattered points shrunk toward the centroid rather than a single mean point. Two key advantages over $k$-means:\n1. **Handles Non-Spherical Shapes & Varying Sizes:** Because clusters are modeled by multiple scattered boundary representatives, CURE discovers elongated, curved, and unequal-sized clusters where $k$-means fails (since $k$-means forces convex/spherical Voronoi partitions).\n2. **Robust to Outliers & Scalable:** Shrinking representatives toward the centroid dampens outlier pull, and CURE eliminates slow-growing outlier clusters while scaling via random sampling + partitioning.\n\n**Final Answer:** Unlike $k$-means, CURE (1) discovers arbitrary non-spherical and unequal-sized clusters using multiple representatives, and (2) resists outliers via representative shrinkage and outlier pruning.",
+          "commonMistakes": "Explicitly connect CURE's *multiple shrunk representative points* to why it beats single-centroid $k$-means."
+        },
+        {
+          "qNo": "5",
+          "part": "Part A",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO6",
+          "unit": "Unit 5: Generative Models (Autoencoders & GANs)",
+          "topic": "Autoencoder vs GAN",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the basic difference between an autoencoder and a GAN?",
+          "solutionMarkdown": "| Feature | Autoencoder | GAN (Generative Adversarial Network) |\n| :--- | :--- | :--- |\n| **Architecture** | **Encoder + Decoder** mapping $x \\to z \\to \\hat{x}$ | **Generator ($G$) + Discriminator ($D$)** competing in a game |\n| **Training Objective** | Minimizes direct **reconstruction loss** $\\|x - \\hat{x}\\|^2$ | **Adversarial minimax loss** ($G$ fools $D$, $D$ detects fake vs. real) |\n| **Primary Strength** | Compact latent representation, denoising, compression | Sharp, realistic synthetic data generation from random noise $z$ |\n\n**Final Answer:** An autoencoder trains an encoder–decoder to reconstruct inputs ($\\|x - \\hat{x}\\|^2$), whereas a GAN trains a generator and discriminator adversarially so the generator learns to synthesize realistic samples from noise without explicit pixel reconstruction.",
+          "commonMistakes": "Contrast *reconstruction-based* training (Autoencoder) with *adversarial minimax game* training (GAN)."
+        },
+        {
+          "qNo": "6",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Distance & Proximity Measures",
+          "topic": "Manhattan, Euclidean, Chebyshev & Minkowski Geometry",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Explain Manhattan, Euclidean, and Chebyshev distance measures. Also discuss how changing $p$ in Minkowski distance changes the meaning of closeness.",
+          "solutionMarkdown": "### 1. The Three Distance Measures\nFor $\\mathbf{x}, \\mathbf{y} \\in \\mathbb{R}^d$, consider the general Minkowski norm $D_p(\\mathbf{x}, \\mathbf{y}) = \\left(\\sum_{i=1}^d |x_i - y_i|^p\\right)^{1/p}$:\n\n1. **Manhattan Distance ($L_1$, $p = 1$):**\n   $$D_1(\\mathbf{x}, \\mathbf{y}) = \\sum_{i=1}^d |x_i - y_i|$$\n   Measures axis-aligned grid travel (city blocks). Its 2D unit ball is a rotated diamond ($|x|+|y| \\le 1$). More robust to a single large coordinate spike than Euclidean.\n2. **Euclidean Distance ($L_2$, $p = 2$):**\n   $$D_2(\\mathbf{x}, \\mathbf{y}) = \\sqrt{\\sum_{i=1}^d (x_i - y_i)^2}$$\n   Measures straight-line geometric distance. Its 2D unit ball is a circle, making it **rotationally invariant**.\n3. **Chebyshev Distance ($L_\\infty$, $p \\to \\infty$):**\n   $$D_\\infty(\\mathbf{x}, \\mathbf{y}) = \\max_{1 \\le i \\le d} |x_i - y_i|$$\n   Measures only the largest single-coordinate difference (like king moves on a chessboard). Its 2D unit ball is an axis-aligned square.\n\n**Quick Example:** For $\\mathbf{x}=(1,4)$ and $\\mathbf{y}=(5,1)$ ($\\Delta=(4,3)$): $D_1 = 4+3 = 7$, $D_2 = \\sqrt{4^2+3^2} = 5$, $D_\\infty = \\max(4,3) = 4$.\n\n### 2. How Changing $p$ Alters the Meaning of Closeness\n- **Small $p$ ($0 < p < 1$):** Non-convex unit ball (violates triangle inequality); rewards points that match closely on *most* coordinates while ignoring occasional mismatches—useful in sparse high dimensions.\n- **$p = 1$ (Linear Sum):** Weights every unit deviation equally across all dimensions; balances many small differences against one large difference.\n- **$p = 2$ (Quadratic Balance):** Squaring inside the sum penalizes moderate-to-large deviations more strongly than tiny differences, aligning with Euclidean space.\n- **Large $p \\to \\infty$ (Worst-Case Dominance):** Raising $|x_i - y_i|$ to a high power makes the **single largest feature discrepancy** completely dominate the distance, ignoring differences on all remaining features.\n- **Monotonicity:** For any fixed pair, $D_\\infty \\le \\dots \\le D_2 \\le D_1$.\n\n**Final Answer:** Manhattan ($L_1$), Euclidean ($L_2$), and Chebyshev ($L_\\infty$) represent $p=1, 2, \\infty$ in the Minkowski metric; increasing $p$ shifts closeness from additive equal weighting across all features ($p=1$) toward pure worst-coordinate bottleneck dominance ($p \\to \\infty$).",
+          "commonMistakes": "Remember to explain *how $p$ changes closeness* conceptually (equal coordinate contribution vs. dominance of the largest mismatch) alongside the formulas."
+        },
+        {
+          "qNo": "7",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Dimensionality Reduction & PCA",
+          "topic": "PCA Eigenvalues & Variance Retention",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "A high-dimensional dataset is reduced using PCA. The covariance matrix is $\\Sigma = \\begin{bmatrix} 3 & 1 \\\\ 1 & 3 \\end{bmatrix}$.\n(a) Find the eigenvalues.\n(b) Identify which principal component captures more variance.\n(c) Compute the percentage of variance captured by each component.\n(d) Explain whether reducing the data from 2D to 1D is reasonable in this case.",
+          "solutionMarkdown": "### (a) Finding the Eigenvalues\nSolve the characteristic equation $\\det(\\Sigma - \\lambda I) = 0$:\n$$\\det\\begin{bmatrix} 3 - \\lambda & 1 \\\\ 1 & 3 - \\lambda \\end{bmatrix} = (3 - \\lambda)^2 - 1^2 = 0$$\n$$(3 - \\lambda)^2 = 1 \\implies 3 - \\lambda = \\pm 1$$\n- $\\lambda_1 = 3 + 1 = \\mathbf{4}$\n- $\\lambda_2 = 3 - 1 = \\mathbf{2}$\n\n*(Sanity check: $\\lambda_1 + \\lambda_2 = 4 + 2 = 6 = \\operatorname{tr}(\\Sigma)$, and $\\lambda_1 \\lambda_2 = 8 = 9 - 1 = \\det(\\Sigma)$.)*\n\n### (b) Component Capturing More Variance\nThe variance along each principal component equals its eigenvalue. Since $\\lambda_1 = 4 > \\lambda_2 = 2$, **Principal Component 1 ($\\text{PC}_1$)** (along eigenvector $\\frac{1}{\\sqrt{2}}[1, 1]^T$) captures more variance.\n\n### (c) Percentage of Variance Captured\nTotal variance $= \\lambda_1 + \\lambda_2 = 4 + 2 = 6$.\n- **$\\text{PC}_1$ Variance Share:** $\\frac{4}{6} \\times 100\\% = 66.67\\%$ ($66.\\overline{6}\\%$)\n- **$\\text{PC}_2$ Variance Share:** $\\frac{2}{6} \\times 100\\% = 33.33\\%$ ($33.\\overline{3}\\%$)\n\n### (d) Is Reducing from 2D to 1D Reasonable?\nDropping $\\text{PC}_2$ retains only **$66.67\\%$** of total variance and discards **$33.33\\%$ (one-third)** of the dataset's information. In standard PCA practice (typically aiming for $\\ge 80\\%\\text{--}95\\%$ cumulative explained variance), losing one-third of the variance is **significant information loss**, so reducing from 2D to 1D is **not ideal/reasonable** for high-fidelity modeling—and would only be justified if strict 1D visualization or severe compression outweighs a $33.33\\%$ variance loss.\n\n**Final Answer:** (a) Eigenvalues are **$\\lambda_1 = 4,\\ \\lambda_2 = 2$**; (b) **$\\text{PC}_1$** captures more variance; (c) **$\\text{PC}_1 = 66.67\\%$, $\\text{PC}_2 = 33.33\\%$**; (d) 2D-to-1D reduction is **generally not reasonable** because discarding $\\text{PC}_2$ loses a full $33.33\\%$ of variance.",
+          "commonMistakes": "Remember that PCA variance percentages use $\\lambda_i / \\sum \\lambda_j$ directly—do *not* square or take square roots of eigenvalues for variance share."
+        },
+        {
+          "qNo": "8",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Hierarchical & Density-Based Clustering (DBSCAN)",
+          "topic": "DBSCAN Concepts & Failure Modes",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Explain DBSCAN using the terms epsilon, MinPts, core point, border point, noise point, density-reachability, and density-connectivity. Also mention one situation where DBSCAN may fail.",
+          "solutionMarkdown": "### 1. Core DBSCAN Terms\n**DBSCAN (Density-Based Spatial Clustering of Applications with Noise)** groups points into dense regions separated by sparse areas using two hyperparameters:\n1. **Epsilon ($\\varepsilon$):** Radius defining the $\\varepsilon$-neighborhood of a point $p$: $N_\\varepsilon(p) = \\{q \\in D \\mid \\operatorname{dist}(p, q) \\le \\varepsilon\\}$.\n2. **MinPts:** Minimum number of points (including $p$ itself) required within $N_\\varepsilon(p)$ for a region to qualify as dense.\n3. **Core Point:** A point $p$ with at least `MinPts` neighbors in its $\\varepsilon$-neighborhood ($|N_\\varepsilon(p)| \\ge \\text{MinPts}$).\n4. **Border Point:** A point $q$ with fewer than `MinPts` neighbors ($|N_\\varepsilon(q)| < \\text{MinPts}$) that lies within the $\\varepsilon$-neighborhood of at least one core point.\n5. **Noise Point (Outlier):** A point that is neither a core point nor a border point.\n6. **Density-Reachability:**\n   - *Directly density-reachable:* $q$ is in $N_\\varepsilon(p)$ and $p$ is a core point.\n   - *Density-reachable:* There exists a chain of points $p_1, p_2, \\dots, p_m$ ($p_1=p, p_m=q$) where each $p_{i+1}$ is directly density-reachable from $p_i$ (asymmetric if $q$ is a border point).\n7. **Density-Connectivity:** Two points $p$ and $q$ are density-connected if there exists a core point $o$ such that both $p$ and $q$ are density-reachable from $o$ (symmetric relation defining a cluster!).\n\n### 2. Situation Where DBSCAN May Fail\n**Clusters with Widely Varying Densities:** Because DBSCAN relies on a single global $(\\varepsilon, \\text{MinPts})$ threshold, a tight $\\varepsilon$ tuned for a dense cluster turns sparser valid clusters into Noise, whereas a larger $\\varepsilon$ tuned for the sparse cluster merges nearby dense clusters together. *(It also struggles in high-dimensional spaces due to the curse of dimensionality.)*\n\n**Final Answer:** DBSCAN expands maximal density-connected sets starting from core points ($|N_\\varepsilon(p)| \\ge \\text{MinPts}$), absorbs border points, isolates noise, and struggles primarily when clusters exhibit widely varying densities under a single global $(\\varepsilon, \\text{MinPts})$.",
+          "commonMistakes": "Explicitly note that *density-reachability* can be asymmetric (core $\\to$ border), whereas *density-connectivity* is symmetric via a common core point $o$."
+        },
+        {
+          "qNo": "9",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Scalable & Spectral Clustering (CURE & Graph Laplacian)",
+          "topic": "Degree Matrix & Graph Laplacian in Spectral Clustering",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Given the similarity matrix $W = \\begin{bmatrix} 0 & 0.8 & 0.2 \\\\ 0.8 & 0 & 0.1 \\\\ 0.2 & 0.1 & 0 \\end{bmatrix}$, perform the following:\n(a) Compute the degree matrix $D$.\n(b) Compute the unnormalized graph Laplacian $L = D - W$.\n(c) Explain why spectral clustering uses the Laplacian before applying $k$-means.",
+          "solutionMarkdown": "### (a) Degree Matrix $D$\nThe degree matrix is diagonal with $D_{ii} = \\sum_{j=1}^3 W_{ij}$:\n- $D_{11} = 0 + 0.8 + 0.2 = 1.0$\n- $D_{22} = 0.8 + 0 + 0.1 = 0.9$\n- $D_{33} = 0.2 + 0.1 + 0 = 0.3$\n\n$$D = \\begin{bmatrix} 1.0 & 0 & 0 \\\\ 0 & 0.9 & 0 \\\\ 0 & 0 & 0.3 \\end{bmatrix}$$\n\n### (b) Unnormalized Graph Laplacian $L = D - W$\n$$L = \\begin{bmatrix} 1.0 & 0 & 0 \\\\ 0 & 0.9 & 0 \\\\ 0 & 0 & 0.3 \\end{bmatrix} - \\begin{bmatrix} 0 & 0.8 & 0.2 \\\\ 0.8 & 0 & 0.1 \\\\ 0.2 & 0.1 & 0 \\end{bmatrix} = \\begin{bmatrix} 1.0 & -0.8 & -0.2 \\\\ -0.8 & 0.9 & -0.1 \\\\ -0.2 & -0.1 & 0.3 \\end{bmatrix}$$\n*(Check: Every row and column of $L$ sums to $0$, and $L$ is symmetric positive semi-definite.)*\n\n### (c) Why Spectral Clustering Uses the Laplacian Before $k$-Means\n1. **Handles Non-Convex / Manifold Clusters:** Standard $k$-means relies on Euclidean centroids and fails on intertwined rings, moons, or arbitrary shapes. Using the similarity graph $W$ captures local neighborhood connectivity rather than raw global geometry.\n2. **Minimum Graph Cut Relaxation:** Minimizing $f^T L f = \\frac{1}{2}\\sum_{i,j} W_{ij}(f_i - f_j)^2$ encourages strongly connected nodes (large $W_{ij}$) to share similar coordinates—relaxing the NP-hard RatioCut / Normalized Cut partitioning problem into an eigenvector problem.\n3. **Clean Spectral Embedding:** Projecting data onto the bottom $k$ eigenvectors of $L$ maps non-convex graph communities into compact, well-separated Euclidean clusters where $k$-means succeeds reliably.\n\n**Final Answer:** (a) $D = \\operatorname{diag}(1.0, 0.9, 0.3)$; (b) $L = \\begin{bmatrix} 1.0 & -0.8 & -0.2 \\\\ -0.8 & 0.9 & -0.1 \\\\ -0.2 & -0.1 & 0.3 \\end{bmatrix}$; (c) the Laplacian's lowest eigenvectors embed graph connectivity into a convex Euclidean representation where $k$-means easily separates non-convex clusters.",
+          "commonMistakes": "Check that every row of $L = D - W$ sums to zero ($1.0 - 0.8 - 0.2 = 0$, etc.) as an immediate arithmetic sanity check."
+        },
+        {
+          "qNo": "10",
+          "part": "Part B",
+          "marks": 7,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Generative Models (Autoencoders & GANs)",
+          "topic": "GAN Architecture, Training & Mode Collapse",
+          "tier": "long",
+          "hasDiagram": true,
+          "questionText": "Explain the architecture and training process of a GAN. Discuss the roles of generator and discriminator, the meaning of adversarial learning, and the problem of mode collapse.",
+          "solutionMarkdown": "### 1. GAN Architecture\n```text\nRandom Noise z ~ p_z ---> [ Generator G ] ---> Fake Sample G(z) ---+\n                                                                   v\nReal Data x ~ p_data -------------------------------------> [ Discriminator D ] ---> P(Real) in (0,1)\n                                                                   |\n                                            Adversarial Loss <-----+\n```\n\n### 2. Roles of Generator and Discriminator\n- **Generator ($G$):** A neural network taking random latent noise $z \\sim p_z(z)$ (e.g., Gaussian/uniform) and mapping it to synthetic data $G(z)$ that mimics the real data distribution $p_{\\text{data}}$.\n- **Discriminator ($D$):** A binary classifier receiving either a real sample $x$ or a fake sample $G(z)$ and outputting $D(x) \\in (0, 1)$, the estimated probability that the input is real.\n\n### 3. Meaning of Adversarial Learning & Training Process\n**Adversarial Learning** pits $G$ and $D$ against each other in a **two-player zero-sum minimax game** (analogous to counterfeiter vs. detective):\n$$\\min_G \\max_D V(D, G) = \\mathbb{E}_{x \\sim p_{\\text{data}}}[\\log D(x)] + \\mathbb{E}_{z \\sim p_z}[\\log(1 - D(G(z)))]$$\n**Alternating Training Loop (each step):**\n1. **Train $D$ (freeze $G$):** Maximize $V(D, G)$ via gradient ascent so $D(x) \\to 1$ for real samples and $D(G(z)) \\to 0$ for generated samples.\n2. **Train $G$ (freeze $D$):** Minimize $\\log(1 - D(G(z)))$ (or practically maximize $\\log D(G(z))$ to avoid vanishing gradients) via gradient descent so $D(G(z)) \\to 1$.\nAt Nash equilibrium, $p_G = p_{\\text{data}}$ and $D(x) = 0.5$ everywhere.\n\n### 4. The Problem of Mode Collapse\n**Mode Collapse** occurs when $G$ discovers a small subset of outputs (e.g., generating only the digit `'1'` on MNIST) that consistently fool $D$, and collapses all latent vectors $z$ onto those few modes—producing sharp samples with **severely reduced diversity**. Remedies include Wasserstein GAN (WGAN), minibatch discrimination, spectral normalization, and unrolled GANs.\n\n**Final Answer:** A GAN trains Generator $G$ and Discriminator $D$ via an alternating minimax game ($\\min_G \\max_D V(D,G)$) where adversarial competition drives $G(z)$ to match $p_{\\text{data}}$; mode collapse occurs when $G$ sacrifices sample diversity by repeatedly producing only a few outputs that fool $D$.",
+          "commonMistakes": "Explain *both* the alternating freeze-and-update training loop and why mode collapse loses output diversity even when individual samples look realistic."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "unsupervised-learning_var_1",
+      "unit": "Unit 1: Distance & Proximity Measures",
+      "topic": "Minkowski Distance Numerical",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "Compute Manhattan ($p=1$), Euclidean ($p=2$), and Chebyshev ($p \\to \\infty$) distances between $\\mathbf{a} = (2, -1, 5)$ and $\\mathbf{b} = (-1, 3, 5)$.",
+      "solutionMarkdown": "Coordinate differences: $|2 - (-1)| = 3$, $|-1 - 3| = 4$, $|5 - 5| = 0$.\n- **Manhattan ($p=1$):** $D_1 = 3 + 4 + 0 = 7$.\n- **Euclidean ($p=2$):** $D_2 = \\sqrt{3^2 + 4^2 + 0^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$.\n- **Chebyshev ($p \\to \\infty$):** $D_\\infty = \\max(3, 4, 0) = 4$.\n\n**Final Answer:** $D_1 = 7$, $D_2 = 5$, and $D_\\infty = 4$ (note $D_\\infty \\le D_2 \\le D_1$).",
+      "commonMistakes": "Always take absolute values $|x_i - y_i|$ before raising to $p$ or taking $\\max$, especially when coordinates are negative."
+    },
+    {
+      "id": "unsupervised-learning_var_2",
+      "unit": "Unit 2: Dimensionality Reduction & PCA",
+      "topic": "PCA Eigenvalues & Variance Ratio",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Given a covariance matrix $\\Sigma = \\begin{bmatrix} 5 & 2 \\\\ 2 & 2 \\end{bmatrix}$, compute its eigenvalues, principal variance percentages, and decide whether reducing from 2D to 1D is reasonable.",
+      "solutionMarkdown": "### 1. Eigenvalues\n$$\\det(\\Sigma - \\lambda I) = (5 - \\lambda)(2 - \\lambda) - 4 = \\lambda^2 - 7\\lambda + 6 = (\\lambda - 6)(\\lambda - 1) = 0$$\nThus $\\lambda_1 = 6$, $\\lambda_2 = 1$. *(Check: $\\text{tr}=5+2=7=6+1$, $\\det=10-4=6=6\\cdot 1$.)*\n\n### 2. Variance Percentage\nTotal variance $= 6 + 1 = 7$:\n- $\\text{PC}_1$: $\\frac{6}{7} \\times 100\\% \\approx 85.71\\%$\n- $\\text{PC}_2$: $\\frac{1}{7} \\times 100\\% \\approx 14.29\\%$\n\n### 3. Viability of 2D $\\to$ 1D Reduction\n**Yes**, reducing to 1D is quite reasonable because $\\text{PC}_1$ captures **$85.71\\%$** of total variance while losing only $14.29\\%$.\n\n**Final Answer:** Eigenvalues are $\\lambda_1 = 6$ ($85.71\\%$) and $\\lambda_2 = 1$ ($14.29\\%$); reducing to 1D is reasonable since $\\text{PC}_1$ retains $>85\\%$ of variance.",
+      "commonMistakes": "Verify eigenvalues quickly using $\\lambda_1 + \\lambda_2 = \\text{trace}(\\Sigma)$ and $\\lambda_1 \\lambda_2 = \\det(\\Sigma)$."
+    },
+    {
+      "id": "unsupervised-learning_var_3",
+      "unit": "Unit 4: Scalable & Spectral Clustering (CURE & Graph Laplacian)",
+      "topic": "Graph Laplacian & Connected Components",
+      "tier": "medium",
+      "baseMarks": 6,
+      "difficulty": "Medium",
+      "questionText": "Consider a 4-node graph with undirected similarity weights $W_{12}=W_{21}=1$, $W_{34}=W_{43}=1$, and all other $W_{ij}=0$. Compute $D$ and $L = D - W$, and determine the multiplicity of eigenvalue $\\lambda = 0$ of $L$ along with its clustering interpretation.",
+      "solutionMarkdown": "### 1. Degree Matrix $D$ and Laplacian $L = D - W$\nEach node has degree $1$, so $D = I_4$ and:\n$$L = \\begin{bmatrix} 1 & -1 & 0 & 0 \\\\ -1 & 1 & 0 & 0 \\\\ 0 & 0 & 1 & -1 \\\\ 0 & 0 & -1 & 1 \\end{bmatrix}$$\n\n### 2. Eigenvalues & Clustering Meaning\nEach $2\\times 2$ block $\\begin{bmatrix}1 & -1\\\\ -1 & 1\\end{bmatrix}$ has eigenvalues $\\{0, 2\\}$, so the spectrum of $L$ is $\\{0, 0, 2, 2\\}$.\n- **Multiplicity of $\\lambda = 0$ is $2$**, which equals the **number of connected components** ($\\{1,2\\}$ and $\\{3,4\\}$).\n- The corresponding null-space eigenvectors are indicator-like vectors $[1,1,0,0]^T$ and $[0,0,1,1]^T$, separating the two components cleanly for $k$-means.\n\n**Final Answer:** $D = I_4$, $L$ is block-diagonal with eigenvalues $\\{0,0,2,2\\}$, and the multiplicity $2$ of $\\lambda=0$ directly reveals the 2 disconnected clusters.",
+      "commonMistakes": "Recall the fundamental spectral theorem: the number of zero eigenvalues of the graph Laplacian $L$ equals the number of connected components in the graph."
+    },
+    {
+      "id": "unsupervised-learning_var_4",
+      "unit": "Unit 3: Hierarchical & Density-Based Clustering (DBSCAN)",
+      "topic": "DBSCAN Point Classification",
+      "tier": "long",
+      "baseMarks": 7,
+      "difficulty": "Hard",
+      "questionText": "Given 1D points $A=1,\\ B=2,\\ C=3,\\ D=5,\\ E=6,\\ F=10$ with $\\varepsilon = 1.5$ and $\\text{MinPts} = 3$ (counting each point in its own neighborhood), find $N_\\varepsilon(p)$ for every point, classify each as Core, Border, or Noise, and list the resulting DBSCAN clusters.",
+      "solutionMarkdown": "### 1. $\\varepsilon$-Neighborhoods ($|x - y| \\le 1.5$)\n| Point | Value | $N_{1.5}(p)$ | $|N_{1.5}(p)|$ | Status ($\\text{MinPts}=3$) |\n| :---: | :---: | :--- | :---: | :--- |\n| $A$ | 1 | $\\{A(1), B(2)\\}$ | 2 | **Border** (in $N_{1.5}(B)$, $B$ is Core) |\n| $B$ | 2 | $\\{A(1), B(2), C(3)\\}$ | 3 | **Core** ($\\ge 3$) |\n| $C$ | 3 | $\\{B(2), C(3)\\}$ | 2 | **Border** (in $N_{1.5}(B)$, $B$ is Core) |\n| $D$ | 5 | $\\{D(5), E(6)\\}$ | 2 | **Noise** (neither $D$ nor $E$ is Core!) |\n| $E$ | 6 | $\\{D(5), E(6)\\}$ | 2 | **Noise** (neither $D$ nor $E$ is Core!) |\n| $F$ | 10 | $\\{F(10)\\}$ | 1 | **Noise** |\n\n### 2. Clusters Formed\n- **Cluster 1:** $\\{A, B, C\\}$ (seeded by core point $B$, absorbing border points $A$ and $C$).\n- **Noise Points:** $D, E, F$ (note $|C - D| = 2 > 1.5$, and $\\{D, E\\}$ only has size 2 < 3).\n\n**Final Answer:** $B$ is Core; $A, C$ are Border; $D, E, F$ are Noise; DBSCAN forms one cluster $\\{A, B, C\\}$.",
+      "commonMistakes": "Remember that a point with $< \\text{MinPts}$ neighbors is only a Border point if it lies within $\\varepsilon$ of a **Core** point—otherwise (like $D$ and $E$) it is Noise."
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "slug": "programming-paradigm-and-problem-solving",
+  "title": "Programming Paradigm and Problem Solving",
+  "branches": [
+    "CSE"
+  ],
+  "codes": [
+    "0707210104"
+  ],
+  "distinctPaperCount": 2,
+  "totalFileRefs": 2,
+  "observedFormats": [
+    30
+  ],
+  "defaultTargetMarks": 30,
+  "overview": "Programming Paradigm and Problem Solving follows a uniform 30-mark (60-minute) End-Sem/Backlog pattern split into Section A (5 x 1M short theory questions across CO1–CO5) and Section B (5 x 5M problem-solving and C programming tasks across CO1–CO5). Core recurring pillars across both papers include foundational problem-solving diagrams (block diagram / flowcharts), 1D/2D array programs, functions and parameter-passing/recursion, pointers and pointer arithmetic, and user-defined structures.",
+  "units": [
+    {
+      "unit": "Unit 1: Computer Fundamentals, Paradigms & Problem Solving",
+      "summary": "Covers von Neumann computer block diagram, programming paradigms (procedural, OOP, functional, logic), syntax vs. semantic errors, algorithms, and flowcharts.",
+      "keyFormulas": [
+        "\\text{Simple Interest: } \\text{SI} = \\frac{P \\times T \\times R}{100}",
+        "\\text{Von Neumann Components: Input} \\to \\text{CPU (ALU + CU + Registers)} \\leftrightarrow \\text{Memory} \\to \\text{Output}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Arrays & Strings in C",
+      "summary": "Covers 1D and 2D array declarations, contiguous memory representation and address calculation, matrix arithmetic, array min/max traversal, and null-terminated C strings.",
+      "keyFormulas": [
+        "\\text{1D Address: } \\text{Addr}(A[i]) = \\text{Base} + i \\times \\text{sizeof}(T)",
+        "\\text{2D Row-Major: } \\text{Addr}(A[i][j]) = \\text{Base} + (i \\cdot C + j) \\times \\text{sizeof}(T)",
+        "\\text{C String Termination: } \\text{char } s[N] \\text{ ends with null character } \\texttt{'\\\\0'}"
+      ]
+    },
+    {
+      "unit": "Unit 3: Functions, Recursion & Storage Classes",
+      "summary": "Covers C storage classes (`auto`, `register`, `static`, `extern`), modular function prototypes/definitions, call-by-value semantics, and recursive functions such as factorial.",
+      "keyFormulas": [
+        "\\text{Factorial Recurrence: } n! = \\begin{cases} 1, & n \\le 1 \\\\ n \\cdot (n-1)!, & n > 1 \\end{cases}"
+      ]
+    },
+    {
+      "unit": "Unit 4: Pointers & Pointer Arithmetic",
+      "summary": "Covers pointer declaration and initialization (`&` address-of, `*` dereference), pointer scaling arithmetic (`ptr + k`, `ptr++`, `p2 - p1`), and pointer-based array access.",
+      "keyFormulas": [
+        "\\text{Pointer Increment: } \\text{addr}(p + k) = \\text{addr}(p) + k \\times \\text{sizeof}(*p)",
+        "\\text{Pointer Difference: } (p_2 - p_1) = \\frac{\\text{byte\\_addr}(p_2) - \\text{byte\\_addr}(p_1)}{\\text{sizeof}(T)}"
+      ]
+    },
+    {
+      "unit": "Unit 5: Structures & Unions in C",
+      "summary": "Covers `struct` vs. `union` memory layout, arrays of structures, nested structures, and dot/arrow member access operators (`.` and `->`).",
+      "keyFormulas": [
+        "\\text{sizeof}(\\text{struct}) \\ge \\sum \\text{sizeof}(\\text{members}) + \\text{padding};\\quad \\text{sizeof}(\\text{union}) = \\max_i \\text{sizeof}(\\text{member}_i)"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "Pointers & Pointer Manipulation Programs (CO4)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Tested in 100% of papers in both Section A (1M pointer declaration/concept) and Section B (5M pointer demonstration / pointer arithmetic C program).",
+      "tier": "medium"
+    },
+    {
+      "concept": "C Structures — Definition, Arrays & Nesting (CO5)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Tested in 100% of papers across Section A (1M struct creation / struct vs union) and Section B (5M C program for array of structures / nested structures).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Arrays & Strings Programming (CO2)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Every paper pairs a 1M memory/declaration theory question (array layout or string initialization) with a 5M C array processing program (matrix addition or array min/max).",
+      "tier": "medium"
+    },
+    {
+      "concept": "Functions, Storage Classes & Parameter Passing / Recursion (CO3)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Tested in both papers for 6M total: 1M storage classes/function purpose + 5M recursive factorial or call-by-value swap demonstration.",
+      "tier": "medium"
+    },
+    {
+      "concept": "Foundations: Computer Diagrams, Paradigms & Flowcharts (CO1)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Every paper tests CO1 for 6M total (1M conceptual distinction + 5M block diagram of a computer or algorithm & flowchart).",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "programming-paradigm-and-problem-solving_c1",
+      "representativeDriveId": "1aVgkFGKtaFknF8gyauo0TlNmiYoJoaex",
+      "driveIds": [
+        "1aVgkFGKtaFknF8gyauo0TlNmiYoJoaex"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 1",
+      "examType": "End-Sem",
+      "courseTitle": "Programming Paradigm and Problem Solving",
+      "courseCode": "0707210104",
+      "examDate": "2025-12-26",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Answer all the questions.",
+          "totalMarks": 5
+        },
+        {
+          "name": "Section - B",
+          "rule": "Answer all the questions.",
+          "totalMarks": 25
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals, Paradigms & Problem Solving",
+          "topic": "Syntax vs Semantic Errors",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the difference between a syntactical error and a semantical error?",
+          "solutionMarkdown": "- **Syntactical Error (Syntax Error):** Violates the grammatical/structural rules of the programming language (e.g., missing semicolon `;`, unmatched braces `}`, misspelled keyword). Detected at **compile time**, preventing compilation.\n- **Semantical Error (Semantic Error):** Statement is grammatically valid, but violates the meaning/logic or type rules of the language/problem (e.g., assigning a string to an `int`, dividing by zero, or using `+` instead of `*` in an area formula). Detected by semantic analysis or manifests as wrong runtime output.\n\n**Final Answer:** A **syntactical error** breaks language grammar rules and fails compilation, whereas a **semantical error** is grammatically valid code whose type/logic meaning is invalid or produces incorrect results.",
+          "commonMistakes": "Give both a clear rule-based distinction (grammar vs. meaning) and one concrete C code example for each."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Arrays & Strings in C",
+          "topic": "Array Declaration & Memory",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "How do you declare an array and show its memory representation?",
+          "solutionMarkdown": "### 1. Array Declaration in C\nSyntax: `data_type array_name[size];`\nExample: `int a[5] = {10, 20, 30, 40, 50};`\n\n### 2. Contiguous Memory Representation (assuming `sizeof(int) = 4` bytes, base address `1000`)\n```text\nElement:    a[0]=10    a[1]=20    a[2]=30    a[3]=40    a[4]=50\n          +----------+----------+----------+----------+----------+\nMemory:   |   10     |   20     |   30     |   40     |   50     |\n          +----------+----------+----------+----------+----------+\nAddress:  1000       1004       1008       1012       1016\n```\nAddress of `a[i]`: $\\text{Base} + i \\times \\text{sizeof}(\\text{int})$.\n\n**Final Answer:** An array is declared as `type name[size];` (e.g., `int a[5];`) and stored in **contiguous memory blocks** indexed from `0` to `size - 1`.",
+          "commonMistakes": "Show byte addresses increasing uniformly by `sizeof(data_type)` across contiguous cells and note 0-based indexing."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functions, Recursion & Storage Classes",
+          "topic": "Storage Classes Comparison",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a storage class, and what are its types?",
+          "solutionMarkdown": "A **storage class** in C specifies a variable's **scope** (visibility), **lifetime** (duration in memory), **storage location**, and **default initial value**.\n\nThe four storage classes in C are:\n1. **`auto`**: Default for local variables; stored in stack RAM, local scope, block lifetime, garbage default.\n2. **`register`**: Suggests storing a fast-access local variable in a CPU register; local scope, block lifetime.\n3. **`static`**: Retains value across function calls (or restricts global visibility to one file); zero default, program lifetime.\n4. **`extern`**: Declares a global variable defined in another file or elsewhere; zero default, program lifetime.\n\n**Final Answer:** A storage class defines a variable's scope, lifetime, storage location, and default value; the four types in C are **`auto`**, **`register`**, **`static`**, and **`extern`**.",
+          "commonMistakes": "Name all four storage classes (`auto`, `register`, `static`, `extern`), not just `local` vs `global`."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Pointers & Pointer Arithmetic",
+          "topic": "Pointer Declaration & Initialization",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "How do you declare and initialize a pointer variable with an example?",
+          "solutionMarkdown": "- **Declaration:** `data_type *pointer_name;`\n- **Initialization:** Assign the address of a compatible variable using the address-of operator `&` (or `NULL`).\n\n**Example:**\n```c\nint x = 25;\nint *ptr = &x; // ptr stores the memory address of x; *ptr evaluates to 25\n```\n\n**Final Answer:** Declare a pointer with `type *name;` and initialize it with `&variable` (e.g., `int x = 25; int *ptr = &x;`).",
+          "commonMistakes": "Do not initialize a pointer with a raw integer value (`int *ptr = x;`) instead of an address (`&x`)."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Structures & Unions in C",
+          "topic": "Structure Syntax & Creation",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "How do you create a structure in C?",
+          "solutionMarkdown": "A **structure** is created using the `struct` keyword to group variables of potentially different data types under one name:\n\n```c\nstruct Student {\n    int rollNo;\n    char name[30];\n    float marks;\n};\n\nstruct Student s1 = {101, \"Aarav\", 91.5}; // creating and initializing a structure variable\n```\n\n**Final Answer:** Use the `struct` keyword (`struct Tag { member_declarations; };`) followed by declaring variables such as `struct Student s1;`.",
+          "commonMistakes": "Do not forget the terminating semicolon `;` after the closing brace of the `struct` definition."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals, Paradigms & Problem Solving",
+          "topic": "Block Diagram of Computer",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Explain the block diagram of a computer with a neat diagram. Describe the functions of each unit in detail.",
+          "solutionMarkdown": "### 1. Block Diagram of a Computer (Von Neumann Architecture)\n```text\n                         +-----------------------------------+\n                         |      Central Processing Unit      |\n                         |  +-----------------------------+  |\n                         |  |      Control Unit (CU)      |  |\n                         |  +-----------------------------+  |\n                         |          ^             |          |\n                         |          |             v          |\n+--------------+         |  +-----------------------------+  |         +---------------+\n|  Input Unit  | ------> |  | Arithmetic & Logic Unit ALU |  | ------> |  Output Unit  |\n+--------------+         |  +-----------------------------+  |         +---------------+\n                         |          ^             |          |\n                         +----------|-------------|----------+\n                                    |             v\n                         +-----------------------------------+\n                         |           Memory Unit             |\n                         |  Primary (RAM/ROM) <-> Secondary  |\n                         +-----------------------------------+\n   ------> Data/Instruction Flow      ....... Control Signals\n```\n\n### 2. Functions of Each Unit\n1. **Input Unit:** Accepts raw data and instructions from the user/environment (keyboard, mouse, scanner), converts them into binary machine-readable form, and supplies them to memory/CPU.\n2. **Memory Unit:** Stores programs, input data, intermediate results, and final outputs. Divided into:\n   - **Primary Memory (Main Memory — RAM/ROM):** Fast, directly addressable by CPU for active instructions and data.\n   - **Secondary Storage (SSD/HDD):** Non-volatile, high-capacity permanent storage.\n3. **Central Processing Unit (CPU — \"Brain\" of the computer):**\n   - **Arithmetic and Logic Unit (ALU):** Performs all arithmetic operations (`+`, `-`, `*`, `/`) and logical/comparison operations (`AND`, `OR`, `<`, `==`).\n   - **Control Unit (CU):** Fetches instructions from memory, decodes them, and generates timing/control signals coordinating ALU, memory, and I/O devices without processing data itself.\n   - **Registers:** Ultra-fast on-chip temporary storage (PC, IR, MAR, MDR, Accumulator).\n4. **Output Unit:** Converts binary processed results from the computer into human-readable form (monitor, printer, speakers).\n\n**Final Answer:** A computer comprises five functional blocks—Input Unit, Memory Unit (Primary + Secondary), ALU, Control Unit (forming the CPU), and Output Unit—working together in the fetch-decode-execute cycle.",
+          "commonMistakes": "Include both the Control Unit and ALU inside the CPU block and clearly show bidirectional interaction between CPU and Memory Unit."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Arrays & Strings in C",
+          "topic": "Matrix Addition in C",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a C program to demonstrate addition of 2 matrices along with valid input and output?",
+          "solutionMarkdown": "### C Program for Addition of Two Matrices\n```c\n#include <stdio.h>\n\nint main(void) {\n    int rows, cols;\n    int A[10][10], B[10][10], Sum[10][10];\n\n    printf(\"Enter number of rows and columns: \");\n    scanf(\"%d %d\", &rows, &cols);\n\n    printf(\"Enter elements of Matrix A (%dx%d):\\n\", rows, cols);\n    for (int i = 0; i < rows; i++) {\n        for (int j = 0; j < cols; j++) {\n            scanf(\"%d\", &A[i][j]);\n        }\n    }\n\n    printf(\"Enter elements of Matrix B (%dx%d):\\n\", rows, cols);\n    for (int i = 0; i < rows; i++) {\n        for (int j = 0; j < cols; j++) {\n            scanf(\"%d\", &B[i][j]);\n        }\n    }\n\n    // Matrix addition: Sum[i][j] = A[i][j] + B[i][j]\n    for (int i = 0; i < rows; i++) {\n        for (int j = 0; j < cols; j++) {\n            Sum[i][j] = A[i][j] + B[i][j];\n        }\n    }\n\n    printf(\"Resultant Sum Matrix:\\n\");\n    for (int i = 0; i < rows; i++) {\n        for (int j = 0; j < cols; j++) {\n            printf(\"%d\\t\", Sum[i][j]);\n        }\n        printf(\"\\n\");\n    }\n\n    return 0;\n}\n```\n\n### Sample Valid Input and Output\n```text\nEnter number of rows and columns: 2 3\nEnter elements of Matrix A (2x3):\n1 2 3\n4 5 6\nEnter elements of Matrix B (2x3):\n6 5 4\n3 2 1\nResultant Sum Matrix:\n7   7   7\n7   7   7\n```\n\n**Final Answer:** Two matrices of identical dimensions $r \\times c$ are added element-wise using nested loops via `Sum[i][j] = A[i][j] + B[i][j]`.",
+          "commonMistakes": "Remember that matrix addition requires identical dimensions `(rows, cols)` for both matrices, and print a newline `\\n` after each row when displaying the result."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functions, Recursion & Storage Classes",
+          "topic": "Recursive Factorial in C",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a C program to find the factorial of a number using recursion. Consider the input number as 5 and show the corresponding output.",
+          "solutionMarkdown": "### C Program for Recursive Factorial\n```c\n#include <stdio.h>\n\nlong long factorial(int n) {\n    if (n <= 1)          // Base case: 0! = 1, 1! = 1\n        return 1;\n    return n * factorial(n - 1); // Recursive step\n}\n\nint main(void) {\n    int num = 5;\n    printf(\"Enter a non-negative integer: %d\\n\", num);\n    printf(\"Factorial of %d = %lld\\n\", num, factorial(num));\n    return 0;\n}\n```\n\n### Recursive Call Trace for Input $n = 5$\n1. `factorial(5)` $\\to 5 \\times \\text{factorial}(4)$\n2. `factorial(4)` $\\to 4 \\times \\text{factorial}(3)$\n3. `factorial(3)` $\\to 3 \\times \\text{factorial}(2)$\n4. `factorial(2)` $\\to 2 \\times \\text{factorial}(1)$\n5. `factorial(1)` returns `1` (base case)\n- Unwinding: $2 \\times 1 = 2 \\to 3 \\times 2 = 6 \\to 4 \\times 6 = 24 \\to 5 \\times 24 = 120$.\n\n### Corresponding Output\n```text\nEnter a non-negative integer: 5\nFactorial of 5 = 120\n```\n\n**Final Answer:** Using base case `n <= 1` returning `1` and recursive step `n * factorial(n - 1)`, the program outputs `Factorial of 5 = 120`.",
+          "commonMistakes": "Never omit the base case `if (n <= 1) return 1;`—without it, recursion continues infinitely until stack overflow."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Pointers & Pointer Arithmetic",
+          "topic": "Pointer Concepts & C Demo",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is a pointer and write c program to demonstrate pointers?",
+          "solutionMarkdown": "### 1. What is a Pointer?\nA **pointer** is a derived variable that stores the **memory address** of another variable (rather than a direct data value).\n- `&` (Address-of operator) retrieves the memory address of a variable.\n- `*` (Indirection / Dereference operator) accesses or modifies the value stored at the address held by the pointer.\n\n### 2. C Program Demonstrating Pointers\n```c\n#include <stdio.h>\n\nint main(void) {\n    int num = 42;\n    int *ptr = &num; // ptr holds address of num\n\n    printf(\"Value of num           : %d\\n\", num);\n    printf(\"Address of num (&num)  : %p\\n\", (void *)&num);\n    printf(\"Pointer ptr stores     : %p\\n\", (void *)ptr);\n    printf(\"Value via *ptr         : %d\\n\", *ptr);\n\n    // Modifying num indirectly through pointer\n    *ptr = 99;\n    printf(\"Updated num via *ptr   : %d\\n\", num);\n\n    return 0;\n}\n```\n\n### Sample Output\n```text\nValue of num           : 42\nAddress of num (&num)  : 0x7ffee4b2c8ac\nPointer ptr stores     : 0x7ffee4b2c8ac\nValue via *ptr         : 42\nUpdated num via *ptr   : 99\n```\n\n**Final Answer:** A pointer holds a variable's memory address using `&` and reads/updates the pointed value via dereferencing `*ptr` (changing `*ptr = 99` updates `num` to `99`).",
+          "commonMistakes": "Use `%p` cast to `(void *)` when printing pointer addresses in `printf`, and never dereference an uninitialized pointer."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Structures & Unions in C",
+          "topic": "Array of Structures in C",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a C program to demonstrate array of structures",
+          "solutionMarkdown": "### C Program Demonstrating Array of Structures\n```c\n#include <stdio.h>\n\nstruct Student {\n    int rollNo;\n    char name[30];\n    float cgpa;\n};\n\nint main(void) {\n    struct Student students[3];\n\n    for (int i = 0; i < 3; i++) {\n        printf(\"Enter Roll No, Name, CGPA for Student %d: \", i + 1);\n        scanf(\"%d %s %f\", &students[i].rollNo, students[i].name, &students[i].cgpa);\n    }\n\n    printf(\"\\n--- Student Directory ---\\n\");\n    for (int i = 0; i < 3; i++) {\n        printf(\"Roll: %d | Name: %-10s | CGPA: %.2f\\n\",\n               students[i].rollNo, students[i].name, students[i].cgpa);\n    }\n\n    return 0;\n}\n```\n\n### Sample Input & Output\n```text\nEnter Roll No, Name, CGPA for Student 1: 101 Priya 8.95\nEnter Roll No, Name, CGPA for Student 2: 102 Arjun 9.20\nEnter Roll No, Name, CGPA for Student 3: 103 Neha 8.60\n\n--- Student Directory ---\nRoll: 101 | Name: Priya      | CGPA: 8.95\nRoll: 102 | Name: Arjun      | CGPA: 9.20\nRoll: 103 | Name: Neha       | CGPA: 8.60\n```\n\n**Final Answer:** An array of structures `struct Student students[3];` stores multiple heterogeneous student records contiguously, accessed as `students[i].member`.",
+          "commonMistakes": "Remember to index the array (`students[i].rollNo`) before the dot operator `.`, not `students.rollNo[i]`."
+        }
+      ]
+    },
+    {
+      "clusterId": "programming-paradigm-and-problem-solving_c2",
+      "representativeDriveId": "1JQnlSTgnVA3xfEt1d6KetX7ElvhdFp7J",
+      "driveIds": [
+        "1JQnlSTgnVA3xfEt1d6KetX7ElvhdFp7J"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 1",
+      "examType": "Backlog",
+      "courseTitle": "Programming Paradigm and Problem Solving",
+      "courseCode": "0707210104",
+      "examDate": "2026-06-11",
+      "maximumMarks": 30,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Section - A",
+          "rule": "Answer all questions.",
+          "totalMarks": 5
+        },
+        {
+          "name": "Section - B",
+          "rule": "Answer all questions.",
+          "totalMarks": 25
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals, Paradigms & Problem Solving",
+          "topic": "Programming Paradigms",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are programming paradigms, and what are the different types of programming paradigms?",
+          "solutionMarkdown": "A **programming paradigm** is a fundamental style, model, or methodology of structuring and organizing computer programs based on how computation and state are expressed.\n\nMajor types of programming paradigms:\n1. **Imperative / Procedural Paradigm:** Describes *how* to solve a problem step-by-step using statements, loops, and functions (e.g., C, Pascal).\n2. **Object-Oriented Paradigm (OOP):** Organizes software into objects bundling data and methods with encapsulation, inheritance, and polymorphism (e.g., C++, Java).\n3. **Functional Paradigm:** Treats computation as evaluation of pure mathematical functions without mutable state (e.g., Haskell, Lisp).\n4. **Logic / Declarative Paradigm:** Expresses *what* relationships hold via facts and rules rather than control flow (e.g., Prolog, SQL).\n\n**Final Answer:** Programming paradigms are foundational styles of building programs; the main types are **Procedural/Imperative**, **Object-Oriented**, **Functional**, and **Logic/Declarative**.",
+          "commonMistakes": "Distinguish *Imperative/Procedural* (step-by-step state mutation, like C) from *Object-Oriented*, *Functional*, and *Declarative/Logic* paradigms."
+        },
+        {
+          "qNo": "2",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Arrays & Strings in C",
+          "topic": "Strings Declaration & Initialization",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a string in C, and how do you declare and initialize a string?",
+          "solutionMarkdown": "In C, a **string** is a one-dimensional character array terminated by a special **null character `'\\0'`** (ASCII 0), which marks the end of the string.\n\n**Declaration and Initialization Methods:**\n```c\nchar str1[] = \"Hello\";                      // Compiler appends '\\0' automatically (size 6)\nchar str2[10] = {'H','e','l','l','o','\\0'}; // Explicit character list with null terminator\n```\n\n**Final Answer:** A C string is a `char` array terminated by `'\\0'`, declared and initialized via string literal (`char s[] = \"Hello\";`) or null-terminated character list.",
+          "commonMistakes": "Remember to reserve 1 extra byte for the null terminator `'\\0'` (e.g., `\"Hello\"` requires at least `char s[6]`, not `char s[5]`)."
+        },
+        {
+          "qNo": "3",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functions, Recursion & Storage Classes",
+          "topic": "Functions & Modularity in C",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "Why are functions used in C, and what is a function?",
+          "solutionMarkdown": "- **What is a Function:** A **function** is a self-contained, named block of reusable code designed to perform a specific task (`return_type name(params) { ... }`).\n- **Why Functions are Used:**\n  1. **Code Reusability:** Write once and invoke multiple times without duplicating code.\n  2. **Modularity & Maintainability:** Breaks large problems into smaller, independently testable units (divide-and-conquer).\n  3. **Abstraction & Readability:** Hides implementation details behind clean interfaces (`main()` becomes concise).\n\n**Final Answer:** A function is a named, reusable code block performing a specific task; functions improve modularity, code reuse, readability, and debugging.",
+          "commonMistakes": "Answer both halves of the question: define *what* a function is AND explain *why* functions are used."
+        },
+        {
+          "qNo": "4",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Pointers & Pointer Arithmetic",
+          "topic": "Pointer Concept in C",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is pointer concept in C?",
+          "solutionMarkdown": "A **pointer** in C is a variable whose value is the **memory address** of another variable or memory location.\n- Declared as `type *ptr;`\n- Uses `&` (address-of) to obtain an address (e.g., `ptr = &a;`) and `*` (dereference) to read or modify the value at that address (`*ptr = 10;`).\n- Enables call-by-reference, dynamic memory allocation (`malloc`/`free`), efficient array/string traversal, and linked data structures.\n\n**Final Answer:** A pointer is a variable storing another variable's memory address (using `&` and `*`), enabling indirect memory access, call-by-reference, and dynamic memory management.",
+          "commonMistakes": "State clearly that a pointer stores a *memory address* rather than the data value itself."
+        },
+        {
+          "qNo": "5",
+          "part": "Section - A",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Structures & Unions in C",
+          "topic": "Structure vs Union",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is the difference between a structure and a union in C?",
+          "solutionMarkdown": "| Feature | Structure (`struct`) | Union (`union`) |\n| :--- | :--- | :--- |\n| **Memory Allocation** | Each member gets its own separate memory space | All members **share** a single common memory space |\n| **Total Size** | Sum of member sizes (+ padding) | Size of the **largest** member (+ alignment) |\n| **Active Members** | All members can store independent values simultaneously | Only one member can be validly stored at a time |\n\n**Final Answer:** A `struct` allocates independent memory for every member (all usable simultaneously), whereas a `union` shares one memory block of size equal to its largest member (one active member at a time).",
+          "commonMistakes": "Contrast both memory sharing and simultaneous member usability cleanly."
+        },
+        {
+          "qNo": "6",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: Computer Fundamentals, Paradigms & Problem Solving",
+          "topic": "Algorithm & Flowchart",
+          "tier": "medium",
+          "hasDiagram": true,
+          "questionText": "Explain the algorithm and draw a flowchart to find the Simple Interest (S.I) for given principal, time, and rate.",
+          "solutionMarkdown": "### 1. Formula\n$$\\text{SI} = \\frac{P \\times T \\times R}{100}$$\nwhere $P$ = Principal amount, $T$ = Time (years), and $R$ = Annual interest rate (%).\n\n### 2. Algorithm (`SimpleInterest`)\n1. **Start**\n2. Declare variables `P`, `T`, `R`, and `SI`.\n3. **Input** values for `P`, `T`, and `R`.\n4. (Optional validation) Ensure $P \\ge 0$, $T \\ge 0$, $R \\ge 0$.\n5. **Compute** $\\text{SI} = (P \\times T \\times R) / 100$.\n6. **Display** `SI`.\n7. **Stop**\n\n### 3. Flowchart\n```text\n           (   Start   )\n                 |\n                 v\n        / Input P, T, R /\n                 |\n                 v\n   +---------------------------+\n   |  SI = (P * T * R) / 100   |\n   +---------------------------+\n                 |\n                 v\n         /  Display SI  /\n                 |\n                 v\n           (   Stop    )\n```\n\n*(Flowchart symbol convention: Oval = Start/Stop, Parallelogram = Input/Output, Rectangle = Processing/Calculation.)*\n\n**Final Answer:** The algorithm reads $P, T, R$, evaluates $\\text{SI} = \\frac{P \\times T \\times R}{100}$, and displays `SI`, following Start (oval) $\\to$ Input (parallelogram) $\\to$ Process (rectangle) $\\to$ Output (parallelogram) $\\to$ Stop (oval).",
+          "commonMistakes": "Use standard flowchart shapes (parallelogram for Input/Output, rectangle for computation, oval for Start/Stop) and divide by `100` (or `100.0` in C to avoid integer truncation)."
+        },
+        {
+          "qNo": "7",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Arrays & Strings in C",
+          "topic": "Min & Max in Array",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a C program to find the minimum and maximum values in a given array.",
+          "solutionMarkdown": "### C Program to Find Minimum and Maximum in an Array\n```c\n#include <stdio.h>\n\nint main(void) {\n    int n, arr[100];\n\n    printf(\"Enter number of elements: \");\n    scanf(\"%d\", &n);\n\n    if (n <= 0) {\n        printf(\"Array cannot be empty.\\n\");\n        return 1;\n    }\n\n    printf(\"Enter %d elements: \", n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &arr[i]);\n    }\n\n    int min = arr[0];\n    int max = arr[0];\n\n    for (int i = 1; i < n; i++) {\n        if (arr[i] < min)\n            min = arr[i];\n        if (arr[i] > max)\n            max = arr[i];\n    }\n\n    printf(\"Minimum value = %d\\n\", min);\n    printf(\"Maximum value = %d\\n\", max);\n    return 0;\n}\n```\n\n### Sample Input & Output\n```text\nEnter number of elements: 6\nEnter 6 elements: 24 7 91 -3 45 18\nMinimum value = -3\nMaximum value = 91\n```\n\n**Final Answer:** Initialize both `min` and `max` to `arr[0]` and traverse indices `1` to `n-1` in $O(n)$ time, updating whenever `arr[i] < min` or `arr[i] > max`.",
+          "commonMistakes": "Do NOT initialize `min = 0` or `max = 0`—if all array elements are negative or all are positive `> 0`, initializing to `0` produces wrong results; always initialize both to `arr[0]`."
+        },
+        {
+          "qNo": "8",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Functions, Recursion & Storage Classes",
+          "topic": "Call by Value & Swap Program",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "What is call by value in C? Demonstrate it with a C program to swap two numbers.",
+          "solutionMarkdown": "### 1. Call by Value in C\nIn **call by value**, the **values of actual arguments** from the caller are **copied** into the function's formal parameters. Because the formal parameters occupy separate memory locations on the stack, any modifications made inside the called function affect only the local copies and do **not** alter the original variables in `main()`.\n\n### 2. C Program Demonstrating Call by Value (`swap`)\n```c\n#include <stdio.h>\n\nvoid swap(int x, int y) {\n    int temp = x;\n    x = y;\n    y = temp;\n    printf(\"Inside swap() [local copies] : x = %d, y = %d\\n\", x, y);\n}\n\nint main(void) {\n    int a = 10, b = 20;\n\n    printf(\"Before swap() in main()      : a = %d, b = %d\\n\", a, b);\n    swap(a, b);\n    printf(\"After swap() in main()       : a = %d, b = %d\\n\", a, b);\n\n    return 0;\n}\n```\n\n### 3. Output & Explanation\n```text\nBefore swap() in main()      : a = 10, b = 20\nInside swap() [local copies] : x = 20, y = 10\nAfter swap() in main()       : a = 10, b = 20\n```\nNotice that `x` and `y` swapped inside `swap()`, yet `a` and `b` in `main()` remained `10` and `20`, directly proving call-by-value behavior. *(To swap `a` and `b` permanently in `main()`, call-by-reference using pointers `&a, &b` is required.)*\n\n**Final Answer:** Call by value passes copies of actual arguments into formal parameters; thus swapping `x` and `y` inside `swap(a, b)` leaves `a = 10, b = 20` unchanged in `main()`.",
+          "commonMistakes": "Explicitly print `a` and `b` in `main()` after calling `swap(a, b)` to show they remain unchanged—that is the essential demonstration of call by value."
+        },
+        {
+          "qNo": "9",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Pointers & Pointer Arithmetic",
+          "topic": "Pointer Arithmetic in C",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a C program to demonstrate pointer arithmetic.",
+          "solutionMarkdown": "### Pointer Arithmetic Rules\nAdding or subtracting an integer $k$ to a pointer `p` of type `T*` shifts the address by $k \\times \\text{sizeof}(T)$ bytes (`p++`, `p--`, `p + k`), and subtracting two pointers (`p2 - p1`) within the same array gives the number of elements between them.\n\n### C Program Demonstrating Pointer Arithmetic\n```c\n#include <stdio.h>\n\nint main(void) {\n    int arr[] = {10, 20, 30, 40, 50};\n    int *p = arr;       // points to arr[0]\n    int *q = &arr[4];   // points to arr[4]\n\n    printf(\"sizeof(int) = %zu bytes\\n\", sizeof(int));\n    printf(\"Initial *p = %d at %p\\n\", *p, (void *)p);\n\n    p++; // increment: moves forward by sizeof(int) bytes to arr[1]\n    printf(\"After p++  : *p = %d at %p\\n\", *p, (void *)p);\n\n    p = p + 2; // addition: moves forward 2 ints to arr[3]\n    printf(\"After p + 2: *p = %d at %p\\n\", *p, (void *)p);\n\n    p--; // decrement: moves back 1 int to arr[2]\n    printf(\"After p--  : *p = %d at %p\\n\", *p, (void *)p);\n\n    printf(\"Element distance (q - p) = %td elements\\n\", q - p);\n    return 0;\n}\n```\n\n### Sample Output (4-byte `int`)\n```text\nsizeof(int) = 4 bytes\nInitial *p = 10 at 0x1000\nAfter p++  : *p = 20 at 0x1004\nAfter p + 2: *p = 40 at 0x100c\nAfter p--  : *p = 30 at 0x1008\nElement distance (q - p) = 2 elements\n```\n\n**Final Answer:** Pointer arithmetic (`p++`, `p--`, `p + k`, `q - p`) scales automatically by `sizeof(int)` bytes, stepping cleanly between array elements.",
+          "commonMistakes": "Remember `p++` advances by `sizeof(*p)` bytes (4 bytes for `int`), not 1 byte, and `q - p` returns the count of *elements*, not raw byte difference."
+        },
+        {
+          "qNo": "10",
+          "part": "Section - B",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: Structures & Unions in C",
+          "topic": "Nested Structure in C",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Write a C program to demonstrate nested structure.",
+          "solutionMarkdown": "### C Program Demonstrating Nested Structure\nA **nested structure** occurs when one structure variable is declared as a member inside another structure. Members are accessed using chained dot operators (e.g., `s.dob.year`).\n\n```c\n#include <stdio.h>\n\nstruct Date {\n    int day;\n    int month;\n    int year;\n};\n\nstruct Student {\n    int rollNo;\n    char name[30];\n    struct Date dob; // Nested structure member\n};\n\nint main(void) {\n    struct Student s1;\n\n    printf(\"Enter Roll No and Name: \");\n    scanf(\"%d %s\", &s1.rollNo, s1.name);\n\n    printf(\"Enter Date of Birth (dd mm yyyy): \");\n    scanf(\"%d %d %d\", &s1.dob.day, &s1.dob.month, &s1.dob.year);\n\n    printf(\"\\n--- Student Details ---\\n\");\n    printf(\"Roll No : %d\\n\", s1.rollNo);\n    printf(\"Name    : %s\\n\", s1.name);\n    printf(\"DOB     : %02d-%02d-%04d\\n\", s1.dob.day, s1.dob.month, s1.dob.year);\n\n    return 0;\n}\n```\n\n### Sample Input & Output\n```text\nEnter Roll No and Name: 105 Kavya\nEnter Date of Birth (dd mm yyyy): 14 08 2006\n\n--- Student Details ---\nRoll No : 105\nName    : Kavya\nDOB     : 14-08-2006\n```\n\n**Final Answer:** Embedding `struct Date dob;` inside `struct Student` demonstrates nested structures accessed via chained dot notation `s1.dob.day`.",
+          "commonMistakes": "Define the inner `struct Date` before the outer `struct Student`, and chain member access cleanly from outer to inner (`s1.dob.day`)."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "ppps_var_1",
+      "unit": "Unit 3: Functions, Recursion & Storage Classes",
+      "topic": "Storage Classes Comparison",
+      "tier": "short",
+      "baseMarks": 2,
+      "difficulty": "Easy",
+      "questionText": "Compare the four storage classes in C (`auto`, `register`, `static`, and `extern`) with respect to storage location, default initial value, scope, and lifetime.",
+      "solutionMarkdown": "| Storage Class | Storage Location | Default Initial Value | Scope | Lifetime |\n| :--- | :--- | :--- | :--- | :--- |\n| **`auto`** | Stack (RAM) | Garbage (indeterminate) | Local to enclosing block | Until control exits the block |\n| **`register`** | CPU Register (or RAM fallback) | Garbage (indeterminate) | Local to enclosing block | Until control exits the block |\n| **`static`** | Data / BSS segment (RAM) | `0` (zero) | Local to block (if local) or translation unit (if global) | Entire program execution |\n| **`extern`** | Data / BSS segment (RAM) | `0` (zero) | Global across linked source files | Entire program execution |\n\n**Final Answer:** `auto` and `register` have local block lifetime and garbage default values (stored on stack vs. CPU register), whereas `static` and `extern` persist for the entire program lifetime and default to zero.",
+      "commonMistakes": "Remember that `static` local variables retain their values across function calls and default to `0`, unlike `auto` variables; also `&` (address-of) cannot be applied to `register` variables."
+    },
+    {
+      "id": "ppps_var_2",
+      "unit": "Unit 5: Structures & Unions in C",
+      "topic": "Structure vs Union",
+      "tier": "short",
+      "baseMarks": 2,
+      "difficulty": "Easy",
+      "questionText": "Differentiate between a `struct` and a `union` in C, and compute the memory size of each when holding an `int` (4 bytes), a `float` (4 bytes), and a `char[10]` (10 bytes).",
+      "solutionMarkdown": "### 1. Structure vs. Union\n\n| Feature | `struct` | `union` |\n| :--- | :--- | :--- |\n| **Memory Allocation** | Separate memory allocated for **every** member | Single shared memory block shared by **all** members |\n| **Simultaneous Access** | All members hold distinct values simultaneously | Only **one** member can safely hold a value at a time |\n| **Size** | $\\ge$ Sum of sizes of all members (plus alignment padding) | $\\ge$ Size of the **largest** member (aligned) |\n\n### 2. Memory Size Calculation (assuming 4-byte alignment)\n- **`struct`:** `4 (int) + 4 (float) + 10 (char[10]) = 18 bytes`, padded up to the nearest 4-byte multiple $\\implies \\mathbf{20\\text{ bytes}}$.\n- **`union`:** $\\max(4, 4, 10) = 10\\text{ bytes}$, padded to 4-byte alignment $\\implies \\mathbf{12\\text{ bytes}}$ (or minimum `10` unpadded).\n\n**Final Answer:** A `struct` allocates independent memory for each member ($\\approx 20\\text{ bytes}$ aligned), whereas a `union` shares one block sized to the largest member ($\\approx 12\\text{ bytes}$ aligned).",
+      "commonMistakes": "Account for compiler struct/union alignment padding when computing exact `sizeof`, and emphasize that writing to one union member overwrites the others."
+    },
+    {
+      "id": "ppps_var_3",
+      "unit": "Unit 1: Computer Fundamentals, Paradigms & Problem Solving",
+      "topic": "Algorithm & Flowchart",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Easy",
+      "questionText": "Write an algorithm and draw a neat flowchart to check whether a given positive integer $N$ is a prime number.",
+      "solutionMarkdown": "### 1. Algorithm (`CheckPrime(N)`)\n1. **Start**\n2. Read integer $N$.\n3. If $N \\le 1$, print `\"Not Prime\"` and go to Step 8.\n4. Set `isPrime = 1`, `i = 2`.\n5. While $i \\times i \\le N$:\n   - If $N \\bmod i == 0$, set `isPrime = 0` and break out of the loop.\n   - Increment `i = i + 1`.\n6. If `isPrime == 1`, print `\"Prime\"`.\n7. Else, print `\"Not Prime\"`.\n8. **Stop**\n\n### 2. Flowchart\n```text\n          ( Start )\n              |\n              v\n         / Read N /\n              |\n              v\n        <  N <= 1 ? > ---- Yes ---> [ Print \"Not Prime\" ] ---+\n              | No                                           |\n              v                                              |\n     [ isPrime = 1, i = 2 ]                                  |\n              |                                              |\n              v                                              |\n     <   i * i <= N ?   > ---- No ----+                      |\n              | Yes                   |                      |\n              v                       v                      |\n      < N % i == 0 ? > -- Yes --> [ isPrime = 0 ]            |\n              | No                    |                      |\n              v                       |                      |\n        [ i = i + 1 ]                 |                      |\n              |                       |                      |\n              +--(loop back)          v                      |\n                              < isPrime == 1 ? >             |\n                                /            \\               |\n                             Yes              No             |\n                              v                v             |\n                       [Print \"Prime\"]  [Print \"Not Prime\"]  |\n                              |                |             |\n                              +-------+--------+-------------+\n                                      |\n                                      v\n                                  ( Stop )\n```\n\n**Final Answer:** Testing divisors $i$ from $2$ up to $\\lfloor\\sqrt{N}\\rfloor$ determines primality in $O(\\sqrt{N})$ steps, with $N \\le 1$ handled separately as non-prime.",
+      "commonMistakes": "Do not treat `N = 1` as prime—explicitly include the `N <= 1` base-case decision before starting the divisor loop at `i = 2`."
+    },
+    {
+      "id": "ppps_var_4",
+      "unit": "Unit 2: Arrays & Strings in C",
+      "topic": "Matrix Multiplication in C",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Write a complete C program to multiply two compatible matrices $A$ ($r_1 \\times c_1$) and $B$ ($r_2 \\times c_2$) and display the resultant matrix along with sample input and output.",
+      "solutionMarkdown": "### C Program for Matrix Multiplication\n```c\n#include <stdio.h>\n\nint main(void) {\n    int r1, c1, r2, c2;\n    int A[10][10], B[10][10], C[10][10];\n\n    printf(\"Enter rows and cols of Matrix A: \");\n    scanf(\"%d %d\", &r1, &c1);\n    printf(\"Enter rows and cols of Matrix B: \");\n    scanf(\"%d %d\", &r2, &c2);\n\n    if (c1 != r2) {\n        printf(\"Matrix multiplication not possible (c1 != r2).\\n\");\n        return 1;\n    }\n\n    printf(\"Enter elements of Matrix A:\\n\");\n    for (int i = 0; i < r1; i++)\n        for (int j = 0; j < c1; j++)\n            scanf(\"%d\", &A[i][j]);\n\n    printf(\"Enter elements of Matrix B:\\n\");\n    for (int i = 0; i < r2; i++)\n        for (int j = 0; j < c2; j++)\n            scanf(\"%d\", &B[i][j]);\n\n    for (int i = 0; i < r1; i++) {\n        for (int j = 0; j < c2; j++) {\n            C[i][j] = 0;\n            for (int k = 0; k < c1; k++)\n                C[i][j] += A[i][k] * B[k][j];\n        }\n    }\n\n    printf(\"Resultant Matrix C (%d x %d):\\n\", r1, c2);\n    for (int i = 0; i < r1; i++) {\n        for (int j = 0; j < c2; j++)\n            printf(\"%d \", C[i][j]);\n        printf(\"\\n\");\n    }\n    return 0;\n}\n```\n\n### Sample Input & Output\n```text\nEnter rows and cols of Matrix A: 2 2\nEnter rows and cols of Matrix B: 2 2\nEnter elements of Matrix A:\n1 2\n3 4\nEnter elements of Matrix B:\n5 6\n7 8\nResultant Matrix C (2 x 2):\n19 22\n43 50\n```\n\n**Final Answer:** Matrix multiplication verifies $c_1 == r_2$ and computes $C[i][j] = \\sum_{k=0}^{c_1-1} A[i][k]\\,B[k][j]$ via three nested loops.",
+      "commonMistakes": "Always check compatibility (`c1 == r2`) before reading/multiplying matrices and reset `C[i][j] = 0` inside the `(i, j)` loop before accumulating over `k`."
+    },
+    {
+      "id": "ppps_var_5",
+      "unit": "Unit 4: Pointers & Pointer Arithmetic",
+      "topic": "Call by Reference & Pointer Arithmetic",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Explain the difference between Call by Value and Call by Reference in C, and write a C program using pointers to swap two numbers and sum array elements via pointer arithmetic.",
+      "solutionMarkdown": "### 1. Call by Value vs. Call by Reference\n- **Call by Value:** Copies of actual arguments are passed into formal parameters; changes inside the function do **not** affect the caller's variables.\n- **Call by Reference (via Pointers):** Memory addresses (`&x`, `&y`) are passed to pointer parameters (`int *p`, `int *q`), allowing direct modification of the caller's variables via dereferencing (`*p`).\n\n### 2. C Program\n```c\n#include <stdio.h>\n\nvoid swapByRef(int *a, int *b) {\n    int temp = *a;\n    *a = *b;\n    *b = temp;\n}\n\nint sumUsingPointer(int *ptr, int n) {\n    int total = 0;\n    for (int i = 0; i < n; i++) {\n        total += *(ptr + i); // pointer arithmetic: advances by i * sizeof(int)\n    }\n    return total;\n}\n\nint main(void) {\n    int x = 15, y = 40;\n    printf(\"Before swap: x = %d, y = %d\\n\", x, y);\n    swapByRef(&x, &y);\n    printf(\"After swap:  x = %d, y = %d\\n\", x, y);\n\n    int arr[] = {10, 20, 30, 40};\n    printf(\"Array sum = %d\\n\", sumUsingPointer(arr, 4));\n    return 0;\n}\n```\n\n### Sample Output\n```text\nBefore swap: x = 15, y = 40\nAfter swap:  x = 40, y = 15\nArray sum = 100\n```\n\n**Final Answer:** Call by reference passes variable addresses so `*a` and `*b` mutate the original values in `main()`, while `*(ptr + i)` accesses successive array elements by scaling `i` by `sizeof(int)`.",
+      "commonMistakes": "When swapping pointers' targets, assign `temp = *a; *a = *b; *b = temp;` (dereferencing), rather than swapping the local pointer variables `a` and `b` themselves."
+    },
+    {
+      "id": "ppps_var_6",
+      "unit": "Unit 5: Structures & Unions in C",
+      "topic": "Nested & Array of Structures",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Design a C program using an array of nested structures to store `n` employees (`empId`, `name`, nested `Date` of joining `{day, month, year}`, and `salary`), and compute and display the employee with the highest salary along with all employee records.",
+      "solutionMarkdown": "### Complete C Program\n```c\n#include <stdio.h>\n\nstruct Date {\n    int day;\n    int month;\n    int year;\n};\n\nstruct Employee {\n    int empId;\n    char name[50];\n    struct Date doj; // nested structure\n    float salary;\n};\n\nint main(void) {\n    int n, maxIdx = 0;\n    struct Employee emp[20];\n\n    printf(\"Enter number of employees: \");\n    scanf(\"%d\", &n);\n\n    for (int i = 0; i < n; i++) {\n        printf(\"Enter ID, Name, DOJ (dd mm yyyy), Salary for employee %d:\\n\", i + 1);\n        scanf(\"%d %s %d %d %d %f\",\n              &emp[i].empId, emp[i].name,\n              &emp[i].doj.day, &emp[i].doj.month, &emp[i].doj.year,\n              &emp[i].salary);\n        if (emp[i].salary > emp[maxIdx].salary) {\n            maxIdx = i;\n        }\n    }\n\n    printf(\"\\n--- Employee Records ---\\n\");\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\\t%-10s\\t%02d-%02d-%04d\\t%.2f\\n\",\n               emp[i].empId, emp[i].name,\n               emp[i].doj.day, emp[i].doj.month, emp[i].doj.year,\n               emp[i].salary);\n    }\n\n    printf(\"\\nHighest Paid: %s (ID %d), Salary: %.2f\\n\",\n           emp[maxIdx].name, emp[maxIdx].empId, emp[maxIdx].salary);\n    return 0;\n}\n```\n\n### Sample Run\n```text\nEnter number of employees: 2\nEnter ID, Name, DOJ (dd mm yyyy), Salary for employee 1:\n101 Ananya 12 07 2024 65000\nEnter ID, Name, DOJ (dd mm yyyy), Salary for employee 2:\n102 Rohan 03 01 2023 82000\n\n--- Employee Records ---\n101     Ananya          12-07-2024      65000.00\n102     Rohan           03-01-2023      82000.00\n\nHighest Paid: Rohan (ID 102), Salary: 82000.00\n```\n\n**Final Answer:** Defining `struct Date` before embedding `struct Date doj;` inside `struct Employee emp[20]` allows chained dot access `emp[i].doj.day` while tracking the highest-salary index `maxIdx`.",
+      "commonMistakes": "Declare the inner structure (`struct Date`) *before* using it by value inside `struct Employee`, and do not put `&` before `emp[i].name` in `scanf` since the array name already decays to a `char*`."
+    }
+  ]
+}

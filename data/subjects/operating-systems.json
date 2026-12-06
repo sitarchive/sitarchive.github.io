@@ -1,0 +1,457 @@
+{
+  "slug": "operating-systems",
+  "title": "Operating Systems",
+  "branches": [
+    "CSE",
+    "CST"
+  ],
+  "codes": [
+    "0707210405",
+    "0707240405"
+  ],
+  "distinctPaperCount": 2,
+  "totalFileRefs": 3,
+  "observedFormats": [
+    20,
+    45
+  ],
+  "defaultTargetMarks": 45,
+  "overview": "Operating Systems across the End-Sem (45M) and Mid-Term (20M) tests covers OS types and objectives, process state models and CPU scheduling (Preemptive SRTF and Non-Preemptive SJF), deadlock conditions and Banker's safety algorithm, demand paging with page replacement (FIFO, LRU, Optimal), and file access/directory structures. Process state diagrams, SJF CPU scheduling tables, and Banker's Algorithm safety checks appear in 100% of papers and carry the dominant numerical problem weightage.",
+  "units": [
+    {
+      "unit": "Unit 1: OS Objectives & System Types",
+      "summary": "Covers core goals of an operating system (convenience, efficiency, evolution) and classifications including Batch, Multiprogramming, Time-Sharing, Distributed, and Hard/Soft Real-Time systems.",
+      "keyFormulas": [
+        "\\text{OS Primary Goals: Convenience (User Interface) + Efficiency (Resource Utilization) + Ability to Evolve}"
+      ]
+    },
+    {
+      "unit": "Unit 2: Process Management & CPU Scheduling",
+      "summary": "Covers the 5-state process lifecycle (New, Ready, Running, Waiting, Terminated), Long/Medium/Short-term schedulers, and Gantt-chart scheduling metrics for Preemptive SJF (SRTF) and Non-Preemptive SJF.",
+      "keyFormulas": [
+        "\\text{Turnaround Time (TAT)} = \\text{Completion Time (CT)} - \\text{Arrival Time (AT)}",
+        "\\text{Waiting Time (WT)} = \\text{Turnaround Time (TAT)} - \\text{Burst Time (BT)}",
+        "\\text{Avg WT} = \\frac{1}{n}\\sum_{i=1}^n \\text{WT}_i,\\qquad \\text{Avg TAT} = \\frac{1}{n}\\sum_{i=1}^n \\text{TAT}_i"
+      ]
+    },
+    {
+      "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+      "summary": "Covers Coffman's four necessary deadlock conditions, Resource-Allocation Graphs (RAG), safe vs. unsafe states, and Banker's Safety Algorithm ($\\text{Need} = \\text{Max} - \\text{Allocation}$).",
+      "keyFormulas": [
+        "\\text{Need}[i,j] = \\text{Max}[i,j] - \\text{Allocation}[i,j]",
+        "\\text{Safe Step: Execute } P_i \\text{ if } \\text{Need}_i \\le \\text{Work},\\ \\text{then } \\text{Work} \\leftarrow \\text{Work} + \\text{Allocation}_i"
+      ]
+    },
+    {
+      "unit": "Unit 4: Virtual Memory & Page Replacement",
+      "summary": "Covers demand paging, page faults, thrashing, and trace-based evaluation of FIFO, LRU, and Optimal (Belady) page replacement algorithms.",
+      "keyFormulas": [
+        "\\text{Effective Access Time (EAT)} = (1 - p)\\cdot T_{\\text{mem}} + p \\cdot T_{\\text{page-fault}}",
+        "\\text{Page Fault Rate } p \\in [0, 1];\\quad \\text{Thrashing occurs when } \\sum \\text{WSS}_i > \\text{Available Frames}"
+      ]
+    },
+    {
+      "unit": "Unit 5: File Systems & Directory Structures",
+      "summary": "Covers hierarchical tree-structured directories and file access mechanisms including Sequential Access and Indexed (Direct/Index-Block) Access.",
+      "keyFormulas": [
+        "\\text{Sequential Access: } O(n)\\text{ seek/read via current file pointer};\\quad \\text{Indexed Access: } O(1)\\text{ block lookup via index table}"
+      ]
+    }
+  ],
+  "repeatedConcepts": [
+    {
+      "concept": "SJF CPU Scheduling (Preemptive & Non-Preemptive)",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Appears in 100% of papers as a major numerical problem: End-Sem Q.6 (10M) compares Preemptive SJF vs Non-Preemptive SJF; Mid-Term Q.6 (5M) computes Avg TAT and Avg WT for Non-Preemptive SJF.",
+      "tier": "long"
+    },
+    {
+      "concept": "Banker's Algorithm & Safe/Unsafe States",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Appears in 100% of papers: End-Sem Q.7 (10M) tests two Available vectors (one unsafe, one safe) while Mid-Term Q.5 (1M) + Q.7 (5M) test safe/unsafe definitions and safe sequence derivation.",
+      "tier": "long"
+    },
+    {
+      "concept": "Process States & Transition Diagram",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Asked identically ('Name the process states with neat diagram') in both End-Sem Q.2 (2M) and Mid-Term Q.2 (1M).",
+      "tier": "short"
+    },
+    {
+      "concept": "OS Objectives & Classification of Systems",
+      "seenInCount": 2,
+      "outOfDistinct": 2,
+      "notes": "Tested in CO1 across both papers: End-Sem Q.1 (2M) asks OS objectives; Mid-Term Q.1 (1M) + Q.8 (5M) test real-time, batch, time-sharing, multiprogramming, and distributed systems.",
+      "tier": "medium"
+    }
+  ],
+  "papers": [
+    {
+      "clusterId": "operating-systems_c1",
+      "representativeDriveId": "1mU6dDxOtGSpmt9UO9POBcMY2OVifS1Hn",
+      "driveIds": [
+        "1mU6dDxOtGSpmt9UO9POBcMY2OVifS1Hn",
+        "1HRGOl6_ANCsO6AgFiu7KSOsgfOcRh6nM"
+      ],
+      "branchesCovered": [
+        "CSE",
+        "CST"
+      ],
+      "branch": "CSE",
+      "batch": "2024-28",
+      "semester": "Sem 4",
+      "examType": "End-Sem",
+      "courseTitle": "Operating Systems",
+      "courseCode": "0707210405",
+      "examDate": "2026-06-10",
+      "maximumMarks": 45,
+      "durationMinutes": 90,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are necessary.",
+          "totalMarks": 45
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "1",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: OS Objectives & System Types",
+          "topic": "Objectives of Operating System",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are the different objectives of operating system?",
+          "solutionMarkdown": "The three primary objectives of an operating system are:\n1. **Convenience:** Make the computer system easy and intuitive for users and application programmers to use by abstracting complex hardware details (files, processes, APIs).\n2. **Efficiency:** Ensure computer hardware resources (CPU, memory, disk, I/O devices) are utilized efficiently, fairly, and with high throughput and low latency.\n3. **Ability to Evolve:** Be designed in a modular, structured manner so new hardware devices, OS services, and updates can be integrated without disrupting existing services.\n\n*(Supporting goals include security/protection, fault tolerance, and multitasking.)*\n\n**Final Answer:** The core objectives of an operating system are **Convenience** (user-friendly abstraction), **Efficiency** (optimal hardware resource utilization), and **Ability to Evolve** (extensibility for future hardware/software).",
+          "commonMistakes": "List all three Silberschatz/Stallings objectives (Convenience, Efficiency, Ability to Evolve) rather than just defining an OS."
+        },
+        {
+          "qNo": "2",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Process Management & CPU Scheduling",
+          "topic": "Process States & Diagram",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Name the process states with neat diagram.",
+          "solutionMarkdown": "### Five Fundamental Process States\n1. **New:** The process is being created.\n2. **Ready:** The process is loaded in main memory and waiting to be assigned to the CPU.\n3. **Running:** Instructions of the process are currently executing on the CPU.\n4. **Waiting (Blocked):** The process cannot proceed until an external event occurs (e.g., I/O completion or signal).\n5. **Terminated:** The process has finished execution and its PCB/resources are deallocated.\n\n### Process State Transition Diagram\n```text\n             admitted                      interrupt (time slice / preempt)\n[ New ] -----------------> [ Ready ] <----------------------------------+\n                              |   ^                                     |\n             scheduler        |   | I/O or event completion             |\n             dispatch         v   |                                     |\n                           [ Running ] ---------------------------------+\n                             |    |\n         I/O or event wait   |    | exit\n                             v    v\n                     [ Waiting ]  [ Terminated ]\n```\n\n**Final Answer:** The five process states are **New**, **Ready**, **Running**, **Waiting (Blocked)**, and **Terminated**, connected by admitted, dispatch, interrupt, I/O wait/completion, and exit transitions.",
+          "commonMistakes": "Always label the transition arrows (`admitted`, `dispatch`, `interrupt`, `I/O wait`, `I/O completion`, `exit`)—specifically noting that `Waiting -> Ready` (never directly to `Running`)."
+        },
+        {
+          "qNo": "3",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+          "topic": "Resource Allocation Graph",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a resource-allocation graph?",
+          "solutionMarkdown": "A **Resource-Allocation Graph (RAG)** is a directed graph $G = (V, E)$ used by an operating system to model resource allocation and detect deadlocks precisely:\n- **Vertices ($V$):** Partitioned into two sets:\n  - **Processes ($P = \\{P_1, P_2, \\dots, P_n\\}$):** Drawn as circles.\n  - **Resource Types ($R = \\{R_1, R_2, \\dots, R_m\\}$):** Drawn as rectangles, with internal dots showing available instances.\n- **Directed Edges ($E$):**\n  - **Request Edge ($P_i \\to R_j$):** Process $P_i$ has requested an instance of $R_j$ and is waiting.\n  - **Assignment Edge ($R_j \\to P_i$):** An instance of $R_j$ is currently allocated to $P_i$.\n\n**Deadlock Rule:** No cycle $\\implies$ no deadlock. If a cycle exists, deadlock is guaranteed for single-instance resources and possible for multi-instance resources.\n\n**Final Answer:** A Resource-Allocation Graph is a bipartite directed graph $G=(V,E)$ with process vertices and resource vertices connected by request ($P_i \\to R_j$) and assignment ($R_j \\to P_i$) edges to detect deadlocks.",
+          "commonMistakes": "Clearly state the direction of both edge types: Request edges point from Process to Resource (`P -> R`), while Assignment edges point from Resource to Process (`R -> P`)."
+        },
+        {
+          "qNo": "4",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Virtual Memory & Page Replacement",
+          "topic": "Demand Paging & Thrashing",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is demand paging and thrashing?",
+          "solutionMarkdown": "1. **Demand Paging:** A virtual memory management technique in which pages of a process are loaded into physical memory frames **only when they are actually referenced (demanded)** during execution—rather than loading the entire program upfront. Referencing an unmapped page triggers a **page fault**, causing the OS to fetch it from backing store.\n2. **Thrashing:** A severe performance degradation state in which the system spends **far more time swapping pages between RAM and disk (paging) than executing instructions**. It occurs when the sum of active processes' working-set memory sizes exceeds available physical frames, causing frequent page faults and collapsing CPU utilization.\n\n**Final Answer:** **Demand paging** loads pages into RAM lazily only upon reference (via page faults), whereas **thrashing** occurs when insufficient physical frames cause excessive continuous paging that collapses CPU utilization.",
+          "commonMistakes": "Include both definitions distinctly and link thrashing to excessive page-fault overhead caused by an over-committed degree of multiprogramming."
+        },
+        {
+          "qNo": "5",
+          "part": "Main",
+          "marks": 2,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: File Systems & Directory Structures",
+          "topic": "Tree-Structured Directories",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Draw the diagram for tree structured directories.",
+          "solutionMarkdown": "A **tree-structured directory** generalizes a two-level directory into an arbitrary-height hierarchy rooted at `/` (root), where each directory can contain both files and subdirectories (supporting absolute and relative pathnames).\n\n```text\n                       [ root (/) ]\n                      /      |      \\\n              [ bin ]    [ home ]    [ etc ]\n              /    \\      /     \\         \\\n           (ls)   (cc) [user1] [user2]   (hosts)\n                       /    \\       \\\n                   (notes) [docs]  (prog.c)\n                             |\n                         (report.pdf)\n\nLegend: [ ... ] = Directory,  ( ... ) = File\n```\n\n**Final Answer:** A tree-structured directory organizes subdirectories (`[ ]`) and files (`( )`) hierarchically beneath a single root directory `/`, enabling unique pathnames and clean grouping of files.",
+          "commonMistakes": "Distinguish directories from leaf files clearly in the diagram and keep strictly tree edges (no shared cross-links, which would make it an acyclic-graph directory)."
+        },
+        {
+          "qNo": "6",
+          "part": "Main",
+          "marks": 10,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Process Management & CPU Scheduling",
+          "topic": "Preemptive vs Non-Preemptive SJF",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Consider the following four processes, with the length of the CPU burst given in milliseconds:\n\n| Process | Arrival Time | Burst Time |\n| :---: | :---: | :---: |\n| P1 | 0 | 8 |\n| P2 | 1 | 4 |\n| P3 | 2 | 9 |\n| P4 | 3 | 5 |\n\nCalculate the average waiting time for (i) Pre-emptive SJF schedule (ii) non-pre-emptive SJF scheduling.",
+          "solutionMarkdown": "### (i) Pre-emptive SJF (Shortest Remaining Time First — SRTF)\n\n**Step-by-Step Trace:**\n- $t=0$: Only `P1` ($rem=8$) is in the ready queue $\\to$ `P1` runs $[0, 1]$ ($rem=7$).\n- $t=1$: `P2` arrives ($BT=4 < 7$) $\\to$ preempts `P1`; `P2` runs $[1, 5]$ (completes at $5$, even as `P3(9)` arrives at $2$ and `P4(5)` at $3$, since $P_2$'s remaining time $3,2 < 5,9$).\n- $t=5$: Ready queue $\\{P_1(7), P_3(9), P_4(5)\\}$ $\\to$ `P4` ($5$) runs $[5, 10]$ (completes at $10$).\n- $t=10$: Ready queue $\\{P_1(7), P_3(9)\\}$ $\\to$ `P1` ($7$) runs $[10, 17]$ (completes at $17$).\n- $t=17$: `P3` ($9$) runs $[17, 26]$ (completes at $26$).\n\n**Gantt Chart (Pre-emptive SJF):**\n```text\n| P1 |  P2  |   P4   |    P1    |     P3     |\n0    1      5        10         17           26\n```\n\n| Process | Arrival ($AT$) | Burst ($BT$) | Completion ($CT$) | Turnaround ($TAT = CT-AT$) | Waiting ($WT = TAT-BT$) |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| P1 | 0 | 8 | 17 | $17 - 0 = 17$ | $17 - 8 = 9$ |\n| P2 | 1 | 4 | 5 | $5 - 1 = 4$ | $4 - 4 = 0$ |\n| P3 | 2 | 9 | 26 | $26 - 2 = 24$ | $24 - 9 = 15$ |\n| P4 | 3 | 5 | 10 | $10 - 3 = 7$ | $7 - 5 = 2$ |\n\n$$\\text{Average Waiting Time (Pre-emptive SJF)} = \\frac{9 + 0 + 15 + 2}{4} = \\frac{26}{4} = 6.5\\text{ ms}$$\n\n---\n\n### (ii) Non-Pre-emptive SJF\n\n**Execution Trace:**\n- $t=0$: Only `P1` has arrived $\\to$ `P1` runs to completion $[0, 8]$.\n- $t=8$: Processes `P2` ($4$), `P3` ($9$), `P4` ($5$) have all arrived $\\to$ shortest burst is `P2` ($4$), runs $[8, 12]$.\n- $t=12$: Next shortest is `P4` ($5$), runs $[12, 17]$.\n- $t=17$: Remaining process `P3` ($9$), runs $[17, 26]$.\n\n**Gantt Chart (Non-Pre-emptive SJF):**\n```text\n|    P1    |  P2  |   P4   |     P3     |\n0          8      12       17           26\n```\n\n| Process | Arrival ($AT$) | Burst ($BT$) | Completion ($CT$) | Turnaround ($TAT = CT-AT$) | Waiting ($WT = TAT-BT$) |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| P1 | 0 | 8 | 8 | $8 - 0 = 8$ | $8 - 8 = 0$ |\n| P2 | 1 | 4 | 12 | $12 - 1 = 11$ | $11 - 4 = 7$ |\n| P3 | 2 | 9 | 26 | $26 - 2 = 24$ | $24 - 9 = 15$ |\n| P4 | 3 | 5 | 17 | $17 - 3 = 14$ | $14 - 5 = 9$ |\n\n$$\\text{Average Waiting Time (Non-Pre-emptive SJF)} = \\frac{0 + 7 + 15 + 9}{4} = \\frac{31}{4} = 7.75\\text{ ms}$$\n\n**Final Answer:** Average waiting time is **$6.5\\text{ ms}$** for Pre-emptive SJF (SRTF) and **$7.75\\text{ ms}$** for Non-Pre-emptive SJF.",
+          "commonMistakes": "Under Pre-emptive SJF, verify `P1`'s total waiting time carefully: it starts at `0`, pauses from `1` to `10` (`9 ms` wait), and finishes at `17` (`CT - AT - BT = 17 - 0 - 8 = 9 ms`)."
+        },
+        {
+          "qNo": "7",
+          "part": "Main",
+          "marks": 10,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+          "topic": "Banker's Algorithm Safety Check",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Consider the following snapshot of a system:\n\n| Process | Allocation ($A\\ B\\ C\\ D$) | Max ($A\\ B\\ C\\ D$) |\n| :---: | :---: | :---: |\n| P0 | 3 0 1 4 | 5 1 1 7 |\n| P1 | 2 2 1 0 | 3 2 1 1 |\n| P2 | 3 1 2 1 | 3 3 2 1 |\n| P3 | 0 5 1 0 | 4 6 1 2 |\n| P4 | 4 2 1 2 | 6 3 2 5 |\n\nUsing the banker's algorithm, determine whether or not each of the following states is unsafe. If the state is safe, illustrate the order in which the processes may complete. Otherwise, illustrate why the state is unsafe.\na) Available = (0, 3, 0, 1)\nb) Available = (1, 0, 0, 2)",
+          "solutionMarkdown": "### 1. Compute the `Need` Matrix ($\\text{Need} = \\text{Max} - \\text{Allocation}$)\n\n| Process | Allocation ($A\\ B\\ C\\ D$) | Max ($A\\ B\\ C\\ D$) | **Need** ($A\\ B\\ C\\ D$) |\n| :---: | :---: | :---: | :---: |\n| P0 | 3 0 1 4 | 5 1 1 7 | **2 1 0 3** |\n| P1 | 2 2 1 0 | 3 2 1 1 | **1 0 0 1** |\n| P2 | 3 1 2 1 | 3 3 2 1 | **0 2 0 0** |\n| P3 | 0 5 1 0 | 4 6 1 2 | **4 1 0 2** |\n| P4 | 4 2 1 2 | 6 3 2 5 | **2 1 1 3** |\n\n---\n\n### 2. Case (a): $\\text{Available} = (0, 3, 0, 1)$\nInitialize $\\text{Work} = (0, 3, 0, 1)$:\n1. Check processes:\n   - `P0`: $(2,1,0,3) \\not\\le (0,3,0,1)$\n   - `P1`: $(1,0,0,1) \\not\\le (0,3,0,1)$\n   - `P2`: $\\text{Need}(0,2,0,0) \\le (0,3,0,1)$ $\\checkmark \\implies$ `P2` finishes.\n     $\\text{Work} = (0,3,0,1) + (3,1,2,1) = (3, 4, 2, 2)$.\n2. Next with $\\text{Work} = (3, 4, 2, 2)$:\n   - `P0`: $(2,1,0,3) \\not\\le (3,4,2,2)$ ($D: 3 > 2$)\n   - `P1`: $\\text{Need}(1,0,0,1) \\le (3,4,2,2)$ $\\checkmark \\implies$ `P1` finishes.\n     $\\text{Work} = (3,4,2,2) + (2,2,1,0) = (5, 6, 3, 2)$.\n3. Next with $\\text{Work} = (5, 6, 3, 2)$:\n   - `P0`: $(2,1,0,3) \\not\\le (5,6,3,2)$ ($D: 3 > 2$)\n   - `P3`: $\\text{Need}(4,1,0,2) \\le (5,6,3,2)$ $\\checkmark \\implies$ `P3` finishes.\n     $\\text{Work} = (5,6,3,2) + (0,5,1,0) = (5, 11, 4, 2)$.\n4. Remaining unfinished processes (`P0` and `P4`) with $\\text{Work} = (5, 11, 4, 2)$:\n   - `P0` needs $(2, 1, 0, 3)$ — requires $3$ units of resource $D$, but only $2$ are available ($3 > 2$).\n   - `P4` needs $(2, 1, 1, 3)$ — requires $3$ units of resource $D$, but only $2$ are available ($3 > 2$).\n\nNo further process can satisfy its `Need`, so **State (a) is UNSAFE**.\n\n---\n\n### 3. Case (b): $\\text{Available} = (1, 0, 0, 2)$\nInitialize $\\text{Work} = (1, 0, 0, 2)$:\n1. `P1`: $\\text{Need}(1,0,0,1) \\le (1,0,0,2)$ $\\checkmark \\implies$ `P1` finishes.\n   $\\text{Work} = (1,0,0,2) + (2,2,1,0) = (3, 2, 1, 2)$.\n2. `P2`: $\\text{Need}(0,2,0,0) \\le (3,2,1,2)$ $\\checkmark \\implies$ `P2` finishes.\n   $\\text{Work} = (3,2,1,2) + (3,1,2,1) = (6, 3, 3, 3)$.\n3. `P0`: $\\text{Need}(2,1,0,3) \\le (6,3,3,3)$ $\\checkmark \\implies$ `P0` finishes.\n   $\\text{Work} = (6,3,3,3) + (3,0,1,4) = (9, 3, 4, 7)$.\n4. `P3`: $\\text{Need}(4,1,0,2) \\le (9,3,4,7)$ $\\checkmark \\implies$ `P3` finishes.\n   $\\text{Work} = (9,3,4,7) + (0,5,1,0) = (9, 8, 5, 7)$.\n5. `P4`: $\\text{Need}(2,1,1,3) \\le (9,8,5,7)$ $\\checkmark \\implies$ `P4` finishes.\n   $\\text{Work} = (9,8,5,7) + (4,2,1,2) = (13, 10, 6, 9)$.\n\nAll five processes finish cleanly: safe sequence $\\langle P_1, P_2, P_0, P_3, P_4 \\rangle$. Hence **State (b) is SAFE**.\n\n**Final Answer:** **(a) UNSAFE** — `P2`, `P1`, `P3` complete leaving `Work = (5, 11, 4, 2)`, which cannot satisfy `P0` or `P4` because both need 3 units of resource `D` while only 2 are available. **(b) SAFE** — safe completion sequence is $\\langle P_1, P_2, P_0, P_3, P_4 \\rangle$.",
+          "commonMistakes": "In state (a), do not stop at `P2` only—continue executing `P1` and `P3` so you show the exact blocking state `Work = (5, 11, 4, 2)` where `D = 2 < 3` blocks both `P0` and `P4`."
+        },
+        {
+          "qNo": "8",
+          "part": "Main",
+          "marks": 10,
+          "orGroup": null,
+          "coTag": "CO4",
+          "unit": "Unit 4: Virtual Memory & Page Replacement",
+          "topic": "Page Replacement Algorithms",
+          "tier": "long",
+          "hasDiagram": false,
+          "questionText": "Consider the following page reference string:\n`7, 2, 3, 1, 2, 5, 3, 4, 6, 7, 7, 1, 0, 5, 4, 6, 2, 3, 0, 1`\nAssuming demand paging with three frames, how many page faults would occur for the following replacement algorithms?\na. LRU\nb. FIFO\nc. Optimal",
+          "solutionMarkdown": "### Frame-by-Frame Trace ($20$ Page References, $3$ Frames)\n\n| Step | Ref | (a) LRU Frames | LRU | (b) FIFO Frames | FIFO | (c) Optimal Frames | Opt |\n| :---: | :---: | :--- | :---: | :--- | :---: | :--- | :---: |\n| 1 | `7` | `[7]` | **F** | `[7]` | **F** | `[7]` | **F** |\n| 2 | `2` | `[7, 2]` | **F** | `[7, 2]` | **F** | `[7, 2]` | **F** |\n| 3 | `3` | `[7, 2, 3]` | **F** | `[7, 2, 3]` | **F** | `[7, 2, 3]` | **F** |\n| 4 | `1` | `[1, 2, 3]` *(evict 7)* | **F** | `[2, 3, 1]` *(evict 7)* | **F** | `[1, 2, 3]` *(evict 7)* | **F** |\n| 5 | `2` | `[1, 2, 3]` | H | `[2, 3, 1]` | H | `[1, 2, 3]` | H |\n| 6 | `5` | `[1, 2, 5]` *(evict 3)* | **F** | `[3, 1, 5]` *(evict 2)* | **F** | `[1, 5, 3]` *(evict 2)* | **F** |\n| 7 | `3` | `[3, 2, 5]` *(evict 1)* | **F** | `[3, 1, 5]` | H | `[1, 5, 3]` | H |\n| 8 | `4` | `[3, 4, 5]` *(evict 2)* | **F** | `[1, 5, 4]` *(evict 3)* | **F** | `[1, 5, 4]` *(evict 3)* | **F** |\n| 9 | `6` | `[3, 4, 6]` *(evict 5)* | **F** | `[5, 4, 6]` *(evict 1)* | **F** | `[1, 5, 6]` *(evict 4)* | **F** |\n| 10 | `7` | `[7, 4, 6]` *(evict 3)* | **F** | `[4, 6, 7]` *(evict 5)* | **F** | `[1, 5, 7]` *(evict 6)* | **F** |\n| 11 | `7` | `[7, 4, 6]` | H | `[4, 6, 7]` | H | `[1, 5, 7]` | H |\n| 12 | `1` | `[7, 1, 6]` *(evict 4)* | **F** | `[6, 7, 1]` *(evict 4)* | **F** | `[1, 5, 7]` | H |\n| 13 | `0` | `[7, 1, 0]` *(evict 6)* | **F** | `[7, 1, 0]` *(evict 6)* | **F** | `[1, 5, 0]` *(evict 7)* | **F** |\n| 14 | `5` | `[5, 1, 0]` *(evict 7)* | **F** | `[1, 0, 5]` *(evict 7)* | **F** | `[1, 5, 0]` | H |\n| 15 | `4` | `[5, 4, 0]` *(evict 1)* | **F** | `[0, 5, 4]` *(evict 1)* | **F** | `[1, 4, 0]` *(evict 5)* | **F** |\n| 16 | `6` | `[5, 4, 6]` *(evict 0)* | **F** | `[5, 4, 6]` *(evict 0)* | **F** | `[1, 6, 0]` *(evict 4)* | **F** |\n| 17 | `2` | `[2, 4, 6]` *(evict 5)* | **F** | `[4, 6, 2]` *(evict 5)* | **F** | `[1, 2, 0]` *(evict 6)* | **F** |\n| 18 | `3` | `[2, 3, 6]` *(evict 4)* | **F** | `[6, 2, 3]` *(evict 4)* | **F** | `[1, 3, 0]` *(evict 2)* | **F** |\n| 19 | `0` | `[2, 3, 0]` *(evict 6)* | **F** | `[2, 3, 0]` *(evict 6)* | **F** | `[1, 3, 0]` | H |\n| 20 | `1` | `[1, 3, 0]` *(evict 2)* | **F** | `[3, 0, 1]` *(evict 2)* | **F** | `[1, 3, 0]` | H |\n\n### Page Fault Summary\n- **a. LRU:** $18$ page faults ($2$ hits at steps $5, 11$)\n- **b. FIFO:** $17$ page faults ($3$ hits at steps $5, 7, 11$)\n- **c. Optimal:** $13$ page faults ($7$ hits at steps $5, 7, 11, 12, 14, 19, 20$)\n\n**Final Answer:** Page faults with 3 frames are: **a. LRU = 18**, **b. FIFO = 17**, and **c. Optimal = 13**.",
+          "commonMistakes": "Do not assume LRU always beats FIFO on every string—here FIFO achieves 17 faults while LRU suffers 18 faults due to step 7 (`3` hitting in FIFO after `2` was evicted instead of `3`)."
+        },
+        {
+          "qNo": "9",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO5",
+          "unit": "Unit 5: File Systems & Directory Structures",
+          "topic": "File Access Methods",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain about sequential and indexed file access methods.",
+          "solutionMarkdown": "### 1. Sequential Access Method\n- **Concept:** The simplest access mechanism in which file records are read or written **one after another in linear order** from start to end. A current **file-position pointer** advances automatically after each `read_next` or `write_next` operation; moving backward requires a `reset` or backward skip of $n$ records.\n- **Structure:**\n```text\nBeginning ---> [Rec 1] -> [Rec 2] -> [Rec 3] -> ... -> [Rec N] ---> EOF\n                              ^ current position\n```\n- **Characteristics:** Optimal for sequential media (magnetic tapes) and linear scanning (compilers, log processing); random access to record $k$ takes $O(k)$ time.\n\n### 2. Indexed Access Method\n- **Concept:** Built on top of direct access by maintaining an **index** containing search keys and pointers to disk blocks (or physical record addresses). To find a record by key, the system searches the index (in memory or via multi-level B-tree index for large files) and then jumps directly to the data block.\n- **Structure:**\n```text\n    Index File / Block                  Relative Data File\n+----------+------------+          +------------------------+\n| LastName | Block Ptr  | -------> | Record: Adams, ...     |\n| Patel    | Block 42   | -------> | Record: Patel, ...     |\n+----------+------------+          +------------------------+\n```\n- **Characteristics:** Enables fast $O(1)/O(\\log n)$ direct retrieval by logical key while also supporting sequential traversal in key order. Used in databases and indexed filesystem catalogs (e.g., ISAM, B+ trees), at the cost of extra index storage and update overhead.\n\n**Final Answer:** **Sequential access** reads/writes records strictly in linear order ($O(n)$ random lookup), whereas **Indexed access** uses a key-to-pointer index table to locate arbitrary records directly without scanning prior blocks.",
+          "commonMistakes": "Remember that Indexed access is not just 'array indexing by block number' (that is Direct/Relative access)—Indexed access maps logical keys to block pointers via an index structure."
+        }
+      ]
+    },
+    {
+      "clusterId": "operating-systems_c2",
+      "representativeDriveId": "1SIOuXY-YNCeOG27vusIZrb96v11TkvEI",
+      "driveIds": [
+        "1SIOuXY-YNCeOG27vusIZrb96v11TkvEI"
+      ],
+      "branchesCovered": [
+        "CSE"
+      ],
+      "branch": "CSE",
+      "batch": "2025-29",
+      "semester": "Sem 3",
+      "examType": "Mid-Sem (Unit Tests)",
+      "courseTitle": "Operating Systems",
+      "courseCode": "0707210405",
+      "examDate": "2026-09-22",
+      "maximumMarks": 20,
+      "durationMinutes": 60,
+      "sections": [
+        {
+          "name": "Main",
+          "rule": "All questions are compulsory.",
+          "totalMarks": 20
+        }
+      ],
+      "questions": [
+        {
+          "qNo": "Q.1",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: OS Objectives & System Types",
+          "topic": "Real-Time Operating Systems",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are the two real time systems?",
+          "solutionMarkdown": "The two types of Real-Time Operating Systems (RTOS) are:\n1. **Hard Real-Time System:** Guarantees that critical tasks complete strictly within their hard deadline; missing a deadline causes total system failure (e.g., airbag controllers, pacemakers, avionics).\n2. **Soft Real-Time System:** Prioritizes critical tasks over non-critical ones and aims to meet deadlines, though occasional deadline misses only degrade quality rather than causing failure (e.g., video/audio streaming, gaming).\n\n**Final Answer:** The two real-time systems are **Hard Real-Time Systems** (strict mandatory deadlines) and **Soft Real-Time Systems** (priority-based deadlines where rare misses degrade quality without catastrophic failure).",
+          "commonMistakes": "Give a brief distinguishing criterion (deadline strictness) and one example for each of Hard and Soft real-time systems."
+        },
+        {
+          "qNo": "Q.2",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Process Management & CPU Scheduling",
+          "topic": "Process States & Diagram",
+          "tier": "short",
+          "hasDiagram": true,
+          "questionText": "Name the process states with neat diagram.",
+          "solutionMarkdown": "The five process states are **New**, **Ready**, **Running**, **Waiting (Blocked)**, and **Terminated**:\n\n```text\n           admitted                 interrupt\n[ New ] -------------> [ Ready ] <--------------+\n                         |   ^                  |\n                dispatch |   | I/O complete     |\n                         v   |                  |\n                      [ Running ] --------------+\n                       |      |\n             I/O wait  |      | exit\n                       v      v\n                 [ Waiting ] [ Terminated ]\n```\n\n**Final Answer:** The five process states are **New**, **Ready**, **Running**, **Waiting**, and **Terminated**, as shown in the transition diagram above.",
+          "commonMistakes": "Label transitions clearly and never draw an arrow directly from `Waiting` to `Running`—a process always returns to `Ready` first."
+        },
+        {
+          "qNo": "Q.3",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Process Management & CPU Scheduling",
+          "topic": "Types of Schedulers",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are the different types of schedulers?",
+          "solutionMarkdown": "There are **three** types of OS schedulers:\n1. **Long-Term (Job) Scheduler:** Selects processes from the disk job pool and loads them into main memory (`New -> Ready`), controlling the degree of multiprogramming.\n2. **Short-Term (CPU) Scheduler:** Selects one process from the `Ready` queue and allocates the CPU to it (`Ready -> Running`) every few milliseconds.\n3. **Medium-Term Scheduler:** Swaps processes out of main memory to disk (and later back in) to adjust the degree of multiprogramming and relieve memory contention.\n\n**Final Answer:** The three types of schedulers are **Long-Term (Job) Scheduler**, **Short-Term (CPU) Scheduler**, and **Medium-Term (Swapping) Scheduler**.",
+          "commonMistakes": "Include all three schedulers (Long-Term, Short-Term, and Medium-Term)—many students omit the Medium-Term scheduler."
+        },
+        {
+          "qNo": "Q.4",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+          "topic": "Deadlock Necessary Conditions",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What are conditions under which a deadlock situation may arise?",
+          "solutionMarkdown": "A deadlock situation arises if and only if the following **four necessary Coffman conditions** hold simultaneously:\n1. **Mutual Exclusion:** Resources are non-sharable (only one process may use a resource at a time).\n2. **Hold and Wait:** A process holds at least one resource while waiting for additional resources held by others.\n3. **No Preemption:** Held resources cannot be forcibly taken away; only the holding process can release them voluntarily.\n4. **Circular Wait:** A closed chain of processes exists where each process waits for a resource held by the next process in the chain.\n\n**Final Answer:** Deadlock may arise when **Mutual Exclusion**, **Hold and Wait**, **No Preemption**, and **Circular Wait** all hold simultaneously.",
+          "commonMistakes": "State explicitly that all four conditions must hold *simultaneously*—breaking any single condition prevents deadlock."
+        },
+        {
+          "qNo": "Q.5",
+          "part": "Main",
+          "marks": 1,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+          "topic": "Safe State vs Unsafe State",
+          "tier": "short",
+          "hasDiagram": false,
+          "questionText": "What is a safe state and unsafe state?",
+          "solutionMarkdown": "- **Safe State:** A system state is **safe** if there exists at least one **safe sequence** $\\langle P_{i_1}, P_{i_2}, \\dots, P_{i_n} \\rangle$ such that every process can obtain its maximum remaining resource needs using currently available resources plus resources released by preceding processes. A safe state is guaranteed **deadlock-free**.\n- **Unsafe State:** A state is **unsafe** if no such safe completion sequence exists. An unsafe state is **not necessarily already deadlocked**, but the OS can no longer prevent deadlock if processes request their maximum declared resources.\n\n**Final Answer:** A **safe state** guarantees at least one completion sequence for all processes without deadlock, whereas an **unsafe state** has no guaranteed safe sequence and may lead to deadlock.",
+          "commonMistakes": "Do not equate an unsafe state directly with deadlock—every deadlock is unsafe, but an unsafe state only risks deadlock if maximum future requests occur."
+        },
+        {
+          "qNo": "Q.6",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO2",
+          "unit": "Unit 2: Process Management & CPU Scheduling",
+          "topic": "Non-Preemptive SJF Scheduling",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "From the table below, find the arrival time and burst time for five processes P1, P2, P3, P4 and P5. If it is Non-Pre-emptive SJF, calculate Average Turnaround time and average waiting time.\n\n| Process Queue | Burst time | Arrival time |\n| :---: | :---: | :---: |\n| P1 | 6 | 2 |\n| P2 | 2 | 5 |\n| P3 | 8 | 1 |\n| P4 | 3 | 0 |\n| P5 | 4 | 4 |",
+          "solutionMarkdown": "### 1. Reorder & Verify Arrival / Burst Times\nCarefully noting that the middle column is **Burst time** and the right column is **Arrival time**:\n- `P4`: $AT=0, BT=3$\n- `P3`: $AT=1, BT=8$\n- `P1`: $AT=2, BT=6$\n- `P5`: $AT=4, BT=4$\n- `P2`: $AT=5, BT=2$\n\n### 2. Non-Pre-emptive SJF Schedule & Gantt Chart\n- $t=0$: Only `P4` has arrived $\\to$ `P4` runs $[0, 3]$.\n- $t=3$: Arrived processes are `P3` ($BT=8$) and `P1` ($BT=6$) $\\to$ shortest burst is `P1` ($6$), runs $[3, 9]$.\n- $t=9$: All remaining processes `{P3(8), P5(4), P2(2)}` have arrived $\\to$ shortest is `P2` ($2$), runs $[9, 11]$.\n- $t=11$: Remaining `{P3(8), P5(4)}` $\\to$ shortest is `P5` ($4$), runs $[11, 15]$.\n- $t=15$: Last process `P3` ($8$) runs $[15, 23]$.\n\n```text\n| P4 |   P1   | P2 |  P5  |    P3    |\n0    3        9    11     15         23\n```\n\n### 3. Completion, Turnaround & Waiting Times\n\n| Process | Arrival ($AT$) | Burst ($BT$) | Completion ($CT$) | Turnaround ($TAT = CT-AT$) | Waiting ($WT = TAT-BT$) |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| P1 | 2 | 6 | 9 | $9 - 2 = 7$ | $7 - 6 = 1$ |\n| P2 | 5 | 2 | 11 | $11 - 5 = 6$ | $6 - 2 = 4$ |\n| P3 | 1 | 8 | 23 | $23 - 1 = 22$ | $22 - 8 = 14$ |\n| P4 | 0 | 3 | 3 | $3 - 0 = 3$ | $3 - 3 = 0$ |\n| P5 | 4 | 4 | 15 | $15 - 4 = 11$ | $11 - 4 = 7$ |\n| **Total** | | **23** | | **49** | **26** |\n\n$$\\text{Average Turnaround Time} = \\frac{49}{5} = 9.8\\text{ ms}$$\n$$\\text{Average Waiting Time} = \\frac{26}{5} = 5.2\\text{ ms}$$\n\n**Final Answer:** Average Turnaround Time $= 9.8\\text{ ms}$ and Average Waiting Time $= 5.2\\text{ ms}$.",
+          "commonMistakes": "Read the column headers carefully! Here **Burst time** is placed BEFORE **Arrival time**—swapping them is the #1 mistake on this paper."
+        },
+        {
+          "qNo": "Q.7",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO3",
+          "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+          "topic": "Banker's Algorithm Safety Check",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Assume that there are 5 processes, P0 through P4, and 4 types of resources. At $T_0$ we have the following system state. Find whether the system is in a safe state or not, and find the safe sequence.\n\n| Process | Allocation ($A\\ B\\ C\\ D$) | Max ($A\\ B\\ C\\ D$) | Available ($A\\ B\\ C\\ D$) |\n| :---: | :---: | :---: | :---: |\n| $P_0$ | 0 1 1 0 | 0 2 1 0 | 1 5 2 0 |\n| $P_1$ | 1 2 3 1 | 1 6 5 2 | |\n| $P_2$ | 1 3 6 5 | 2 3 6 6 | |\n| $P_3$ | 0 6 3 2 | 0 6 5 2 | |\n| $P_4$ | 0 0 1 4 | 0 6 5 6 | |",
+          "solutionMarkdown": "### 1. Compute `Need` Matrix ($\\text{Need} = \\text{Max} - \\text{Allocation}$)\n\n| Process | Allocation ($A\\ B\\ C\\ D$) | Max ($A\\ B\\ C\\ D$) | **Need** ($A\\ B\\ C\\ D$) |\n| :---: | :---: | :---: | :---: |\n| $P_0$ | 0 1 1 0 | 0 2 1 0 | **0 1 0 0** |\n| $P_1$ | 1 2 3 1 | 1 6 5 2 | **0 4 2 1** |\n| $P_2$ | 1 3 6 5 | 2 3 6 6 | **1 0 0 1** |\n| $P_3$ | 0 6 3 2 | 0 6 5 2 | **0 0 2 0** |\n| $P_4$ | 0 0 1 4 | 0 6 5 6 | **0 6 4 2** |\n\n### 2. Safety Algorithm Execution ($\\text{Work} = \\text{Available} = (1, 5, 2, 0)$)\n1. **Check $P_0$:** $\\text{Need}(0,1,0,0) \\le (1,5,2,0)$ $\\checkmark \\implies$ $P_0$ executes.\n   $$\\text{Work} = (1,5,2,0) + (0,1,1,0) = (1, 6, 3, 0)$$\n   *(Note: Since $D=0$, $P_1, P_2, P_4$ all need $D \\ge 1$ and cannot run yet, whereas $P_3$ needs $D=0$.)*\n2. **Check $P_3$:** $\\text{Need}(0,0,2,0) \\le (1,6,3,0)$ $\\checkmark \\implies$ $P_3$ executes and releases $D=2$.\n   $$\\text{Work} = (1,6,3,0) + (0,6,3,2) = (1, 12, 6, 2)$$\n3. **Check $P_1$:** $\\text{Need}(0,4,2,1) \\le (1,12,6,2)$ $\\checkmark \\implies$ $P_1$ executes.\n   $$\\text{Work} = (1,12,6,2) + (1,2,3,1) = (2, 14, 9, 3)$$\n4. **Check $P_2$:** $\\text{Need}(1,0,0,1) \\le (2,14,9,3)$ $\\checkmark \\implies$ $P_2$ executes.\n   $$\\text{Work} = (2,14,9,3) + (1,3,6,5) = (3, 17, 15, 8)$$\n5. **Check $P_4$:** $\\text{Need}(0,6,4,2) \\le (3,17,15,8)$ $\\checkmark \\implies$ $P_4$ executes.\n   $$\\text{Work} = (3,17,15,8) + (0,0,1,4) = (3, 17, 16, 12)$$\n\nAll processes $P_0, P_1, P_2, P_3, P_4$ complete without deadlock. *(Other valid safe sequences also exist, e.g., $\\langle P_0, P_3, P_2, P_1, P_4 \\rangle$ or $\\langle P_3, P_0, P_1, P_2, P_4 \\rangle$.)*\n\n**Final Answer:** Yes, the system is in a **safe state** with safe sequence $\\langle P_0, P_3, P_1, P_2, P_4 \\rangle$.",
+          "commonMistakes": "Do not try to run `P1`, `P2`, or `P4` before `P3` completes—initially `Available[D] = 0`, so `P3` (which needs 0 of `D`) must execute before any process requiring `D >= 1`."
+        },
+        {
+          "qNo": "Q.8",
+          "part": "Main",
+          "marks": 5,
+          "orGroup": null,
+          "coTag": "CO1",
+          "unit": "Unit 1: OS Objectives & System Types",
+          "topic": "Types of Operating Systems",
+          "tier": "medium",
+          "hasDiagram": false,
+          "questionText": "Explain (i) Batch System (ii) Time Sharing System (iii) Multiprogramming System (iv) Distributed System",
+          "solutionMarkdown": "### (i) Batch Operating System\n- Users submit jobs (program, data, control cards) offline on punched cards/tapes to an operator, who groups similar jobs into **batches** and runs them sequentially without direct user interaction.\n- **Pros/Cons:** High throughput for repetitive payroll/scientific jobs, but poor CPU utilization during slow I/O waits and long turnaround time without interactive debugging.\n\n### (ii) Time-Sharing (Multitasking) System\n- A logical extension of multiprogramming where the CPU switches rapidly among multiple interactive jobs using small fixed **time slices (quanta)** so each user receives immediate interactive response.\n- **Pros/Cons:** Low response time, supports simultaneous multi-user terminals; requires virtual memory, CPU scheduling, and process protection.\n\n### (iii) Multiprogramming System\n- Keeps **multiple jobs in main memory simultaneously**. Whenever the currently executing job pauses for an I/O operation, the OS immediately switches the CPU to another ready job instead of idling.\n- **Pros/Cons:** Maximizes CPU and I/O device utilization; requires memory management and CPU scheduling.\n\n### (iv) Distributed System\n- Connects multiple autonomous physical computers (each with its own local CPU and memory) over a network so they cooperate, share resources, communicate via message passing, and appear to users as a cohesive system.\n- **Pros/Cons:** High reliability (no single point of failure), horizontal scalability, and resource sharing; adds network latency and distributed synchronization complexity.\n\n**Final Answer:** Batch systems execute grouped offline jobs sequentially; Multiprogramming keeps multiple jobs in RAM to eliminate I/O CPU idle time; Time-sharing uses rapid time-slicing for interactive response; Distributed systems coordinate independent networked nodes via message passing.",
+          "commonMistakes": "Clearly distinguish **Multiprogramming** (switching on I/O wait to maximize CPU utilization) from **Time-Sharing** (forced timer-interrupt switching at regular quanta for interactive responsiveness)."
+        }
+      ]
+    }
+  ],
+  "variantQuestions": [
+    {
+      "id": "os_var_1",
+      "unit": "Unit 2: Process Management & CPU Scheduling",
+      "topic": "Process States & Schedulers",
+      "tier": "short",
+      "baseMarks": 2,
+      "difficulty": "Easy",
+      "questionText": "Differentiate between Short-Term, Medium-Term, and Long-Term Schedulers in terms of invocation frequency, primary function, and effect on the degree of multiprogramming.",
+      "solutionMarkdown": "| Parameter | Long-Term (Job) Scheduler | Short-Term (CPU) Scheduler | Medium-Term Scheduler |\n| :--- | :--- | :--- | :--- |\n| **Primary Function** | Selects jobs from the job pool on disk and loads them into memory (Ready queue) | Selects one process from the Ready queue and allocates the CPU to it | Swaps partially executed processes out of main memory to disk (or back in) |\n| **Frequency** | Slowest / infrequent (seconds to minutes) | Fastest / most frequent (every few milliseconds) | Intermediate frequency |\n| **Degree of Multiprogramming** | Directly **controls** (sets) the degree of multiprogramming | Does not change the degree of multiprogramming | **Reduces / adjusts** the degree of multiprogramming to relieve memory pressure |\n| **Process Mix Focus** | Balances I/O-bound and CPU-bound jobs | Maximizes CPU utilization and throughput | Improves memory balance / prevents thrashing |\n\n**Final Answer:** Long-term scheduler admits jobs into memory (controls degree of multiprogramming), short-term scheduler dispatches a ready process onto the CPU every few milliseconds, and medium-term scheduler swaps processes in/out to balance memory load.",
+      "commonMistakes": "Do not swap the roles of Long-Term (disk -> memory) and Short-Term (ready queue -> CPU) schedulers, and note that Medium-Term scheduling handles swapping."
+    },
+    {
+      "id": "os_var_2",
+      "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+      "topic": "Deadlock Conditions & RAG",
+      "tier": "short",
+      "baseMarks": 3,
+      "difficulty": "Easy",
+      "questionText": "State the four necessary Coffman conditions for deadlock. Also explain how a cycle in a Resource-Allocation Graph (RAG) is interpreted differently for single-instance versus multi-instance resource types.",
+      "solutionMarkdown": "### 1. Four Necessary Conditions for Deadlock (Coffman et al.)\nAll four conditions must hold **simultaneously**:\n1. **Mutual Exclusion:** At least one resource must be held in a non-sharable mode (only one process can use it at a time).\n2. **Hold and Wait:** A process currently holding at least one resource is waiting to acquire additional resources held by other processes.\n3. **No Preemption:** Resources cannot be forcibly taken away from a process; they can only be released voluntarily after task completion.\n4. **Circular Wait:** A closed chain of processes $\\{P_0, P_1, \\dots, P_{n-1}\\}$ exists such that $P_i$ waits for a resource held by $P_{(i+1)\\bmod n}$.\n\n### 2. Interpreting Cycles in a Resource-Allocation Graph (RAG)\n- **No cycle in RAG:** The system is guaranteed to be **deadlock-free** (whether single- or multi-instance).\n- **Cycle exists + Single instance per resource type:** A cycle is **both necessary and sufficient** for deadlock (deadlock definitely exists).\n- **Cycle exists + Multiple instances per resource type:** A cycle is **necessary but NOT sufficient**—deadlock *may* exist, or another instance of a resource in the cycle may be held by a process outside the cycle that finishes and breaks the wait.\n\n**Final Answer:** Deadlock requires Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait simultaneously; in an RAG, a cycle implies definite deadlock for single-instance resources, but only possible deadlock for multi-instance resources.",
+      "commonMistakes": "Never claim that a cycle in a multi-instance RAG always means deadlock—only single-instance RAG cycles are both necessary and sufficient."
+    },
+    {
+      "id": "os_var_3",
+      "unit": "Unit 5: File Systems & Directory Structures",
+      "topic": "File Access Methods",
+      "tier": "medium",
+      "baseMarks": 5,
+      "difficulty": "Medium",
+      "questionText": "Compare Sequential, Direct (Relative), and Indexed file access methods with neat structural sketches and real-world use cases.",
+      "solutionMarkdown": "### 1. Sequential Access\nInformation in the file is processed record-by-record in order. A read/write pointer advances automatically; jumping backward requires rewinding or skipping forward.\n```text\n[Rec 1] -> [Rec 2] -> [Rec 3] -> ... -> [Rec N]  (current pointer advances sequentially)\n```\n- **Pros:** Simple, optimal for tape/streaming media, zero index overhead.\n- **Cons:** Slow $O(n)$ random lookup.\n- **Use case:** Log files, media streaming, compilers reading source files.\n\n### 2. Direct (Relative) Access\nFile is viewed as a numbered sequence of fixed-length logical blocks/records. Any block $n$ can be read or written immediately via `read(n)` / `seek(n)` without passing through prior records.\n- **Pros:** Fast $O(1)$ random access.\n- **Cons:** Fixed-size block assumption or external address calculation required.\n- **Use case:** Database disk pages, OS swap space, hash-indexed tables.\n\n### 3. Indexed Access\nMaintains an **index block** (or multi-level B-tree index) mapping search keys to disk block pointers. To locate a record, the OS searches the index and jumps directly to the data block.\n```text\n  Index Table                  Data Blocks\n+------+-------+          +-------------------+\n| Key  | Ptr   | -------> | Record Block 14   |\n| Key2 | Ptr2  | -------> | Record Block 29   |\n+------+-------+          +-------------------+\n```\n- **Pros:** Supports fast $O(1)/O(\\log n)$ random lookup by key without scanning the file.\n- **Cons:** Extra storage and update overhead for index blocks.\n- **Use case:** Database indexes, modern filesystems (ext4/NTFS extent trees), airline reservation records.\n\n**Final Answer:** Sequential access reads/writes linearly ($O(n)$ random seek), Direct access jumps directly to numbered fixed blocks ($O(1)$), and Indexed access uses key-to-pointer index tables for fast key-based random and sequential lookups.",
+      "commonMistakes": "Differentiate clearly between Direct access (block number addressing) and Indexed access (key-to-block lookup table), and show how Indexed builds atop Direct access."
+    },
+    {
+      "id": "os_var_4",
+      "unit": "Unit 2: Process Management & CPU Scheduling",
+      "topic": "Preemptive vs Non-Preemptive SJF",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Medium",
+      "questionText": "Given four processes $P_1(AT=0, BT=7)$, $P_2(AT=2, BT=4)$, $P_3(AT=4, BT=1)$, and $P_4(AT=5, BT=4)$, draw the Gantt charts and calculate the average waiting time and average turnaround time under (a) Preemptive SJF (SRTF) and (b) Non-Preemptive SJF.",
+      "solutionMarkdown": "### (a) Preemptive SJF (Shortest Remaining Time First — SRTF)\n\n**Execution Trace:**\n- $t=0$: Only $P_1$ ($rem=7$) ready $\\to P_1$ runs $[0, 2]$ ($rem=5$).\n- $t=2$: $P_2$ arrives ($BT=4 < 5$) $\\to$ preempts $P_1$; $P_2$ runs $[2, 4]$ ($rem=2$).\n- $t=4$: $P_3$ arrives ($BT=1 < 2$) $\\to$ preempts $P_2$; $P_3$ runs $[4, 5]$ (completes at $5$).\n- $t=5$: Ready $\\{P_1(5), P_2(2), P_4(4)\\}$ $\\to P_2$ runs $[5, 7]$ (completes at $7$).\n- $t=7$: Ready $\\{P_1(5), P_4(4)\\}$ $\\to P_4$ runs $[7, 11]$ (completes at $11$).\n- $t=11$: $P_1$ runs $[11, 16]$ (completes at $16$).\n\n```text\n| P1 | P2 | P3 | P2 |  P4  |   P1   |\n0    2    4    5    7      11       16\n```\n\n| Process | AT | BT | CT | TAT ($CT-AT$) | WT ($TAT-BT$) |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $P_1$ | 0 | 7 | 16 | 16 | 9 |\n| $P_2$ | 2 | 4 | 7 | 5 | 1 |\n| $P_3$ | 4 | 1 | 5 | 1 | 0 |\n| $P_4$ | 5 | 4 | 11 | 6 | 2 |\n\n- **Average TAT (SRTF):** $\\frac{16+5+1+6}{4} = \\frac{28}{4} = 7.0\\text{ ms}$\n- **Average WT (SRTF):** $\\frac{9+1+0+2}{4} = \\frac{12}{4} = 3.0\\text{ ms}$\n\n---\n\n### (b) Non-Preemptive SJF\n- $t=0$: Only $P_1$ ready $\\to P_1$ runs $[0, 7]$.\n- $t=7$: All $\\{P_2(4), P_3(1), P_4(4)\\}$ arrived $\\to P_3$ runs $[7, 8] \\to P_2$ (earlier arrival than $P_4$) runs $[8, 12] \\to P_4$ runs $[12, 16]$.\n\n```text\n|   P1   | P3 |  P2  |  P4  |\n0        7    8      12     16\n```\n\n| Process | AT | BT | CT | TAT ($CT-AT$) | WT ($TAT-BT$) |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $P_1$ | 0 | 7 | 7 | 7 | 0 |\n| $P_2$ | 2 | 4 | 12 | 10 | 6 |\n| $P_3$ | 4 | 1 | 8 | 4 | 3 |\n| $P_4$ | 5 | 4 | 16 | 11 | 7 |\n\n- **Average TAT (Non-Preemptive SJF):** $\\frac{7+10+4+11}{4} = \\frac{32}{4} = 8.0\\text{ ms}$\n- **Average WT (Non-Preemptive SJF):** $\\frac{0+6+3+7}{4} = \\frac{16}{4} = 4.0\\text{ ms}$\n\n**Final Answer:** Preemptive SJF (SRTF) gives Avg WT $= 3.0\\text{ ms}$ (Avg TAT $= 7.0\\text{ ms}$), whereas Non-Preemptive SJF gives Avg WT $= 4.0\\text{ ms}$ (Avg TAT $= 8.0\\text{ ms}$).",
+      "commonMistakes": "Under Preemptive SJF, remember that waiting time for a preempted process includes time spent waiting after being preempted (`WT = CT - AT - BT`), not just its first dispatch time."
+    },
+    {
+      "id": "os_var_5",
+      "unit": "Unit 3: Deadlocks & Banker's Algorithm",
+      "topic": "Banker's Algorithm Safety Check",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Hard",
+      "questionText": "Consider a system with 5 processes ($P_0$–$P_4$) and 3 resource types ($A, B, C$). At $T_0$:\n- **Allocation:** $P_0(0,1,0),\\; P_1(2,0,0),\\; P_2(3,0,2),\\; P_3(2,1,1),\\; P_4(0,0,2)$\n- **Max:** $P_0(7,5,3),\\; P_1(3,2,2),\\; P_2(9,0,2),\\; P_3(2,2,2),\\; P_4(4,3,3)$\n- **Available:** $(3,3,2)$\n(a) Compute the `Need` matrix and determine a safe sequence. (b) If $P_1$ requests $(1,0,2)$, determine whether the request can be granted immediately.",
+      "solutionMarkdown": "### 1. Part (a): `Need` Matrix and Safety Check ($\\text{Need} = \\text{Max} - \\text{Allocation}$)\n\n| Process | Allocation ($A,B,C$) | Max ($A,B,C$) | Need ($A,B,C$) |\n| :---: | :---: | :---: | :---: |\n| $P_0$ | $0\\ 1\\ 0$ | $7\\ 5\\ 3$ | $7\\ 4\\ 3$ |\n| $P_1$ | $2\\ 0\\ 0$ | $3\\ 2\\ 2$ | $1\\ 2\\ 2$ |\n| $P_2$ | $3\\ 0\\ 2$ | $9\\ 0\\ 2$ | $6\\ 0\\ 0$ |\n| $P_3$ | $2\\ 1\\ 1$ | $2\\ 2\\ 2$ | $0\\ 1\\ 1$ |\n| $P_4$ | $0\\ 0\\ 2$ | $4\\ 3\\ 3$ | $4\\ 3\\ 1$ |\n\nInitial $\\text{Work} = (3, 3, 2)$:\n1. $P_1$: $\\text{Need}(1,2,2) \\le (3,3,2)$ $\\checkmark \\to \\text{Work} = (3,3,2)+(2,0,0) = (5,3,2)$.\n2. $P_3$: $\\text{Need}(0,1,1) \\le (5,3,2)$ $\\checkmark \\to \\text{Work} = (5,3,2)+(2,1,1) = (7,4,3)$.\n3. $P_4$: $\\text{Need}(4,3,1) \\le (7,4,3)$ $\\checkmark \\to \\text{Work} = (7,4,3)+(0,0,2) = (7,4,5)$.\n4. $P_0$: $\\text{Need}(7,4,3) \\le (7,4,5)$ $\\checkmark \\to \\text{Work} = (7,4,5)+(0,1,0) = (7,5,5)$.\n5. $P_2$: $\\text{Need}(6,0,0) \\le (7,5,5)$ $\\checkmark \\to \\text{Work} = (7,5,5)+(3,0,2) = (10,5,7)$.\n\nSafe sequence: $\\langle P_1, P_3, P_4, P_0, P_2 \\rangle$.\n\n### 2. Part (b): Resource Request $Request_1 = (1, 0, 2)$ by $P_1$\n1. Check $Request_1 \\le Need_1$: $(1,0,2) \\le (1,2,2)$ $\\checkmark$.\n2. Check $Request_1 \\le Available$: $(1,0,2) \\le (3,3,2)$ $\\checkmark$.\n3. Pretend to allocate:\n   - $\\text{Available}' = (3,3,2) - (1,0,2) = (2,3,0)$\n   - $\\text{Allocation}_1' = (2,0,0) + (1,0,2) = (3,0,2)$\n   - $\\text{Need}_1' = (1,2,2) - (1,0,2) = (0,2,0)$\n4. Run safety algorithm with $\\text{Work} = (2,3,0)$:\n   - $P_1$: $\\text{Need}_1'(0,2,0) \\le (2,3,0)$ $\\checkmark \\to \\text{Work} = (2,3,0)+(3,0,2) = (5,3,2)$.\n   - $P_3$: $(0,1,1) \\le (5,3,2)$ $\\checkmark \\to \\text{Work} = (7,4,3)$.\n   - $P_4$: $(4,3,1) \\le (7,4,3)$ $\\checkmark \\to \\text{Work} = (7,4,5)$.\n   - $P_0$: $(7,4,3) \\le (7,4,5)$ $\\checkmark \\to \\text{Work} = (7,5,5)$.\n   - $P_2$: $(6,0,0) \\le (7,5,5)$ $\\checkmark \\to \\text{Work} = (10,5,7)$.\n   Since $\\langle P_1, P_3, P_4, P_0, P_2 \\rangle$ is still safe, the request **can be granted immediately**.\n\n**Final Answer:** (a) The state is safe with safe sequence $\\langle P_1, P_3, P_4, P_0, P_2 \\rangle$; (b) $P_1$'s request $(1,0,2)$ leaves the system safe ($\\langle P_1, P_3, P_4, P_0, P_2 \\rangle$) and is granted immediately.",
+      "commonMistakes": "When checking a resource request, remember to verify BOTH `Request <= Need` and `Request <= Available`, AND update all three vectors (`Available`, `Allocation`, and `Need`) before running the safety check."
+    },
+    {
+      "id": "os_var_6",
+      "unit": "Unit 4: Virtual Memory & Page Replacement",
+      "topic": "Page Replacement Algorithms",
+      "tier": "long",
+      "baseMarks": 8,
+      "difficulty": "Medium",
+      "questionText": "Consider the page reference string `1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6` with **3 frames**. Compute the number of page faults using (a) FIFO, (b) LRU, and (c) Optimal page replacement.",
+      "solutionMarkdown": "### Reference String ($20$ references, $3$ frames)\n`1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6`\n\n| Step | Page | FIFO Frames | FIFO | LRU Frames | LRU | Optimal Frames | Opt |\n| :---: | :---: | :--- | :---: | :--- | :---: | :--- | :---: |\n| 1 | 1 | `[1]` | F | `[1]` | F | `[1]` | F |\n| 2 | 2 | `[1, 2]` | F | `[1, 2]` | F | `[1, 2]` | F |\n| 3 | 3 | `[1, 2, 3]` | F | `[1, 2, 3]` | F | `[1, 2, 3]` | F |\n| 4 | 4 | `[4, 2, 3]` | F | `[4, 2, 3]` | F | `[1, 2, 4]` | F |\n| 5 | 2 | `[4, 2, 3]` | H | `[4, 2, 3]` | H | `[1, 2, 4]` | H |\n| 6 | 1 | `[4, 1, 3]` | F | `[4, 2, 1]` | F | `[1, 2, 4]` | H |\n| 7 | 5 | `[4, 1, 5]` | F | `[5, 2, 1]` | F | `[1, 2, 5]` | F |\n| 8 | 6 | `[6, 1, 5]` | F | `[5, 6, 1]` | F | `[1, 2, 6]` | F |\n| 9 | 2 | `[6, 2, 5]` | F | `[5, 6, 2]` | F | `[1, 2, 6]` | H |\n| 10 | 1 | `[6, 2, 1]` | F | `[1, 6, 2]` | F | `[1, 2, 6]` | H |\n| 11 | 2 | `[6, 2, 1]` | H | `[1, 6, 2]` | H | `[1, 2, 6]` | H |\n| 12 | 3 | `[3, 2, 1]` | F | `[1, 3, 2]` | F | `[3, 2, 6]` | F |\n| 13 | 7 | `[3, 7, 1]` | F | `[7, 3, 2]` | F | `[3, 7, 6]` | F |\n| 14 | 6 | `[3, 7, 6]` | F | `[7, 3, 6]` | F | `[3, 7, 6]` | H |\n| 15 | 3 | `[3, 7, 6]` | H | `[7, 3, 6]` | H | `[3, 7, 6]` | H |\n| 16 | 2 | `[2, 7, 6]` | F | `[2, 3, 6]` | F | `[3, 2, 6]` | F |\n| 17 | 1 | `[2, 1, 6]` | F | `[2, 3, 1]` | F | `[3, 2, 1]` | F |\n| 18 | 2 | `[2, 1, 6]` | H | `[2, 3, 1]` | H | `[3, 2, 1]` | H |\n| 19 | 3 | `[2, 1, 3]` | F | `[2, 3, 1]` | H | `[3, 2, 1]` | H |\n| 20 | 6 | `[6, 1, 3]` | F | `[6, 3, 1]` | F | `[3, 6, 1]` | F |\n\n- **FIFO faults:** $16$ (hits at steps $5, 11, 15, 18$)\n- **LRU faults:** $15$ (hits at steps $5, 11, 15, 18, 19$)\n- **Optimal faults:** $11$ (hits at steps $5, 6, 9, 10, 11, 14, 15, 18, 19$)\n\n**Final Answer:** With 3 frames, FIFO produces $16$ page faults, LRU produces $15$ page faults, and Optimal produces $11$ page faults.",
+      "commonMistakes": "Under LRU, a page hit updates that page's last-used timestamp (making it most recently used), whereas under FIFO a page hit does NOT alter the insertion queue order."
+    }
+  ]
+}
