@@ -5,6 +5,7 @@
      @sithyd.siu.edu.in  (Hyderabad)
      @sitpune.siu.edu.in     (Pune)
      @sitnagpur.siu.edu.in   (Nagpur)
+     @sit.ac.in              (SIT)
    - Logged-in users: bookmarks & recently viewed synced to cloud
    - Guests: no session data saved locally
    ===================================================== */
@@ -17,24 +18,26 @@ const AUTH_ALLOWED_DOMAINS = [
     'sithyd.siu.edu.in',   // SIT Hyderabad
     'sitpune.siu.edu.in',       // SIT Pune
     'sitnagpur.siu.edu.in',     // SIT Nagpur
+    'sit.ac.in',                // SIT
 ];
 
 // Campus info lookup by domain
 const AUTH_CAMPUS_INFO = {
-    'sithyd.siu.edu.in': { name: 'SIT Hyderabad', short: 'SITHYD', dbKey: 'SITHYD' },
-    'sitpune.siu.edu.in':    { name: 'SIT Pune',      short: 'SITPUNE', dbKey: 'SITPUNE' },
-    'sitnagpur.siu.edu.in':  { name: 'SIT Nagpur',    short: 'SITNAG',  dbKey: 'SITNAG' },
+    'sithyd.siu.edu.in':    { name: 'SIT Hyderabad', short: 'SITHYD',  dbKey: 'SITHYD' },
+    'sitpune.siu.edu.in':   { name: 'SIT Pune',      short: 'SITPUNE', dbKey: 'SITPUNE' },
+    'sitnagpur.siu.edu.in': { name: 'SIT Nagpur',    short: 'SITNAG',  dbKey: 'SITNAG' },
+    'sit.ac.in':            { name: 'SIT',           short: 'SIT',     dbKey: null },
 };
 
 function _isAllowedEmail(email) {
     if (typeof email !== 'string') return false;
-    const lower = email.toLowerCase();
+    const lower = email.trim().toLowerCase();
     return AUTH_ALLOWED_DOMAINS.some(domain => lower.endsWith('@' + domain));
 }
 
 function _getCampusFromEmail(email) {
     if (typeof email !== 'string') return null;
-    const lower = email.toLowerCase();
+    const lower = email.trim().toLowerCase();
     const domain = AUTH_ALLOWED_DOMAINS.find(d => lower.endsWith('@' + d));
     return domain ? AUTH_CAMPUS_INFO[domain] : null;
 }

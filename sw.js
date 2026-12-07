@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sit-archive-v10';
+const CACHE_NAME = 'sit-archive-v11';
 const URLS_TO_CACHE = [
   '/',
   '/index.html',

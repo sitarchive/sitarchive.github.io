@@ -4,6 +4,14 @@ const CHANGELOG_DATA = [
         "subtitle": "Latest updates",
         "entries": [
             {
+                "date": "Dec 7, 2026",
+                "color": "blue",
+                "icon": "verified_user",
+                "badgeText": "Auth Update",
+                "title": "Added @sit.ac.in Email Sign-In Support",
+                "bodyHtml": "<p class=\"text-sm text-text-light-muted dark:text-text-dark-muted\">Expanded Google OAuth campus login support on <a class=\"text-primary hover:underline font-medium\" href=\"profile.html\">Profile</a> (<code>js/auth.js</code>) to allow <code class=\"text-xs bg-bg-light-secondary dark:bg-bg-dark-secondary px-1 py-0.5 rounded\">@sit.ac.in</code> accounts alongside <code class=\"text-xs bg-bg-light-secondary dark:bg-bg-dark-secondary px-1 py-0.5 rounded\">@sithyd.siu.edu.in</code>, <code class=\"text-xs bg-bg-light-secondary dark:bg-bg-dark-secondary px-1 py-0.5 rounded\">@sitpune.siu.edu.in</code>, and <code class=\"text-xs bg-bg-light-secondary dark:bg-bg-dark-secondary px-1 py-0.5 rounded\">@sitnagpur.siu.edu.in</code>, updated the allowed-domain pills, and handled non-branch quick-access links safely.</p>"
+            },
+            {
                 "date": "Dec 6, 2026",
                 "color": "emerald",
                 "icon": "auto_awesome",

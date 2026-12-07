@@ -208,6 +208,9 @@
                 <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
                     <span class="material-symbols-outlined text-[13px]">lock</span>@sitnagpur.siu.edu.in
                 </span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold">
+                    <span class="material-symbols-outlined text-[13px]">lock</span>@sit.ac.in
+                </span>
             </div>
 
             <!-- Google Sign In -->
@@ -388,7 +391,7 @@
     </div>
 </footer>
 
-<script src="js/auth.js?v=2"></script>
+<script src="js/auth.js?v=3"></script>
 <script src="js/nav-auth.js?v=2"></script>
 <script src="js/animations.js?v=2"></script>
 
@@ -439,7 +442,7 @@ function buildQuickAccess(campus) {
     const banner = document.getElementById('quick-access-banner');
     const container = document.getElementById('quick-access-links');
     const links = [
-        { label: 'Browse ' + campus.short, href: `browse.html#${campus.dbKey}`, icon: 'folder_open' },
+        ...(campus.dbKey ? [{ label: 'Browse ' + campus.short, href: `browse.html#${campus.dbKey}`, icon: 'folder_open' }] : []),
         { label: 'Browse All', href: 'browse.html', icon: 'grid_view' },
         { label: 'Submit a Paper', href: 'submit.html', icon: 'upload' },
         { label: 'Changelog', href: 'changelog.html', icon: 'new_releases' },
